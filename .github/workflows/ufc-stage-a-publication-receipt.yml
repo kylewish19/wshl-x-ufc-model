@@ -1,0 +1,68 @@
+name: UFC Stage A independent publication receipt
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["src/wshlx_ufc/stage_a_publication_receipt.py", "tests/test_stage_a_publication_receipt.py", ".github/workflows/ufc-stage-a-publication-receipt.yml"]
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Completed official Stage A publication run ID"
+        required: true
+        type: string
+      artifact_id:
+        description: "Published Stage A archive ID"
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_stage_a_publication_receipt.py
+  verify:
+    if: github.event_name == 'workflow_dispatch'
+    needs: tests
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: ${{ inputs.run_id }}
+      ARTIFACT_ID: ${{ inputs.artifact_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 885de06263a5c9d4c805c951ddf9dc729aa0511f
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e .
+      - name: Retrieve and verify external publication evidence
+        run: |
+          [[ "$RUN_ID" =~ ^[0-9]+$ && "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          mkdir /tmp/publication-proof
+          gh api "repos/kylewish19/wshl-x-ufc-model/actions/runs/$RUN_ID" > /tmp/publication-proof/run.json
+          gh api "repos/kylewish19/wshl-x-ufc-model/actions/artifacts/$ARTIFACT_ID" > /tmp/publication-proof/artifact.json
+          gh api "repos/kylewish19/wshl-x-ufc-model/actions/artifacts/$ARTIFACT_ID/zip" > /tmp/publication-proof/archive.zip
+          python - <<'PY'
+          from pathlib import Path
+          from datetime import datetime,timezone
+          import json
+          from wshlx_ufc.stage_a_publication_receipt import verify_archive
+          p=Path('/tmp/publication-proof')
+          d=verify_archive((p/'archive.zip').read_bytes(),json.loads((p/'artifact.json').read_bytes()),json.loads((p/'run.json').read_bytes()),retrieved_at=datetime.now(timezone.utc).isoformat())
+          (p/'verified-receipt.json').write_text(json.dumps(d,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage-a-publication-proof-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/publication-proof/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
