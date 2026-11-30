@@ -2,7 +2,7 @@ name: UFC Riyadh grappling archive reconciliation
 on:
   push:
     branches: ["feature/historical-conditional-rates"]
-    paths: ["tools/audit_riyadh_grappling_archive.py", ".github/workflows/ufc-riyadh-grappling-reconciliation.yml"]
+    paths: ["tools/audit_riyadh_grappling_archive.py", "tools/audit_reversal_coverage.py", ".github/workflows/ufc-riyadh-grappling-reconciliation.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,10 +22,13 @@ jobs:
           curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
           echo "e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db" | sha256sum -c -
       - run: python tools/audit_riyadh_grappling_archive.py
+      - run: python tools/audit_reversal_coverage.py
       - run: git diff --exit-code -- data artifacts
       - uses: actions/upload-artifact@v4
         with:
           name: riyadh-grappling-reconciliation
-          path: grappling_archive_reconciliation.json
+          path: |
+            grappling_archive_reconciliation.json
+            reversal_coverage.json
           if-no-files-found: error
           retention-days: 90
