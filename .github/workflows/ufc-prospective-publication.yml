@@ -2,7 +2,7 @@ name: UFC prospective research publication
 on:
   push:
     branches: ["feature/historical-conditional-rates"]
-    paths: [".github/workflows/ufc-prospective-publication.yml"]
+    paths: [".github/workflows/ufc-prospective-publication.yml", "research/lineups/ufcriyadh_2026-12-05_publication_request.json"]
   workflow_dispatch:
     inputs:
       lineup_sha256:
@@ -30,7 +30,7 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: pytest -q tests/test_refreshed_lineup_gate.py
   publish:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feature/historical-conditional-rates'
+    if: github.ref == 'refs/heads/feature/historical-conditional-rates' && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.added, 'research/lineups/ufcriyadh_2026-12-05_publication_request.json'))
     needs: gate-regression
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -69,8 +69,18 @@ jobs:
               assert subprocess.check_output(['git','hash-object',path],text=True).strip()==digest, path
           path=os.environ['LINEUP']
           raw=(root/path).read_bytes()
-          assert re.fullmatch(r'[0-9a-f]{64}',os.environ['EXPECTED_LINEUP_SHA'])
-          assert hashlib.sha256(raw).hexdigest()==os.environ['EXPECTED_LINEUP_SHA']
+          digest=os.environ.get('EXPECTED_LINEUP_SHA','')
+          if os.environ['GITHUB_EVENT_NAME']=='push':
+              req='research/lineups/ufcriyadh_2026-12-05_publication_request.json'
+              req_raw=(root/req).read_bytes()
+              assert subprocess.check_output(['git','-C',str(root),'show','HEAD:'+req])==req_raw
+              request=json.loads(req_raw)
+              assert set(request)=={'schema','event_date','lineup_sha256','authorize_research_publication'}
+              assert request['schema']=='WSHLX_RESEARCH_PUBLICATION_REQUEST_V1' and request['event_date']=='2026-12-05' and request['authorize_research_publication'] is True
+              digest=request['lineup_sha256']
+          assert re.fullmatch(r'[0-9a-f]{64}',digest)
+          assert hashlib.sha256(raw).hexdigest()==digest
+          with open(os.environ['GITHUB_ENV'],'a') as env: env.write('EXPECTED_LINEUP_SHA='+digest+'\n')
           assert subprocess.check_output(['git','-C',str(root),'show','HEAD:'+path])==raw
           d=json.loads(raw)
           assert d['event_date']=='2026-12-05'
