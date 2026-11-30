@@ -55,7 +55,7 @@ def choose(rows,prior):
 def summary(rows):
     return {n:aggregate([r["scores"][n] for r in rows]) for n in NAMES}
 def compact(s):
-    return dict(n=s["n"],exact=s["exact_hits"],winner=s["winner_hits"],log_loss=s["six_log_loss"],sub_exact=s["methods"]["SUB"]["exact_hits"])
+    return dict(n=s["fights"],exact=s["exact_hits"],winner=s["winner_hits"],log_loss=s["six_log_loss"],sub_exact=s["methods"]["SUB"]["exact_hits"])
 def main():
     cohort,digest=load()
     result=dict(schema="WSHLX_MATCHUP_ARM_SELECTOR_OOF_V1",research_only=True,prospective_count=0,source_run=45494717295,source_forecast_sha256=digest,group_rule="v12 pre-fight history and grappling activity proxies",shrinkage_prior_n=100,min_group_train=80,years={})
