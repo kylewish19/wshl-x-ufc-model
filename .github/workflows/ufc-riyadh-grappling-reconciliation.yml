@@ -1,0 +1,26 @@
+name: UFC Riyadh grappling archive reconciliation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/audit_riyadh_grappling_archive.py", ".github/workflows/ufc-riyadh-grappling-reconciliation.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/audit_riyadh_grappling_archive.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-grappling-reconciliation
+          path: grappling_archive_reconciliation.json
+          if-no-files-found: error
+          retention-days: 90
