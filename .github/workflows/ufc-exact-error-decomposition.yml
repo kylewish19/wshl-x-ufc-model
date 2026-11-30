@@ -1,0 +1,26 @@
+name: UFC exact error decomposition research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/audit_exact_error_decomposition.py", ".github/workflows/ufc-exact-error-decomposition.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/audit_exact_error_decomposition.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-error-decomposition-report
+          path: exact_error_decomposition_report.json
+          if-no-files-found: error
+          retention-days: 90
