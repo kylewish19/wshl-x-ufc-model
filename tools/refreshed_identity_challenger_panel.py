@@ -52,7 +52,18 @@ def regional(features,queries,original,query_ids):
                 if a.namekey(name) not in keys or known-{fid}:
                     raise ValueError("Conflicting query regional identity")
                 if known!={fid} and fid not in FLAGGED.values():
-                    raise ValueError("Unverified query regional identity")
+                    # Nov30 split-ID audit 46463931218: explicitly verified regional
+                    # history owner, not the UFCStats profile-only owner. The pinned
+                    # DB digest above and the core resolver independently guard it.
+                    # Do not allow arbitrary newcomers or conflicting historical IDs.
+                    if (a.namekey(name),fid)!=("anvarbekdaniyalbekov",117690):
+                        raise ValueError(f"Unverified query regional identity: {name} ({fid})")
+                    owners={r[0] for r in con.execute("SELECT fighter_id FROM fighter_aliases WHERE source='ufcstats' AND source_id='859e0dafd04fe1ca'")}
+                    sher={r[0] for r in con.execute("SELECT fighter_id FROM fighter_aliases WHERE source='sherdog' AND source_id='274397'")}
+                    people=[con.execute("SELECT name,dob FROM fighters WHERE fighter_id=?",(i,)).fetchone() for i in (117690,180005)]
+                    counts=[con.execute("SELECT COUNT(*) FROM fight_participants WHERE fighter_id=?",(i,)).fetchone()[0] for i in (117690,180005)]
+                    if owners!={180005} or sher!={117690} or counts!=[15,0] or not all(p is not None and a.namekey(p[0])=="anvarbekdaniyalbekov" and p[1]=="1995-05-27" for p in people):
+                        raise ValueError("Daniyalbekov regional split crosswalk drift")
         hist=a.history_for_ids(con,set(ids.values())|set(NAMES)|set(query_ids.values()))
         ext={};valid_queries=0;valid_training=0
         for f in features+queries:
