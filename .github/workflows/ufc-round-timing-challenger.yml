@@ -1,0 +1,31 @@
+name: UFC round timing challenger research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["src/wshlx_ufc/timing_round_history_research.py", "tools/benchmark_round_timing_challenger.py", "tests/test_timing_round_history_research.py", ".github/workflows/ufc-round-timing-challenger.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_timing_round_history_research.py
+      - run: python tools/benchmark_round_timing_challenger.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: timing-challenger-research
+          path: timing_challenger_research/
+          if-no-files-found: error
+          retention-days: 90
