@@ -68,3 +68,31 @@ def test_clock_digest_and_fixture_protection():
     with pytest.raises(ValueError):audit(s,r+b" ",q,first_fight_utc=START,now=NOW,synthetic=True)
     q["sportsbook"]="Other"
     with pytest.raises(ValueError):audit(s,r,q,first_fight_utc=START,now=NOW,synthetic=True)
+
+def test_live_cannot_use_local_lock_alone():
+    s,r,q=fixture()
+    f=json.loads(s)
+    f.update(run_kind="OFFICIAL_STAGE_A",first_fight_utc=START)
+    s=json.dumps(f).encode()
+    q.update(synthetic_fixture=False,stage_a_sha256=digest(s))
+    with pytest.raises(ValueError,match="Independent publication evidence required"):
+        audit(s,r,q,first_fight_utc=START,now=NOW)
+
+def test_live_receipt_digest_and_quote_time(monkeypatch):
+    import wshlx_ufc.stage_b_frozen_audit as mod
+    s,r,q=fixture()
+    f=json.loads(s)
+    f.update(run_kind="OFFICIAL_STAGE_A",first_fight_utc=START)
+    s=json.dumps(f).encode()
+    q.update(synthetic_fixture=False,stage_a_sha256=digest(s))
+    receipt=dict(stage_a_sha256=digest(s),raw_sha256=digest(r),first_fight_utc=START,published_at_utc="2026-12-04T15:00:00+00:00")
+    # Mock only the already-tested archive verifier; this is not actual proof.
+    monkeypatch.setattr(mod,"verify_archive",lambda *a,**k:receipt)
+    def run():
+        return audit(s,r,q,first_fight_utc=START,now=NOW,publication_archive=b"fictional",publication_artifact={},publication_run={})
+    assert run()["publication_receipt"]==receipt
+    receipt["stage_a_sha256"]="0"*64
+    with pytest.raises(ValueError,match="does not match"):run()
+    receipt["stage_a_sha256"]=digest(s)
+    q["candidates"][0]["quoted_at_utc"]="2026-12-04T14:59:00+00:00"
+    with pytest.raises(ValueError,match="predates external"):run()
