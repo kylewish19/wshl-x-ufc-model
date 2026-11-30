@@ -1,0 +1,139 @@
+name: UFC prospective research publication
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-prospective-publication.yml"]
+  workflow_dispatch:
+    inputs:
+      lineup_sha256:
+        description: "SHA256 of independently verified, committed Riyadh lineup JSON"
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ufc-riyadh-2026-12-05-prospective-publication
+  cancel-in-progress: false
+jobs:
+  gate-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2544100b3120d16669380c17c3b9fe08adab485a
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_refreshed_lineup_gate.py
+  publish:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feature/historical-conditional-rates'
+    needs: gate-regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+      EXPECTED_LINEUP_SHA: ${{ inputs.lineup_sha256 }}
+      LINEUP: research/lineups/ufcriyadh_2026-12-05_verified.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: registration
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 2544100b3120d16669380c17c3b9fe08adab485a
+          path: runner
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify committed lineup and registered code
+        working-directory: runner
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, pathlib, re, subprocess
+          from datetime import datetime, timezone
+          root=pathlib.Path('../registration')
+          cfg=json.loads((root/'research/config/refreshed_2026-11-30_operational_revision.json').read_bytes())
+          expected='2544100b3120d16669380c17c3b9fe08adab485a'
+          assert cfg['validated_code_commit']==expected
+          assert subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()==expected
+          for path,digest in cfg['source_blob_sha1'].items():
+              assert subprocess.check_output(['git','hash-object',path],text=True).strip()==digest, path
+          path=os.environ['LINEUP']
+          raw=(root/path).read_bytes()
+          assert re.fullmatch(r'[0-9a-f]{64}',os.environ['EXPECTED_LINEUP_SHA'])
+          assert hashlib.sha256(raw).hexdigest()==os.environ['EXPECTED_LINEUP_SHA']
+          assert subprocess.check_output(['git','-C',str(root),'show','HEAD:'+path])==raw
+          d=json.loads(raw)
+          assert d['event_date']=='2026-12-05'
+          pathlib.Path('/tmp/verified-lineup.json').write_bytes(raw)
+          PY
+          pip install -e ".[dev]"
+          PYTHONPATH=tools python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          from run_refreshed_three_view_card import gate
+          gate(json.load(open('/tmp/verified-lineup.json')),datetime.now(timezone.utc))
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: reference-identity-corrected-refit
+          run-id: '45656649064'
+          github-token: ${{ github.token }}
+          path: /tmp/refreshed-reference
+      - uses: actions/download-artifact@v4
+        with:
+          name: reference-corrected-method-offsets
+          run-id: '45656649131'
+          github-token: ${{ github.token }}
+          path: /tmp/refreshed-offsets
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-identity-corrected-refit
+          run-id: '45656649012'
+          github-token: ${{ github.token }}
+          path: /tmp/refreshed-historical
+      - name: Generate odds-blind research artifact
+        working-directory: runner
+        run: |
+          mkdir -p .research_cache/fightcanon /tmp/prospective
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          python tools/run_combined_refreshed_research.py --official-physical-shadow --lineup /tmp/verified-lineup.json --output /tmp/prospective/predictions.json --reference /tmp/refreshed-reference --offsets /tmp/refreshed-offsets --historical /tmp/refreshed-historical
+          cp /tmp/verified-lineup.json /tmp/prospective/lineup.json
+          python - <<'PY'
+          import hashlib,json,os,pathlib
+          from datetime import datetime,timezone
+          p=pathlib.Path('/tmp/prospective')
+          d=json.loads((p/'predictions.json').read_bytes())
+          assert d['run_kind']=='PROSPECTIVE_RESEARCH' and d['odds_used'] is False and d['bet_authorized'] is False
+          first=datetime.fromisoformat(d['first_fight_utc'])
+          now=datetime.now(timezone.utc)
+          assert now<first
+          manifest={'schema':'WSHLX_PUBLICATION_RECEIPT_CANDIDATE_V1','run_id':os.environ['GITHUB_RUN_ID'],'run_attempt':os.environ['GITHUB_RUN_ATTEMPT'],'registration_commit':os.environ['GITHUB_SHA'],'runner_commit':d['runner_commit'],'checked_at_utc':now.isoformat(),'first_fight_utc':d['first_fight_utc'],'predictions_sha256':hashlib.sha256((p/'predictions.json').read_bytes()).hexdigest(),'lineup_sha256':hashlib.sha256((p/'lineup.json').read_bytes()).hexdigest(),'external_publication_verified':False,'research_only':True}
+          assert manifest['lineup_sha256']==d['lineup_sha256']==os.environ['EXPECTED_LINEUP_SHA']
+          (p/'receipt-candidate.json').write_text(json.dumps(manifest,indent=2)+'\n')
+          PY
+      - name: Upload immutable research artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-prospective-research-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/prospective/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+      - name: Post-upload clock check
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          d=json.load(open('/tmp/prospective/receipt-candidate.json'))
+          assert datetime.now(timezone.utc)<datetime.fromisoformat(d['first_fight_utc']), 'Publication not confirmed before event; do not grade'
+          PY
