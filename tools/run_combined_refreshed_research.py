@@ -89,6 +89,7 @@ def contract_selftest(result,coverage,audit,physical):
     except ValueError as exc:require("run kind" in str(exc),"Unexpected fixture rejection")
     else:raise AssertionError("Fixture accepted by prospective grader")
     scored=grade(raw,actual,e,synthetic=True)
+    require(len(scored["double_chance_accuracy"])==13 and all(x["overall"]["fights"]==len(result)-1 for x in scored["double_chance_accuracy"].values()),"Double chance grading coverage mismatch")
     require(scored["unique_decisive_bouts"]==len(result)-1 and len(scored["models"])==13,"Runner/grade coverage mismatch")
     require(all(v["n"]==len(result)-1 for v in scored["timing_gtd"].values()),"Timing grade mismatch")
     try:summarize([scored])
@@ -102,8 +103,10 @@ def main():
     ap=argparse.ArgumentParser()
     for n in ("reference","offsets","historical"):ap.add_argument("--"+n,type=Path,required=True)
     ap.add_argument("--lineup",type=Path);ap.add_argument("--output",type=Path);ap.add_argument("--self-test",action="store_true")
+    ap.add_argument("--revised-roster-fixture",action="store_true",help="Exercise Nov30 provisional roster with rotated fictional pairs; self-test only")
     ap.add_argument("--official-physical-shadow",action="store_true",help="Retain original views and attach a separately identified optional physical sensitivity sidecar")
     args=ap.parse_args();now=datetime.now(timezone.utc)
+    require(not args.revised_roster_fixture or args.self_test,"Revised roster fixture is self-test only")
     if args.self_test:
         require(args.lineup is None and args.output is None,"Fixture cannot publish")
         from audit_riyadh_refreshed_source_coverage import DRAFT,IDS
@@ -113,8 +116,22 @@ def main():
         else:raise AssertionError("Draft passed actual gate")
         flat=[f[s] for f in d["fights"] for s in ("a","b")]
         roster=[{"name":n,"regional_id":i,"ufcstats_profile_id":p} for n,i,p in zip(flat,IDS,PROFILE_IDS,strict=True)]
+        if args.revised_roster_fixture:
+            revised=json.loads((ROOT/"research/lineups/ufcriyadh_2026-12-05_roster_observed_2026-11-30.json").read_text())
+            try:gate(revised,now)
+            except ValueError:pass
+            else:raise AssertionError("Revised provisional roster passed actual gate")
+            index={z["name"]:z for z in roster}
+            index.update({
+                "Anvarbek Daniyalbekov":{"name":"Anvarbek Daniyalbekov","regional_id":117690,"ufcstats_profile_id":"859e0dafd04fe1ca"},
+                "Robert Bryczek":{"name":"Robert Bryczek","regional_id":59865,"ufcstats_profile_id":"f96856f9d69fd7e4"}})
+            names=[x[k] for x in revised["fights"] for k in ("a","b")]
+            require(len(names)==len(set(names))==28 and set(flat)-set(names)=={"Serghei Spivac","Mario Pinto"} and set(names)-set(flat)=={"Anvarbek Daniyalbekov","Robert Bryczek"},"Unexpected revised roster delta")
+            roster=[index[n] for n in names]
         # All original pairings changed. Synthetic division fields exercise schemas only.
         bouts=[{"a":roster[2*i],"b":roster[2*((i+1)%14)+1],"scheduled_rounds":5 if i==0 else 3,"weight_class":"Middleweight Bout"} for i in range(14)]
+        scheduled={frozenset((roster[i]["regional_id"],roster[i+1]["regional_id"])) for i in range(0,28,2)}
+        require(not any(frozenset((x["a"]["regional_id"],x["b"]["regional_id"])) in scheduled for x in bouts),"Fixture contains real provisional pairing")
         day="2026-12-05"
     else:
         require(args.lineup is not None and args.output is not None and not args.output.exists(),"Verified lineup and exclusive output required")
@@ -144,12 +161,20 @@ def main():
             if not any(n in override for n in x["source_names"]):require(x["models"]==y["models"],"Unchanged physical inputs changed probabilities")
             x["official_physical_shadow"]={"models":y["models"],"source_coverage":y["source_coverage"],"research_only":True,"bet_authorized":False}
         physical={"schema":"WSHLX_OFFICIAL_PHYSICAL_SHADOW_V1","observation_sha256":digest,"field_ledger":ledger,"filled_fields":len(ledger),"primary_models_unchanged":True,"challenger_inputs_unchanged":True,"grading_status":"SEPARATE_DIAGNOSTIC_NOT_REGISTERED_PRIMARY_ARM"}
-        if args.self_test:require(len(ledger)==12 and sum(not z["height_known"] or not z["reach_known"] for x in shadow for z in x["source_coverage"])==4,"Fixture physical coverage mismatch")
+        if args.self_test:
+            missing_after=sum(not z["height_known"] or not z["reach_known"] for x in shadow for z in x["source_coverage"])
+            require(len(ledger)==12 and missing_after==(5 if args.revised_roster_fixture else 4),"Fixture physical coverage mismatch")
     ch,audit=panel(day,cp,ids)
     result=attach(core,ch,details)
     for row,pair in zip(result,identities,strict=True):row["identities"]=pair
     json.dumps(result,allow_nan=False)
     if args.self_test:
+        if args.revised_roster_fixture:
+            lookup={z["regional_id"]:z for pair in identities for z in pair}
+            require(len(lookup)==28 and lookup[117690]["identity_status"]=="CORROBORATED_SPLIT_ID_PROFILE_CROSSWALK" and lookup[59865]["identity_status"]=="PROFILE_ID_MATCH","Revised identity coverage")
+            require(all(x["regional_status"]=="ELIGIBLE" for x in result),"Revised regional eligibility")
+            require(sum(not z["height_known"] or not z["reach_known"] for x in result for z in x["source_coverage"])==10,"Revised baseline physical coverage mismatch")
+            print("REVISED_ROSTER_FIXTURE",json.dumps({"fighters":28,"new_ids":[117690,59865],"removed_ids":[87879,144863],"actual_pairings_tested":0,"regional_eligible":14,"missing_before":10,"missing_after":missing_after if physical else None,"actual_forecasts":0}))
         contract_selftest(result,coverage,audit,physical)
         print(json.dumps({"fictional_fights":len(result),"core_views":len(result)*3,"core_coherence_variants":len(result)*9,"challenger_outputs":sum(len(x["challengers"]) for x in result),"regional_eligible":sum(x["regional_status"]=="ELIGIBLE" for x in result),"missing_physical_profiles_retained":sum(not z["height_known"] or not z["reach_known"] for x in result for z in x["source_coverage"]),"official_physical_shadow_checked":physical is not None,"official_physical_shadow_fields":physical["filled_fields"] if physical else 0,"draft_rejected":True,"actual_forecasts":0,"production_migrated":False}))
         return

@@ -50,3 +50,4 @@ jobs:
           path: /tmp/archived-double-chance.json
       - run: python tools/audit_riyadh_written_stats.py
       - run: python tools/run_combined_refreshed_research.py --self-test --official-physical-shadow --reference /tmp/refreshed-reference --offsets /tmp/refreshed-offsets --historical /tmp/refreshed-historical
+      - run: python tools/run_combined_refreshed_research.py --self-test --revised-roster-fixture --official-physical-shadow --reference /tmp/refreshed-reference --offsets /tmp/refreshed-offsets --historical /tmp/refreshed-historical
