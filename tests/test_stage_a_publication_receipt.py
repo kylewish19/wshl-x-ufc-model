@@ -49,3 +49,14 @@ def test_tampered_bytes():
 def test_retrieval_before_completion():
     b,a,r,_=fixture()
     with pytest.raises(ValueError):verify_archive(b,a,r,retrieved_at=PUBLISHED,synthetic=True)
+
+def test_live_rejects_synthetic_fixture():
+    b,a,r,_=fixture()
+    with pytest.raises(ValueError,match="Synthetic event rejected"):
+        verify_archive(b,a,r,retrieved_at=RETRIEVED)
+
+def test_repeated_publication_rejected():
+    b,a,r,_=fixture()
+    r["run_attempt"]=2;a["name"]="riyadh-legacy-stage-a-123-2"
+    with pytest.raises(ValueError,match="Repeated publication"):
+        verify_archive(b,a,r,retrieved_at=RETRIEVED,synthetic=True)
