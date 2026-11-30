@@ -1,0 +1,141 @@
+{
+  "schema": "WSHLX_REVERSAL_INDEPENDENT_ARTIFACT_AUDIT_V1",
+  "date": "2026-11-30",
+  "source_run_id": 46532146209,
+  "artifact_id": 15433010809,
+  "verified_zip_sha256": "f0dc165485b07bd4e77676bf56778efb440b58089586da46e69769c988b7ba29",
+  "verified_forecast_csv_sha256": "8f3f33d3068c84efec7cbc89dc4b139344b9aa8031997cd9e219b6e59b9e20ba",
+  "archive_digest_matches_github": true,
+  "forecast_digest_matches_manifest": true,
+  "rows": 4536,
+  "unique_bouts": 1512,
+  "event_clusters": 123,
+  "identical_winner_probabilities": true,
+  "duplicate_bout_model_rows": 0,
+  "actual_methods": {
+    "DEC": 739,
+    "KO_TKO": 515,
+    "SUB": 258
+  },
+  "models": {
+    "round86": {
+      "exact": 507,
+      "method_correct": 804,
+      "KO_TKO_exact": 115,
+      "SUB_exact": 36,
+      "DEC_exact": 356,
+      "SUB_class_hits": 38,
+      "SUB_calls": 103
+    },
+    "round90": {
+      "exact": 508,
+      "method_correct": 805,
+      "KO_TKO_exact": 115,
+      "SUB_exact": 37,
+      "DEC_exact": 356,
+      "SUB_class_hits": 39,
+      "SUB_calls": 104
+    },
+    "round102": {
+      "exact": 512,
+      "method_correct": 807,
+      "KO_TKO_exact": 115,
+      "SUB_exact": 40,
+      "DEC_exact": 357,
+      "SUB_class_hits": 43,
+      "SUB_calls": 114
+    }
+  },
+  "bootstrap": {
+    "unit": "event_date,event",
+    "resamples": 10000,
+    "seed": 112630,
+    "method": "Paired cluster resample over all 123 events, weighted by fight counts; SUB exact denominator true SUB fights",
+    "vs_round86": {
+      "improved": 23,
+      "worsened": 18,
+      "exact": {
+        "delta": 0.0033068783068783067,
+        "ci": [
+          -0.005944616057575866,
+          0.012650010955856324
+        ]
+      },
+      "method_class_correct": {
+        "delta": 0.001984126984126984,
+        "ci": [
+          -0.009327115256495669,
+          0.013477543641396665
+        ]
+      },
+      "six_log_loss": {
+        "delta": -0.0004068557633249647,
+        "ci": [
+          -0.0038462681384840614,
+          0.002968678983618617
+        ]
+      },
+      "six_brier": {
+        "delta": -0.00025506775045651197,
+        "ci": [
+          -0.0016780684461546764,
+          0.0011844647316399406
+        ]
+      },
+      "sub_exact": {
+        "delta": 0.015503875968992248,
+        "ci": [
+          -0.011858883869753433,
+          0.04424860399046467
+        ]
+      }
+    },
+    "vs_round90": {
+      "improved": 22,
+      "worsened": 18,
+      "exact": {
+        "delta": 0.0026455026455026454,
+        "ci": [
+          -0.006600660066006601,
+          0.011850291821068483
+        ]
+      },
+      "method_class_correct": {
+        "delta": 0.0013227513227513227,
+        "ci": [
+          -0.010561056105610561,
+          0.012591119946984758
+        ]
+      },
+      "six_log_loss": {
+        "delta": -0.00040064546963586404,
+        "ci": [
+          -0.0038091823908344194,
+          0.0029230335575787924
+        ]
+      },
+      "six_brier": {
+        "delta": -0.00025355857159893336,
+        "ci": [
+          -0.001682759811658849,
+          0.001165179199602626
+        ]
+      },
+      "sub_exact": {
+        "delta": 0.011627906976744186,
+        "ci": [
+          -0.012397980179006207,
+          0.03636363636363636
+        ]
+      }
+    }
+  },
+  "decision": "RESEARCH_ONLY_NO_PROMOTION_NO_FURTHER_REUSED_COHORT_TUNING",
+  "limits": [
+    "Reused retrospective sample; no independent prospective forecasts.",
+    "No per-fight six-outcome probability vectors in CSV; cannot reconstruct exact-outcome confidence rankings or calibration by probability bucket.",
+    "Archive bytes downloaded and verified in session; complete archive not committed to repository and GitHub artifact expiration remains."
+  ],
+  "actual_forecasts": 0,
+  "production_changed": false
+}
