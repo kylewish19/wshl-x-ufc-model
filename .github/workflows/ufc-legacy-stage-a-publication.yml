@@ -46,77 +46,14 @@ jobs:
           git merge-base --is-ancestor "$BEFORE" "$GITHUB_SHA"
           status="$(git diff --name-status --no-renames "$BEFORE" "$GITHUB_SHA" -- "$REQUEST")"
           if [[ -z "$status" ]]; then exit 0; fi
-          [[ "$status" ==     if: needs.request-check.outputs.publish == 'true'
-    needs: [contract, request-check]
-    runs-on: ubuntu-latest
-    timeout-minutes: 25
-    env:
-      OMP_NUM_THREADS: '1'
-      OPENBLAS_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
-      NUMEXPR_NUM_THREADS: '1'
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          path: registration
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          ref: b675b81a7d871fee6f01fa62f61af546431dce75
-          path: runner
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - name: Verify committed request and lineup
-        working-directory: registration
-        run: |
-          for f in ufcriyadh_2026-12-05_verified.json ufcriyadh_2026-12-05_legacy_stage_a_request.json; do
-            git show "HEAD:research/lineups/$f" > "/tmp/$f"
-            cmp "research/lineups/$f" "/tmp/$f"
-          done
-      - name: Check contract before downloading data
-        working-directory: runner
-        run: |
-          pip install -e ".[dev]"
-          PYTHONPATH=tools python - <<'PY'
-          from datetime import datetime,timezone
-          from pathlib import Path
-          from prepare_legacy_stage_a import validate_request
-          d,_,_=validate_request(Path('/tmp/ufcriyadh_2026-12-05_verified.json').read_bytes(),Path('/tmp/ufcriyadh_2026-12-05_legacy_stage_a_request.json').read_bytes(),datetime.now(timezone.utc))
-          assert d['event_date']=='2026-12-05'
-          PY
-      - name: Prepare new odds-blind bundle
-        working-directory: runner
-        run: |
-          mkdir -p .research_cache/fightcanon
-          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
-          python tools/prepare_legacy_stage_a.py --lineup /tmp/ufcriyadh_2026-12-05_verified.json --request /tmp/ufcriyadh_2026-12-05_legacy_stage_a_request.json --output /tmp/legacy-stage-a
-          git diff --exit-code -- data/locks data/shadow_locks artifacts
-      - uses: actions/upload-artifact@v4
-        with:
-          name: riyadh-legacy-stage-a-${{ github.run_id }}-${{ github.run_attempt }}
-          path: /tmp/legacy-stage-a/
-          retention-days: 90
-          overwrite: false
-          if-no-files-found: error
-      - name: Post-upload clock check
-        run: |
-          python - <<'PY'
-          import json
-          from datetime import datetime,timezone
-          d=json.load(open('/tmp/legacy-stage-a/receipt-candidate.json'))
-          assert datetime.now(timezone.utc)<datetime.fromisoformat(d['first_fight_utc'])
-          PY
-A\t'"$REQUEST" ]]
+          [[ "$status" == "$(printf 'A\t%s' "$REQUEST")" ]]
           [[ "$GITHUB_RUN_ATTEMPT" == 1 ]]
           [[ -f "$REQUEST" ]]
-          # Reject a deleted and later reintroduced authorization on this branch.
           [[ -z "$(git log --format=%H "$BEFORE" -- "$REQUEST")" ]]
           echo "publish=true" >> "$GITHUB_OUTPUT"
   publish:
-    if: github.ref == 'refs/heads/feature/historical-conditional-rates' && github.event_name == 'push' && contains(github.event.head_commit.added, 'research/lineups/ufcriyadh_2026-12-05_legacy_stage_a_request.json')
-    needs: contract
+    if: needs.request-check.outputs.publish == 'true'
+    needs: [contract, request-check]
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
