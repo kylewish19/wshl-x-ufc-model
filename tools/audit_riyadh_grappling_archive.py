@@ -12,7 +12,7 @@ INPUTS=("ufcriyadh_2026-12-05_grappling_context_recheck_2026-11-30.json","ufcriy
 # Explicit known display spelling only; no fuzzy matching.
 def name(x):
     return rb.norm_name({"Mateusz Rębecki":"Mateusz Rebecki","Ilimbek Akylbek":"Ilimbek Akylbek"}.get(x,x))
-FIELDS={"sig_landed":("SIG.STR.","count",0),"td_landed":("TD","count",0),"td_attempted":("TD","count",1),"control_seconds":("CTRL","clock",0),"sub_attempts":("SUB.ATT","int",0),"reversals":("REV","int",0)}
+FIELDS={"sig_landed":("SIG.STR.","count",0),"td_landed":("TD","count",0),"td_attempted":("TD","count",1),"control_seconds":("CTRL","clock",0),"sub_attempts":("SUB.ATT","int",0),"reversals":("REV.","int",0)}
 def parse(v,kind,index):
     s=str(v).strip()
     if kind=="count":
@@ -39,6 +39,10 @@ def claims(o):
     return ret
 def strict_total(rows,field,expected_rounds):
     col,kind,i=FIELDS[field]
+    if field=="reversals":
+        candidates=[c for c in ("REV.","REV") if c in rows.columns]
+        if len(candidates)>1:raise ValueError("Ambiguous reversal columns")
+        if candidates:col=candidates[0]
     if col not in rows.columns:return None,"COLUMN_MISSING"
     if len(rows)!=expected_rounds:return None,"ROUND_COUNT_MISMATCH"
     round_ids=[re.search(r"\d+",str(x)) for x in rows["ROUND"]]
