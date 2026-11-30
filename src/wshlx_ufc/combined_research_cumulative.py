@@ -6,6 +6,7 @@ from collections import defaultdict
 import numpy as np
 from .combined_research_grade import require,CORE,VARIANTS,CHALLENGERS
 from .finish_v1_research import aggregate
+from . import double_chance_tracking as dc
 PRIMARY="six_log_loss"
 SECONDARY="six_brier"
 MIN_FIGHTS=300
@@ -62,6 +63,7 @@ def summarize(grades,*,synthetic=False):
             by[m].extend(rows)
     ordered=sorted(grades,key=lambda x:(x["event_date"],x["event"]))
     metrics={m:aggregate(by[m]) for m in REGISTERED if by[m]}
+    dc_metrics={m:dc.by_type([r["double_chance"] for r in by[m] if "double_chance" in r]) for m in REGISTERED if any("double_chance" in r for r in by[m])}
     paired={m:v for m in REGISTERED if m!="reference:raw" and (v:=comparison(ordered,m,"reference:raw")) is not None}
     own={n+":"+v:x for n in CORE for v in VARIANTS[1:] if (x:=comparison(ordered,n+":"+v,n+":raw")) is not None}
-    return {"schema":"WSHLX_COMBINED_RESEARCH_CUMULATIVE_V1","run_kind":kind,"unique_decisive_bouts":len(all_bouts),"graded_events":len(event_keys),"minimum_prospective_fights":MIN_FIGHTS,"minimum_fight_count_met":len(all_bouts)>=MIN_FIGHTS,"model_metrics":metrics,"paired_vs_reference_raw":paired,"paired_vs_own_raw":own,"minimum_events_for_exploratory_interval":MIN_EVENTS_FOR_INTERVAL,"bootstrap_reps":BOOTSTRAP_REPS,"prospective_promotion_authorized":False,"research_only":True,"notes":"Caller verifies external pre-event evidence; count threshold alone never authorizes promotion. Event-cluster intervals exploratory and not multiplicity-adjusted."}
+    return {"schema":"WSHLX_COMBINED_RESEARCH_CUMULATIVE_V1","run_kind":kind,"unique_decisive_bouts":len(all_bouts),"graded_events":len(event_keys),"minimum_prospective_fights":MIN_FIGHTS,"minimum_fight_count_met":len(all_bouts)>=MIN_FIGHTS,"model_metrics":metrics,"double_chance_accuracy":dc_metrics,"paired_vs_reference_raw":paired,"paired_vs_own_raw":own,"minimum_events_for_exploratory_interval":MIN_EVENTS_FOR_INTERVAL,"bootstrap_reps":BOOTSTRAP_REPS,"prospective_promotion_authorized":False,"research_only":True,"notes":"Caller verifies external pre-event evidence; count threshold alone never authorizes promotion. Event-cluster intervals exploratory and not multiplicity-adjusted."}

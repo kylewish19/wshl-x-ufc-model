@@ -9,6 +9,7 @@ import hashlib,json,re
 import numpy as np
 from .finish_v1_research import score_six,aggregate
 from .joint_coherence_shadow import JOINT_KEYS
+from . import double_chance_tracking as dc
 
 CORE=("reference","historical","unified")
 VARIANTS=("raw","winner_aligned","winner_and_timing_aligned")
@@ -71,6 +72,8 @@ def grade(lock_bytes,actual,evidence,*,synthetic=False):
         for name,p,j in views:
             q=[float(j[k]) for k in JOINT_KEYS]
             groups[name][key]=score_six(q,side,t["method"],p_a=p)
+            selection=dc.choose(p,j)
+            groups[name][key]["double_chance"]=dc.score(selection,"AB"[side],t["method"])
         # Direct GTD separate from joint method; only standard decisive labels
         # with explicit verified timing eligibility enter this score.
         if t.get("timing_eligible") is True:
@@ -80,6 +83,7 @@ def grade(lock_bytes,actual,evidence,*,synthetic=False):
                 p=prob(r["models"][name]["timing_direct"]["GTD_YES"])
                 timing[name].append({"gtd_brier":(p-y)**2,"gtd_log_loss":-log(max(1e-12,p if y else 1-p)),"gtd_correct":int((p>=.5)==bool(y))})
     metrics={n:aggregate(list(s.values())) for n,s in groups.items()}
+    dc_metrics={n:dc.by_type([r["double_chance"] for r in s.values()]) for n,s in groups.items()}
     paired={}
     base=groups["reference:raw"]
     for name,s in groups.items():
@@ -93,4 +97,4 @@ def grade(lock_bytes,actual,evidence,*,synthetic=False):
         for v in VARIANTS[1:]:
             s=groups[n+":"+v];require(set(s)==set(base),"Unpaired core variants")
             if base:own[n+":"+v]={"paired_fights":len(base),"six_log_loss_delta":sum(s[k]["six_log_loss"]-base[k]["six_log_loss"] for k in base)/len(base),"six_brier_delta":sum(s[k]["six_brier"]-base[k]["six_brier"] for k in base)/len(base),"exact_hit_delta":sum(s[k]["exact"]-base[k]["exact"] for k in base)}
-    return {"schema":"WSHLX_COMBINED_RESEARCH_EVENT_GRADE_V1","run_kind":kind,"runner_commit":lock["runner_commit"],"event":lock["event"],"event_date":lock["event_date"],"lock_sha256":digest,"publication_evidence":evidence,"external_evidence_authenticity_checked_by_caller_not_code":True,"unique_decisive_bouts":len(eligible),"decisive_bout_keys":[list(k) for k in sorted(eligible)],"per_bout_scores":{n:[{"regional_ids":list(k),**v} for k,v in sorted(s.items())] for n,s in groups.items()},"non_gradeable":excluded,"models":metrics,"paired_vs_reference_raw":paired,"paired_vs_own_raw":own,"timing_gtd":{n:{"n":len(s),**{k:sum(x[k] for x in s)/len(s) for k in s[0]}} for n,s in timing.items()},"prospective_promotion_authorized":False,"research_only":True}
+    return {"schema":"WSHLX_COMBINED_RESEARCH_EVENT_GRADE_V1","run_kind":kind,"runner_commit":lock["runner_commit"],"event":lock["event"],"event_date":lock["event_date"],"lock_sha256":digest,"publication_evidence":evidence,"external_evidence_authenticity_checked_by_caller_not_code":True,"unique_decisive_bouts":len(eligible),"decisive_bout_keys":[list(k) for k in sorted(eligible)],"per_bout_scores":{n:[{"regional_ids":list(k),**v} for k,v in sorted(s.items())] for n,s in groups.items()},"non_gradeable":excluded,"models":metrics,"double_chance_accuracy":dc_metrics,"paired_vs_reference_raw":paired,"paired_vs_own_raw":own,"timing_gtd":{n:{"n":len(s),**{k:sum(x[k] for x in s)/len(s) for k in s[0]}} for n,s in timing.items()},"prospective_promotion_authorized":False,"research_only":True}
