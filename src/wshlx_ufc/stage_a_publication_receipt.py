@@ -9,7 +9,7 @@ from io import BytesIO
 import hashlib,json,re,zipfile
 
 REPO="kylewish19/wshl-x-ufc-model"
-RUNNER="b675b81a7d871fee6f01fa62f61af546431dce75"
+RUNNER="5d8ef9750aa7cbe176ca20cc9f3ee33a549c2803"
 WORKFLOW=".github/workflows/ufc-legacy-stage-a-publication.yml"
 NAMES={"stage_a_model_raw_three_view.json","stage_a_final_selection.json","lineup.json","request.json","receipt-candidate.json"}
 
@@ -27,6 +27,7 @@ def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
     require(run["path"]==WORKFLOW and run["event"]=="push","Wrong publication workflow")
     require(run["status"]=="completed" and run["conclusion"]=="success","Publication workflow did not finish successfully")
     require(type(run["id"]) is int and type(run["run_attempt"]) is int and type(artifact["id"]) is int,"Invalid GitHub identifiers")
+    require(run["run_attempt"]==1,"Repeated publication attempt rejected")
     require(artifact["workflow_run"]["id"]==run["id"],"Artifact run mismatch")
     require(artifact["workflow_run"]["head_sha"]==run["head_sha"],"Artifact source commit mismatch")
     require(artifact["name"]==f'riyadh-legacy-stage-a-{run["id"]}-{run["run_attempt"]}',"Unexpected artifact name")
@@ -43,6 +44,7 @@ def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
     receipt=json.loads(files["receipt-candidate.json"]);lineup=json.loads(files["lineup.json"]);request=json.loads(files["request.json"])
     require(receipt["schema"]=="WSHLX_STAGE_A_RECEIPT_CANDIDATE_V1","Wrong receipt schema")
     require(receipt["file_sha256"]=={k:sha(v) for k,v in files.items() if k!="receipt-candidate.json"},"Bundle fingerprint mismatch")
+    require(synthetic or not stage["event"].startswith("SYNTHETIC"),"Synthetic event rejected in live receipt")
     require(stage["run_kind"]=="OFFICIAL_STAGE_A" and raw["run_kind"]=="OFFICIAL_STAGE_A_RAW","Wrong bundle kind")
     require(stage["stage_a_frozen"] is True and raw["stage_a_frozen"] is False and stage["odds_used"] is False and raw["odds_used"] is False,"Invalid frozen state")
     require(stage["bet_authorized"] is False and raw["bet_authorized"] is False,"Unexpected wager approval")
