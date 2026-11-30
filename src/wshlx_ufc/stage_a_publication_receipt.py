@@ -1,0 +1,58 @@
+"""Validate independent GitHub publication metadata AND downloaded ZIP bytes.
+
+Pure verification contract: the caller must retrieve unmodified API responses
+and archive bytes from authenticated GitHub. A fabricated local metadata object
+is not external proof. No prediction or betting approval.
+"""
+from datetime import datetime,timezone,timedelta
+from io import BytesIO
+import hashlib,json,re,zipfile
+
+REPO="kylewish19/wshl-x-ufc-model"
+RUNNER="b675b81a7d871fee6f01fa62f61af546431dce75"
+WORKFLOW=".github/workflows/ufc-legacy-stage-a-publication.yml"
+NAMES={"stage_a_model_raw_three_view.json","stage_a_final_selection.json","lineup.json","request.json","receipt-candidate.json"}
+
+def require(ok,msg):
+    if not ok:raise ValueError(msg)
+def sha(b):return hashlib.sha256(b).hexdigest()
+def stamp(s):
+    d=datetime.fromisoformat(s.replace("Z","+00:00"))
+    require(d.tzinfo is not None,"Timezone required")
+    return d.astimezone(timezone.utc)
+
+def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
+    require(type(synthetic) is bool,"Explicit fixture flag")
+    require(run["repository"]["full_name"]==REPO and run["head_branch"]=="feature/historical-conditional-rates","Wrong repository or branch")
+    require(run["path"]==WORKFLOW and run["event"]=="push","Wrong publication workflow")
+    require(run["status"]=="completed" and run["conclusion"]=="success","Publication workflow did not finish successfully")
+    require(type(run["id"]) is int and type(run["run_attempt"]) is int and type(artifact["id"]) is int,"Invalid GitHub identifiers")
+    require(artifact["workflow_run"]["id"]==run["id"],"Artifact run mismatch")
+    require(artifact["workflow_run"]["head_sha"]==run["head_sha"],"Artifact source commit mismatch")
+    require(artifact["name"]==f'riyadh-legacy-stage-a-{run["id"]}-{run["run_attempt"]}',"Unexpected artifact name")
+    require(artifact["expired"] is False,"Artifact expired")
+    require(artifact["digest"]=="sha256:"+sha(archive),"Downloaded archive digest mismatch")
+    require(artifact["size_in_bytes"]==len(archive),"Downloaded archive size mismatch")
+    require(len(archive)<=25_000_000,"Unexpected archive size")
+    with zipfile.ZipFile(BytesIO(archive)) as z:
+        info=z.infolist()
+        require(len(info)==len(NAMES) and {i.filename for i in info}==NAMES,"Unexpected archive entries")
+        require(sum(i.file_size for i in info)<=50_000_000,"Unexpected expanded archive size")
+        files={i.filename:z.read(i) for i in info}
+    stage=json.loads(files["stage_a_final_selection.json"]);raw=json.loads(files["stage_a_model_raw_three_view.json"])
+    receipt=json.loads(files["receipt-candidate.json"]);lineup=json.loads(files["lineup.json"]);request=json.loads(files["request.json"])
+    require(receipt["schema"]=="WSHLX_STAGE_A_RECEIPT_CANDIDATE_V1","Wrong receipt schema")
+    require(receipt["file_sha256"]=={k:sha(v) for k,v in files.items() if k!="receipt-candidate.json"},"Bundle fingerprint mismatch")
+    require(stage["run_kind"]=="OFFICIAL_STAGE_A" and raw["run_kind"]=="OFFICIAL_STAGE_A_RAW","Wrong bundle kind")
+    require(stage["stage_a_frozen"] is True and raw["stage_a_frozen"] is False and stage["odds_used"] is False and raw["odds_used"] is False,"Invalid frozen state")
+    require(stage["bet_authorized"] is False and raw["bet_authorized"] is False,"Unexpected wager approval")
+    require(stage["runner_commit"]==raw["runner_commit"]==receipt["runner_commit"]==RUNNER,"Unregistered runner")
+    require(stage["raw_model_sha256"]==sha(files["stage_a_model_raw_three_view.json"]),"Raw forecast mismatch")
+    require(stage["lineup_sha256"]==raw["lineup_sha256"]==request["lineup_sha256"]==sha(files["lineup.json"]),"Lineup fingerprint mismatch")
+    require(stage["request_sha256"]==raw["request_sha256"]==sha(files["request.json"]),"Request fingerprint mismatch")
+    require(stage["event"]==raw["event"]==lineup["event"] and stage["event_date"]==raw["event_date"]==lineup["event_date"]=="2026-12-05","Event mismatch")
+    first=stamp(stage["first_fight_utc"]);frozen=stamp(stage["frozen_at_utc"]);published=stamp(artifact["created_at"]);completed=stamp(run["updated_at"]);retrieved=stamp(retrieved_at)
+    require(first==stamp(raw["first_fight_utc"])==stamp(receipt["first_fight_utc"])==stamp(lineup["first_fight_utc"]),"Schedule mismatch")
+    require(stamp(run["run_started_at"])<=frozen<=published<=completed<first and completed<=retrieved,"Publication not independently pre-event")
+    require(first-frozen<=timedelta(hours=72),"Lock too early")
+    return {"schema":"WSHLX_GITHUB_STAGE_A_RECEIPT_V1","run_kind":"SYNTHETIC_FIXTURE" if synthetic else "EXTERNAL_METADATA_CHECK","repository":REPO,"run_id":run["id"],"run_attempt":run["run_attempt"],"artifact_id":artifact["id"],"archive_sha256":sha(archive),"stage_a_sha256":sha(files["stage_a_final_selection.json"]),"raw_sha256":sha(files["stage_a_model_raw_three_view.json"]),"runner_commit":RUNNER,"publication_commit":run["head_sha"],"published_at_utc":published.isoformat(),"completed_at_utc":completed.isoformat(),"first_fight_utc":first.isoformat(),"retrieved_at_utc":retrieved.isoformat(),"evidence_url":f"https://github.com/{REPO}/actions/runs/{run['id']}","caller_must_authenticate_github_response":True,"bet_authorized":False}
