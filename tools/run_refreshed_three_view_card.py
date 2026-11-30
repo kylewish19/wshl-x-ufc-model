@@ -112,6 +112,20 @@ def resolve(t,fights,con):
                     require(canon is not None and a.namekey(canon[0])=="ivangnizditskiy" and canon[1]=="1996-05-10","Canonical debut profile mismatch")
                     require(not any(a.namekey(n) in aliases[fid] for n in bout_names),"Unexpected prior UFC bout; review identity")
                     identity_status="CORROBORATED_SPLIT_ID_PROFILE_CROSSWALK"
+                elif (fid,sid)==(117690,"859e0dafd04fe1ca"):
+                    # Nov30 pinned-source audit 46463352608: regional record and
+                    # debut profile are separate rows. Keep both sources immutable.
+                    require(not mapped and owners=={180005} and profiles[sid]=={"Anvarbek Daniyalbekov"},"Daniyalbekov split profile conflict")
+                    for ident in (117690,180005):
+                        person=con.execute("SELECT name,dob FROM fighters WHERE fighter_id=?",(ident,)).fetchone()
+                        require(person is not None and a.namekey(person[0])=="anvarbekdaniyalbekov" and person[1]=="1995-05-27","Daniyalbekov split identity mismatch")
+                    require({x[0] for x in con.execute("SELECT fighter_id FROM fighter_aliases WHERE source='sherdog' AND source_id='274397'")}=={117690},"Daniyalbekov Sherdog identity conflict")
+                    require(con.execute("SELECT COUNT(*) FROM fight_participants WHERE fighter_id=?",(180005,)).fetchone()[0]==0,"Daniyalbekov profile-only owner acquired history")
+                    require(con.execute("SELECT COUNT(*) FROM fight_participants WHERE fighter_id=?",(117690,)).fetchone()[0]==15,"Daniyalbekov regional history changed")
+                    rr=[x for x in t["fighters"].to_dict("records") if txt(x["URL"]).rstrip("/").endswith("/"+sid)]
+                    require(len(rr)==1 and str(pd.to_datetime(rr[0]["DOB"]).date())=="1995-05-27" and txt(rr[0]["WEIGHT"])=="185 lbs.","Daniyalbekov archive profile mismatch")
+                    require(not any(a.namekey(n) in aliases[fid] for n in bout_names),"Unexpected Daniyalbekov UFC history")
+                    identity_status="CORROBORATED_SPLIT_ID_PROFILE_CROSSWALK"
                 else:
                     require(sid in mapped and owners=={fid} and len(profiles[sid])==1,"UFCStats identity not uniquely verified in raw source: "+z["name"])
                     identity_status="PROFILE_ID_MATCH"

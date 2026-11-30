@@ -45,12 +45,20 @@ def main():
             if len(match)==1:
                 d=match[0];sid=[r["source_id"] for r in d["aliases"] if r["source"]=="ufcstats"]
                 if len(sid)<=1:identity={"name":name,"regional_id":d["profile"]["fighter_id"],"ufcstats_profile_id":sid[0] if sid else None}
+            # Specific reviewed split crosswalk, not a general fuzzy matching rule.
+            if name=="Anvarbek Daniyalbekov" and identity is not None:
+                assert identity=={"name":name,"regional_id":117690,"ufcstats_profile_id":None}
+                assert {d["profile"]["fighter_id"] for d in dossiers}=={117690,180005}
+                identity={**identity,"ufcstats_profile_id":"859e0dafd04fe1ca"}
             bouts.append(identity)
             out.append({"name":name,"sherdog_id":sher,"expected_dob":dob,"candidates":dossiers,"archive_profiles":rawprof,"archive_results":raw,"reference_decisive_prior":len(hh),"reference_paired_stats_prior":sum(r["paired_stats_available"] for r in hh),"archive_physical":{"height_known":bool(pd.notna(st.get("height_inches"))),"reach_known":bool(pd.notna(st.get("reach_inches")))},"candidate_identity":identity})
         resolved=None;error=None
         if all(bouts):
             try:resolved=resolve(t,[{"a":bouts[0],"b":bouts[1]}],con)
             except ValueError as e:error=str(e)
+        if resolved is None:raise ValueError("Late addition identity resolver failed: "+str(error))
+        assert [x["regional_id"] for x in resolved[0]]==[117690,59865]
+        assert [x["identity_status"] for x in resolved[0]]==["CORROBORATED_SPLIT_ID_PROFILE_CROSSWALK","PROFILE_ID_MATCH"]
         result={"schema":"WSHLX_LATE_ROSTER_SOURCE_AUDIT_V1","source_sha256":SHA,"cutoff_exclusive":CUTOFF,"fighters":out,"resolved_candidate":resolved,"resolution_error":error,"reference_coverage":coverage,"lineup_attested":False,"actual_predictions":0,"inputs_changed":False}
         Path("riyadh_late_roster_audit.json").write_text(json.dumps(result,indent=2,allow_nan=False))
         compact=[{**{k:v for k,v in x.items() if k!="candidates"},"candidates":[{**{k:v for k,v in d.items() if k!="rows"},"recent_rows":d["rows"][-5:]} for d in x["candidates"]]} for x in out]

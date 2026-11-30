@@ -1,0 +1,63 @@
+{
+  "schema": "WSHLX_LATE_ROSTER_IDENTITY_EVIDENCE_V1",
+  "observed_date": "2026-11-30",
+  "event_date": "2026-12-05",
+  "source_audit": {
+    "run_id": 46463352608,
+    "job_id": 142005266645,
+    "artifact_id": 15400455729,
+    "artifact_digest": "sha256:d288e18401b8f275d6f3016dd0daa4c30e97a70c6c3e204cbc6fc14b238775f7"
+  },
+  "fighters": [
+    {
+      "name": "Anvarbek Daniyalbekov",
+      "regional_id": 117690,
+      "profile_only_id": 180005,
+      "ufcstats_profile_id": "859e0dafd04fe1ca",
+      "sherdog_id": "274397",
+      "dob": "1995-05-27",
+      "record": {
+        "W": 14,
+        "L": 1
+      },
+      "wins": {
+        "KO": 12,
+        "DEC": 2,
+        "SUB": 0
+      },
+      "losses": {
+        "DQ": 1
+      },
+      "ufc_prior_bouts": 0,
+      "regional_history_bouts": 15,
+      "profile_history_bouts": 0,
+      "archived_height_inches": null,
+      "archived_reach_inches": null,
+      "identity_source_url": "https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397",
+      "resolution_status": "EXPLICIT_CROSSWALK_IMPLEMENTED_NOT_YET_RETESTED"
+    },
+    {
+      "name": "Robert Bryczek",
+      "regional_id": 59865,
+      "ufcstats_profile_id": "f96856f9d69fd7e4",
+      "sherdog_id": "85060",
+      "dob": "1990-07-04",
+      "record": {
+        "W": 18,
+        "L": 8
+      },
+      "ufc_prior_bouts": 4,
+      "paired_stats": 4,
+      "archived_height_inches": 72,
+      "archived_reach_inches": 75,
+      "identity_source_url": "https://www.sherdog.com/fighter/Robert-Bryczek-85060"
+    }
+  ],
+  "notes": [
+    "Daniyalbekov DQ recorded as W/L history but not KO/SUB/DEC vulnerability; legacy regional feature named decisive counts W/L, including DQ, and is not changed here.",
+    "No physical data imputation or database merge.",
+    "Official lineup still not attested; source checks only."
+  ],
+  "actual_predictions": 0,
+  "model_weights_changed": false
+}
