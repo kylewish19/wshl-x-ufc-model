@@ -10,6 +10,10 @@ import hashlib,json,re,zipfile
 
 REPO="kylewish19/wshl-x-ufc-model"
 RUNNER="5d8ef9750aa7cbe176ca20cc9f3ee33a549c2803"
+RUNNER_V2="370e66578bf8eab731a8937c0ed8ee44273feb49"
+PHYSICAL_APPROVAL="660bcff3f0453b09ad4c6d93b76cc4049aa832f7"
+FEATURE_V2="LEGACY_QATAR_BINARIES_CORRECTED_NOV21_USER_PHYSICAL_V2"
+PHYSICAL_VALUES={117690:(70.,73.),107541:(65.,67.),121393:(73.,185/2.54),166491:(77.,78.),138491:(69.,70.)}
 WORKFLOW=".github/workflows/ufc-legacy-stage-a-publication.yml"
 NAMES={"stage_a_model_raw_three_view.json","stage_a_final_selection.json","lineup.json","request.json","receipt-candidate.json"}
 
@@ -48,7 +52,23 @@ def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
     require(stage["run_kind"]=="OFFICIAL_STAGE_A" and raw["run_kind"]=="OFFICIAL_STAGE_A_RAW","Wrong bundle kind")
     require(stage["stage_a_frozen"] is True and raw["stage_a_frozen"] is False and stage["odds_used"] is False and raw["odds_used"] is False,"Invalid frozen state")
     require(stage["bet_authorized"] is False and raw["bet_authorized"] is False,"Unexpected wager approval")
-    require(stage["runner_commit"]==raw["runner_commit"]==receipt["runner_commit"]==RUNNER,"Unregistered runner")
+    runner=stage["runner_commit"]
+    require(runner==raw["runner_commit"]==receipt["runner_commit"],"Runner mismatch")
+    require(runner==RUNNER_V2 or (synthetic and runner==RUNNER),"Unregistered runner")
+    if runner==RUNNER_V2:
+        require(request["schema"]=="WSHLX_LEGACY_STAGE_A_REQUEST_V2" and request["authorize_stage_a_freeze"] is True,"Wrong V2 authorization")
+        require(stage["feature_policy"]==raw["feature_policy"]==request["feature_policy"]==FEATURE_V2,"Wrong V2 feature policy")
+        require(stage["physical_approval_git_blob_sha1"]==raw["physical_approval_git_blob_sha1"]==request["physical_approval_git_blob_sha1"]==PHYSICAL_APPROVAL,"Wrong physical approval")
+        require(stage["physical_measurements_provisional"] is True and raw["physical_measurements_provisional"] is True,"Physical source classification missing")
+        ledger=stage["physical_input_ledger"]
+        require(ledger==raw["physical_input_ledger"] and len(ledger)==10,"Physical ledger mismatch")
+        seen=set()
+        for row in ledger:
+            fid,field=row["regional_id"],row["field"]
+            require(fid in PHYSICAL_VALUES and field in ("height","reach") and (fid,field) not in seen,"Unexpected physical ledger key")
+            seen.add((fid,field))
+            require(abs(row["approved"]-PHYSICAL_VALUES[fid][field=="reach"])<1e-9 and row["provisional"] is True,"Physical value mismatch")
+            require((row["existing"] is None and row["action"]=="FILL_MISSING" and row["effective"]==row["approved"]) or (row["existing"] is not None and row["action"]=="PRESERVE_EXISTING" and row["existing"]==row["effective"]),"Physical overwrite or unsupported action")
     require(stage["raw_model_sha256"]==sha(files["stage_a_model_raw_three_view.json"]),"Raw forecast mismatch")
     require(stage["lineup_sha256"]==raw["lineup_sha256"]==request["lineup_sha256"]==sha(files["lineup.json"]),"Lineup fingerprint mismatch")
     require(stage["request_sha256"]==raw["request_sha256"]==sha(files["request.json"]),"Request fingerprint mismatch")
@@ -57,4 +77,4 @@ def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
     require(first==stamp(raw["first_fight_utc"])==stamp(receipt["first_fight_utc"])==stamp(lineup["first_fight_utc"]),"Schedule mismatch")
     require(stamp(run["run_started_at"])<=frozen<=published<=completed<first and completed<=retrieved,"Publication not independently pre-event")
     require(first-frozen<=timedelta(hours=72),"Lock too early")
-    return {"schema":"WSHLX_GITHUB_STAGE_A_RECEIPT_V1","run_kind":"SYNTHETIC_FIXTURE" if synthetic else "EXTERNAL_METADATA_CHECK","repository":REPO,"run_id":run["id"],"run_attempt":run["run_attempt"],"artifact_id":artifact["id"],"archive_sha256":sha(archive),"stage_a_sha256":sha(files["stage_a_final_selection.json"]),"raw_sha256":sha(files["stage_a_model_raw_three_view.json"]),"runner_commit":RUNNER,"publication_commit":run["head_sha"],"published_at_utc":published.isoformat(),"completed_at_utc":completed.isoformat(),"first_fight_utc":first.isoformat(),"retrieved_at_utc":retrieved.isoformat(),"evidence_url":f"https://github.com/{REPO}/actions/runs/{run['id']}","caller_must_authenticate_github_response":True,"bet_authorized":False}
+    return {"schema":"WSHLX_GITHUB_STAGE_A_RECEIPT_V1","run_kind":"SYNTHETIC_FIXTURE" if synthetic else "EXTERNAL_METADATA_CHECK","repository":REPO,"run_id":run["id"],"run_attempt":run["run_attempt"],"artifact_id":artifact["id"],"archive_sha256":sha(archive),"stage_a_sha256":sha(files["stage_a_final_selection.json"]),"raw_sha256":sha(files["stage_a_model_raw_three_view.json"]),"runner_commit":runner,"publication_commit":run["head_sha"],"published_at_utc":published.isoformat(),"completed_at_utc":completed.isoformat(),"first_fight_utc":first.isoformat(),"retrieved_at_utc":retrieved.isoformat(),"evidence_url":f"https://github.com/{REPO}/actions/runs/{run['id']}","caller_must_authenticate_github_response":True,"bet_authorized":False}
