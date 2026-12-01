@@ -97,7 +97,6 @@ def build_bundle(lb,rbq,*,clock,synthetic):
     return files,first
 
 def main():
-    raise RuntimeError("V2 runner not yet registered for external publication; use synthetic validation only")
     ap=argparse.ArgumentParser()
     for k in ("lineup","request","output"):ap.add_argument("--"+k,type=Path,required=True)
     args=ap.parse_args()
