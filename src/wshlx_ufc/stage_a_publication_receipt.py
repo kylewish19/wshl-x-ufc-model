@@ -11,6 +11,10 @@ import hashlib,json,re,zipfile
 REPO="kylewish19/wshl-x-ufc-model"
 RUNNER="5d8ef9750aa7cbe176ca20cc9f3ee33a549c2803"
 RUNNER_V2="370e66578bf8eab731a8937c0ed8ee44273feb49"
+RUNNER_V3="4fb2554201dca0d6ede4bf60c8b19263f799d36f"
+FEATURE_V3="LEGACY_QATAR_BINARIES_CORRECTED_NOV21_COMPLETE_PHYSICAL_V3"
+OFFICIAL_PHYSICAL="a0e85208f72aa8efe3bdcbbdfb1d5bf436a8ac5c"
+OFFICIAL_VALUES={66342:(72.,75.),144783:(69.,69.),140692:(67.,66.5),133556:(69.5,71.5),146940:(75.,77.5),166491:(77.,None),107541:(65.,None)}
 PHYSICAL_APPROVAL="660bcff3f0453b09ad4c6d93b76cc4049aa832f7"
 FEATURE_V2="LEGACY_QATAR_BINARIES_CORRECTED_NOV21_USER_PHYSICAL_V2"
 PHYSICAL_VALUES={117690:(70.,73.),107541:(65.,67.),121393:(73.,185/2.54),166491:(77.,78.),138491:(69.,70.)}
@@ -54,10 +58,10 @@ def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
     require(stage["bet_authorized"] is False and raw["bet_authorized"] is False,"Unexpected wager approval")
     runner=stage["runner_commit"]
     require(runner==raw["runner_commit"]==receipt["runner_commit"],"Runner mismatch")
-    require(runner==RUNNER_V2 or (synthetic and runner==RUNNER),"Unregistered runner")
-    if runner==RUNNER_V2:
-        require(request["schema"]=="WSHLX_LEGACY_STAGE_A_REQUEST_V2" and request["authorize_stage_a_freeze"] is True,"Wrong V2 authorization")
-        require(stage["feature_policy"]==raw["feature_policy"]==request["feature_policy"]==FEATURE_V2,"Wrong V2 feature policy")
+    require(runner==RUNNER_V3 or (synthetic and runner in (RUNNER,RUNNER_V2)),"Unregistered runner")
+    if runner in (RUNNER_V2,RUNNER_V3):
+        require(request["schema"]==("WSHLX_LEGACY_STAGE_A_REQUEST_V3" if runner==RUNNER_V3 else "WSHLX_LEGACY_STAGE_A_REQUEST_V2") and request["authorize_stage_a_freeze"] is True,"Wrong V2 authorization")
+        require(stage["feature_policy"]==raw["feature_policy"]==request["feature_policy"]==(FEATURE_V3 if runner==RUNNER_V3 else FEATURE_V2),"Wrong V2 feature policy")
         require(stage["physical_approval_git_blob_sha1"]==raw["physical_approval_git_blob_sha1"]==request["physical_approval_git_blob_sha1"]==PHYSICAL_APPROVAL,"Wrong physical approval")
         require(stage["physical_measurements_provisional"] is True and raw["physical_measurements_provisional"] is True,"Physical source classification missing")
         ledger=stage["physical_input_ledger"]
@@ -69,6 +73,23 @@ def verify_archive(archive,artifact,run,*,retrieved_at,synthetic=False):
             seen.add((fid,field))
             require(abs(row["approved"]-PHYSICAL_VALUES[fid][field=="reach"])<1e-9 and row["provisional"] is True,"Physical value mismatch")
             require((row["existing"] is None and row["action"]=="FILL_MISSING" and row["effective"]==row["approved"]) or (row["existing"] is not None and row["action"]=="PRESERVE_EXISTING" and row["existing"]==row["effective"]),"Physical overwrite or unsupported action")
+    if runner==RUNNER_V3:
+        require(stage["official_physical_git_blob_sha1"]==raw["official_physical_git_blob_sha1"]==request["official_physical_git_blob_sha1"]==OFFICIAL_PHYSICAL,"Official physical fingerprint mismatch")
+        ol=stage["official_physical_input_ledger"]
+        require(ol==raw["official_physical_input_ledger"] and len(ol)==12,"Official physical ledger mismatch")
+        expected={(fid,field):v for fid,vals in OFFICIAL_VALUES.items() for field,v in zip(("height","reach"),vals) if v is not None}
+        observed={}
+        for row in ol:
+            k=(row["regional_id"],row["field"])
+            require(k in expected and k not in observed and row["old"] is None and row["new"]==expected[k],"Invalid official physical field")
+            observed[k]=row["new"]
+        require(observed==expected,"Incomplete official physical fields")
+        for row in ledger:
+            k=(row["regional_id"],row["field"])
+            if k in expected:
+                require(row["existing"]==row["effective"]==expected[k] and row["action"]=="PRESERVE_EXISTING","Official field overwritten")
+            else:
+                require(row["existing"] is None and row["action"]=="FILL_MISSING","Unexpected physical source drift")
     require(stage["raw_model_sha256"]==sha(files["stage_a_model_raw_three_view.json"]),"Raw forecast mismatch")
     require(stage["lineup_sha256"]==raw["lineup_sha256"]==request["lineup_sha256"]==sha(files["lineup.json"]),"Lineup fingerprint mismatch")
     require(stage["request_sha256"]==raw["request_sha256"]==sha(files["request.json"]),"Request fingerprint mismatch")
