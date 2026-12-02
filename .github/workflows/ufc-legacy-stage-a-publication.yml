@@ -2,7 +2,7 @@ name: UFC legacy Stage A publication preparation
 on:
   push:
     branches: ["feature/historical-conditional-rates"]
-    paths: [".github/workflows/ufc-legacy-stage-a-publication.yml", "tools/prepare_legacy_stage_a.py", "tests/test_prepare_legacy_stage_a.py", "tools/prepare_legacy_stage_a_physical_v2.py", "src/wshlx_ufc/stage_a_publication_receipt.py", "tests/test_stage_a_physical_v2_receipt.py", "research/lineups/ufcriyadh_2026-12-05_legacy_stage_a_request.json"]
+    paths: [".github/workflows/ufc-legacy-stage-a-publication.yml", "tools/prepare_legacy_stage_a.py", "tests/test_prepare_legacy_stage_a.py", "tools/prepare_legacy_stage_a_physical_v3.py", "src/wshlx_ufc/stage_a_publication_receipt.py", "tests/test_stage_a_physical_v2_receipt.py", "tests/test_stage_a_physical_v3_receipt.py", "research/lineups/ufcriyadh_2026-12-05_legacy_stage_a_request.json"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -e ".[dev]"
-      - run: pytest -q tests/test_prepare_legacy_stage_a.py tests/test_stage_a_posture.py tests/test_stage_a_markets.py tests/test_stage_a_assembly.py tests/test_stage_b_frozen_audit.py tests/test_stage_a_publication_receipt.py tests/test_stage_a_physical_v2_receipt.py
+      - run: pytest -q tests/test_prepare_legacy_stage_a.py tests/test_stage_a_posture.py tests/test_stage_a_markets.py tests/test_stage_a_assembly.py tests/test_stage_b_frozen_audit.py tests/test_stage_a_publication_receipt.py tests/test_stage_a_physical_v2_receipt.py tests/test_stage_a_physical_v3_receipt.py
   request-check:
     runs-on: ubuntu-latest
     outputs:
@@ -67,7 +67,7 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          ref: 370e66578bf8eab731a8937c0ed8ee44273feb49
+          ref: 4fb2554201dca0d6ede4bf60c8b19263f799d36f
           path: runner
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -87,7 +87,7 @@ jobs:
           PYTHONPATH=tools python - <<'PY'
           from datetime import datetime,timezone
           from pathlib import Path
-          from prepare_legacy_stage_a_physical_v2 import validate_request
+          from prepare_legacy_stage_a_physical_v3 import validate_request
           d,_,_=validate_request(Path('/tmp/ufcriyadh_2026-12-05_verified.json').read_bytes(),Path('/tmp/ufcriyadh_2026-12-05_legacy_stage_a_request.json').read_bytes(),datetime.now(timezone.utc))
           assert d['event_date']=='2026-12-05'
           PY
@@ -96,7 +96,7 @@ jobs:
         run: |
           mkdir -p .research_cache/fightcanon
           curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
-          python tools/prepare_legacy_stage_a_physical_v2.py --lineup /tmp/ufcriyadh_2026-12-05_verified.json --request /tmp/ufcriyadh_2026-12-05_legacy_stage_a_request.json --output /tmp/legacy-stage-a
+          python tools/prepare_legacy_stage_a_physical_v3.py --lineup /tmp/ufcriyadh_2026-12-05_verified.json --request /tmp/ufcriyadh_2026-12-05_legacy_stage_a_request.json --output /tmp/legacy-stage-a
           git diff --exit-code -- data/locks data/shadow_locks artifacts
       - uses: actions/upload-artifact@v4
         with:
