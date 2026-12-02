@@ -99,7 +99,6 @@ def build_bundle(lb,rbq,*,clock,synthetic):
     return files,first
 
 def main():
-    raise RuntimeError("V3 CLI not registered; synthetic validation only")
     ap=argparse.ArgumentParser()
     for k in ("lineup","request","output"):ap.add_argument("--"+k,type=Path,required=True)
     args=ap.parse_args()
