@@ -1,0 +1,25 @@
+{
+  "schema": "WSHLX_PRE_EVENT_VERIFICATION_V1",
+  "verified_at_utc": "2026-12-02T21:57:00Z",
+  "event_date": "2026-12-05",
+  "draft_git_blob_sha1": "a54921a94e3c421829b81b9ae8e54f793cee4dd4",
+  "roster_count": 14,
+  "identity_count": 28,
+  "official_preview": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+  "official_cancellation_and_time": "https://www.ufc.com/news/updates-ufc-saudi-arabia",
+  "official_event": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+  "event_page_access": "Current indexed listing accessible; direct fetch blocked; use official preview and Dec1 cancellation notice together.",
+  "current_full_roster_corroboration": "https://sports.yahoo.com/mma/article/ufc-saudi-arabia-full-fight-card-start-time-odds-everything-to-know-for-adesanya-vs-magomedov-233455951.html",
+  "last_completed_event": "2026-11-21",
+  "history_schedule_source": "https://www.paramountplus.com/sneak-peak/ufc-schedule-2026/",
+  "identity_and_physical_audit_run": 46546468395,
+  "rounds_basis": "Main event five; co-main user confirmed five plus MMA Fighting Nov8 reporting; contrary secondary three-round listing remains noted. Other 12 ordinary non-title bouts assumed standard three-round duration, individual commission contracts not available.",
+  "round_sources": [
+    "https://www.mmafighting.com/ufc/519978/israel-adesanya-vs-shara-magomedov-ian-machado-garry-vs-yaroslav-amosov-set-for-ufc-saudi-arabia",
+    "https://mmasucka.com/news/ian-machado-garry-with-prime-chance-to-bounce-back-in-riyadh/"
+  ],
+  "visual_tape_reviewed": false,
+  "review_basis": "Archived written evidence, pre-event statistics and regional histories; no claim of having watched footage.",
+  "odds_used_in_inference": false,
+  "notes": "Some public listing sources contain odds; prices were not transcribed or provided to model inputs. No outcome or price data used. User requested Stage A continuation and supplied complete card."
+}
