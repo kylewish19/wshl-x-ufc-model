@@ -1,0 +1,52 @@
+{
+  "schema": "WSHLX_HYBRID_V02_HISTORICAL_REGISTRATION_V1",
+  "status": "RESEARCH_ONLY",
+  "decision_basis": "January 2026 diagnostic run 47483574744, excluded from new evaluation",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+  "prompt": "unchanged v0.1 six-label prompt",
+  "weight": 0.15,
+  "arms": [
+    "chronological Reference-style baseline",
+    "standalone AI",
+    "unchanged v0.1 joint blend",
+    "v0.2 conditional-method-only blend"
+  ],
+  "cohorts": [
+    {
+      "role": "development diagnostic",
+      "start": "2026-02-01",
+      "end_exclusive": "2026-03-01",
+      "training_start": "2021-01-01",
+      "training_end_exclusive": "2026-02-01"
+    },
+    {
+      "role": "locked independent evaluation",
+      "start": "2026-03-01",
+      "end_exclusive": "2026-04-01",
+      "training_start": "2021-01-01",
+      "training_end_exclusive": "2026-03-01"
+    }
+  ],
+  "cohort_rule": "All eligible decisive 3/5-round fights from pinned corrected historical reconstruction within date windows; no outcome-driven sampling. Chronological statistical refits before each test window. No AI calibration or tuning before locked evaluation; January not used for evaluation or weight search.",
+  "primary": "paired six-outcome log loss on March cohort",
+  "secondary": [
+    "winner and conditional winner+method accuracy",
+    "method-only accuracy ignoring winner",
+    "exact joint argmax",
+    "six-outcome Brier",
+    "submission predictions and exact correct count",
+    "paired corrected/regressed counts",
+    "label mass and orientation TV"
+  ],
+  "abstention": "No selective row exclusion. Zero AI winner-side mass falls back to baseline conditional method. Report all eligible rows.",
+  "research_screen": "March challenger must lower log loss and improve winner+method correct count versus baseline without changing winner selections to justify additional study; never sufficient for promotion.",
+  "winner_invariant": "Both baseline winner marginals preserved to numerical tolerance; exact winner ties use baseline tie convention for selection.",
+  "limitations": [
+    "Retrospective, not prospective; pretrained contamination possible",
+    "March outcomes may be known externally; use only frozen anonymous inputs",
+    "No new prompt, features, fine-tuning, betting or production changes",
+    "Small historical windows; descriptive only"
+  ],
+  "promotion": "Requires separate prospective preregistration, >=300 decisive bouts and >=10 events with event-cluster uncertainty; no promotion from this experiment."
+}

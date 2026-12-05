@@ -1,0 +1,116 @@
+{
+  "schema": "WSHLX_RIYADH_PROSPECTIVE_COMPARISON_V1",
+  "event_date": "2026-12-05",
+  "official": {
+    "run_id": 46980347906,
+    "artifact_id": 15659431762,
+    "archive_sha256": "eeaca9ef12d9fe40a9b43f872629746121cac3694c1262768a39db2d919612f2",
+    "stage_sha256": "4799df4a90711366d212bb0342f6323f5d5a051f301b3e18578e2b6a79709ba1"
+  },
+  "research": {
+    "run_id": 46982426131,
+    "artifact_id": 15660852843,
+    "archive_sha256": "8b06a6db37ae18f22daea633ab4c46bbb003a6960c71932d705c32799a0a9910",
+    "predictions_sha256": "fe22946bc9363d7b75f21d66791aed66b794d1076436c39abc2ad9d1f12b9b54"
+  },
+  "shared_lineup_sha256": "beb540376eac8e56144a36a9eae747c06be61daf76b12cbdde1c93d061384aab",
+  "comparison_basis": "Locally opened both downloaded archives, recomputed archive and prediction/lineup hashes and matched 14 ordered pairs by regional IDs. Research primary raw views, not official-physical shadow; methods normalized KO_TKO and KO/TKO to KO.",
+  "counts": {
+    "fights": 14,
+    "registered_arms": 13,
+    "regional_eligible": 14,
+    "all_displayed_model_families_same_winner": 5,
+    "all_displayed_model_families_same_winner_method": 1,
+    "challenger_winner_probabilities_identical_all_14": true
+  },
+  "raw_and_challenger_distribution_KO_SUB_DEC": {
+    "official_reference": [
+      10,
+      2,
+      2
+    ],
+    "official_historical": [
+      8,
+      5,
+      1
+    ],
+    "official_unified": [
+      10,
+      3,
+      1
+    ],
+    "refreshed_reference": [
+      9,
+      2,
+      3
+    ],
+    "refreshed_historical": [
+      8,
+      4,
+      2
+    ],
+    "refreshed_unified": [
+      11,
+      2,
+      1
+    ],
+    "legacy": [
+      3,
+      3,
+      8
+    ],
+    "strict": [
+      3,
+      3,
+      8
+    ],
+    "round86": [
+      3,
+      1,
+      10
+    ],
+    "regional_v5": [
+      3,
+      2,
+      9
+    ]
+  },
+  "agreement_with_official_reference_winner_exact": {
+    "refreshed_reference": [
+      11,
+      10
+    ],
+    "refreshed_historical": [
+      10,
+      6
+    ],
+    "refreshed_unified": [
+      12,
+      12
+    ],
+    "legacy": [
+      8,
+      4
+    ],
+    "strict": [
+      8,
+      4
+    ],
+    "round86": [
+      8,
+      3
+    ],
+    "regional_v5": [
+      8,
+      3
+    ]
+  },
+  "decisions": [
+    "No independent votes inferred from shared winner probabilities or coherence variants",
+    "Keep original official Stage A frozen",
+    "Research primary inputs differ from complete official physical inputs; separate official physical shadow exists",
+    "No promotion or post-event accuracy claims"
+  ],
+  "outcome_grading_completed": false,
+  "odds_used": false
+}

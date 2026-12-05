@@ -1,0 +1,7771 @@
+{
+  "schema": "WSHLX_FROZEN_TIMING_RECONSTRUCTION_V1",
+  "source_git_blobs": {
+    "data/locks/ufc333_2026-10-24/stage_a_model_raw_three_view.json": "4aa52e2de6ea56a2be140b36dcedc3a23b486cf3",
+    "data/locks/ufc333_2026-10-24/stage_a_final_selection.json": "2fc97d3e4b713476ad874f70a3a962abc207c9fb",
+    "data/grades/ufc333_2026-10-24_stage_a_grade.json": "b01915c556926531dc09274e5adba9f75d42a200",
+    "data/locks/ufcvegas124_2026-11-07/stage_a_model_raw_three_view.json": "df20e66044b6ea1eae939b47b5c651c94445faee",
+    "data/locks/ufcvegas124_2026-11-07/stage_a_final_selection.json": "ae2e9d024c378b00813260770b02f2041ca1f523",
+    "data/results/ufcvegas124_2026-11-07_all_models_grading.json": "c2ccb688caf5d11f8af4a5fa1abeeb86ba986129",
+    "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json": "d106afb2f0225a1d03652df18ee6c3cc263a3483",
+    "data/locks/ufc334_2026-11-14/stage_a_model_raw_three_view.json": "d8755d0c7494783c3d61ef20e9c8c519651fca66",
+    "data/locks/ufc334_2026-11-14/stage_a_final_selection.json": "564b8dbf2147f7a1cc839917ca3a4eb2d42ed63e",
+    "data/results/ufc334_2026-11-14_all_models_grading.json": "9d69b60fb77c008a8a67dec3586e690b654705db",
+    "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json": "c92ca05e5dbcf468c5ebf4dd9df8fc432f0cfe02",
+    "data/locks/ufcqatar_2026-11-21/stage_a_model_raw_three_view.json": "f38095e62e9212b080d88c9e027ac862c3d5077a",
+    "data/locks/ufcqatar_2026-11-21/stage_a_final_selection.json": "3983afe2d2786ace986164cb16581526d999a07c",
+    "data/grades/ufcqatar_2026_11_21_all_frozen_models_and_public_card_grade.json": "ebfbc123dd7aa11b8d500e28d00472e2686bf836"
+  },
+  "source_note": "Fetched archived GitHub blobs. Raw/final schema, identity, odds-free flag and pre-event freeze date checked; SHA256 byte binding not independently recomputed in this JS audit. Direct stored probabilities, not live refits. Quotes from two events, missing exact capture timestamps; one unit hypothetical, not actual bets. Selection before price matching; no fallback to another market when price missing. Boundary totals excluded from grading, DQ/draw excluded. Related market rows correlated.",
+  "actual_wagers": false,
+  "promotion": false,
+  "events": [
+    "ufc333_2026-10-24",
+    "ufcvegas124_2026-11-07",
+    "ufc334_2026-11-14",
+    "ufcqatar_2026-11-21"
+  ],
+  "excluded": [
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 10,
+      "method": "DRAW"
+    }
+  ],
+  "rows": [
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 1,
+      "a": "Iasmin Lucindo",
+      "b": "Nicolle Caliari",
+      "market": "GTD_YES",
+      "p": [
+        0.6930148765941895,
+        0.6600017621168847,
+        0.6849953735454888
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 1,
+      "a": "Iasmin Lucindo",
+      "b": "Nicolle Caliari",
+      "market": "OVER_1.5",
+      "p": [
+        0.8160462837921454,
+        0.7935819502940549,
+        0.810639394523312
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 1,
+      "a": "Iasmin Lucindo",
+      "b": "Nicolle Caliari",
+      "market": "OVER_2.5",
+      "p": [
+        0.7289534048873552,
+        0.6986138702784025,
+        0.7216039977441089
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 1,
+      "a": "Iasmin Lucindo",
+      "b": "Nicolle Caliari",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8690224140173103,
+        0.8522531685536993,
+        0.8650010499666353
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 1,
+      "a": "Iasmin Lucindo",
+      "b": "Nicolle Caliari",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7696896696430996,
+        0.7427950113353105,
+        0.7631946977293856
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 2,
+      "a": "Kody Steele",
+      "b": "Noah Gugnon",
+      "market": "GTD_YES",
+      "p": [
+        0.48547118803406814,
+        0.4640917536565275,
+        0.4801568613962827
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 2,
+      "a": "Kody Steele",
+      "b": "Noah Gugnon",
+      "market": "OVER_1.5",
+      "p": [
+        0.6700741255097368,
+        0.6525314101503483,
+        0.6657490737954231
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 2,
+      "a": "Kody Steele",
+      "b": "Noah Gugnon",
+      "market": "OVER_2.5",
+      "p": [
+        0.536390343049264,
+        0.5155555147770884,
+        0.5312239424763111
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 2,
+      "a": "Kody Steele",
+      "b": "Noah Gugnon",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7584873778755737,
+        0.744436371594206,
+        0.755034947318922
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 2,
+      "a": "Kody Steele",
+      "b": "Noah Gugnon",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.597108816622229,
+        0.5774523064110391,
+        0.5922478456379717
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 3,
+      "a": "Bolaji Oki",
+      "b": "Daniel Santos",
+      "market": "GTD_YES",
+      "p": [
+        0.535769398535936,
+        0.4676465099363283,
+        0.5191279891006497
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 3,
+      "a": "Bolaji Oki",
+      "b": "Daniel Santos",
+      "market": "OVER_1.5",
+      "p": [
+        0.707652171464147,
+        0.6553026081399026,
+        0.6951604679844385
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 3,
+      "a": "Bolaji Oki",
+      "b": "Daniel Santos",
+      "market": "OVER_2.5",
+      "p": [
+        0.5839483412189082,
+        0.5189603854792698,
+        0.568185658550747
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 3,
+      "a": "Bolaji Oki",
+      "b": "Daniel Santos",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7875957986789753,
+        0.7466195325862458,
+        0.7779086713598439
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 3,
+      "a": "Bolaji Oki",
+      "b": "Daniel Santos",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.640597415544701,
+        0.5806101863062597,
+        0.6261606808468719
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 4,
+      "a": "Abubakar Vagaev",
+      "b": "Jacob Malkoun",
+      "market": "GTD_YES",
+      "p": [
+        0.5378389921311035,
+        0.4520682883945071,
+        0.5169884475464026
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 4,
+      "a": "Abubakar Vagaev",
+      "b": "Jacob Malkoun",
+      "market": "OVER_1.5",
+      "p": [
+        0.7091640857654707,
+        0.6430880546108303,
+        0.6935716915694435
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 4,
+      "a": "Abubakar Vagaev",
+      "b": "Jacob Malkoun",
+      "market": "OVER_2.5",
+      "p": [
+        0.5858916737968357,
+        0.5040124696293073,
+        0.5661665550581618
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 4,
+      "a": "Abubakar Vagaev",
+      "b": "Jacob Malkoun",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7887568529157281,
+        0.7369753908279708,
+        0.7766807546920989
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 4,
+      "a": "Abubakar Vagaev",
+      "b": "Jacob Malkoun",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6423612526522018,
+        0.5667200002193509,
+        0.6243180795041401
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 5,
+      "a": "Colby Thicknesse",
+      "b": "Asaf Chopurov",
+      "market": "GTD_YES",
+      "p": [
+        0.45269591444905666,
+        0.4847952266234245,
+        0.4607825811699489
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 5,
+      "a": "Colby Thicknesse",
+      "b": "Asaf Chopurov",
+      "market": "OVER_1.5",
+      "p": [
+        0.6446520920916811,
+        0.6685427223945228,
+        0.6507343101005346
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 5,
+      "a": "Colby Thicknesse",
+      "b": "Asaf Chopurov",
+      "market": "OVER_2.5",
+      "p": [
+        0.5050384114316914,
+        0.5353370342450101,
+        0.5126969983628914
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 5,
+      "a": "Colby Thicknesse",
+      "b": "Asaf Chopurov",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7385100336634493,
+        0.7570113593388732,
+        0.7432382356734589
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 5,
+      "a": "Colby Thicknesse",
+      "b": "Asaf Chopurov",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5680796361617735,
+        0.5957500951958268,
+        0.5750984207711808
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 6,
+      "a": "Grant Dawson",
+      "b": "Nurullo Aliev",
+      "market": "GTD_YES",
+      "p": [
+        0.6210585636804751,
+        0.5235999156946508,
+        0.5979336371046319
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 6,
+      "a": "Grant Dawson",
+      "b": "Nurullo Aliev",
+      "market": "OVER_1.5",
+      "p": [
+        0.7679664532049388,
+        0.6977612916541425,
+        0.7517933569106444
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 6,
+      "a": "Grant Dawson",
+      "b": "Nurullo Aliev",
+      "market": "OVER_2.5",
+      "p": [
+        0.6632292266107395,
+        0.5721086276678248,
+        0.6418023909720848
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 6,
+      "a": "Grant Dawson",
+      "b": "Nurullo Aliev",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8333428490928642,
+        0.7797238656765451,
+        0.821133984662139
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 6,
+      "a": "Grant Dawson",
+      "b": "Nurullo Aliev",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7117812380566081,
+        0.6294624051951561,
+        0.6926134083443264
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 7,
+      "a": "Abus Magomedov",
+      "b": "Cam Rowston",
+      "market": "GTD_YES",
+      "p": [
+        0.4360020649972043,
+        0.37905174169005496,
+        0.42184714406336754
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 7,
+      "a": "Abus Magomedov",
+      "b": "Cam Rowston",
+      "market": "OVER_1.5",
+      "p": [
+        0.6313899224025734,
+        0.5831718931279769,
+        0.6196875497946893
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 7,
+      "a": "Abus Magomedov",
+      "b": "Cam Rowston",
+      "market": "OVER_2.5",
+      "p": [
+        0.48895059598249135,
+        0.432962040700294,
+        0.4751348406642156
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 7,
+      "a": "Abus Magomedov",
+      "b": "Cam Rowston",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7279922205216148,
+        0.6888236332259178,
+        0.7185762401696014
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 7,
+      "a": "Abus Magomedov",
+      "b": "Cam Rowston",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5530645894014892,
+        0.49969014609651835,
+        0.5399977785593542
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 8,
+      "a": "Nikita Krylov",
+      "b": "Abdul Rakhman Yakhyaev",
+      "market": "GTD_YES",
+      "p": [
+        0.27921998332249637,
+        0.19006579169543372,
+        0.25593269111733213
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 8,
+      "a": "Nikita Krylov",
+      "b": "Abdul Rakhman Yakhyaev",
+      "market": "OVER_1.5",
+      "p": [
+        0.4935200319903385,
+        0.39773465780696887,
+        0.47001047014675085
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 8,
+      "a": "Nikita Krylov",
+      "b": "Abdul Rakhman Yakhyaev",
+      "market": "OVER_2.5",
+      "p": [
+        0.33308182174010076,
+        0.23876399562937145,
+        0.30890571291533575
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 8,
+      "a": "Nikita Krylov",
+      "b": "Abdul Rakhman Yakhyaev",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6142104188596789,
+        0.5288609051603361,
+        0.5937786083603193
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 8,
+      "a": "Nikita Krylov",
+      "b": "Abdul Rakhman Yakhyaev",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.40259161143820177,
+        0.3052629232144216,
+        0.3781544515504244
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 9,
+      "a": "Azamat Murzakanov",
+      "b": "Dominick Reyes",
+      "market": "GTD_YES",
+      "p": [
+        0.41266537253694663,
+        0.422082156783156,
+        0.41502289480415794
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 9,
+      "a": "Azamat Murzakanov",
+      "b": "Dominick Reyes",
+      "market": "OVER_1.5",
+      "p": [
+        0.6124666613743817,
+        0.6190410267498649,
+        0.614117186964651
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 9,
+      "a": "Azamat Murzakanov",
+      "b": "Dominick Reyes",
+      "market": "OVER_2.5",
+      "p": [
+        0.46631793340416794,
+        0.4750389078494189,
+        0.4685033558926874
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 9,
+      "a": "Azamat Murzakanov",
+      "b": "Dominick Reyes",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7128661899881911,
+        0.7178227370112673,
+        0.7141116190777647
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 9,
+      "a": "Azamat Murzakanov",
+      "b": "Dominick Reyes",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5317965989355731,
+        0.5395941306803084,
+        0.5337524425288737
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 10,
+      "a": "Aaron Pico",
+      "b": "Losene Keita",
+      "market": "GTD_YES",
+      "p": [
+        0.58779684087099,
+        0.3947388022017326,
+        0.542639904727598
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 10,
+      "a": "Aaron Pico",
+      "b": "Losene Keita",
+      "market": "OVER_1.5",
+      "p": [
+        0.7449102019095128,
+        0.5964468491573166,
+        0.7124327781750999
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 10,
+      "a": "Aaron Pico",
+      "b": "Losene Keita",
+      "market": "OVER_2.5",
+      "p": [
+        0.6325004433320824,
+        0.44837334856760847,
+        0.5903001123201717
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 10,
+      "a": "Aaron Pico",
+      "b": "Losene Keita",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8159904402770308,
+        0.6996181473948272,
+        0.7912028123483583
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 10,
+      "a": "Aaron Pico",
+      "b": "Losene Keita",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6843736984440502,
+        0.5143791085984877,
+        0.646269737949028
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 11,
+      "a": "Alexander Volkov",
+      "b": "Rizvan Kuniev",
+      "market": "GTD_YES",
+      "p": [
+        0.4668670505147303,
+        0.4681366278447757,
+        0.4671853248494128
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 11,
+      "a": "Alexander Volkov",
+      "b": "Rizvan Kuniev",
+      "market": "OVER_1.5",
+      "p": [
+        0.6557407959822639,
+        0.6556839613508314,
+        0.655726739649658
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 11,
+      "a": "Alexander Volkov",
+      "b": "Rizvan Kuniev",
+      "market": "OVER_2.5",
+      "p": [
+        0.5186311366366019,
+        0.5194295603879239,
+        0.5188313216188518
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 11,
+      "a": "Alexander Volkov",
+      "b": "Rizvan Kuniev",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7472531110732968,
+        0.7469197423286456,
+        0.7471698547263482
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 11,
+      "a": "Alexander Volkov",
+      "b": "Rizvan Kuniev",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5807021493335316,
+        0.5810450501504134,
+        0.5807881986161945
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 12,
+      "a": "Lone'er Kavanagh",
+      "b": "Ramazan Temirov",
+      "market": "GTD_YES",
+      "p": [
+        0.5984852521539485,
+        0.5194988459701474,
+        0.5794920694294889
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 12,
+      "a": "Lone'er Kavanagh",
+      "b": "Ramazan Temirov",
+      "market": "OVER_1.5",
+      "p": [
+        0.7523807505169308,
+        0.694719552545202,
+        0.7388521664298001
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 12,
+      "a": "Lone'er Kavanagh",
+      "b": "Ramazan Temirov",
+      "market": "OVER_2.5",
+      "p": [
+        0.6424003012657058,
+        0.5682404432075228,
+        0.6247009142884198
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 12,
+      "a": "Lone'er Kavanagh",
+      "b": "Ramazan Temirov",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8216307153277556,
+        0.7773732170047329,
+        0.8113473942462932
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 12,
+      "a": "Lone'er Kavanagh",
+      "b": "Ramazan Temirov",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.693227916614631,
+        0.6259337905665572,
+        0.6772978817323992
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "GTD_YES",
+      "p": [
+        0.5424361319300468,
+        0.6771588793152247,
+        0.5789216457208055
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "OVER_1.5",
+      "p": [
+        0.8015078729380889,
+        0.8696355274315544,
+        0.8209862095528576
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "OVER_2.5",
+      "p": [
+        0.7053133256989814,
+        0.801698321167223,
+        0.7323871432301595
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8592786489764307,
+        0.9088239572973525,
+        0.873580852765087
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.750506551391569,
+        0.834062283260065,
+        0.7741796280261897
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "ROUND_4_STARTS_YES",
+      "p": [
+        0.6651254719425729,
+        0.7721915512813754,
+        0.6949555945409911
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "a": "Petr Yan",
+      "b": "Merab Dvalishvili",
+      "market": "ROUND_5_STARTS_YES",
+      "p": [
+        0.5971777019224367,
+        0.7205628617412794,
+        0.631043225987053
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "GTD_YES",
+      "p": [
+        0.5501551075603199,
+        0.5397954317917137,
+        0.5475796288723841
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "OVER_1.5",
+      "p": [
+        0.8056104925609676,
+        0.8018562673030478,
+        0.8046778835666052
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "OVER_2.5",
+      "p": [
+        0.7110201425460128,
+        0.7050645720231145,
+        0.7095405507120615
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8622904584627082,
+        0.8597337250385991,
+        0.8616553208643215
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7554943127954562,
+        0.75060640970703,
+        0.7542800452249837
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "ROUND_4_STARTS_YES",
+      "p": [
+        0.6714167701317658,
+        0.664459221385492,
+        0.66968809166396
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "a": "Alexander Volkanovski",
+      "b": "Movsar Evloev",
+      "market": "ROUND_5_STARTS_YES",
+      "p": [
+        0.604330066066921,
+        0.59555689374272,
+        0.6021497209366125
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 1,
+      "a": "Jonny Parsons",
+      "b": "Jose Souza",
+      "market": "GTD_YES",
+      "p": [
+        0.3261613221835598,
+        0.5127645476546214,
+        0.37349677110600266
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 144,
+      "odds_no": -186
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 1,
+      "a": "Jonny Parsons",
+      "b": "Jose Souza",
+      "market": "OVER_1.5",
+      "p": [
+        0.5375826421094801,
+        0.6897016897172255,
+        0.5791731815902078
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 1,
+      "a": "Jonny Parsons",
+      "b": "Jose Souza",
+      "market": "OVER_2.5",
+      "p": [
+        0.3807135256913875,
+        0.5618795167992113,
+        0.4277672332445076
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 114,
+      "odds_no": -138
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 1,
+      "a": "Jonny Parsons",
+      "b": "Jose Souza",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6514753170333467,
+        0.7734885145773451,
+        0.6857756073861129
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -290,
+      "odds_no": 210
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 1,
+      "a": "Jonny Parsons",
+      "b": "Jose Souza",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.4495848862900544,
+        0.6201223551564521,
+        0.49499770971939927
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -116,
+      "odds_no": -110
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 2,
+      "a": "Seokhyeon Ko",
+      "b": "Wellington Turman",
+      "market": "GTD_YES",
+      "p": [
+        0.5599593142933903,
+        0.5193636534690784,
+        0.5499863195537735
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 110,
+      "odds_no": -140
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 2,
+      "a": "Seokhyeon Ko",
+      "b": "Wellington Turman",
+      "market": "OVER_1.5",
+      "p": [
+        0.7250352069964912,
+        0.6946191010786681,
+        0.7176615183096173
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 2,
+      "a": "Seokhyeon Ko",
+      "b": "Wellington Turman",
+      "market": "OVER_2.5",
+      "p": [
+        0.6065441737404265,
+        0.568112857162334,
+        0.5971408420857091
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -112,
+      "odds_no": -108
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 2,
+      "a": "Seokhyeon Ko",
+      "b": "Wellington Turman",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8008643916121897,
+        0.7772955345886658,
+        0.7951808251088044
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -340,
+      "odds_no": 240
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 2,
+      "a": "Seokhyeon Ko",
+      "b": "Wellington Turman",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6609940225786382,
+        0.6258173352325892,
+        0.6524249253496943
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -140,
+      "odds_no": 110
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 3,
+      "a": "Mantas Kondratavicius",
+      "b": "Andre Petroski",
+      "market": "GTD_YES",
+      "p": [
+        0.42720915749932775,
+        0.3764003403310955,
+        0.41456239036662995
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 400,
+      "odds_no": -590
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 3,
+      "a": "Mantas Kondratavicius",
+      "b": "Andre Petroski",
+      "market": "OVER_1.5",
+      "p": [
+        0.624149945107515,
+        0.5809043817874832,
+        0.6136147148977088
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 3,
+      "a": "Mantas Kondratavicius",
+      "b": "Andre Petroski",
+      "market": "OVER_2.5",
+      "p": [
+        0.48037921026525476,
+        0.430348732757363,
+        0.4680071401355104
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 3,
+      "a": "Mantas Kondratavicius",
+      "b": "Andre Petroski",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.722175771872571,
+        0.6869723036599393,
+        0.713672994453992
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 118,
+      "odds_no": -150
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 3,
+      "a": "Mantas Kondratavicius",
+      "b": "Andre Petroski",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5449687892196728,
+        0.4971905657758441,
+        0.5332378244416011
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 260,
+      "odds_no": -360
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 4,
+      "a": "Austin Bashi",
+      "b": "Carlos Calderon",
+      "market": "GTD_YES",
+      "p": [
+        0.49692223395063867,
+        0.46181728966364965,
+        0.4882310726913383
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 230,
+      "odds_no": -310
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 4,
+      "a": "Austin Bashi",
+      "b": "Carlos Calderon",
+      "market": "OVER_1.5",
+      "p": [
+        0.6786284953975562,
+        0.650753379421257,
+        0.6718152049982368
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -110,
+      "odds_no": -110
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 4,
+      "a": "Austin Bashi",
+      "b": "Carlos Calderon",
+      "market": "OVER_2.5",
+      "p": [
+        0.5472148391899103,
+        0.5133750890964464,
+        0.538869310032517
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 4,
+      "a": "Austin Bashi",
+      "b": "Carlos Calderon",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7651167525847323,
+        0.7430341341709067,
+        0.7597470149849248
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -172,
+      "odds_no": 134
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 4,
+      "a": "Austin Bashi",
+      "b": "Carlos Calderon",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6070067171593357,
+        0.5754281858481028,
+        0.5992519702824038
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 134,
+      "odds_no": -172
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 5,
+      "a": "Jose Delano",
+      "b": "Murtazali Magomedov",
+      "market": "GTD_YES",
+      "p": [
+        0.5471943257952461,
+        0.6938117221398018,
+        0.5873413269232983
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 132,
+      "odds_no": -170
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 5,
+      "a": "Jose Delano",
+      "b": "Murtazali Magomedov",
+      "market": "OVER_1.5",
+      "p": [
+        0.7158326650449002,
+        0.8159371893373538,
+        0.7442900213112044
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 5,
+      "a": "Jose Delano",
+      "b": "Murtazali Magomedov",
+      "market": "OVER_2.5",
+      "p": [
+        0.594607366398427,
+        0.7293927035392336,
+        0.6319492638193828
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 102,
+      "odds_no": -126
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 5,
+      "a": "Jose Delano",
+      "b": "Murtazali Magomedov",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7938328417842294,
+        0.8687792779450549,
+        0.8154415311474724
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -310,
+      "odds_no": 225
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 5,
+      "a": "Jose Delano",
+      "b": "Murtazali Magomedov",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6502074399985722,
+        0.7698190095144387,
+        0.6837615287876656
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -128,
+      "odds_no": 100
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 6,
+      "a": "Karine Silva",
+      "b": "Gabriella Fernandes",
+      "market": "GTD_YES",
+      "p": [
+        0.6510341233463321,
+        0.6528501772519217,
+        0.6514892179393467
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -158,
+      "odds_no": 124
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 6,
+      "a": "Karine Silva",
+      "b": "Gabriella Fernandes",
+      "market": "OVER_1.5",
+      "p": [
+        0.7881750942717144,
+        0.7887891558730654,
+        0.7883288283335435
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 6,
+      "a": "Karine Silva",
+      "b": "Gabriella Fernandes",
+      "market": "OVER_2.5",
+      "p": [
+        0.690682451183102,
+        0.6920762829251861,
+        0.6910316434325677
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -190,
+      "odds_no": 154
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 6,
+      "a": "Karine Silva",
+      "b": "Gabriella Fernandes",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8483932950820355,
+        0.8486916256549112,
+        0.8484679523476707
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -600,
+      "odds_no": 390
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 6,
+      "a": "Karine Silva",
+      "b": "Gabriella Fernandes",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7360416839414975,
+        0.7370291780225547,
+        0.7362889995328862
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -260,
+      "odds_no": 192
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 7,
+      "a": "Gabriel Lorenco",
+      "b": "Thomas Petersen",
+      "market": "GTD_YES",
+      "p": [
+        0.31892538734872083,
+        0.2436465569587239,
+        0.29970070363857476
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 158,
+      "odds_no": -205
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 7,
+      "a": "Gabriel Lorenco",
+      "b": "Thomas Petersen",
+      "market": "OVER_1.5",
+      "p": [
+        0.5309545685083356,
+        0.4563994510843272,
+        0.5127389816735792
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 7,
+      "a": "Gabriel Lorenco",
+      "b": "Thomas Petersen",
+      "market": "OVER_2.5",
+      "p": [
+        0.3734261098407301,
+        0.2957612354133851,
+        0.3538568337288885
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 122,
+      "odds_no": -148
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 7,
+      "a": "Gabriel Lorenco",
+      "b": "Thomas Petersen",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6459230162302879,
+        0.5815537397652908,
+        0.6304711640615526
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -310,
+      "odds_no": 220
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 7,
+      "a": "Gabriel Lorenco",
+      "b": "Thomas Petersen",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.44245340506442776,
+        0.36445044037443364,
+        0.42308594658639515
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -110,
+      "odds_no": -116
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 8,
+      "a": "Keiichiro Nakamura",
+      "b": "Ollie Schmid",
+      "market": "GTD_YES",
+      "p": [
+        0.3580833255162484,
+        0.30451949791599375,
+        0.34461135164059303
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 235,
+      "odds_no": -320
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 8,
+      "a": "Keiichiro Nakamura",
+      "b": "Ollie Schmid",
+      "market": "OVER_1.5",
+      "p": [
+        0.5660744494097808,
+        0.5164674292713326,
+        0.5539314241598764
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 8,
+      "a": "Keiichiro Nakamura",
+      "b": "Ollie Schmid",
+      "market": "OVER_2.5",
+      "p": [
+        0.4126048692700727,
+        0.3584677372070266,
+        0.3991002008777064
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 8,
+      "a": "Keiichiro Nakamura",
+      "b": "Ollie Schmid",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6751073055742705,
+        0.6333881137822422,
+        0.6650051110658558
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -205,
+      "odds_no": 158
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 8,
+      "a": "Keiichiro Nakamura",
+      "b": "Ollie Schmid",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.48052560609497674,
+        0.42735253466056683,
+        0.4673804353890962
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 122,
+      "odds_no": -154
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 9,
+      "a": "Mitch Raposo",
+      "b": "Marcos Degli",
+      "market": "GTD_YES",
+      "p": [
+        0.5167441004484277,
+        0.43354159370226425,
+        0.4964163525019573
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 104,
+      "odds_no": -132
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 9,
+      "a": "Mitch Raposo",
+      "b": "Marcos Degli",
+      "market": "OVER_1.5",
+      "p": [
+        0.6934883102412285,
+        0.6283171216576102,
+        0.6780336979730055
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 9,
+      "a": "Mitch Raposo",
+      "b": "Marcos Degli",
+      "market": "OVER_2.5",
+      "p": [
+        0.5659763670942881,
+        0.4861434893701749,
+        0.5466483673086749
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -132,
+      "odds_no": 108
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 9,
+      "a": "Mitch Raposo",
+      "b": "Marcos Degli",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7766429656181921,
+        0.7252374142907352,
+        0.7645957512878632
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -400,
+      "odds_no": 280
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 9,
+      "a": "Mitch Raposo",
+      "b": "Marcos Degli",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6241824261764921,
+        0.5500229570166014,
+        0.6064051099746881
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -168,
+      "odds_no": 132
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 10,
+      "a": "Priscila Cachoeira",
+      "b": "Nina Milosevic",
+      "market": "GTD_YES",
+      "p": [
+        0.5662787743570636,
+        0.38527531004308047,
+        0.5234312924308118
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 360,
+      "odds_no": -530
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 10,
+      "a": "Priscila Cachoeira",
+      "b": "Nina Milosevic",
+      "market": "OVER_1.5",
+      "p": [
+        0.7295566370553112,
+        0.5884670091852922,
+        0.6982421834864074
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 102,
+      "odds_no": -122
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 10,
+      "a": "Priscila Cachoeira",
+      "b": "Nina Milosevic",
+      "market": "OVER_2.5",
+      "p": [
+        0.6124397906128328,
+        0.43908643109867623,
+        0.5721998336055582
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 10,
+      "a": "Priscila Cachoeira",
+      "b": "Nina Milosevic",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8043091015786078,
+        0.6931382983931886,
+        0.7802594924151873
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -154,
+      "odds_no": 120
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 10,
+      "a": "Priscila Cachoeira",
+      "b": "Nina Milosevic",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6663081218843812,
+        0.5055379754344652,
+        0.6297799510890127
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 162,
+      "odds_no": -210
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 11,
+      "a": "Billy Elekana",
+      "b": "Lucas Fernando",
+      "market": "GTD_YES",
+      "p": [
+        0.4158801283811373,
+        0.14407959279950014,
+        0.3427237416590069
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 136,
+      "odds_no": -174
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 11,
+      "a": "Billy Elekana",
+      "b": "Lucas Fernando",
+      "market": "OVER_1.5",
+      "p": [
+        0.6149344975613391,
+        0.341195566906056,
+        0.5522498761689306
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 11,
+      "a": "Billy Elekana",
+      "b": "Lucas Fernando",
+      "market": "OVER_2.5",
+      "p": [
+        0.4693816739846816,
+        0.18805971851128092,
+        0.397215646968832
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 106,
+      "odds_no": -128
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 11,
+      "a": "Billy Elekana",
+      "b": "Lucas Fernando",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.714799961841215,
+        0.47575915504757793,
+        0.6636112013722786
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -310,
+      "odds_no": 225
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 11,
+      "a": "Billy Elekana",
+      "b": "Lucas Fernando",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5346235554959429,
+        0.25053909813937303,
+        0.4655532285333905
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -122,
+      "odds_no": -104
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 12,
+      "a": "Davey Grant",
+      "b": "Elijah Smith",
+      "market": "GTD_YES",
+      "p": [
+        0.6231692254219562,
+        0.43049390722900654,
+        0.5789104533829876
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 132,
+      "odds_no": -170
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 12,
+      "a": "Davey Grant",
+      "b": "Elijah Smith",
+      "market": "OVER_1.5",
+      "p": [
+        0.7692977189935112,
+        0.6258607799308123,
+        0.7383471156333542
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 12,
+      "a": "Davey Grant",
+      "b": "Elijah Smith",
+      "market": "OVER_2.5",
+      "p": [
+        0.6651220663861684,
+        0.4831941287155229,
+        0.6241202986441442
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 100,
+      "odds_no": -122
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 12,
+      "a": "Davey Grant",
+      "b": "Elijah Smith",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.834310092205697,
+        0.723277270747223,
+        0.8109393467588395
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -340,
+      "odds_no": 240
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 12,
+      "a": "Davey Grant",
+      "b": "Elijah Smith",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7134172652072763,
+        0.5472570697240413,
+        0.6767396854915748
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -134,
+      "odds_no": 106
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 13,
+      "a": "Tatiana Suarez",
+      "b": "Virna Jandiroba",
+      "market": "GTD_YES",
+      "p": [
+        0.6289907525945555,
+        0.723090566392906,
+        0.6544152761955503
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -330,
+      "odds_no": 240
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 13,
+      "a": "Tatiana Suarez",
+      "b": "Virna Jandiroba",
+      "market": "OVER_1.5",
+      "p": [
+        0.7732719612161467,
+        0.8349114588653119,
+        0.7902907779991049
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 13,
+      "a": "Tatiana Suarez",
+      "b": "Virna Jandiroba",
+      "market": "OVER_2.5",
+      "p": [
+        0.6704748494891487,
+        0.7558819783707774,
+        0.6937070976431334
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -370,
+      "odds_no": 280
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 13,
+      "a": "Tatiana Suarez",
+      "b": "Virna Jandiroba",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8372837646255115,
+        0.8826974276386274,
+        0.8499259143610236
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -1100,
+      "odds_no": 590
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 13,
+      "a": "Tatiana Suarez",
+      "b": "Virna Jandiroba",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7181673236263411,
+        0.792921837512717,
+        0.7386490243758064
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -460,
+      "odds_no": 320
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "GTD_YES",
+      "p": [
+        0.22621707674602506,
+        0.04458693699616421,
+        0.16704602910477512
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 300,
+      "odds_no": -430
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "OVER_1.5",
+      "p": [
+        0.5845157632439402,
+        0.32979537829213257,
+        0.5249060084504772
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "OVER_2.5",
+      "p": [
+        0.4284446467877989,
+        0.17240934839832767,
+        0.3611956562325763
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 114,
+      "odds_no": -138
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.692128696388484,
+        0.4683074568168292,
+        0.6430828701115039
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -360,
+      "odds_no": 250
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.49823962997894894,
+        0.23643698196833168,
+        0.4331691792738742
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -126,
+      "odds_no": -102
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "ROUND_4_STARTS_YES",
+      "p": [
+        0.37149997407391055,
+        0.1277661088485016,
+        0.3041563725671149
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 156,
+      "odds_no": -205
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "a": "Waldo Cortes Acosta",
+      "b": "Johnny Walker",
+      "market": "ROUND_5_STARTS_YES",
+      "p": [
+        0.2858488893296212,
+        0.07341377320131691,
+        0.22167501142604573
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 240,
+      "odds_no": -340
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 1,
+      "a": "Evan Elder",
+      "b": "Samuel Sanches",
+      "market": "GTD_YES",
+      "p": [
+        0.5097719526435389,
+        0.4728458502509925,
+        0.5006447658226916
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 126,
+      "odds_no": -162
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 1,
+      "a": "Evan Elder",
+      "b": "Samuel Sanches",
+      "market": "OVER_1.5",
+      "p": [
+        0.6884388173390366,
+        0.6593391960725168,
+        0.6813410816453228
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 1,
+      "a": "Evan Elder",
+      "b": "Samuel Sanches",
+      "market": "OVER_2.5",
+      "p": [
+        0.5594493874946412,
+        0.5239341549365387,
+        0.5507060349399634
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -106,
+      "odds_no": -116
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 1,
+      "a": "Evan Elder",
+      "b": "Samuel Sanches",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7727751216137471,
+        0.7497945140302751,
+        0.7671998382141563
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -380,
+      "odds_no": 270
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 1,
+      "a": "Evan Elder",
+      "b": "Samuel Sanches",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6182754375814313,
+        0.5852168289374712,
+        0.6101727329291152
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -144,
+      "odds_no": 112
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 2,
+      "a": "Alatengheili",
+      "b": "Juan Diaz",
+      "market": "GTD_YES",
+      "p": [
+        0.6145128358718956,
+        0.5137464184526845,
+        0.5905913393859957
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 2,
+      "a": "Alatengheili",
+      "b": "Juan Diaz",
+      "market": "OVER_1.5",
+      "p": [
+        0.7634766547319132,
+        0.6904351041110364,
+        0.7466651836614184
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 2,
+      "a": "Alatengheili",
+      "b": "Juan Diaz",
+      "market": "OVER_2.5",
+      "p": [
+        0.6572016935800405,
+        0.5628076546436803,
+        0.6350035926769654
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 2,
+      "a": "Alatengheili",
+      "b": "Juan Diaz",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8299773873325852,
+        0.7740568448321434,
+        0.817262847939408
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 2,
+      "a": "Alatengheili",
+      "b": "Juan Diaz",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7064239887390246,
+        0.6209710100216045,
+        0.6865341627851109
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 3,
+      "a": "Macy Chiasson",
+      "b": "Bia Mesquita",
+      "market": "GTD_YES",
+      "p": [
+        0.4609520154299519,
+        0.4739783488576308,
+        0.4642194740836231
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 200,
+      "odds_no": -265
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 3,
+      "a": "Macy Chiasson",
+      "b": "Bia Mesquita",
+      "market": "OVER_1.5",
+      "p": [
+        0.6511354654622492,
+        0.6602158265222688,
+        0.6534214572249133
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -130,
+      "odds_no": 106
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 3,
+      "a": "Macy Chiasson",
+      "b": "Bia Mesquita",
+      "market": "OVER_2.5",
+      "p": [
+        0.5129663889374289,
+        0.5250165295105241,
+        0.5159926438052037
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 3,
+      "a": "Macy Chiasson",
+      "b": "Bia Mesquita",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7436288240236061,
+        0.7504832395605857,
+        0.7453565222554103
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -210,
+      "odds_no": 162
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 3,
+      "a": "Macy Chiasson",
+      "b": "Bia Mesquita",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5754504884148113,
+        0.586218322434314,
+        0.5781580021419456
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 116,
+      "odds_no": -148
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 4,
+      "a": "Jared Gordon",
+      "b": "Melquizael Costa",
+      "market": "GTD_YES",
+      "p": [
+        0.49034971766154756,
+        0.5422196788174033,
+        0.5035552435194213
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 146,
+      "odds_no": -188
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 4,
+      "a": "Jared Gordon",
+      "b": "Melquizael Costa",
+      "market": "OVER_1.5",
+      "p": [
+        0.6737966757196238,
+        0.7114412454149313,
+        0.6835324723028481
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 4,
+      "a": "Jared Gordon",
+      "b": "Melquizael Costa",
+      "market": "OVER_2.5",
+      "p": [
+        0.5410335223601597,
+        0.5896197063603626,
+        0.5534644747918479
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 116,
+      "odds_no": -142
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 4,
+      "a": "Jared Gordon",
+      "b": "Melquizael Costa",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7613941462021296,
+        0.7902571433568714,
+        0.7689025370333805
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -280,
+      "odds_no": 205
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 4,
+      "a": "Jared Gordon",
+      "b": "Melquizael Costa",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6013846392007337,
+        0.645385993438412,
+        0.6127016663427891
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -112,
+      "odds_no": -112
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 5,
+      "a": "Donte Johnson",
+      "b": "Cesar Almeida",
+      "market": "GTD_YES",
+      "p": [
+        0.37424338806546964,
+        0.49298644737595987,
+        0.4043938093199187
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 230,
+      "odds_no": -310
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 5,
+      "a": "Donte Johnson",
+      "b": "Cesar Almeida",
+      "market": "OVER_1.5",
+      "p": [
+        0.5802484517150129,
+        0.6747939493004532,
+        0.6053633887689858
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -134,
+      "odds_no": 110
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 5,
+      "a": "Donte Johnson",
+      "b": "Cesar Almeida",
+      "market": "OVER_2.5",
+      "p": [
+        0.42866631473250455,
+        0.543131478855395,
+        0.45814602557760825
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 5,
+      "a": "Donte Johnson",
+      "b": "Cesar Almeida",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6867786943893565,
+        0.7618958179603631,
+        0.7070713087553019
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -235,
+      "odds_no": 180
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 5,
+      "a": "Donte Johnson",
+      "b": "Cesar Almeida",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.4960181871399285,
+        0.6029281263267792,
+        0.5239692353251931
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 124,
+      "odds_no": -156
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 6,
+      "a": "Jim Miller",
+      "b": "Terrance McKinney",
+      "market": "GTD_YES",
+      "p": [
+        0.38782339741647054,
+        0.33139897224682313,
+        0.37369566410335514
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 900,
+      "odds_no": -2500
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 6,
+      "a": "Jim Miller",
+      "b": "Terrance McKinney",
+      "market": "OVER_1.5",
+      "p": [
+        0.5917983088540301,
+        0.5412777351048849,
+        0.5794797272464548
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 6,
+      "a": "Jim Miller",
+      "b": "Terrance McKinney",
+      "market": "OVER_2.5",
+      "p": [
+        0.4420328532000745,
+        0.3855929004809257,
+        0.4280142065243368
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 6,
+      "a": "Jim Miller",
+      "b": "Terrance McKinney",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6961813379824153,
+        0.6542499992015496,
+        0.6860650814415731
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 196,
+      "odds_no": -260
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 6,
+      "a": "Jim Miller",
+      "b": "Terrance McKinney",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5087797880025998,
+        0.45396437393682204,
+        0.49528408108484256
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 640,
+      "odds_no": -1200
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 7,
+      "a": "Drew Dober",
+      "b": "Chris Duncan",
+      "market": "GTD_YES",
+      "p": [
+        0.5195923636602542,
+        0.5409598642809269,
+        0.5249798662097057
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 285,
+      "odds_no": -400
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 7,
+      "a": "Drew Dober",
+      "b": "Chris Duncan",
+      "market": "OVER_1.5",
+      "p": [
+        0.6957480666170099,
+        0.7105222604390017,
+        0.6994943474312942
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -122,
+      "odds_no": 100
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 7,
+      "a": "Drew Dober",
+      "b": "Chris Duncan",
+      "market": "OVER_2.5",
+      "p": [
+        0.5687241050843705,
+        0.5884375187002938,
+        0.573703621181691
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 7,
+      "a": "Drew Dober",
+      "b": "Chris Duncan",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7784285176194599,
+        0.7895515015388797,
+        0.7812546706899027
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -215,
+      "odds_no": 164
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 7,
+      "a": "Drew Dober",
+      "b": "Chris Duncan",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6267459137787393,
+        0.644313535686115,
+        0.6311918114758653
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 136,
+      "odds_no": -174
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 8,
+      "a": "Stephen Thompson",
+      "b": "Charles Radtke",
+      "market": "GTD_YES",
+      "p": [
+        0.4679709097679137,
+        0.440455768581078,
+        0.4611329122189449
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": -148,
+      "odds_no": 116
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 8,
+      "a": "Stephen Thompson",
+      "b": "Charles Radtke",
+      "market": "OVER_1.5",
+      "p": [
+        0.6566028760983893,
+        0.6338616346784952,
+        0.6510117790886544
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 8,
+      "a": "Stephen Thompson",
+      "b": "Charles Radtke",
+      "market": "OVER_2.5",
+      "p": [
+        0.5196893945602831,
+        0.4928241529430938,
+        0.513034341061331
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -178,
+      "odds_no": 146
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 8,
+      "a": "Stephen Thompson",
+      "b": "Charles Radtke",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7479321982288787,
+        0.7296532783853502,
+        0.7434579624432447
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -600,
+      "odds_no": 370
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 8,
+      "a": "Stephen Thompson",
+      "b": "Charles Radtke",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5816842408201167,
+        0.5562775014049688,
+        0.5754129512624855
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -235,
+      "odds_no": 178
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 9,
+      "a": "Bilal Hasan",
+      "b": "Luis Gurule",
+      "market": "GTD_YES",
+      "p": [
+        0.38417990672887736,
+        0.3553606781045991,
+        0.3769747026295606
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 470,
+      "odds_no": -770
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 9,
+      "a": "Bilal Hasan",
+      "b": "Luis Gurule",
+      "market": "OVER_1.5",
+      "p": [
+        0.5887173687981413,
+        0.5626543687996733,
+        0.5822883651958517
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 138,
+      "odds_no": -170
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 9,
+      "a": "Bilal Hasan",
+      "b": "Luis Gurule",
+      "market": "OVER_2.5",
+      "p": [
+        0.4384530490383453,
+        0.4095205176649023,
+        0.4312485138640641
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 9,
+      "a": "Bilal Hasan",
+      "b": "Luis Gurule",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6936787388742649,
+        0.6719901177686813,
+        0.6883582289151389
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -122,
+      "odds_no": -104
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 9,
+      "a": "Bilal Hasan",
+      "b": "Luis Gurule",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5053685664814023,
+        0.4771746760159938,
+        0.4983792775745013
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 240,
+      "odds_no": -330
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 11,
+      "a": "Caio Borralho",
+      "b": "Yousri Belgaroui",
+      "market": "GTD_YES",
+      "p": [
+        0.4700409295049582,
+        0.3642578714458335,
+        0.44397398569969415
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -200,
+      "odds_no": 154
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 11,
+      "a": "Caio Borralho",
+      "b": "Yousri Belgaroui",
+      "market": "OVER_1.5",
+      "p": [
+        0.6582083736829242,
+        0.5704285875556245,
+        0.6374833853394832
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 11,
+      "a": "Caio Borralho",
+      "b": "Yousri Belgaroui",
+      "market": "OVER_2.5",
+      "p": [
+        0.5216694972248783,
+        0.4183482848245797,
+        0.4965383213749638
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -235,
+      "odds_no": 190
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 11,
+      "a": "Caio Borralho",
+      "b": "Yousri Belgaroui",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7491937811612049,
+        0.6783902586361198,
+        0.7327586415335053
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -700,
+      "odds_no": 440
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 11,
+      "a": "Caio Borralho",
+      "b": "Yousri Belgaroui",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5835176056571689,
+        0.48567884296898833,
+        0.5600558772336527
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -310,
+      "odds_no": 225
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "GTD_YES",
+      "p": [
+        0.3110343680857261,
+        0.4794778798017922,
+        0.3533089990013563
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 158,
+      "odds_no": -205
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "OVER_1.5",
+      "p": [
+        0.655963806801492,
+        0.7685797407865369,
+        0.6873705367096241
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "OVER_2.5",
+      "p": [
+        0.5139207857514247,
+        0.6593046925916816,
+        0.5531062490415243
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7490663527972067,
+        0.8351580334664203,
+        0.7735211273824969
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -550,
+      "odds_no": 340
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5786226460990317,
+        0.7103853724176308,
+        0.6147321804474201
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -192,
+      "odds_no": 150
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "ROUND_4_STARTS_YES",
+      "p": [
+        0.4594311252905912,
+        0.614288897488909,
+        0.5005158574589873
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -118,
+      "odds_no": -108
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "a": "Kayla Harrison",
+      "b": "Amanda Nunes",
+      "market": "ROUND_5_STARTS_YES",
+      "p": [
+        0.37388219308567433,
+        0.5391147807300318,
+        0.41645622544975897
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": 120,
+      "odds_no": -154
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "GTD_YES",
+      "p": [
+        0.1861135391318706,
+        0.2333913780839114,
+        0.19755333164957867
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 210,
+      "odds_no": -280
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "OVER_1.5",
+      "p": [
+        0.5452517574269979,
+        0.5942933132879695,
+        0.5578035873753546
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "OVER_2.5",
+      "p": [
+        0.38372848504893775,
+        0.43871328214900024,
+        0.39753879525169455
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -124,
+      "odds_no": 102
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6599898522963006,
+        0.7004317119628574,
+        0.6704487630111908
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -360,
+      "odds_no": 260
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.4551696031813289,
+        0.5085521494032962,
+        0.4687001565380053
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": -164,
+      "odds_no": 128
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "ROUND_4_STARTS_YES",
+      "p": [
+        0.32652781815927057,
+        0.38137929429110895,
+        0.34018780417419026
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 102,
+      "odds_no": -128
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "a": "Ciryl Gane",
+      "b": "Josh Hokit",
+      "market": "ROUND_5_STARTS_YES",
+      "p": [
+        0.2426556954275643,
+        0.29446164431855415,
+        0.25536021344662985
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": 150,
+      "odds_no": -192
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 1,
+      "a": "Diyar Nurgozhay",
+      "b": "Alik Lorenz",
+      "market": "GTD_YES",
+      "p": [
+        0.34423388572040875,
+        0.14908440053453048,
+        0.2912716928159819
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 1,
+      "a": "Diyar Nurgozhay",
+      "b": "Alik Lorenz",
+      "market": "OVER_1.5",
+      "p": [
+        0.554045062345414,
+        0.34770332617040833,
+        0.5048574635095286
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 1,
+      "a": "Diyar Nurgozhay",
+      "b": "Alik Lorenz",
+      "market": "OVER_2.5",
+      "p": [
+        0.3988870843590957,
+        0.19367526741438346,
+        0.3453160895161894
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 1,
+      "a": "Diyar Nurgozhay",
+      "b": "Alik Lorenz",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6652299502570421,
+        0.4820021438674206,
+        0.6238120117901935
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 1,
+      "a": "Diyar Nurgozhay",
+      "b": "Alik Lorenz",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.4673367755336112,
+        0.2567138956416486,
+        0.4146706010046939
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 2,
+      "a": "Nikolas Motta",
+      "b": "Dom Mar Fan",
+      "market": "GTD_YES",
+      "p": [
+        0.43681083423088213,
+        0.40306738719748386,
+        0.42841210481602715
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 2,
+      "a": "Nikolas Motta",
+      "b": "Dom Mar Fan",
+      "market": "OVER_1.5",
+      "p": [
+        0.6320424358624641,
+        0.6034000764794718,
+        0.6250123916180116
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 2,
+      "a": "Nikolas Motta",
+      "b": "Dom Mar Fan",
+      "market": "OVER_2.5",
+      "p": [
+        0.48973383594704123,
+        0.4565214113553275,
+        0.4815019172413578
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 2,
+      "a": "Nikolas Motta",
+      "b": "Dom Mar Fan",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.72851264627271,
+        0.7052426960050854,
+        0.7228335867081973
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 2,
+      "a": "Nikolas Motta",
+      "b": "Dom Mar Fan",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5537993709949959,
+        0.5221103772093918,
+        0.5459814649673405
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 3,
+      "a": "Jake Matthews",
+      "b": "Tahir Abdullayev",
+      "market": "GTD_YES",
+      "p": [
+        0.5292494833663195,
+        0.4107828779918647,
+        0.500570924730341
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 3,
+      "a": "Jake Matthews",
+      "b": "Tahir Abdullayev",
+      "market": "OVER_1.5",
+      "p": [
+        0.702876294705106,
+        0.609785053991991,
+        0.6812854110806542
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 3,
+      "a": "Jake Matthews",
+      "b": "Tahir Abdullayev",
+      "market": "OVER_2.5",
+      "p": [
+        0.5778211617064203,
+        0.46404918753891966,
+        0.5506360226295647
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 3,
+      "a": "Jake Matthews",
+      "b": "Tahir Abdullayev",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7839243313515989,
+        0.7103900870608438,
+        0.7671565605768077
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 3,
+      "a": "Jake Matthews",
+      "b": "Tahir Abdullayev",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6350311903408302,
+        0.5292322174797093,
+        0.6101085176133212
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 4,
+      "a": "Amir Albazi",
+      "b": "Alessandro Costa",
+      "market": "GTD_YES",
+      "p": [
+        0.6184254880517722,
+        0.51388196657943,
+        0.5936734027873025
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 4,
+      "a": "Amir Albazi",
+      "b": "Alessandro Costa",
+      "market": "OVER_1.5",
+      "p": [
+        0.7661649696968984,
+        0.6905363040224702,
+        0.7488223818418095
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 4,
+      "a": "Amir Albazi",
+      "b": "Alessandro Costa",
+      "market": "OVER_2.5",
+      "p": [
+        0.6608065427451495,
+        0.5629357658984011,
+        0.637859402802313
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 4,
+      "a": "Amir Albazi",
+      "b": "Alessandro Costa",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8319937607143042,
+        0.774135251133328,
+        0.8188925599080317
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 4,
+      "a": "Amir Albazi",
+      "b": "Alessandro Costa",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7096297841238962,
+        0.621088131499568,
+        0.6890895245816416
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 5,
+      "a": "Shamil Gaziev",
+      "b": "Tallison Teixeira",
+      "market": "GTD_YES",
+      "p": [
+        0.26720092291716635,
+        0.15714319129606763,
+        0.2377497184751327
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 5,
+      "a": "Shamil Gaziev",
+      "b": "Tallison Teixeira",
+      "market": "OVER_1.5",
+      "p": [
+        0.4816756974452838,
+        0.35798197982995045,
+        0.451254627778885
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 5,
+      "a": "Shamil Gaziev",
+      "b": "Tallison Teixeira",
+      "market": "OVER_2.5",
+      "p": [
+        0.3206991086224846,
+        0.20266360378297182,
+        0.2899078480812543
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 5,
+      "a": "Shamil Gaziev",
+      "b": "Tallison Teixeira",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.604007869012782,
+        0.49178989503783804,
+        0.5773326245463052
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 5,
+      "a": "Shamil Gaziev",
+      "b": "Tallison Teixeira",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.3901754116816852,
+        0.26653412629739404,
+        0.3588136325569515
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 6,
+      "a": "Aleksandre Topuria",
+      "b": "Santiago Luna",
+      "market": "GTD_YES",
+      "p": [
+        0.6838391814659439,
+        0.5769502885604366,
+        0.6591087920848607
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 6,
+      "a": "Aleksandre Topuria",
+      "b": "Santiago Luna",
+      "market": "OVER_1.5",
+      "p": [
+        0.8100454371874024,
+        0.7364158398949026,
+        0.7935092328799735
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 6,
+      "a": "Aleksandre Topuria",
+      "b": "Santiago Luna",
+      "market": "OVER_2.5",
+      "p": [
+        0.7206277906007793,
+        0.6220663853744891,
+        0.698030481634608
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 6,
+      "a": "Aleksandre Topuria",
+      "b": "Santiago Luna",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8646060015815065,
+        0.8093284492828232,
+        0.8523359274103609
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 6,
+      "a": "Aleksandre Topuria",
+      "b": "Santiago Luna",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7624063057700199,
+        0.6746811393796979,
+        0.7424913337917539
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 7,
+      "a": "Jared Cannonier",
+      "b": "Ikram Aliskerov",
+      "market": "GTD_YES",
+      "p": [
+        0.3865777602736349,
+        0.32366889200088583,
+        0.3708120697104341
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 7,
+      "a": "Jared Cannonier",
+      "b": "Ikram Aliskerov",
+      "market": "OVER_1.5",
+      "p": [
+        0.5907464476655804,
+        0.534236907371885,
+        0.5770007616597522
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 7,
+      "a": "Jared Cannonier",
+      "b": "Ikram Aliskerov",
+      "market": "OVER_2.5",
+      "p": [
+        0.4408095118018812,
+        0.37782405639876027,
+        0.42516672789779125
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 7,
+      "a": "Jared Cannonier",
+      "b": "Ikram Aliskerov",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.6953273796661068,
+        0.6483600892993278,
+        0.6840382566902758
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 7,
+      "a": "Jared Cannonier",
+      "b": "Ikram Aliskerov",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5076145917200343,
+        0.44637617363043663,
+        0.49255575949881386
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 8,
+      "a": "Kyoji Horiguchi",
+      "b": "Asu Almabayev",
+      "market": "GTD_YES",
+      "p": [
+        0.6508330418112303,
+        0.5278286416018203,
+        0.6222540083325634
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 8,
+      "a": "Kyoji Horiguchi",
+      "b": "Asu Almabayev",
+      "market": "OVER_1.5",
+      "p": [
+        0.7881486240896043,
+        0.7008867283658324,
+        0.7685954884385194
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 8,
+      "a": "Kyoji Horiguchi",
+      "b": "Asu Almabayev",
+      "market": "OVER_2.5",
+      "p": [
+        0.6905465029830801,
+        0.5760929006484773,
+        0.6642468116526943
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 8,
+      "a": "Kyoji Horiguchi",
+      "b": "Asu Almabayev",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.8484019301997997,
+        0.7821359253069969,
+        0.8337641789524881
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 8,
+      "a": "Kyoji Horiguchi",
+      "b": "Asu Almabayev",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.7359652103273819,
+        0.6330926773571508,
+        0.7126097212036807
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 9,
+      "a": "Dan Hooker",
+      "b": "Brian Ortega",
+      "market": "GTD_YES",
+      "p": [
+        0.5273064063991899,
+        0.5003017970838259,
+        0.5206212290487474
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 9,
+      "a": "Dan Hooker",
+      "b": "Brian Ortega",
+      "market": "OVER_1.5",
+      "p": [
+        0.7014467113236225,
+        0.6803381130733774,
+        0.6962707722048825
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 9,
+      "a": "Dan Hooker",
+      "b": "Brian Ortega",
+      "market": "OVER_2.5",
+      "p": [
+        0.5759926174646268,
+        0.5500775682878863,
+        0.5695954765877466
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 9,
+      "a": "Dan Hooker",
+      "b": "Brian Ortega",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7828235121392746,
+        0.7662162060046747,
+        0.7787671406281741
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 9,
+      "a": "Dan Hooker",
+      "b": "Brian Ortega",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6333676210239014,
+        0.6093101311787212,
+        0.627447822576878
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 10,
+      "a": "Aljamain Sterling",
+      "b": "Kevin Vallejos",
+      "market": "GTD_YES",
+      "p": [
+        0.5581181342629853,
+        0.4995752194386506,
+        0.5438266606760676
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 10,
+      "a": "Aljamain Sterling",
+      "b": "Kevin Vallejos",
+      "market": "OVER_1.5",
+      "p": [
+        0.7238485521876331,
+        0.679789060739337,
+        0.7132987542563533
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 10,
+      "a": "Aljamain Sterling",
+      "b": "Kevin Vallejos",
+      "market": "OVER_2.5",
+      "p": [
+        0.6048816940275444,
+        0.5493882885605449,
+        0.591414077587984
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 10,
+      "a": "Aljamain Sterling",
+      "b": "Kevin Vallejos",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7999953706985029,
+        0.7657888301669064,
+        0.7918675298428304
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 10,
+      "a": "Aljamain Sterling",
+      "b": "Kevin Vallejos",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.6595467098872898,
+        0.6086774426496339,
+        0.6472804260812602
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "GTD_YES",
+      "p": [
+        0.27911618481189826,
+        0.08757724828663985,
+        0.22293619059223319
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "OVER_1.5",
+      "p": [
+        0.6308716622167938,
+        0.41916155364385527,
+        0.5825421589286546
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "OVER_2.5",
+      "p": [
+        0.4832075477173297,
+        0.2522346552841541,
+        0.4257812366797382
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.7293197186964352,
+        0.5516946933136195,
+        0.6906645757666122
+      ],
+      "actual": true,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.5500576977508221,
+        0.3229873696712245,
+        0.4958735237504906
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "ROUND_4_STARTS_YES",
+      "p": [
+        0.42750506146309636,
+        0.19950202693917538,
+        0.3686155817170922
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "a": "Jiri Prochazka",
+      "b": "Navajo Stirling",
+      "market": "ROUND_5_STARTS_YES",
+      "p": [
+        0.34130609234154363,
+        0.12933155723476758,
+        0.2826910913753563
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 12,
+      "a": "John Mitchell",
+      "b": "Shoaib Yousaf",
+      "market": "GTD_YES",
+      "p": [
+        0.13178898705099404,
+        0.2095714028505346,
+        0.14965683094287205
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 12,
+      "a": "John Mitchell",
+      "b": "Shoaib Yousaf",
+      "market": "OVER_1.5",
+      "p": [
+        0.32613330948570046,
+        0.41984848887221105,
+        0.3494678078265768
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 12,
+      "a": "John Mitchell",
+      "b": "Shoaib Yousaf",
+      "market": "OVER_2.5",
+      "p": [
+        0.1745215790739432,
+        0.25974020533357634,
+        0.19460521379343854
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 12,
+      "a": "John Mitchell",
+      "b": "Shoaib Yousaf",
+      "market": "ROUND_2_STARTS_YES",
+      "p": [
+        0.46163222190600883,
+        0.5489870955405917,
+        0.4840325672418628
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 12,
+      "a": "John Mitchell",
+      "b": "Shoaib Yousaf",
+      "market": "ROUND_3_STARTS_YES",
+      "p": [
+        0.235943175502669,
+        0.3272994478963778,
+        0.2580593033926368
+      ],
+      "actual": false,
+      "boundary": false,
+      "odds_yes": null,
+      "odds_no": null
+    }
+  ],
+  "model": {
+    "reference_timing": {
+      "all": {
+        "w": 191,
+        "l": 81,
+        "n": 272,
+        "priced_w": 68,
+        "priced_l": 34,
+        "priced_n": 102,
+        "units": 10.01912,
+        "roi": 0.09822661828583214,
+        "missing_price": 170
+      },
+      "markets": {
+        "GTD_YES": {
+          "w": 35,
+          "l": 17,
+          "n": 52,
+          "priced_w": 17,
+          "priced_l": 8,
+          "priced_n": 25,
+          "units": 4.64376,
+          "roi": 0.18575021223929242,
+          "missing_price": 27
+        },
+        "OVER_1.5": {
+          "w": 39,
+          "l": 13,
+          "n": 52,
+          "priced_w": 3,
+          "priced_l": 3,
+          "priced_n": 6,
+          "units": 0.21967,
+          "roi": 0.036612021857923484,
+          "missing_price": 46
+        },
+        "OVER_2.5": {
+          "w": 36,
+          "l": 16,
+          "n": 52,
+          "priced_w": 11,
+          "priced_l": 4,
+          "priced_n": 15,
+          "units": 4.00702,
+          "roi": 0.2671346811075597,
+          "missing_price": 37
+        },
+        "ROUND_2_STARTS_YES": {
+          "w": 40,
+          "l": 12,
+          "n": 52,
+          "priced_w": 19,
+          "priced_l": 6,
+          "priced_n": 25,
+          "units": 1.03858,
+          "roi": 0.041543103060497445,
+          "missing_price": 27
+        },
+        "ROUND_3_STARTS_YES": {
+          "w": 34,
+          "l": 18,
+          "n": 52,
+          "priced_w": 15,
+          "priced_l": 10,
+          "priced_n": 25,
+          "units": 1.67882,
+          "roi": 0.06715266641763758,
+          "missing_price": 27
+        },
+        "ROUND_4_STARTS_YES": {
+          "w": 3,
+          "l": 3,
+          "n": 6,
+          "priced_w": 1,
+          "priced_l": 2,
+          "priced_n": 3,
+          "units": -1.5122,
+          "roi": -0.5040650406504065,
+          "missing_price": 3
+        },
+        "ROUND_5_STARTS_YES": {
+          "w": 4,
+          "l": 2,
+          "n": 6,
+          "priced_w": 2,
+          "priced_l": 1,
+          "priced_n": 3,
+          "units": -0.05653,
+          "roi": -0.018843901196842355,
+          "missing_price": 3
+        }
+      }
+    },
+    "historical": {
+      "all": {
+        "w": 176,
+        "l": 96,
+        "n": 272,
+        "priced_w": 61,
+        "priced_l": 41,
+        "priced_n": 102,
+        "units": -3.75523,
+        "roi": -0.03681597394373748,
+        "missing_price": 170
+      },
+      "markets": {
+        "GTD_YES": {
+          "w": 32,
+          "l": 20,
+          "n": 52,
+          "priced_w": 17,
+          "priced_l": 8,
+          "priced_n": 25,
+          "units": 4.04304,
+          "roi": 0.16172141747123298,
+          "missing_price": 27
+        },
+        "OVER_1.5": {
+          "w": 36,
+          "l": 16,
+          "n": 52,
+          "priced_w": 3,
+          "priced_l": 3,
+          "priced_n": 6,
+          "units": 0.21967,
+          "roi": 0.036612021857923484,
+          "missing_price": 46
+        },
+        "OVER_2.5": {
+          "w": 33,
+          "l": 19,
+          "n": 52,
+          "priced_w": 8,
+          "priced_l": 7,
+          "priced_n": 15,
+          "units": -0.64285,
+          "roi": -0.04285671724512312,
+          "missing_price": 37
+        },
+        "ROUND_2_STARTS_YES": {
+          "w": 35,
+          "l": 17,
+          "n": 52,
+          "priced_w": 17,
+          "priced_l": 8,
+          "priced_n": 25,
+          "units": -1.56178,
+          "roi": -0.06247123385706527,
+          "missing_price": 27
+        },
+        "ROUND_3_STARTS_YES": {
+          "w": 33,
+          "l": 19,
+          "n": 52,
+          "priced_w": 13,
+          "priced_l": 12,
+          "priced_n": 25,
+          "units": -4.44269,
+          "roi": -0.1777074182924942,
+          "missing_price": 27
+        },
+        "ROUND_4_STARTS_YES": {
+          "w": 4,
+          "l": 2,
+          "n": 6,
+          "priced_w": 2,
+          "priced_l": 1,
+          "priced_n": 3,
+          "units": 0.33526,
+          "roi": 0.1117541683891415,
+          "missing_price": 3
+        },
+        "ROUND_5_STARTS_YES": {
+          "w": 3,
+          "l": 3,
+          "n": 6,
+          "priced_w": 1,
+          "priced_l": 2,
+          "priced_n": 3,
+          "units": -1.70588,
+          "roi": -0.5686274509803921,
+          "missing_price": 3
+        }
+      }
+    },
+    "unified": {
+      "all": {
+        "w": 189,
+        "l": 83,
+        "n": 272,
+        "priced_w": 66,
+        "priced_l": 36,
+        "priced_n": 102,
+        "units": 5.08368,
+        "roi": 0.04983996410333388,
+        "missing_price": 170
+      },
+      "markets": {
+        "GTD_YES": {
+          "w": 35,
+          "l": 17,
+          "n": 52,
+          "priced_w": 17,
+          "priced_l": 8,
+          "priced_n": 25,
+          "units": 5.06376,
+          "roi": 0.2025502122392924,
+          "missing_price": 27
+        },
+        "OVER_1.5": {
+          "w": 39,
+          "l": 13,
+          "n": 52,
+          "priced_w": 3,
+          "priced_l": 3,
+          "priced_n": 6,
+          "units": 0.21967,
+          "roi": 0.036612021857923484,
+          "missing_price": 46
+        },
+        "OVER_2.5": {
+          "w": 35,
+          "l": 17,
+          "n": 52,
+          "priced_w": 10,
+          "priced_l": 5,
+          "priced_n": 15,
+          "units": 2.58149,
+          "roi": 0.1720992201146519,
+          "missing_price": 37
+        },
+        "ROUND_2_STARTS_YES": {
+          "w": 40,
+          "l": 12,
+          "n": 52,
+          "priced_w": 19,
+          "priced_l": 6,
+          "priced_n": 25,
+          "units": 1.03858,
+          "roi": 0.041543103060497445,
+          "missing_price": 27
+        },
+        "ROUND_3_STARTS_YES": {
+          "w": 32,
+          "l": 20,
+          "n": 52,
+          "priced_w": 13,
+          "priced_l": 12,
+          "priced_n": 25,
+          "units": -4.09855,
+          "roi": -0.16394191113595635,
+          "missing_price": 27
+        },
+        "ROUND_4_STARTS_YES": {
+          "w": 4,
+          "l": 2,
+          "n": 6,
+          "priced_w": 2,
+          "priced_l": 1,
+          "priced_n": 3,
+          "units": 0.33526,
+          "roi": 0.1117541683891415,
+          "missing_price": 3
+        },
+        "ROUND_5_STARTS_YES": {
+          "w": 4,
+          "l": 2,
+          "n": 6,
+          "priced_w": 2,
+          "priced_l": 1,
+          "priced_n": 3,
+          "units": -0.05653,
+          "roi": -0.018843901196842355,
+          "missing_price": 3
+        }
+      }
+    }
+  },
+  "consensus": {
+    "0.5": {
+      "all": {
+        "w": 36,
+        "l": 16,
+        "n": 52,
+        "priced_w": 5,
+        "priced_l": 7,
+        "priced_n": 12,
+        "units": -4.39996,
+        "roi": -0.3666637376057329,
+        "missing_price": 40
+      },
+      "events": {
+        "ufc333_2026-10-24": {
+          "w": 9,
+          "l": 5,
+          "n": 14,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 14
+        },
+        "ufcvegas124_2026-11-07": {
+          "w": 9,
+          "l": 5,
+          "n": 14,
+          "priced_w": 3,
+          "priced_l": 3,
+          "priced_n": 6,
+          "units": -1.25964,
+          "roi": -0.2099394970693893,
+          "missing_price": 8
+        },
+        "ufc334_2026-11-14": {
+          "w": 8,
+          "l": 4,
+          "n": 12,
+          "priced_w": 2,
+          "priced_l": 4,
+          "priced_n": 6,
+          "units": -3.14033,
+          "roi": -0.5233879781420765,
+          "missing_price": 6
+        },
+        "ufcqatar_2026-11-21": {
+          "w": 10,
+          "l": 2,
+          "n": 12,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 12
+        }
+      },
+      "selections": [
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 14,
+          "a": "Alexander Volkanovski",
+          "b": "Movsar Evloev",
+          "market": "OVER_1.5",
+          "p": [
+            0.8056104925609676,
+            0.8018562673030478,
+            0.8046778835666052
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8018562673030478
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 13,
+          "a": "Petr Yan",
+          "b": "Merab Dvalishvili",
+          "market": "OVER_1.5",
+          "p": [
+            0.8015078729380889,
+            0.8696355274315544,
+            0.8209862095528576
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8015078729380889
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 1,
+          "a": "Iasmin Lucindo",
+          "b": "Nicolle Caliari",
+          "market": "OVER_1.5",
+          "p": [
+            0.8160462837921454,
+            0.7935819502940549,
+            0.810639394523312
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7935819502940549
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 12,
+          "a": "John Mitchell",
+          "b": "Shoaib Yousaf",
+          "market": "GTD_YES",
+          "p": [
+            0.13178898705099404,
+            0.2095714028505346,
+            0.14965683094287205
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7904285971494653
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 6,
+          "a": "Karine Silva",
+          "b": "Gabriella Fernandes",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881750942717144,
+            0.7887891558730654,
+            0.7883288283335435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7881750942717144
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 14,
+          "a": "Waldo Cortes Acosta",
+          "b": "Johnny Walker",
+          "market": "GTD_YES",
+          "p": [
+            0.22621707674602506,
+            0.04458693699616421,
+            0.16704602910477512
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 300,
+          "odds_no": -430,
+          "side": false,
+          "floor": 0.7737829232539749
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 13,
+          "a": "Tatiana Suarez",
+          "b": "Virna Jandiroba",
+          "market": "OVER_1.5",
+          "p": [
+            0.7732719612161467,
+            0.8349114588653119,
+            0.7902907779991049
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7732719612161467
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 13,
+          "a": "Ciryl Gane",
+          "b": "Josh Hokit",
+          "market": "GTD_YES",
+          "p": [
+            0.1861135391318706,
+            0.2333913780839114,
+            0.19755333164957867
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 210,
+          "odds_no": -280,
+          "side": false,
+          "floor": 0.7666086219160886
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 6,
+          "a": "Aleksandre Topuria",
+          "b": "Santiago Luna",
+          "market": "OVER_1.5",
+          "p": [
+            0.8100454371874024,
+            0.7364158398949026,
+            0.7935092328799735
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7364158398949026
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 5,
+          "a": "Shamil Gaziev",
+          "b": "Tallison Teixeira",
+          "market": "GTD_YES",
+          "p": [
+            0.26720092291716635,
+            0.15714319129606763,
+            0.2377497184751327
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7327990770828336
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 11,
+          "a": "Jiri Prochazka",
+          "b": "Navajo Stirling",
+          "market": "GTD_YES",
+          "p": [
+            0.27911618481189826,
+            0.08757724828663985,
+            0.22293619059223319
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7208838151881017
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 8,
+          "a": "Nikita Krylov",
+          "b": "Abdul Rakhman Yakhyaev",
+          "market": "GTD_YES",
+          "p": [
+            0.27921998332249637,
+            0.19006579169543372,
+            0.25593269111733213
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7207800166775036
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 5,
+          "a": "Jose Delano",
+          "b": "Murtazali Magomedov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7158326650449002,
+            0.8159371893373538,
+            0.7442900213112044
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7158326650449002
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 8,
+          "a": "Kyoji Horiguchi",
+          "b": "Asu Almabayev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881486240896043,
+            0.7008867283658324,
+            0.7685954884385194
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7008867283658324
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 6,
+          "a": "Grant Dawson",
+          "b": "Nurullo Aliev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7679664532049388,
+            0.6977612916541425,
+            0.7517933569106444
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6977612916541425
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 7,
+          "a": "Drew Dober",
+          "b": "Chris Duncan",
+          "market": "OVER_1.5",
+          "p": [
+            0.6957480666170099,
+            0.7105222604390017,
+            0.6994943474312942
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": -122,
+          "odds_no": 100,
+          "side": true,
+          "floor": 0.6957480666170099
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 12,
+          "a": "Lone'er Kavanagh",
+          "b": "Ramazan Temirov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7523807505169308,
+            0.694719552545202,
+            0.7388521664298001
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.694719552545202
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 2,
+          "a": "Seokhyeon Ko",
+          "b": "Wellington Turman",
+          "market": "OVER_1.5",
+          "p": [
+            0.7250352069964912,
+            0.6946191010786681,
+            0.7176615183096173
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6946191010786681
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 4,
+          "a": "Amir Albazi",
+          "b": "Alessandro Costa",
+          "market": "OVER_1.5",
+          "p": [
+            0.7661649696968984,
+            0.6905363040224702,
+            0.7488223818418095
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6905363040224702
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 2,
+          "a": "Alatengheili",
+          "b": "Juan Diaz",
+          "market": "OVER_1.5",
+          "p": [
+            0.7634766547319132,
+            0.6904351041110364,
+            0.7466651836614184
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6904351041110364
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 7,
+          "a": "Gabriel Lorenco",
+          "b": "Thomas Petersen",
+          "market": "GTD_YES",
+          "p": [
+            0.31892538734872083,
+            0.2436465569587239,
+            0.29970070363857476
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 158,
+          "odds_no": -205,
+          "side": false,
+          "floor": 0.6810746126512792
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 9,
+          "a": "Dan Hooker",
+          "b": "Brian Ortega",
+          "market": "OVER_1.5",
+          "p": [
+            0.7014467113236225,
+            0.6803381130733774,
+            0.6962707722048825
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6803381130733774
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 10,
+          "a": "Aljamain Sterling",
+          "b": "Kevin Vallejos",
+          "market": "OVER_1.5",
+          "p": [
+            0.7238485521876331,
+            0.679789060739337,
+            0.7132987542563533
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.679789060739337
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 4,
+          "a": "Jared Gordon",
+          "b": "Melquizael Costa",
+          "market": "OVER_1.5",
+          "p": [
+            0.6737966757196238,
+            0.7114412454149313,
+            0.6835324723028481
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6737966757196238
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 1,
+          "a": "Evan Elder",
+          "b": "Samuel Sanches",
+          "market": "OVER_1.5",
+          "p": [
+            0.6884388173390366,
+            0.6593391960725168,
+            0.6813410816453228
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6593391960725168
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 12,
+          "a": "Kayla Harrison",
+          "b": "Amanda Nunes",
+          "market": "OVER_1.5",
+          "p": [
+            0.655963806801492,
+            0.7685797407865369,
+            0.6873705367096241
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.655963806801492
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 1,
+          "a": "Diyar Nurgozhay",
+          "b": "Alik Lorenz",
+          "market": "GTD_YES",
+          "p": [
+            0.34423388572040875,
+            0.14908440053453048,
+            0.2912716928159819
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.6557661142795912
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 11,
+          "a": "Alexander Volkov",
+          "b": "Rizvan Kuniev",
+          "market": "OVER_1.5",
+          "p": [
+            0.6557407959822639,
+            0.6556839613508314,
+            0.655726739649658
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6556839613508314
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 3,
+          "a": "Bolaji Oki",
+          "b": "Daniel Santos",
+          "market": "OVER_1.5",
+          "p": [
+            0.707652171464147,
+            0.6553026081399026,
+            0.6951604679844385
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6553026081399026
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 2,
+          "a": "Kody Steele",
+          "b": "Noah Gugnon",
+          "market": "OVER_1.5",
+          "p": [
+            0.6700741255097368,
+            0.6525314101503483,
+            0.6657490737954231
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6525314101503483
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 3,
+          "a": "Macy Chiasson",
+          "b": "Bia Mesquita",
+          "market": "OVER_1.5",
+          "p": [
+            0.6511354654622492,
+            0.6602158265222688,
+            0.6534214572249133
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -130,
+          "odds_no": 106,
+          "side": true,
+          "floor": 0.6511354654622492
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 4,
+          "a": "Austin Bashi",
+          "b": "Carlos Calderon",
+          "market": "OVER_1.5",
+          "p": [
+            0.6786284953975562,
+            0.650753379421257,
+            0.6718152049982368
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -110,
+          "odds_no": -110,
+          "side": true,
+          "floor": 0.650753379421257
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 5,
+          "a": "Colby Thicknesse",
+          "b": "Asaf Chopurov",
+          "market": "OVER_1.5",
+          "p": [
+            0.6446520920916811,
+            0.6685427223945228,
+            0.6507343101005346
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6446520920916811
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 4,
+          "a": "Abubakar Vagaev",
+          "b": "Jacob Malkoun",
+          "market": "OVER_1.5",
+          "p": [
+            0.7091640857654707,
+            0.6430880546108303,
+            0.6935716915694435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6430880546108303
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 8,
+          "a": "Keiichiro Nakamura",
+          "b": "Ollie Schmid",
+          "market": "GTD_YES",
+          "p": [
+            0.3580833255162484,
+            0.30451949791599375,
+            0.34461135164059303
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 235,
+          "odds_no": -320,
+          "side": false,
+          "floor": 0.6419166744837517
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 8,
+          "a": "Stephen Thompson",
+          "b": "Charles Radtke",
+          "market": "OVER_1.5",
+          "p": [
+            0.6566028760983893,
+            0.6338616346784952,
+            0.6510117790886544
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6338616346784952
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 9,
+          "a": "Mitch Raposo",
+          "b": "Marcos Degli",
+          "market": "OVER_1.5",
+          "p": [
+            0.6934883102412285,
+            0.6283171216576102,
+            0.6780336979730055
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6283171216576102
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 12,
+          "a": "Davey Grant",
+          "b": "Elijah Smith",
+          "market": "OVER_1.5",
+          "p": [
+            0.7692977189935112,
+            0.6258607799308123,
+            0.7383471156333542
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6258607799308123
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 9,
+          "a": "Bilal Hasan",
+          "b": "Luis Gurule",
+          "market": "GTD_YES",
+          "p": [
+            0.38417990672887736,
+            0.3553606781045991,
+            0.3769747026295606
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 470,
+          "odds_no": -770,
+          "side": false,
+          "floor": 0.6158200932711226
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 7,
+          "a": "Jared Cannonier",
+          "b": "Ikram Aliskerov",
+          "market": "GTD_YES",
+          "p": [
+            0.3865777602736349,
+            0.32366889200088583,
+            0.3708120697104341
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.6134222397263651
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 9,
+          "a": "Azamat Murzakanov",
+          "b": "Dominick Reyes",
+          "market": "OVER_1.5",
+          "p": [
+            0.6124666613743817,
+            0.6190410267498649,
+            0.614117186964651
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6124666613743817
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 6,
+          "a": "Jim Miller",
+          "b": "Terrance McKinney",
+          "market": "GTD_YES",
+          "p": [
+            0.38782339741647054,
+            0.33139897224682313,
+            0.37369566410335514
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 900,
+          "odds_no": -2500,
+          "side": false,
+          "floor": 0.6121766025835295
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 3,
+          "a": "Jake Matthews",
+          "b": "Tahir Abdullayev",
+          "market": "OVER_1.5",
+          "p": [
+            0.702876294705106,
+            0.609785053991991,
+            0.6812854110806542
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.609785053991991
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 2,
+          "a": "Nikolas Motta",
+          "b": "Dom Mar Fan",
+          "market": "OVER_1.5",
+          "p": [
+            0.6320424358624641,
+            0.6034000764794718,
+            0.6250123916180116
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6034000764794718
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 10,
+          "a": "Aaron Pico",
+          "b": "Losene Keita",
+          "market": "OVER_1.5",
+          "p": [
+            0.7449102019095128,
+            0.5964468491573166,
+            0.7124327781750999
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.5964468491573166
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 10,
+          "a": "Priscila Cachoeira",
+          "b": "Nina Milosevic",
+          "market": "OVER_1.5",
+          "p": [
+            0.7295566370553112,
+            0.5884670091852922,
+            0.6982421834864074
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 102,
+          "odds_no": -122,
+          "side": true,
+          "floor": 0.5884670091852922
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 11,
+          "a": "Billy Elekana",
+          "b": "Lucas Fernando",
+          "market": "GTD_YES",
+          "p": [
+            0.4158801283811373,
+            0.14407959279950014,
+            0.3427237416590069
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 136,
+          "odds_no": -174,
+          "side": false,
+          "floor": 0.5841198716188627
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 7,
+          "a": "Abus Magomedov",
+          "b": "Cam Rowston",
+          "market": "OVER_1.5",
+          "p": [
+            0.6313899224025734,
+            0.5831718931279769,
+            0.6196875497946893
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.5831718931279769
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 3,
+          "a": "Mantas Kondratavicius",
+          "b": "Andre Petroski",
+          "market": "OVER_1.5",
+          "p": [
+            0.624149945107515,
+            0.5809043817874832,
+            0.6136147148977088
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.5809043817874832
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 5,
+          "a": "Donte Johnson",
+          "b": "Cesar Almeida",
+          "market": "OVER_1.5",
+          "p": [
+            0.5802484517150129,
+            0.6747939493004532,
+            0.6053633887689858
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -134,
+          "odds_no": 110,
+          "side": true,
+          "floor": 0.5802484517150129
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 11,
+          "a": "Caio Borralho",
+          "b": "Yousri Belgaroui",
+          "market": "OVER_1.5",
+          "p": [
+            0.6582083736829242,
+            0.5704285875556245,
+            0.6374833853394832
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.5704285875556245
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 1,
+          "a": "Jonny Parsons",
+          "b": "Jose Souza",
+          "market": "OVER_1.5",
+          "p": [
+            0.5375826421094801,
+            0.6897016897172255,
+            0.5791731815902078
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.5375826421094801
+        }
+      ]
+    },
+    "0.6": {
+      "all": {
+        "w": 33,
+        "l": 11,
+        "n": 44,
+        "priced_w": 4,
+        "priced_l": 5,
+        "priced_n": 9,
+        "units": -3.41996,
+        "roi": -0.37999609458542166,
+        "missing_price": 35
+      },
+      "events": {
+        "ufc333_2026-10-24": {
+          "w": 9,
+          "l": 3,
+          "n": 12,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 12
+        },
+        "ufcvegas124_2026-11-07": {
+          "w": 7,
+          "l": 3,
+          "n": 10,
+          "priced_w": 2,
+          "priced_l": 2,
+          "priced_n": 4,
+          "units": -1.27964,
+          "roi": -0.31990924560408396,
+          "missing_price": 6
+        },
+        "ufc334_2026-11-14": {
+          "w": 7,
+          "l": 3,
+          "n": 10,
+          "priced_w": 2,
+          "priced_l": 3,
+          "priced_n": 5,
+          "units": -2.14033,
+          "roi": -0.4280655737704918,
+          "missing_price": 5
+        },
+        "ufcqatar_2026-11-21": {
+          "w": 10,
+          "l": 2,
+          "n": 12,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 12
+        }
+      },
+      "selections": [
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 14,
+          "a": "Alexander Volkanovski",
+          "b": "Movsar Evloev",
+          "market": "OVER_1.5",
+          "p": [
+            0.8056104925609676,
+            0.8018562673030478,
+            0.8046778835666052
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8018562673030478
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 13,
+          "a": "Petr Yan",
+          "b": "Merab Dvalishvili",
+          "market": "OVER_1.5",
+          "p": [
+            0.8015078729380889,
+            0.8696355274315544,
+            0.8209862095528576
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8015078729380889
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 1,
+          "a": "Iasmin Lucindo",
+          "b": "Nicolle Caliari",
+          "market": "OVER_1.5",
+          "p": [
+            0.8160462837921454,
+            0.7935819502940549,
+            0.810639394523312
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7935819502940549
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 12,
+          "a": "John Mitchell",
+          "b": "Shoaib Yousaf",
+          "market": "GTD_YES",
+          "p": [
+            0.13178898705099404,
+            0.2095714028505346,
+            0.14965683094287205
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7904285971494653
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 6,
+          "a": "Karine Silva",
+          "b": "Gabriella Fernandes",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881750942717144,
+            0.7887891558730654,
+            0.7883288283335435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7881750942717144
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 14,
+          "a": "Waldo Cortes Acosta",
+          "b": "Johnny Walker",
+          "market": "GTD_YES",
+          "p": [
+            0.22621707674602506,
+            0.04458693699616421,
+            0.16704602910477512
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 300,
+          "odds_no": -430,
+          "side": false,
+          "floor": 0.7737829232539749
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 13,
+          "a": "Tatiana Suarez",
+          "b": "Virna Jandiroba",
+          "market": "OVER_1.5",
+          "p": [
+            0.7732719612161467,
+            0.8349114588653119,
+            0.7902907779991049
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7732719612161467
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 13,
+          "a": "Ciryl Gane",
+          "b": "Josh Hokit",
+          "market": "GTD_YES",
+          "p": [
+            0.1861135391318706,
+            0.2333913780839114,
+            0.19755333164957867
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 210,
+          "odds_no": -280,
+          "side": false,
+          "floor": 0.7666086219160886
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 6,
+          "a": "Aleksandre Topuria",
+          "b": "Santiago Luna",
+          "market": "OVER_1.5",
+          "p": [
+            0.8100454371874024,
+            0.7364158398949026,
+            0.7935092328799735
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7364158398949026
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 5,
+          "a": "Shamil Gaziev",
+          "b": "Tallison Teixeira",
+          "market": "GTD_YES",
+          "p": [
+            0.26720092291716635,
+            0.15714319129606763,
+            0.2377497184751327
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7327990770828336
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 11,
+          "a": "Jiri Prochazka",
+          "b": "Navajo Stirling",
+          "market": "GTD_YES",
+          "p": [
+            0.27911618481189826,
+            0.08757724828663985,
+            0.22293619059223319
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7208838151881017
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 8,
+          "a": "Nikita Krylov",
+          "b": "Abdul Rakhman Yakhyaev",
+          "market": "GTD_YES",
+          "p": [
+            0.27921998332249637,
+            0.19006579169543372,
+            0.25593269111733213
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7207800166775036
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 5,
+          "a": "Jose Delano",
+          "b": "Murtazali Magomedov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7158326650449002,
+            0.8159371893373538,
+            0.7442900213112044
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7158326650449002
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 8,
+          "a": "Kyoji Horiguchi",
+          "b": "Asu Almabayev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881486240896043,
+            0.7008867283658324,
+            0.7685954884385194
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7008867283658324
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 6,
+          "a": "Grant Dawson",
+          "b": "Nurullo Aliev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7679664532049388,
+            0.6977612916541425,
+            0.7517933569106444
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6977612916541425
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 7,
+          "a": "Drew Dober",
+          "b": "Chris Duncan",
+          "market": "OVER_1.5",
+          "p": [
+            0.6957480666170099,
+            0.7105222604390017,
+            0.6994943474312942
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": -122,
+          "odds_no": 100,
+          "side": true,
+          "floor": 0.6957480666170099
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 12,
+          "a": "Lone'er Kavanagh",
+          "b": "Ramazan Temirov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7523807505169308,
+            0.694719552545202,
+            0.7388521664298001
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.694719552545202
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 2,
+          "a": "Seokhyeon Ko",
+          "b": "Wellington Turman",
+          "market": "OVER_1.5",
+          "p": [
+            0.7250352069964912,
+            0.6946191010786681,
+            0.7176615183096173
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6946191010786681
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 4,
+          "a": "Amir Albazi",
+          "b": "Alessandro Costa",
+          "market": "OVER_1.5",
+          "p": [
+            0.7661649696968984,
+            0.6905363040224702,
+            0.7488223818418095
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6905363040224702
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 2,
+          "a": "Alatengheili",
+          "b": "Juan Diaz",
+          "market": "OVER_1.5",
+          "p": [
+            0.7634766547319132,
+            0.6904351041110364,
+            0.7466651836614184
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6904351041110364
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 7,
+          "a": "Gabriel Lorenco",
+          "b": "Thomas Petersen",
+          "market": "GTD_YES",
+          "p": [
+            0.31892538734872083,
+            0.2436465569587239,
+            0.29970070363857476
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 158,
+          "odds_no": -205,
+          "side": false,
+          "floor": 0.6810746126512792
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 9,
+          "a": "Dan Hooker",
+          "b": "Brian Ortega",
+          "market": "OVER_1.5",
+          "p": [
+            0.7014467113236225,
+            0.6803381130733774,
+            0.6962707722048825
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6803381130733774
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 10,
+          "a": "Aljamain Sterling",
+          "b": "Kevin Vallejos",
+          "market": "OVER_1.5",
+          "p": [
+            0.7238485521876331,
+            0.679789060739337,
+            0.7132987542563533
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.679789060739337
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 4,
+          "a": "Jared Gordon",
+          "b": "Melquizael Costa",
+          "market": "OVER_1.5",
+          "p": [
+            0.6737966757196238,
+            0.7114412454149313,
+            0.6835324723028481
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6737966757196238
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 1,
+          "a": "Evan Elder",
+          "b": "Samuel Sanches",
+          "market": "OVER_1.5",
+          "p": [
+            0.6884388173390366,
+            0.6593391960725168,
+            0.6813410816453228
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6593391960725168
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 12,
+          "a": "Kayla Harrison",
+          "b": "Amanda Nunes",
+          "market": "OVER_1.5",
+          "p": [
+            0.655963806801492,
+            0.7685797407865369,
+            0.6873705367096241
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.655963806801492
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 1,
+          "a": "Diyar Nurgozhay",
+          "b": "Alik Lorenz",
+          "market": "GTD_YES",
+          "p": [
+            0.34423388572040875,
+            0.14908440053453048,
+            0.2912716928159819
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.6557661142795912
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 11,
+          "a": "Alexander Volkov",
+          "b": "Rizvan Kuniev",
+          "market": "OVER_1.5",
+          "p": [
+            0.6557407959822639,
+            0.6556839613508314,
+            0.655726739649658
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6556839613508314
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 3,
+          "a": "Bolaji Oki",
+          "b": "Daniel Santos",
+          "market": "OVER_1.5",
+          "p": [
+            0.707652171464147,
+            0.6553026081399026,
+            0.6951604679844385
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6553026081399026
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 2,
+          "a": "Kody Steele",
+          "b": "Noah Gugnon",
+          "market": "OVER_1.5",
+          "p": [
+            0.6700741255097368,
+            0.6525314101503483,
+            0.6657490737954231
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6525314101503483
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 3,
+          "a": "Macy Chiasson",
+          "b": "Bia Mesquita",
+          "market": "OVER_1.5",
+          "p": [
+            0.6511354654622492,
+            0.6602158265222688,
+            0.6534214572249133
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -130,
+          "odds_no": 106,
+          "side": true,
+          "floor": 0.6511354654622492
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 4,
+          "a": "Austin Bashi",
+          "b": "Carlos Calderon",
+          "market": "OVER_1.5",
+          "p": [
+            0.6786284953975562,
+            0.650753379421257,
+            0.6718152049982368
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -110,
+          "odds_no": -110,
+          "side": true,
+          "floor": 0.650753379421257
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 5,
+          "a": "Colby Thicknesse",
+          "b": "Asaf Chopurov",
+          "market": "OVER_1.5",
+          "p": [
+            0.6446520920916811,
+            0.6685427223945228,
+            0.6507343101005346
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6446520920916811
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 4,
+          "a": "Abubakar Vagaev",
+          "b": "Jacob Malkoun",
+          "market": "OVER_1.5",
+          "p": [
+            0.7091640857654707,
+            0.6430880546108303,
+            0.6935716915694435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6430880546108303
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 8,
+          "a": "Keiichiro Nakamura",
+          "b": "Ollie Schmid",
+          "market": "GTD_YES",
+          "p": [
+            0.3580833255162484,
+            0.30451949791599375,
+            0.34461135164059303
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 235,
+          "odds_no": -320,
+          "side": false,
+          "floor": 0.6419166744837517
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 8,
+          "a": "Stephen Thompson",
+          "b": "Charles Radtke",
+          "market": "OVER_1.5",
+          "p": [
+            0.6566028760983893,
+            0.6338616346784952,
+            0.6510117790886544
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6338616346784952
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 9,
+          "a": "Mitch Raposo",
+          "b": "Marcos Degli",
+          "market": "OVER_1.5",
+          "p": [
+            0.6934883102412285,
+            0.6283171216576102,
+            0.6780336979730055
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6283171216576102
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 12,
+          "a": "Davey Grant",
+          "b": "Elijah Smith",
+          "market": "OVER_1.5",
+          "p": [
+            0.7692977189935112,
+            0.6258607799308123,
+            0.7383471156333542
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6258607799308123
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 9,
+          "a": "Bilal Hasan",
+          "b": "Luis Gurule",
+          "market": "GTD_YES",
+          "p": [
+            0.38417990672887736,
+            0.3553606781045991,
+            0.3769747026295606
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 470,
+          "odds_no": -770,
+          "side": false,
+          "floor": 0.6158200932711226
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 7,
+          "a": "Jared Cannonier",
+          "b": "Ikram Aliskerov",
+          "market": "GTD_YES",
+          "p": [
+            0.3865777602736349,
+            0.32366889200088583,
+            0.3708120697104341
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.6134222397263651
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 9,
+          "a": "Azamat Murzakanov",
+          "b": "Dominick Reyes",
+          "market": "OVER_1.5",
+          "p": [
+            0.6124666613743817,
+            0.6190410267498649,
+            0.614117186964651
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6124666613743817
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 6,
+          "a": "Jim Miller",
+          "b": "Terrance McKinney",
+          "market": "GTD_YES",
+          "p": [
+            0.38782339741647054,
+            0.33139897224682313,
+            0.37369566410335514
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 900,
+          "odds_no": -2500,
+          "side": false,
+          "floor": 0.6121766025835295
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 3,
+          "a": "Jake Matthews",
+          "b": "Tahir Abdullayev",
+          "market": "OVER_1.5",
+          "p": [
+            0.702876294705106,
+            0.609785053991991,
+            0.6812854110806542
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.609785053991991
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 2,
+          "a": "Nikolas Motta",
+          "b": "Dom Mar Fan",
+          "market": "OVER_1.5",
+          "p": [
+            0.6320424358624641,
+            0.6034000764794718,
+            0.6250123916180116
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6034000764794718
+        }
+      ]
+    },
+    "0.65": {
+      "all": {
+        "w": 26,
+        "l": 6,
+        "n": 32,
+        "priced_w": 3,
+        "priced_l": 3,
+        "priced_n": 6,
+        "units": -1.45996,
+        "roi": -0.2433274752114658,
+        "missing_price": 26
+      },
+      "events": {
+        "ufc333_2026-10-24": {
+          "w": 7,
+          "l": 2,
+          "n": 9,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 9
+        },
+        "ufcvegas124_2026-11-07": {
+          "w": 6,
+          "l": 1,
+          "n": 7,
+          "priced_w": 2,
+          "priced_l": 1,
+          "priced_n": 3,
+          "units": -0.27964,
+          "roi": -0.09321232747211194,
+          "missing_price": 4
+        },
+        "ufc334_2026-11-14": {
+          "w": 5,
+          "l": 2,
+          "n": 7,
+          "priced_w": 1,
+          "priced_l": 2,
+          "priced_n": 3,
+          "units": -1.18033,
+          "roi": -0.39344262295081966,
+          "missing_price": 4
+        },
+        "ufcqatar_2026-11-21": {
+          "w": 8,
+          "l": 1,
+          "n": 9,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 9
+        }
+      },
+      "selections": [
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 14,
+          "a": "Alexander Volkanovski",
+          "b": "Movsar Evloev",
+          "market": "OVER_1.5",
+          "p": [
+            0.8056104925609676,
+            0.8018562673030478,
+            0.8046778835666052
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8018562673030478
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 13,
+          "a": "Petr Yan",
+          "b": "Merab Dvalishvili",
+          "market": "OVER_1.5",
+          "p": [
+            0.8015078729380889,
+            0.8696355274315544,
+            0.8209862095528576
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8015078729380889
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 1,
+          "a": "Iasmin Lucindo",
+          "b": "Nicolle Caliari",
+          "market": "OVER_1.5",
+          "p": [
+            0.8160462837921454,
+            0.7935819502940549,
+            0.810639394523312
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7935819502940549
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 12,
+          "a": "John Mitchell",
+          "b": "Shoaib Yousaf",
+          "market": "GTD_YES",
+          "p": [
+            0.13178898705099404,
+            0.2095714028505346,
+            0.14965683094287205
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7904285971494653
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 6,
+          "a": "Karine Silva",
+          "b": "Gabriella Fernandes",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881750942717144,
+            0.7887891558730654,
+            0.7883288283335435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7881750942717144
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 14,
+          "a": "Waldo Cortes Acosta",
+          "b": "Johnny Walker",
+          "market": "GTD_YES",
+          "p": [
+            0.22621707674602506,
+            0.04458693699616421,
+            0.16704602910477512
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 300,
+          "odds_no": -430,
+          "side": false,
+          "floor": 0.7737829232539749
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 13,
+          "a": "Tatiana Suarez",
+          "b": "Virna Jandiroba",
+          "market": "OVER_1.5",
+          "p": [
+            0.7732719612161467,
+            0.8349114588653119,
+            0.7902907779991049
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7732719612161467
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 13,
+          "a": "Ciryl Gane",
+          "b": "Josh Hokit",
+          "market": "GTD_YES",
+          "p": [
+            0.1861135391318706,
+            0.2333913780839114,
+            0.19755333164957867
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 210,
+          "odds_no": -280,
+          "side": false,
+          "floor": 0.7666086219160886
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 6,
+          "a": "Aleksandre Topuria",
+          "b": "Santiago Luna",
+          "market": "OVER_1.5",
+          "p": [
+            0.8100454371874024,
+            0.7364158398949026,
+            0.7935092328799735
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7364158398949026
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 5,
+          "a": "Shamil Gaziev",
+          "b": "Tallison Teixeira",
+          "market": "GTD_YES",
+          "p": [
+            0.26720092291716635,
+            0.15714319129606763,
+            0.2377497184751327
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7327990770828336
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 11,
+          "a": "Jiri Prochazka",
+          "b": "Navajo Stirling",
+          "market": "GTD_YES",
+          "p": [
+            0.27911618481189826,
+            0.08757724828663985,
+            0.22293619059223319
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7208838151881017
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 8,
+          "a": "Nikita Krylov",
+          "b": "Abdul Rakhman Yakhyaev",
+          "market": "GTD_YES",
+          "p": [
+            0.27921998332249637,
+            0.19006579169543372,
+            0.25593269111733213
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7207800166775036
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 5,
+          "a": "Jose Delano",
+          "b": "Murtazali Magomedov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7158326650449002,
+            0.8159371893373538,
+            0.7442900213112044
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7158326650449002
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 8,
+          "a": "Kyoji Horiguchi",
+          "b": "Asu Almabayev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881486240896043,
+            0.7008867283658324,
+            0.7685954884385194
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7008867283658324
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 6,
+          "a": "Grant Dawson",
+          "b": "Nurullo Aliev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7679664532049388,
+            0.6977612916541425,
+            0.7517933569106444
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6977612916541425
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 7,
+          "a": "Drew Dober",
+          "b": "Chris Duncan",
+          "market": "OVER_1.5",
+          "p": [
+            0.6957480666170099,
+            0.7105222604390017,
+            0.6994943474312942
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": -122,
+          "odds_no": 100,
+          "side": true,
+          "floor": 0.6957480666170099
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 12,
+          "a": "Lone'er Kavanagh",
+          "b": "Ramazan Temirov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7523807505169308,
+            0.694719552545202,
+            0.7388521664298001
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.694719552545202
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 2,
+          "a": "Seokhyeon Ko",
+          "b": "Wellington Turman",
+          "market": "OVER_1.5",
+          "p": [
+            0.7250352069964912,
+            0.6946191010786681,
+            0.7176615183096173
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6946191010786681
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 4,
+          "a": "Amir Albazi",
+          "b": "Alessandro Costa",
+          "market": "OVER_1.5",
+          "p": [
+            0.7661649696968984,
+            0.6905363040224702,
+            0.7488223818418095
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6905363040224702
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 2,
+          "a": "Alatengheili",
+          "b": "Juan Diaz",
+          "market": "OVER_1.5",
+          "p": [
+            0.7634766547319132,
+            0.6904351041110364,
+            0.7466651836614184
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6904351041110364
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 7,
+          "a": "Gabriel Lorenco",
+          "b": "Thomas Petersen",
+          "market": "GTD_YES",
+          "p": [
+            0.31892538734872083,
+            0.2436465569587239,
+            0.29970070363857476
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 158,
+          "odds_no": -205,
+          "side": false,
+          "floor": 0.6810746126512792
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 9,
+          "a": "Dan Hooker",
+          "b": "Brian Ortega",
+          "market": "OVER_1.5",
+          "p": [
+            0.7014467113236225,
+            0.6803381130733774,
+            0.6962707722048825
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6803381130733774
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 10,
+          "a": "Aljamain Sterling",
+          "b": "Kevin Vallejos",
+          "market": "OVER_1.5",
+          "p": [
+            0.7238485521876331,
+            0.679789060739337,
+            0.7132987542563533
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.679789060739337
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 4,
+          "a": "Jared Gordon",
+          "b": "Melquizael Costa",
+          "market": "OVER_1.5",
+          "p": [
+            0.6737966757196238,
+            0.7114412454149313,
+            0.6835324723028481
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6737966757196238
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 1,
+          "a": "Evan Elder",
+          "b": "Samuel Sanches",
+          "market": "OVER_1.5",
+          "p": [
+            0.6884388173390366,
+            0.6593391960725168,
+            0.6813410816453228
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6593391960725168
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 12,
+          "a": "Kayla Harrison",
+          "b": "Amanda Nunes",
+          "market": "OVER_1.5",
+          "p": [
+            0.655963806801492,
+            0.7685797407865369,
+            0.6873705367096241
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.655963806801492
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 1,
+          "a": "Diyar Nurgozhay",
+          "b": "Alik Lorenz",
+          "market": "GTD_YES",
+          "p": [
+            0.34423388572040875,
+            0.14908440053453048,
+            0.2912716928159819
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.6557661142795912
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 11,
+          "a": "Alexander Volkov",
+          "b": "Rizvan Kuniev",
+          "market": "OVER_1.5",
+          "p": [
+            0.6557407959822639,
+            0.6556839613508314,
+            0.655726739649658
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6556839613508314
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 3,
+          "a": "Bolaji Oki",
+          "b": "Daniel Santos",
+          "market": "OVER_1.5",
+          "p": [
+            0.707652171464147,
+            0.6553026081399026,
+            0.6951604679844385
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6553026081399026
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 2,
+          "a": "Kody Steele",
+          "b": "Noah Gugnon",
+          "market": "OVER_1.5",
+          "p": [
+            0.6700741255097368,
+            0.6525314101503483,
+            0.6657490737954231
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.6525314101503483
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 3,
+          "a": "Macy Chiasson",
+          "b": "Bia Mesquita",
+          "market": "OVER_1.5",
+          "p": [
+            0.6511354654622492,
+            0.6602158265222688,
+            0.6534214572249133
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -130,
+          "odds_no": 106,
+          "side": true,
+          "floor": 0.6511354654622492
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 4,
+          "a": "Austin Bashi",
+          "b": "Carlos Calderon",
+          "market": "OVER_1.5",
+          "p": [
+            0.6786284953975562,
+            0.650753379421257,
+            0.6718152049982368
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": -110,
+          "odds_no": -110,
+          "side": true,
+          "floor": 0.650753379421257
+        }
+      ]
+    },
+    "0.7": {
+      "all": {
+        "w": 12,
+        "l": 2,
+        "n": 14,
+        "priced_w": 1,
+        "priced_l": 1,
+        "priced_n": 2,
+        "units": -0.76744,
+        "roi": -0.38372093023255816,
+        "missing_price": 12
+      },
+      "events": {
+        "ufc333_2026-10-24": {
+          "w": 4,
+          "l": 0,
+          "n": 4,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 4
+        },
+        "ufcvegas124_2026-11-07": {
+          "w": 4,
+          "l": 0,
+          "n": 4,
+          "priced_w": 1,
+          "priced_l": 0,
+          "priced_n": 1,
+          "units": 0.23256,
+          "roi": 0.23255813953488372,
+          "missing_price": 3
+        },
+        "ufc334_2026-11-14": {
+          "w": 0,
+          "l": 1,
+          "n": 1,
+          "priced_w": 0,
+          "priced_l": 1,
+          "priced_n": 1,
+          "units": -1,
+          "roi": -1,
+          "missing_price": 0
+        },
+        "ufcqatar_2026-11-21": {
+          "w": 4,
+          "l": 1,
+          "n": 5,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 5
+        }
+      },
+      "selections": [
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 14,
+          "a": "Alexander Volkanovski",
+          "b": "Movsar Evloev",
+          "market": "OVER_1.5",
+          "p": [
+            0.8056104925609676,
+            0.8018562673030478,
+            0.8046778835666052
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8018562673030478
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 13,
+          "a": "Petr Yan",
+          "b": "Merab Dvalishvili",
+          "market": "OVER_1.5",
+          "p": [
+            0.8015078729380889,
+            0.8696355274315544,
+            0.8209862095528576
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8015078729380889
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 1,
+          "a": "Iasmin Lucindo",
+          "b": "Nicolle Caliari",
+          "market": "OVER_1.5",
+          "p": [
+            0.8160462837921454,
+            0.7935819502940549,
+            0.810639394523312
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7935819502940549
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 12,
+          "a": "John Mitchell",
+          "b": "Shoaib Yousaf",
+          "market": "GTD_YES",
+          "p": [
+            0.13178898705099404,
+            0.2095714028505346,
+            0.14965683094287205
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7904285971494653
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 6,
+          "a": "Karine Silva",
+          "b": "Gabriella Fernandes",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881750942717144,
+            0.7887891558730654,
+            0.7883288283335435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7881750942717144
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 14,
+          "a": "Waldo Cortes Acosta",
+          "b": "Johnny Walker",
+          "market": "GTD_YES",
+          "p": [
+            0.22621707674602506,
+            0.04458693699616421,
+            0.16704602910477512
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 300,
+          "odds_no": -430,
+          "side": false,
+          "floor": 0.7737829232539749
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 13,
+          "a": "Tatiana Suarez",
+          "b": "Virna Jandiroba",
+          "market": "OVER_1.5",
+          "p": [
+            0.7732719612161467,
+            0.8349114588653119,
+            0.7902907779991049
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7732719612161467
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 13,
+          "a": "Ciryl Gane",
+          "b": "Josh Hokit",
+          "market": "GTD_YES",
+          "p": [
+            0.1861135391318706,
+            0.2333913780839114,
+            0.19755333164957867
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 210,
+          "odds_no": -280,
+          "side": false,
+          "floor": 0.7666086219160886
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 6,
+          "a": "Aleksandre Topuria",
+          "b": "Santiago Luna",
+          "market": "OVER_1.5",
+          "p": [
+            0.8100454371874024,
+            0.7364158398949026,
+            0.7935092328799735
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7364158398949026
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 5,
+          "a": "Shamil Gaziev",
+          "b": "Tallison Teixeira",
+          "market": "GTD_YES",
+          "p": [
+            0.26720092291716635,
+            0.15714319129606763,
+            0.2377497184751327
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7327990770828336
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 11,
+          "a": "Jiri Prochazka",
+          "b": "Navajo Stirling",
+          "market": "GTD_YES",
+          "p": [
+            0.27911618481189826,
+            0.08757724828663985,
+            0.22293619059223319
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7208838151881017
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 8,
+          "a": "Nikita Krylov",
+          "b": "Abdul Rakhman Yakhyaev",
+          "market": "GTD_YES",
+          "p": [
+            0.27921998332249637,
+            0.19006579169543372,
+            0.25593269111733213
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7207800166775036
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 5,
+          "a": "Jose Delano",
+          "b": "Murtazali Magomedov",
+          "market": "OVER_1.5",
+          "p": [
+            0.7158326650449002,
+            0.8159371893373538,
+            0.7442900213112044
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7158326650449002
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 8,
+          "a": "Kyoji Horiguchi",
+          "b": "Asu Almabayev",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881486240896043,
+            0.7008867283658324,
+            0.7685954884385194
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7008867283658324
+        }
+      ]
+    },
+    "0.75": {
+      "all": {
+        "w": 7,
+        "l": 1,
+        "n": 8,
+        "priced_w": 1,
+        "priced_l": 1,
+        "priced_n": 2,
+        "units": -0.76744,
+        "roi": -0.38372093023255816,
+        "missing_price": 6
+      },
+      "events": {
+        "ufc333_2026-10-24": {
+          "w": 3,
+          "l": 0,
+          "n": 3,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 3
+        },
+        "ufcvegas124_2026-11-07": {
+          "w": 3,
+          "l": 0,
+          "n": 3,
+          "priced_w": 1,
+          "priced_l": 0,
+          "priced_n": 1,
+          "units": 0.23256,
+          "roi": 0.23255813953488372,
+          "missing_price": 2
+        },
+        "ufc334_2026-11-14": {
+          "w": 0,
+          "l": 1,
+          "n": 1,
+          "priced_w": 0,
+          "priced_l": 1,
+          "priced_n": 1,
+          "units": -1,
+          "roi": -1,
+          "missing_price": 0
+        },
+        "ufcqatar_2026-11-21": {
+          "w": 1,
+          "l": 0,
+          "n": 1,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 1
+        }
+      },
+      "selections": [
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 14,
+          "a": "Alexander Volkanovski",
+          "b": "Movsar Evloev",
+          "market": "OVER_1.5",
+          "p": [
+            0.8056104925609676,
+            0.8018562673030478,
+            0.8046778835666052
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8018562673030478
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 13,
+          "a": "Petr Yan",
+          "b": "Merab Dvalishvili",
+          "market": "OVER_1.5",
+          "p": [
+            0.8015078729380889,
+            0.8696355274315544,
+            0.8209862095528576
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8015078729380889
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 1,
+          "a": "Iasmin Lucindo",
+          "b": "Nicolle Caliari",
+          "market": "OVER_1.5",
+          "p": [
+            0.8160462837921454,
+            0.7935819502940549,
+            0.810639394523312
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7935819502940549
+        },
+        {
+          "slug": "ufcqatar_2026-11-21",
+          "n": 12,
+          "a": "John Mitchell",
+          "b": "Shoaib Yousaf",
+          "market": "GTD_YES",
+          "p": [
+            0.13178898705099404,
+            0.2095714028505346,
+            0.14965683094287205
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": false,
+          "floor": 0.7904285971494653
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 6,
+          "a": "Karine Silva",
+          "b": "Gabriella Fernandes",
+          "market": "OVER_1.5",
+          "p": [
+            0.7881750942717144,
+            0.7887891558730654,
+            0.7883288283335435
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7881750942717144
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 14,
+          "a": "Waldo Cortes Acosta",
+          "b": "Johnny Walker",
+          "market": "GTD_YES",
+          "p": [
+            0.22621707674602506,
+            0.04458693699616421,
+            0.16704602910477512
+          ],
+          "actual": false,
+          "boundary": false,
+          "odds_yes": 300,
+          "odds_no": -430,
+          "side": false,
+          "floor": 0.7737829232539749
+        },
+        {
+          "slug": "ufcvegas124_2026-11-07",
+          "n": 13,
+          "a": "Tatiana Suarez",
+          "b": "Virna Jandiroba",
+          "market": "OVER_1.5",
+          "p": [
+            0.7732719612161467,
+            0.8349114588653119,
+            0.7902907779991049
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.7732719612161467
+        },
+        {
+          "slug": "ufc334_2026-11-14",
+          "n": 13,
+          "a": "Ciryl Gane",
+          "b": "Josh Hokit",
+          "market": "GTD_YES",
+          "p": [
+            0.1861135391318706,
+            0.2333913780839114,
+            0.19755333164957867
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": 210,
+          "odds_no": -280,
+          "side": false,
+          "floor": 0.7666086219160886
+        }
+      ]
+    },
+    "0.8": {
+      "all": {
+        "w": 2,
+        "l": 0,
+        "n": 2,
+        "priced_w": 0,
+        "priced_l": 0,
+        "priced_n": 0,
+        "units": 0,
+        "roi": null,
+        "missing_price": 2
+      },
+      "events": {
+        "ufc333_2026-10-24": {
+          "w": 2,
+          "l": 0,
+          "n": 2,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 2
+        },
+        "ufcvegas124_2026-11-07": {
+          "w": 0,
+          "l": 0,
+          "n": 0,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 0
+        },
+        "ufc334_2026-11-14": {
+          "w": 0,
+          "l": 0,
+          "n": 0,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 0
+        },
+        "ufcqatar_2026-11-21": {
+          "w": 0,
+          "l": 0,
+          "n": 0,
+          "priced_w": 0,
+          "priced_l": 0,
+          "priced_n": 0,
+          "units": 0,
+          "roi": null,
+          "missing_price": 0
+        }
+      },
+      "selections": [
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 14,
+          "a": "Alexander Volkanovski",
+          "b": "Movsar Evloev",
+          "market": "OVER_1.5",
+          "p": [
+            0.8056104925609676,
+            0.8018562673030478,
+            0.8046778835666052
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8018562673030478
+        },
+        {
+          "slug": "ufc333_2026-10-24",
+          "n": 13,
+          "a": "Petr Yan",
+          "b": "Merab Dvalishvili",
+          "market": "OVER_1.5",
+          "p": [
+            0.8015078729380889,
+            0.8696355274315544,
+            0.8209862095528576
+          ],
+          "actual": true,
+          "boundary": false,
+          "odds_yes": null,
+          "odds_no": null,
+          "side": true,
+          "floor": 0.8015078729380889
+        }
+      ]
+    }
+  }
+}

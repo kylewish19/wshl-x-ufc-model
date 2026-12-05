@@ -1,0 +1,91 @@
+{
+  "schema": "WSHLX_MATCHUP_WRITTEN_EVIDENCE_BATCH_V1",
+  "observed_date": "2026-11-30",
+  "event_date": "2026-12-05",
+  "odds_used": false,
+  "tape_reviewed": false,
+  "actual_predictions": 0,
+  "training_changed": false,
+  "matchups": [
+    {
+      "fighters": [
+        "Anvarbek Daniyalbekov",
+        "Robert Bryczek"
+      ],
+      "weight_class": "Middleweight Bout",
+      "scheduled_rounds": null,
+      "external_records": {
+        "daniyalbekov": {
+          "record": "14-1",
+          "win_ko": 12,
+          "win_sub": 0,
+          "win_dec": 2,
+          "loss_dq": 1,
+          "dob": "1995-05-27",
+          "sherdog_id": "274397",
+          "height_inches_secondary": 70,
+          "ufc_appearances": 0
+        },
+        "bryczek": {
+          "record": "18-8",
+          "win_ko": 12,
+          "win_sub": 1,
+          "win_dec": 5,
+          "loss_ko": 1,
+          "loss_sub": 1,
+          "loss_dec": 6,
+          "dob": "1990-07-04",
+          "sherdog_id": "85060",
+          "height_inches_secondary": 72,
+          "ufc_record": "1-3"
+        }
+      },
+      "written_evidence": [
+        {
+          "fact": "Daniyalbekov three consecutive wins after 2025 DQ: Marcus Atila R1 TKO Jan30, Valmir da Silva R2 doctor stoppage May6, Sergey Martynov unanimous DEC Aug27 2026. Only career loss DQ illegal elbows vs Abdurakhman Alimagomedov Nov15 2025. Career history also includes TKO of Andrey Pulyaev Mar17 2023.",
+          "urls": [
+            "https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397",
+            "https://www.fightmatrix.com/fighter-profile/Anvarbek%20Daniyalbekov/184489/"
+          ]
+        },
+        {
+          "fact": "Bryczek 1–3 UFC: Potieria DEC loss, Tavares R3 TKO win, Rowston and Vieira unanimous DEC losses. Last two 30–27 on all three cards.",
+          "urls": [
+            "https://www.ufc.com/athlete/robert-bryczek",
+            "https://www.ufc.com/news/ufc-fight-night-della-maddalena-vs-prates-results-highlights-prelims-winners-interviews-perth",
+            "https://jp.ufc.com/index.php/news/ufc-fight-night-rosas-jr-vs-barcelos-official-scorecards"
+          ]
+        }
+      ],
+      "source_discrepancies": [
+        {
+          "fact": "Daniyalbekov Sherdog/FightMatrix 14–1 versus AgentMMA 8–0. Verify pinned rows and exclude DQ from decisive method vulnerability, no source injection.",
+          "urls": [
+            "https://agentmma.com/news/93285-anvarbek-daniyalbekov-to-make-ufc-debut-against-robert-brychek-on-dec-5",
+            "https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397"
+          ]
+        },
+        {
+          "fact": "Daniyalbekov reported height 70in Sherdog and 5ft11 Sofascore; 1.85m reach on Sofascore secondary. Do not populate official-only physical overlay without corroboration.",
+          "urls": [
+            "https://www.sofascore.com/mma/fighter/anvarbek-daniyalbekov/821564",
+            "https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397"
+          ]
+        }
+      ],
+      "questions": [
+        "How does Daniyalbekov's regional power translate against experienced UFC opposition?",
+        "Compare Bryczek's ability to maintain distance and pace versus Rowston, Vieira, and Tavares.",
+        "DQ does not prove chin durability or defensive wrestling; lack of submission wins is not proof of no grappling threat.",
+        "Late booking is not proof of a short camp."
+      ],
+      "film_queue": [
+        "Daniyalbekov vs Martynov — extended pace",
+        "Daniyalbekov vs da Silva and Atila — finish mechanisms",
+        "Daniyalbekov vs Alimagomedov — positional exchanges and DQ context",
+        "Bryczek vs Rowston, Vieira and Tavares — striking defense, control and late offense"
+      ]
+    }
+  ],
+  "limits": "Written research only; pinned DB audit pending; no visual footage watched, probabilities or physical inputs changed, or lineup attested."
+}

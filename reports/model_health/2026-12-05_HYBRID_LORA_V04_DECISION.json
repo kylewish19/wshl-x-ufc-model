@@ -1,0 +1,140 @@
+{
+  "schema": "WSHLX_HYBRID_LORA_V04_DECISION_V1",
+  "run_id": 47523278616,
+  "training_run_id": 47519974174,
+  "grade_artifact_id": 15935373175,
+  "grade_zip_sha256": "3693817f2ea57278657a0ea822307f249c007df7331fe9f14e7a21692ce52275",
+  "predictions_artifact_id": 15936135717,
+  "tests_passed": 31,
+  "source": "Completed GitHub workflow logs and artifact metadata; no independent archive-byte inspection.",
+  "grade": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+    "adapter_sha256": "b486d2a60d1a092f5fb141e7b61cbdd0154e964ee037d9971d035fab60ddb006",
+    "validation_corpus_sha256": "820ccb3591080469aa506cabf0a4d4b0eb1777b0ad176d58dac435ade6ae7d72",
+    "conditional_on_observed_winner": true,
+    "research_only": true,
+    "promotion_authorized": false,
+    "schema": "WSHLX_LORA_V04_SCREEN_GRADE_V1",
+    "metrics": {
+      "base": {
+        "n": 64,
+        "correct": 20,
+        "log_loss": 1.7568888752414082,
+        "brier": 0.9118113840632668,
+        "macro_recall": 0.34422657952069713,
+        "by_method": {
+          "KO": {
+            "actual": 18,
+            "predicted": 59,
+            "correct": 17,
+            "recall": 0.9444444444444444,
+            "precision": 0.288135593220339
+          },
+          "SUB": {
+            "actual": 12,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "DEC": {
+            "actual": 34,
+            "predicted": 5,
+            "correct": 3,
+            "recall": 0.08823529411764706,
+            "precision": 0.6
+          }
+        },
+        "confusion": {
+          "DEC": {
+            "KO": 31,
+            "DEC": 3
+          },
+          "KO": {
+            "KO": 17,
+            "DEC": 1
+          },
+          "SUB": {
+            "KO": 11,
+            "DEC": 1
+          }
+        },
+        "changed": 0,
+        "corrected": 0,
+        "regressed": 0,
+        "mean_orientation_tv": 0.13427253381587434,
+        "mean_label_mass": 0.397967804747168
+      },
+      "adapted": {
+        "n": 64,
+        "correct": 19,
+        "log_loss": 1.3868024989132401,
+        "brier": 0.7546063273480056,
+        "macro_recall": 0.2908496732026144,
+        "by_method": {
+          "KO": {
+            "actual": 18,
+            "predicted": 48,
+            "correct": 12,
+            "recall": 0.6666666666666666,
+            "precision": 0.25
+          },
+          "SUB": {
+            "actual": 12,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "DEC": {
+            "actual": 34,
+            "predicted": 16,
+            "correct": 7,
+            "recall": 0.20588235294117646,
+            "precision": 0.4375
+          }
+        },
+        "confusion": {
+          "DEC": {
+            "KO": 27,
+            "DEC": 7
+          },
+          "KO": {
+            "DEC": 6,
+            "KO": 12
+          },
+          "SUB": {
+            "KO": 9,
+            "DEC": 3
+          }
+        },
+        "changed": 11,
+        "corrected": 4,
+        "regressed": 5,
+        "mean_orientation_tv": 0.13166741455552256,
+        "mean_label_mass": 0.41120679350569844
+      }
+    },
+    "prediction_sha256": "8f600fa7702ca511c5c3fcdcb00a2e0cc27c18b68cecc8a663b1f121f6b5d3df",
+    "labels_sha256": "0174af294f8975a72a95574c05d95be4c32e4a18d3d4387af0f0f015ce0218a2",
+    "research_screen_passed": false,
+    "limitations": [
+      "64-fight 2025 validation subset; observed winner supplied. Not winner or winner-method forecast accuracy.",
+      "No 2026 evaluation or betting authorization."
+    ]
+  },
+  "majority_method_comparator": {
+    "method": "DEC",
+    "correct": 34,
+    "n": 64,
+    "note": "Always predicting DEC, the most common training method, would outperform both AI arms on hard accuracy; no probability score assigned."
+  },
+  "decision": "Failed preregistered screen. Retain v0.4 only as research comparator. Do not deploy or fit to this validation sample.",
+  "next_hypothesis": "Isolate class-weighted loss with same fresh adapter, training fights, order and optimizer settings, evaluated against v0.4 and base on a new disjoint 2025 validation sample. Include always-DEC and training-prior probability comparators.",
+  "limitations": [
+    "Observed winner supplied; no full matchup forecasts.",
+    "64 fights only, 96 training fights; not full-corpus training.",
+    "No official selection or betting authorization."
+  ]
+}

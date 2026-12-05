@@ -1,0 +1,238 @@
+{
+  "schema": "WSHLX_VERIFIED_REFRESHED_LINEUP_V1",
+  "event": "UFC Fight Night: Adesanya vs Magomedov",
+  "event_date": "2026-12-05",
+  "first_fight_utc": "2026-12-05T15:00:00Z",
+  "lineup_source_url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+  "lineup_verified_by_caller": true,
+  "identity_verification_complete": true,
+  "verified_at_utc": "2026-12-02T21:57:00Z",
+  "UFC_history_current_through_last_completed_event_verified": true,
+  "last_completed_event_date": "2026-11-21",
+  "fights": [
+    {
+      "a": {
+        "name": "Anvarbek Daniyalbekov",
+        "regional_id": 117690,
+        "ufcstats_profile_id": "859e0dafd04fe1ca",
+        "identity_source_url": "https://ufcstats.com/fighter-details/859e0dafd04fe1ca"
+      },
+      "b": {
+        "name": "Robert Bryczek",
+        "regional_id": 59865,
+        "ufcstats_profile_id": "f96856f9d69fd7e4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f96856f9d69fd7e4"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Middleweight Bout"
+    },
+    {
+      "a": {
+        "name": "Marco Tulio",
+        "regional_id": 112513,
+        "ufcstats_profile_id": "9384e71bca6c409d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/9384e71bca6c409d"
+      },
+      "b": {
+        "name": "JunYong Park",
+        "regional_id": 81159,
+        "ufcstats_profile_id": "285ae0b4a68221f4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/285ae0b4a68221f4"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Middleweight Bout"
+    },
+    {
+      "a": {
+        "name": "Pavel Andrusca",
+        "regional_id": 140692,
+        "ufcstats_profile_id": "93f9c19ae41d2a97",
+        "identity_source_url": "https://ufcstats.com/fighter-details/93f9c19ae41d2a97"
+      },
+      "b": {
+        "name": "Mahammadali Osmanli",
+        "regional_id": 133556,
+        "ufcstats_profile_id": "2bbdbc925f4323ac",
+        "identity_source_url": "https://ufcstats.com/fighter-details/2bbdbc925f4323ac"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Bantamweight Bout"
+    },
+    {
+      "a": {
+        "name": "Bruno Silva",
+        "regional_id": 55096,
+        "ufcstats_profile_id": "294aa73dbf37d281",
+        "identity_source_url": "https://ufcstats.com/fighter-details/294aa73dbf37d281"
+      },
+      "b": {
+        "name": "Jafel Filho",
+        "regional_id": 67025,
+        "ufcstats_profile_id": "65adf3856c4d9256",
+        "identity_source_url": "https://ufcstats.com/fighter-details/65adf3856c4d9256"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Flyweight Bout"
+    },
+    {
+      "a": {
+        "name": "Modestino Rodrigues",
+        "regional_id": 146940,
+        "ufcstats_profile_id": "48e43b65f7838878",
+        "identity_source_url": "https://ufcstats.com/fighter-details/48e43b65f7838878"
+      },
+      "b": {
+        "name": "Matthieu Duclos",
+        "regional_id": 133359,
+        "ufcstats_profile_id": "ec322adbabbfa6e7",
+        "identity_source_url": "https://ufcstats.com/fighter-details/ec322adbabbfa6e7"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Middleweight Bout"
+    },
+    {
+      "a": {
+        "name": "Mateusz Rębecki",
+        "regional_id": 83722,
+        "ufcstats_profile_id": "849c5d9979df5357",
+        "identity_source_url": "https://ufcstats.com/fighter-details/849c5d9979df5357"
+      },
+      "b": {
+        "name": "Elves Brener",
+        "regional_id": 102396,
+        "ufcstats_profile_id": "48a9a128784d53d1",
+        "identity_source_url": "https://ufcstats.com/fighter-details/48a9a128784d53d1"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Lightweight Bout"
+    },
+    {
+      "a": {
+        "name": "Abdul Hussein",
+        "regional_id": 107541,
+        "ufcstats_profile_id": "0e6bc8d1d6c0ad90",
+        "identity_source_url": "https://ufcstats.com/fighter-details/0e6bc8d1d6c0ad90"
+      },
+      "b": {
+        "name": "Hecher Sosa",
+        "regional_id": 136096,
+        "ufcstats_profile_id": "ec3bd30378d63dd1",
+        "identity_source_url": "https://ufcstats.com/fighter-details/ec3bd30378d63dd1"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Bantamweight Bout"
+    },
+    {
+      "a": {
+        "name": "Uran Satybaldiev",
+        "regional_id": 136337,
+        "ufcstats_profile_id": "02f484417a6fa69d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/02f484417a6fa69d"
+      },
+      "b": {
+        "name": "Ivan Gnizditskiy",
+        "regional_id": 121393,
+        "ufcstats_profile_id": "057a241e4ba90c4d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/057a241e4ba90c4d"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Light Heavyweight Bout"
+    },
+    {
+      "a": {
+        "name": "Magomed Tuchalov",
+        "regional_id": 166491,
+        "ufcstats_profile_id": "bc5a51159ec2fdf2",
+        "identity_source_url": "https://ufcstats.com/fighter-details/bc5a51159ec2fdf2"
+      },
+      "b": {
+        "name": "Ion Cutelaba",
+        "regional_id": 64455,
+        "ufcstats_profile_id": "cd13728ae1151f46",
+        "identity_source_url": "https://ufcstats.com/fighter-details/cd13728ae1151f46"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Light Heavyweight Bout"
+    },
+    {
+      "a": {
+        "name": "Mairon Santos",
+        "regional_id": 127793,
+        "ufcstats_profile_id": "480779d7f9a424d3",
+        "identity_source_url": "https://ufcstats.com/fighter-details/480779d7f9a424d3"
+      },
+      "b": {
+        "name": "Akbar Abdullaev",
+        "regional_id": 138491,
+        "ufcstats_profile_id": "24cb8f04de1310cb",
+        "identity_source_url": "https://ufcstats.com/fighter-details/24cb8f04de1310cb"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Lightweight Bout"
+    },
+    {
+      "a": {
+        "name": "Levan Chokheli",
+        "regional_id": 101614,
+        "ufcstats_profile_id": "a69a7120cf26669d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/a69a7120cf26669d"
+      },
+      "b": {
+        "name": "Islam Dulatov",
+        "regional_id": 132393,
+        "ufcstats_profile_id": "e803242fb2e41112",
+        "identity_source_url": "https://ufcstats.com/fighter-details/e803242fb2e41112"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Welterweight Bout"
+    },
+    {
+      "a": {
+        "name": "Luke Riley",
+        "regional_id": 144783,
+        "ufcstats_profile_id": "b1de86d835638319",
+        "identity_source_url": "https://ufcstats.com/fighter-details/b1de86d835638319"
+      },
+      "b": {
+        "name": "Gabriel Santos",
+        "regional_id": 87596,
+        "ufcstats_profile_id": "f2f140ce7532e327",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f2f140ce7532e327"
+      },
+      "scheduled_rounds": 3,
+      "weight_class": "Featherweight Bout"
+    },
+    {
+      "a": {
+        "name": "Ian Machado Garry",
+        "regional_id": 126956,
+        "ufcstats_profile_id": "442c9011034ae1fd",
+        "identity_source_url": "https://ufcstats.com/fighter-details/442c9011034ae1fd"
+      },
+      "b": {
+        "name": "Yaroslav Amosov",
+        "regional_id": 66342,
+        "ufcstats_profile_id": "f139d6836efd43dd",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f139d6836efd43dd"
+      },
+      "scheduled_rounds": 5,
+      "weight_class": "Welterweight Bout"
+    },
+    {
+      "a": {
+        "name": "Israel Adesanya",
+        "regional_id": 64102,
+        "ufcstats_profile_id": "1338e2c7480bdf9e",
+        "identity_source_url": "https://ufcstats.com/fighter-details/1338e2c7480bdf9e"
+      },
+      "b": {
+        "name": "Shara Magomedov",
+        "regional_id": 117117,
+        "ufcstats_profile_id": "06734ca9d88dec3a",
+        "identity_source_url": "https://ufcstats.com/fighter-details/06734ca9d88dec3a"
+      },
+      "scheduled_rounds": 5,
+      "weight_class": "Middleweight Bout"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "WSHLX_RESEARCH_OPERATIONAL_REVISION_V1",
+  "registered_date": "2026-11-30",
+  "parent_freeze": "research/config/refreshed_2026-11-25_freeze.json",
+  "previous_revision": "research/config/refreshed_2026-11-25_operational_revision.json",
+  "validated_code_commit": "2544100b3120d16669380c17c3b9fe08adab485a",
+  "source_blob_sha1": {
+    "tools/smoke_refreshed_three_view.py": "19732d5704d5ce4ede48f6512578275d80113567",
+    "tools/run_refreshed_three_view_card.py": "15ab55915c83afe06696c3853d278276a146856c",
+    "tools/run_combined_refreshed_research.py": "9a5d39828dd3a6e604031f30a0de0e05c90974b3",
+    "tools/refreshed_identity_challenger_panel.py": "0095fd327d616a5494cd2990646390000ccb6d44",
+    "src/wshlx_ufc/refreshed_unified.py": "030238f0d716224912a73ba70a9b55aca278cf92",
+    "src/wshlx_ufc/combined_research_grade.py": "88f40e3fa6d9fdae326a80716f0e03ad4e41df34",
+    "src/wshlx_ufc/combined_research_cumulative.py": "68baaa56e6715de62d7997a507b550f52e24298d",
+    "tools/grade_combined_refreshed_research.py": "f0882c576b6b47076ff191d0e8acdb91c35457ec",
+    "data/unified/oof_global_unified_shadow.json": "c22c068ace74d0ad9b5e09ecbe232556b76ba89f",
+    "tools/prospective_physical_overlay.py": "03d21a08417a64bb565f27d833479f8e1ddcf9b3",
+    "tools/audit_riyadh_written_stats.py": "4e440a873283861b9ab7e51d070c3e82454b070d",
+    "research/lineups/ufcriyadh_2026-12-05_physical_observed_2026-11-25.json": "a0e85208f72aa8efe3bdcbbdfb1d5bf436a8ac5c",
+    "tests/test_refreshed_lineup_gate.py": "7225d670c0398a86c16b56ef036a956129d0d079",
+    ".github/workflows/ufc-refreshed-lineup-gate.yml": "141c27d8b73acef0d68a844f58f9e930e2443424",
+    ".github/workflows/ufc-combined-refreshed-research.yml": "1515c3f3377c35764b41d082735000eabd9d641f",
+    "src/wshlx_ufc/simulation.py": "5ae943b3e0d499ed4f5bc18110cd717db5eb67ea",
+    "src/wshlx_ufc/selection_policy.py": "52055456bee1d18ed9f7366f3c4ba01186c2b2c4"
+  },
+  "source_scope": "Selected operational files; full tree identified by validated commit. Not a trained artifact archive.",
+  "model_configuration_changed": false,
+  "trained_artifacts_changed": false,
+  "production_migrated": false,
+  "validation": {
+    "full_regression": {
+      "run_id": 46469592288,
+      "job_id": 142027533631,
+      "passed": 388,
+      "skipped": 1,
+      "warnings": 3
+    },
+    "lineup_gate": {
+      "run_id": 46469577425,
+      "job_id": 142027482416,
+      "passed": 34,
+      "warnings": 2
+    },
+    "historical": {
+      "run_id": 46469577368,
+      "job_id": 142027483081,
+      "passed": 4
+    },
+    "combined": {
+      "run_id": 46465459903,
+      "job_id": 142012801548,
+      "validated_commit": "28241f13603eae434ccf524c1448f6061f0c84ac",
+      "original_and_revised_passed": true,
+      "fictional_fights_each": 14,
+      "core_views_each": 42,
+      "core_coherence_variants_each": 126,
+      "challenger_outputs_each": 56,
+      "regional_eligible_each": 14,
+      "registered_arms": 13,
+      "graded_fixture_fights_each": 13,
+      "excluded_DQ_each": 1,
+      "physical_fields": 12,
+      "missing_revised_before": 10,
+      "missing_revised_after": 5,
+      "actual_forecasts": 0
+    },
+    "challenger_run": 46465459807
+  },
+  "upcoming": {
+    "event_date": "2026-12-05",
+    "lineup_attested": false,
+    "source_freshness_final_verified": false,
+    "visual_tape_review_completed": false,
+    "stage_a_locked": false,
+    "stage_b_priced": false,
+    "prospective_publication_workflow_ready": false
+  },
+  "limitations": [
+    "Selected source hashes only; additional files are pinned by Git commit, not individually listed.",
+    "Trained binary retention still requires verification.",
+    "Synthetic tests do not establish actual predictive accuracy, lineup accuracy or publication authenticity.",
+    "Independent research runner is not official Stage A."
+  ]
+}

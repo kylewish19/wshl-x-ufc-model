@@ -1,0 +1,132 @@
+{
+  "schema": "WSHLX_EXACT_FINISH_ROUND_AUDIT_V1",
+  "date": "2026-11-30",
+  "source_run": 46536096016,
+  "source_artifact": 15434555832,
+  "source_zip_sha256": "09e5cc9c87d71ad1443eb45af4db26a0ec7c9ce42349cb10ee02b0a83bcade63",
+  "source_curve_sha256": "e483a851a0fb977be6fc3a0fb9ed8566b3415326feef0a81919d8479072895bc",
+  "verified_local_execution": true,
+  "source_rows": 4491,
+  "n": 1497,
+  "actual": {
+    "R1": 396,
+    "R2": 226,
+    "R3": 126,
+    "R4": 9,
+    "R5": 7,
+    "GTD": 733
+  },
+  "models": {
+    "baseline76": {
+      "categorical_hits": 743,
+      "logloss": 1.2000381842895176,
+      "gtd_calls": 1345,
+      "gtd_hits": 681,
+      "finish_calls": 152,
+      "finish_hits": 62,
+      "forced_round_hits": 400,
+      "conditional_round_logloss": 1.038207847331265,
+      "per_class_hits": [
+        62,
+        0,
+        0,
+        0,
+        0,
+        681
+      ]
+    },
+    "round_pace140": {
+      "categorical_hits": 743,
+      "logloss": 1.2060585043296816,
+      "gtd_calls": 1295,
+      "gtd_hits": 660,
+      "finish_calls": 202,
+      "finish_hits": 83,
+      "forced_round_hits": 400,
+      "conditional_round_logloss": 1.0366292696935262,
+      "per_class_hits": [
+        83,
+        0,
+        0,
+        0,
+        0,
+        660
+      ]
+    },
+    "round_finish190": {
+      "categorical_hits": 746,
+      "logloss": 1.202038313627937,
+      "gtd_calls": 1270,
+      "gtd_hits": 657,
+      "finish_calls": 227,
+      "finish_hits": 89,
+      "forced_round_hits": 406,
+      "conditional_round_logloss": 1.0382958698634723,
+      "per_class_hits": [
+        89,
+        0,
+        0,
+        0,
+        0,
+        657
+      ]
+    }
+  },
+  "comparison_2025_26": {
+    "n": 993,
+    "actual_finish": 538,
+    "actual_gtd": 455,
+    "prior_year_schedule": {
+      "hits": 455,
+      "ll": 1.2533725194029028
+    },
+    "baseline76": {
+      "hits": 475,
+      "ll": 1.2156180829581955
+    },
+    "round_pace140": {
+      "hits": 479,
+      "ll": 1.221936521025942
+    },
+    "round_finish190": {
+      "hits": 486,
+      "ll": 1.2157673616590077
+    }
+  },
+  "bootstrap": {
+    "unit": "event date/event",
+    "reps": 10000,
+    "seed": 113026,
+    "events": 123,
+    "pace140": {
+      "accuracy_delta": 0,
+      "accuracy_ci95": [
+        -0.010491975388322361,
+        0.010596377817204485
+      ],
+      "logloss_delta": 0.0060203200401639425,
+      "logloss_ci95": [
+        -0.0017521240811818961,
+        0.014107478010211432
+      ]
+    },
+    "finish190": {
+      "accuracy_delta": 0.002004008016032064,
+      "accuracy_ci95": [
+        -0.010087594051994811,
+        0.014056224899598393
+      ],
+      "logloss_delta": 0.0020001293384193236,
+      "logloss_ci95": [
+        -0.007211400268402708,
+        0.01138819740596333
+      ]
+    }
+  },
+  "method": "Read verified survival curves; round mass S(300*(r-1))-S(300*r), GTD terminal survival. Argmax unconditional category; conditional finish-only accuracy evaluates known finished bouts and is not an actionable forecast. Prior-year comparator Laplace-smoothed category frequencies separately by scheduled length, prior years only.",
+  "decision": "NO_PROMOTION; EXPLICIT_EXACT_ROUND_WEAKNESS",
+  "next": "Consider prespecified competing-risk or hierarchical round-specific hazard with time-by-matchup interactions and compare proper scores, class-specific recall and calibration; do not force late-round selections by changing utility on the reused test cohort. Preserve official timing models and December5 registration.",
+  "limits": [
+    "Reused historical cohort. No original 30-second OOF full curves available in matched archive. No fighter-specific winner+method+round probabilities. No betting odds, real wagers or prospective forecasts."
+  ]
+}

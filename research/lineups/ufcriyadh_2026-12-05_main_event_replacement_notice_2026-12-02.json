@@ -1,0 +1,62 @@
+{
+  "schema": "WSHLX_LATE_REPLACEMENT_NOTICE_V1",
+  "event_date": "2026-12-05",
+  "observed_at_utc": "2026-12-02T23:34:00Z",
+  "status": "REPORTED_REPLACEMENT_OFFICIAL_EVENT_LISTING_NOT_YET_UPDATED",
+  "user_reported": true,
+  "old_pair": {
+    "fight_no": 14,
+    "a": "Israel Adesanya",
+    "b": "Shara Magomedov",
+    "regional_ids": [
+      64102,
+      117117
+    ]
+  },
+  "replacement": {
+    "fight_no": 14,
+    "a": "Israel Adesanya",
+    "b": "Roman Kopylov",
+    "scheduled_rounds_candidate": 5,
+    "weight_class": "Middleweight Bout",
+    "regional_id_verified": false,
+    "ufcstats_profile_id_verified": false
+  },
+  "sources": [
+    "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-hit-main-event-change-days-before-fight-card",
+    "https://agentmma.com/news/93606-roman-kopylov-replaces-sharabutdin-magomedov-vs-israel-adesanya-on-dec-5",
+    "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+  ],
+  "new_fighter_research": {
+    "source_urls": [
+      "https://www.ufc.com/athlete/roman-kopylov",
+      "https://www.sherdog.com/fighter/Roman-Kopylov-232601",
+      "https://thefightalgorithm.com/fighters/roman-kopylov"
+    ],
+    "pre_event_record_reported": "16-5",
+    "ufc_record_reported": "8-5",
+    "recent_results": [
+      "2026-10-03 W KO/TKO Ateba Gautier",
+      "2026-05-09 W DEC Marco Tulio"
+    ],
+    "limitations": "Confirm against pinned archive; no assumption regarding camp readiness; no visual tape reviewed."
+  },
+  "original_archives": {
+    "official_run_id": 46980347906,
+    "official_artifact_id": 15659431762,
+    "official_sha256": "eeaca9ef12d9fe40a9b43f872629746121cac3694c1262768a39db2d919612f2",
+    "research_run_id": 46982426131,
+    "research_artifact_id": 15660852843,
+    "research_sha256": "8b06a6db37ae18f22daea633ab4c46bbb003a6960c71932d705c32799a0a9910"
+  },
+  "policy": {
+    "preserve_original_archives": true,
+    "unchanged_fights": 13,
+    "old_main_event_active_selection": false,
+    "old_main_event_grading": "Exclude as non-contested if replacement confirmed; not a prediction loss or a model win.",
+    "new_main_event": "Separate timestamped odds-free supplemental run using same registered binaries and explicit identity verification; do not overwrite historical lineup or substitute Kopylov by bout number for Magomedov.",
+    "stage_b_old_pair_blocked": true
+  },
+  "actual_replacement_forecasts": 0,
+  "odds_used": false
+}

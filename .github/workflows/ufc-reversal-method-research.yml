@@ -1,0 +1,31 @@
+name: UFC reversal method ablation research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["src/wshlx_ufc/reversal_method_research.py", "tools/benchmark_reversal_method.py", "tests/test_reversal_method_research.py", ".github/workflows/ufc-reversal-method-research.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_reversal_method_research.py
+      - run: python tools/benchmark_reversal_method.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reversal-method-ablation
+          path: reports/model_health/2026-11-30_reversal_method_research/
+          if-no-files-found: error
+          retention-days: 90

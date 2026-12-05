@@ -1,0 +1,58 @@
+{
+  "schema": "WSHLX_HYBRID_LORA_V04_SCREEN_V1",
+  "status": "RESEARCH_ONLY",
+  "basis": "Technical pilot 47519578312 verified actual updates; no predictive evidence.",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+  "corpus_run": 47490800998,
+  "train_sha256": "1749a86cffca279d574761e6162084ccc083c355a1c3210ddd811698c5d2e848",
+  "validation_sha256": "820ccb3591080469aa506cabf0a4d4b0eb1777b0ad176d58dac435ade6ae7d72",
+  "training": {
+    "fights": 96,
+    "selection": "first 96 grouped fight IDs ordered by SHA256('604|train|'+fight_id); no method-based sampling",
+    "examples": 192,
+    "seed": 604,
+    "epochs": 1,
+    "rank": 4,
+    "alpha": 8,
+    "target": "last transformer layer q_proj and v_proj",
+    "learning_rate": 0.0001,
+    "gradient_clip": 1,
+    "optimizer": "AdamW, weight decay 0",
+    "objective": "restricted three-token cross entropy, average two orientations per fight",
+    "initialization": "fresh adapter, not continuation of balanced six-fight pilot"
+  },
+  "validation": {
+    "fights": 64,
+    "selection": "first 64 grouped fight IDs ordered by SHA256('604|validation|'+fight_id); no method-based sampling",
+    "examples": 128,
+    "comparison": [
+      "unadapted direct-method Qwen scorer",
+      "trained adapter"
+    ],
+    "score": "average two orientation probability distributions, conditioned on observed winner; not full matchup predictions"
+  },
+  "primary": "mean three-class log loss",
+  "secondary": [
+    "method accuracy",
+    "per-method recall/precision with denominators",
+    "macro recall",
+    "Brier",
+    "submission true positives",
+    "paired corrected/regressed method predictions",
+    "orientation sensitivity"
+  ],
+  "screen": "Lower log loss and more correct method predictions with no reduction in correct submission predictions; all 3 classes must occur. Passing justifies larger training study, not promotion.",
+  "rules": [
+    "No validation examples in training; no 2026 fights in either split",
+    "No adjustment of learning rate, rank, weights or sample after seeing screen",
+    "Do not evaluate betting picks or winner accuracy using observed-winner training labels",
+    "No official model changes"
+  ],
+  "limitations": [
+    "Small sample and limited last-layer adaptation",
+    "Training on observed winner only cannot identify losing side counterfactual methods",
+    "Validation is development evidence, not independent prospective accuracy",
+    "Historical physical profiles and pretrained contamination limitations persist"
+  ]
+}

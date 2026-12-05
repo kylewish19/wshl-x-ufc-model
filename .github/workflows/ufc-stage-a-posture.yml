@@ -1,0 +1,19 @@
+name: UFC Stage A posture regression
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["src/wshlx_ufc/stage_a_posture.py", "tests/test_stage_a_posture.py", "src/wshlx_ufc/stage_a_markets.py", "tests/test_stage_a_markets.py", "src/wshlx_ufc/stage_a_assembly.py", "tests/test_stage_a_assembly.py", "src/wshlx_ufc/stage_b_frozen_audit.py", "tests/test_stage_b_frozen_audit.py", ".github/workflows/ufc-stage-a-posture.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  posture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_stage_a_posture.py tests/test_stage_a_markets.py tests/test_stage_a_assembly.py tests/test_stage_b_frozen_audit.py

@@ -1,0 +1,149 @@
+{
+  "schema": "WSHLX_OPPONENT_CONTEXT_RESEARCH_V1",
+  "observed_date": "2026-11-30",
+  "event_date": "2026-12-05",
+  "cutoff_exclusive": "2026-11-25",
+  "status": "WRITTEN_RESEARCH_ONLY",
+  "matchups": [
+    {
+      "fighters": [
+        "Mairon Santos",
+        "Akbar Abdullaev"
+      ],
+      "observations": [
+        {
+          "date": "2025-12-06",
+          "opponent": "Muhammad Naimov",
+          "result": "Santos R3 TKO",
+          "opponent_td_landed": 0,
+          "opponent_td_attempted": 5,
+          "sources": [
+            "https://fightingdata.com/fighters/mairon-santos/",
+            "https://www.ufc.com/news/prelim-results-ufc-323-dvalishvili-vs-yan-2-event-tonight-recaps-highlights-interviews"
+          ]
+        },
+        {
+          "date": "2025-03-08",
+          "opponent": "Francis Marshall",
+          "result": "Santos split decision",
+          "opponent_td_landed": 3,
+          "opponent_td_attempted": 5,
+          "sources": [
+            "https://fightingdata.com/fighters/mairon-santos/",
+            "https://www.ufc.com/news/prelim-results-highlights-winner-interviews-ufc-313-pereira-vs-ankalaev-t-mobile-arena-las-vegas"
+          ]
+        }
+      ],
+      "interpretation": "Variable takedown defense; small denominators. Do not infer that all regional pressure transfers to UFC or that no landed takedowns means no control."
+    },
+    {
+      "fighters": [
+        "Uran Satybaldiev",
+        "Ivan Gnizditskiy"
+      ],
+      "observations": [
+        {
+          "date": "2025-04-05",
+          "opponent": "Martin Buday",
+          "result": "Satybaldiev unanimous decision loss",
+          "sig_landed": 36,
+          "sig_absorbed": 58,
+          "opponent_control_seconds": 306,
+          "context": "Heavyweight debut, not directly transferable to light heavyweight",
+          "sources": [
+            "https://cagenightly.com/fights/martin-buday-vs-uran-satybaldiev-ufc-2025-04-05",
+            "https://www.ufc.com/news/main-card-results-highlights-winner-interviews-ufc-fight-night-emmett-vs-murphy-apex-las-vegas"
+          ]
+        },
+        {
+          "date": "2025-08-23",
+          "opponent": "Diyar Nurgozhay",
+          "result": "Satybaldiev R1 submission Ezekiel choke",
+          "source": "https://www.ufc.com/index.php/news/prelim-live-results-highlights-winner-interviews-recaps-ufc-fight-night-walker-vs-zhang-shanghai",
+          "video_url": "https://www.ufc.com/index.php/video/150492"
+        }
+      ],
+      "interpretation": "Verified specific submission pathway, not enough to estimate opponent-specific conversion; prior heavyweight decision contextualized."
+    },
+    {
+      "fighters": [
+        "Pavel Andrusca",
+        "Mahammadali Osmanli"
+      ],
+      "observations": [
+        {
+          "date": "2026-09-05",
+          "opponent": "Nathaniel Wood",
+          "result": "Andrusca unanimous decision",
+          "td_landed": 4,
+          "td_attempted": 19,
+          "control_seconds": 366,
+          "sig_landed": 50,
+          "sig_absorbed": 28,
+          "sources": [
+            "https://www.ufcalendar.com/events/ufc-fight-night-2026-09-05/nathaniel-wood-vs-pavel-andrusca",
+            "https://cagenightly.com/fights/nathaniel-wood-vs-pavel-andrusca-ufc-2026-09-05",
+            "https://www.ufc.com/index.php/news/ufc-paris-prelim-results-hooker-vs-parnasse"
+          ]
+        }
+      ],
+      "interpretation": "High attempt volume, low completion in one fight. Control and submission exposure are distinct; keep Osmanli exhibition evidence separate. Debut was featherweight; confirm current division."
+    },
+    {
+      "fighters": [
+        "Modestino Rodrigues",
+        "Matthieu Duclos"
+      ],
+      "observations": [
+        {
+          "date": "2026-09-05",
+          "opponent": "Luis Felipe Dias",
+          "result": "Duclos KO R1 4:35",
+          "source": "https://www.ufc.com/news/ufc-paris-official-scorecards-hooker-vs-parnasse"
+        }
+      ],
+      "interpretation": "One UFC finish and prior regional losses do not establish stable durability; both fighters have knockout losses in pinned history. Need full-round and loss footage."
+    },
+    {
+      "fighters": [
+        "Anvarbek Daniyalbekov",
+        "Robert Bryczek"
+      ],
+      "observations": [
+        {
+          "date": "2026-09-26",
+          "opponent": "Rodolfo Vieira",
+          "result": "Bryczek unanimous decision loss",
+          "sig_landed": 37,
+          "sig_absorbed": 24,
+          "opponent_control_seconds": 652,
+          "sources": [
+            "https://cagenightly.com/fights/rodolfo-vieira-vs-robert-bryczek-ufc-2026-09-26",
+            "https://www.ufc.com/index.php/news/ufc-fight-night-rosas-jr-vs-barcelos-official-scorecards"
+          ]
+        },
+        {
+          "date": "2026-05-02",
+          "opponent": "Cam Rowston",
+          "result": "Bryczek unanimous decision loss",
+          "source": "https://www.ufc.com/news/ufc-perth-official-scorecards-della-maddalena-vs-prates-judges"
+        },
+        {
+          "date": "2025-09-06",
+          "opponent": "Brad Tavares",
+          "result": "Bryczek R3 TKO win",
+          "source": "https://www.ufc.com/news/prelim-live-results-fight-recaps-highlights-winner-interviews-ufc-fight-night-imavov-vs-borralho-paris"
+        }
+      ],
+      "interpretation": "Survived all four UFC bouts without being finished; three losses by decision. Control vulnerability against Vieira is not automatic evidence of vulnerability against Daniyalbekov's specific style. Do not convert absence of conventional KO/SUB losses into invulnerability."
+    }
+  ],
+  "limitations": [
+    "Individual historical bout totals from secondary sources are written evidence only and may share underlying UFCStats feeds; reconcile pinned archive before any use as feature inputs.",
+    "No aggregate current profile stats or betting prices used; odds-related search results excluded.",
+    "No video visually reviewed; no manual probability, training change, model promotion, official lineup attestation or forecast."
+  ],
+  "actual_predictions": 0,
+  "visual_reviews_completed": 0,
+  "model_inputs_changed": false
+}

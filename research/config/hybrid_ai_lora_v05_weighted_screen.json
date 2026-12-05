@@ -1,0 +1,54 @@
+{
+  "schema": "WSHLX_HYBRID_LORA_V05_WEIGHTED_SCREEN_V1",
+  "status": "RESEARCH_ONLY",
+  "decision_basis": "v0.4 run 47523278616 failed acceptance screen; 0/12 submission recognition; always-DEC 34/64 versus adapter 19/64.",
+  "training": {
+    "reference_config": "research/config/hybrid_ai_lora_v04_screen.json",
+    "corpus_sha256": "1749a86cffca279d574761e6162084ccc083c355a1c3210ddd811698c5d2e848",
+    "sample": "Same 96 grouped fights and exact deterministic order as v0.4",
+    "fresh_adapter": true,
+    "seed": 604,
+    "epochs": 1,
+    "rank": 4,
+    "alpha": 8,
+    "target": "last layer q_proj and v_proj",
+    "learning_rate": 0.0001,
+    "gradient_clip": 1,
+    "optimizer": "AdamW; no weight decay",
+    "changed_variable": "Multiply each fight's two-orientation mean restricted three-label cross entropy by n/(3*class_count) from selected training fights. No weighting by validation labels.",
+    "expected_training_counts": {
+      "KO": 34,
+      "SUB": 18,
+      "DEC": 44
+    }
+  },
+  "validation": {
+    "source": "same 2025 corpus hash 820ccb3591080469aa506cabf0a4d4b0eb1777b0ad176d58dac435ade6ae7d72",
+    "sample": "Next 64 grouped fight IDs, indices 64:128 ordered by SHA256('604|validation|'+fight_id). Disjoint from first 64. No outcome-based selection or resampling.",
+    "arms": [
+      "base Qwen",
+      "v0.4 unweighted adapter",
+      "v0.5 weighted adapter",
+      "constant training sample class prior (34/96,18/96,44/96)"
+    ],
+    "primary": "mean three-class log loss",
+    "secondary": [
+      "correct methods",
+      "macro recall",
+      "submission recall/precision and counts",
+      "Brier",
+      "paired corrected/regressed vs v0.4"
+    ],
+    "screen": "For further training study: v0.5 must lower log loss and improve correct method count versus both base and v0.4, increase correct SUB count vs v0.4, and beat constant prior on log loss and hard accuracy. No promotion even if passed."
+  },
+  "rules": [
+    "Only observed winner supplied; not winner+method prediction",
+    "All 2026 outcomes excluded",
+    "No changes after validation results; no use of old 64 for scoring or tuning",
+    "No production, official picks or betting authorization"
+  ],
+  "limitations": [
+    "Small training sample; limited adapter capacity; possible pretrained contamination and historical physical profile limitations",
+    "Class weighting can distort natural outcome probabilities; do not interpret outputs as calibrated probabilities"
+  ]
+}

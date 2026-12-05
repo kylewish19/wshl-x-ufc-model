@@ -1,0 +1,250 @@
+{
+  "folds": {
+    "2024": {
+      "train": 1488,
+      "validation": 495,
+      "test": 504,
+      "models": {
+        "static_risk": {
+          "C": 0.005,
+          "validation_joint_logloss": {
+            "0.005": 2.256753321075553,
+            "0.025": 2.3120900731421345
+          }
+        },
+        "round_conditioned_risk": {
+          "C": 0.005,
+          "validation_joint_logloss": {
+            "0.005": 2.256131952585398,
+            "0.025": 2.313351610001505
+          }
+        }
+      }
+    },
+    "2025": {
+      "train": 1992,
+      "validation": 504,
+      "test": 510,
+      "models": {
+        "static_risk": {
+          "C": 0.005,
+          "validation_joint_logloss": {
+            "0.005": 2.125469047156837,
+            "0.025": 2.161606333487972
+          }
+        },
+        "round_conditioned_risk": {
+          "C": 0.005,
+          "validation_joint_logloss": {
+            "0.005": 2.1333137064305263,
+            "0.025": 2.1717881061898816
+          }
+        }
+      }
+    },
+    "2026": {
+      "train": 2502,
+      "validation": 510,
+      "test": 483,
+      "models": {
+        "static_risk": {
+          "C": 0.005,
+          "validation_joint_logloss": {
+            "0.005": 2.1105933802119514,
+            "0.025": 2.1228445531185676
+          }
+        },
+        "round_conditioned_risk": {
+          "C": 0.005,
+          "validation_joint_logloss": {
+            "0.005": 2.1142682756654247,
+            "0.025": 2.1298329126692934
+          }
+        }
+      }
+    }
+  },
+  "summary": {
+    "round_conditioned_risk": {
+      "n": 1497,
+      "scores": {
+        "joint_logloss": 2.1518536974301523,
+        "joint_hit": 0.2899131596526386,
+        "round_logloss": 1.199476722953402,
+        "round_hit": 0.5036740146960588,
+        "six_logloss": 1.6197955863471731,
+        "winner_hit": 0.5985303941215765,
+        "winner_method_hit": 0.32064128256513025
+      },
+      "round_confusion": {
+        "1": {
+          "1": 97,
+          "2": 49,
+          "3": 15,
+          "4": 1,
+          "5": 1,
+          "GTD": 72
+        },
+        "2": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "GTD": 3
+        },
+        "3": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "GTD": 1
+        },
+        "GTD": {
+          "1": 298,
+          "2": 177,
+          "3": 111,
+          "4": 8,
+          "5": 6,
+          "GTD": 657
+        }
+      },
+      "binary_markets": {
+        "n": 9574,
+        "hits": 6543,
+        "log_loss": 0.583926886159238,
+        "brier": 0.2003903463544293
+      },
+      "by_year": {
+        "2024": {
+          "joint_logloss": 2.1333137064305263,
+          "round_logloss": 1.1795474140694548,
+          "round_hit": 0.5257936507936508,
+          "winner_method_hit": 0.3273809523809524
+        },
+        "2025": {
+          "joint_logloss": 2.1142682756654247,
+          "round_logloss": 1.1681417836025976,
+          "round_hit": 0.5235294117647059,
+          "winner_method_hit": 0.32941176470588235
+        },
+        "2026": {
+          "joint_logloss": 2.2108862451813382,
+          "round_logloss": 1.2533591054511652,
+          "round_hit": 0.45962732919254656,
+          "winner_method_hit": 0.30434782608695654
+        }
+      }
+    },
+    "static_risk": {
+      "n": 1497,
+      "scores": {
+        "joint_logloss": 2.1486168037961506,
+        "joint_hit": 0.2892451569806279,
+        "round_logloss": 1.1967998295953433,
+        "round_hit": 0.5050100200400801,
+        "six_logloss": 1.6183169576818712,
+        "winner_hit": 0.5991983967935872,
+        "winner_method_hit": 0.3246492985971944
+      },
+      "round_confusion": {
+        "1": {
+          "1": 98,
+          "2": 49,
+          "3": 18,
+          "4": 2,
+          "5": 1,
+          "GTD": 74
+        },
+        "2": {
+          "1": 1,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0,
+          "GTD": 1
+        },
+        "GTD": {
+          "1": 297,
+          "2": 177,
+          "3": 108,
+          "4": 7,
+          "5": 6,
+          "GTD": 658
+        }
+      },
+      "binary_markets": {
+        "n": 9574,
+        "hits": 6547,
+        "log_loss": 0.581933280952801,
+        "brier": 0.19957737583076562
+      },
+      "by_year": {
+        "2024": {
+          "joint_logloss": 2.125469047156837,
+          "round_logloss": 1.1737656624634787,
+          "round_hit": 0.5297619047619048,
+          "winner_method_hit": 0.3253968253968254
+        },
+        "2025": {
+          "joint_logloss": 2.1105933802119514,
+          "round_logloss": 1.1650493918291052,
+          "round_hit": 0.5254901960784314,
+          "winner_method_hit": 0.3431372549019608
+        },
+        "2026": {
+          "joint_logloss": 2.212919941216764,
+          "round_logloss": 1.2543607892128192,
+          "round_hit": 0.4575569358178054,
+          "winner_method_hit": 0.30434782608695654
+        }
+      }
+    }
+  },
+  "validation": {
+    "source_commit": "7d11a600f2a53cf8983ed6b9b27178a4b202e973",
+    "run_id": 46540115334,
+    "job_id": 142276279105,
+    "unit_tests": 4,
+    "artifact_id": 15434449779,
+    "archive_sha256": "65ff2339cbbea9354b9008ee01c983fca860f3c8ef61889b491b69d8748d4d4d",
+    "archive_bytes_verified": true,
+    "internal_csv_sha256_verified": true,
+    "local_joint_rows_checked": 2994
+  },
+  "selected_fighter_method_audit": {
+    "actual": {
+      "KO": 507,
+      "SUB": 257,
+      "DEC": 733
+    },
+    "static_risk": {
+      "calls": {
+        "KO": 345,
+        "SUB": 110,
+        "DEC": 1042
+      },
+      "exact_hits": {
+        "KO": 108,
+        "SUB": 32,
+        "DEC": 346
+      }
+    },
+    "round_conditioned_risk": {
+      "calls": {
+        "KO": 344,
+        "SUB": 118,
+        "DEC": 1035
+      },
+      "exact_hits": {
+        "KO": 109,
+        "SUB": 34,
+        "DEC": 337
+      }
+    }
+  },
+  "decision": "RETAIN_STATIC_RISK_AS_RESEARCH_CANDIDATE_ONLY; NO_PRODUCTION_CHANGE",
+  "next": "Stop repeatedly tuning reused evaluation cohort. Prepare synthetic prospective timing evaluation and separate explicit freeze/registration only after validating runner, identity joins and data cutoff; do not modify existing official Stage A or registered arms.",
+  "limits": "Earlier-year fitted retrospective results on repeatedly inspected historical sample; no price data, no prospective results, no statistically established superiority. Local method audit uses original selected-fighter conditional method rule; no independent late-round recall improvement. Artifact byte and internal CSV digests checked in container during this turn."
+}

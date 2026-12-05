@@ -1,0 +1,85 @@
+name: UFC hybrid AI v0.1 historical diagnostic
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-v01-diagnostic.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  infer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 73eb057f615c05af7addeacc9f0cf56f532d5ab4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - run: |
+          echo 'cd37ef7c6cb7bd46c3b0e96035abe5afe574325dc42071d46d74bafcd4410294  /tmp/hybrid-inputs/inputs.json' | sha256sum -c -
+          test ! -e /tmp/hybrid-inputs/labels.json
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 accelerate==1.8.1
+          python tools/run_hybrid_ai_v01_diagnostic.py infer --inputs /tmp/hybrid-inputs --output /tmp/hybrid-predictions/predictions.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-historical-predictions
+          path: /tmp/hybrid-predictions/predictions.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+  grade:
+    needs: infer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 73eb057f615c05af7addeacc9f0cf56f532d5ab4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-labels
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-labels
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-historical-predictions
+          path: /tmp/hybrid-predictions
+      - run: |
+          echo 'cd37ef7c6cb7bd46c3b0e96035abe5afe574325dc42071d46d74bafcd4410294  /tmp/hybrid-inputs/inputs.json' | sha256sum -c -
+          echo '8d807f809610fa03a491079a83cab92c1d0c5a54e3b08197c184e04ed84d6223  /tmp/hybrid-labels/labels.json' | sha256sum -c -
+          python tools/run_hybrid_ai_v01_diagnostic.py grade --inputs /tmp/hybrid-inputs --predictions /tmp/hybrid-predictions/predictions.json --labels /tmp/hybrid-labels/labels.json --output /tmp/hybrid-grade/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-historical-grade
+          path: /tmp/hybrid-grade/report.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

@@ -1,0 +1,69 @@
+name: UFC Riyadh conditional replacement research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-replacement-conditional.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: riyadh-kopylov-conditional-2026-12-05
+  cancel-in-progress: false
+jobs:
+  conditional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b3b2a803ba172f5b34adffe9590a6cbdeb2d2721
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_stage_a_assembly.py tests/test_refreshed_lineup_gate.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: reference-identity-corrected-refit
+          run-id: '45656649064'
+          github-token: ${{ github.token }}
+          path: /tmp/refreshed-reference
+      - uses: actions/download-artifact@v4
+        with:
+          name: reference-corrected-method-offsets
+          run-id: '45656649131'
+          github-token: ${{ github.token }}
+          path: /tmp/refreshed-offsets
+      - uses: actions/download-artifact@v4
+        with:
+          name: historical-identity-corrected-refit
+          run-id: '45656649012'
+          github-token: ${{ github.token }}
+          path: /tmp/refreshed-historical
+      - run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          echo 'e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db' | sha256sum -c -
+          python tools/run_riyadh_replacement_conditional.py --output /tmp/replacement/predictions.json --reference /tmp/refreshed-reference --offsets /tmp/refreshed-offsets --historical /tmp/refreshed-historical
+          git diff --exit-code -- data artifacts research
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-replacement-conditional-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/replacement/
+          retention-days: 90
+          if-no-files-found: error
+          overwrite: false
+      - run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          d=json.load(open('/tmp/replacement/predictions.json'))
+          assert datetime.now(timezone.utc)<datetime.fromisoformat(d['first_fight_utc'])
+          assert d['official_stage_a_frozen'] is False and d['stage_b_eligible'] is False
+          PY
