@@ -1,0 +1,160 @@
+name: UFC hybrid AI v0.2 four-arm benchmark
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-v02-benchmark.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hybrid-ai-v02-locked-benchmark
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6bbae198dc08265a4c23e2d3ae38c1b5bd444c96
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py tests/test_hybrid_shard_recovery.py tests/test_hybrid_ai_v02.py tests/test_hybrid_ai_v02_benchmark.py
+  infer:
+    needs: gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include:
+          - {window: development, shard: 0}
+          - {window: development, shard: 1}
+          - {window: development, shard: 2}
+          - {window: development, shard: 3}
+          - {window: development, shard: 4}
+          - {window: development, shard: 5}
+          - {window: development, shard: 6}
+          - {window: evaluation, shard: 0}
+          - {window: evaluation, shard: 1}
+          - {window: evaluation, shard: 2}
+          - {window: evaluation, shard: 3}
+          - {window: evaluation, shard: 4}
+          - {window: evaluation, shard: 5}
+          - {window: evaluation, shard: 6}
+          - {window: evaluation, shard: 7}
+          - {window: evaluation, shard: 8}
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      WINDOW: ${{ matrix.window }}
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6bbae198dc08265a4c23e2d3ae38c1b5bd444c96
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-inputs
+          run-id: '47486084066'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - run: |
+          test ! -e /tmp/hybrid-inputs/labels.json
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 accelerate==1.8.1
+          python tools/run_hybrid_ai_v02_benchmark.py infer --window "$WINDOW" --index "$SHARD" --inputs /tmp/hybrid-inputs --output "/tmp/shard/shard-$SHARD.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-shard-${{ matrix.shard }}
+          path: /tmp/shard/shard-${{ matrix.shard }}.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+  merge:
+    needs: infer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        window: [development,evaluation]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6bbae198dc08265a4c23e2d3ae38c1b5bd444c96
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-inputs
+          run-id: '47486084066'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hybrid-ai-v02-${{ matrix.window }}-shard-*
+          merge-multiple: true
+          path: /tmp/shards
+      - run: python tools/run_hybrid_ai_v02_benchmark.py merge --window ${{ matrix.window }} --inputs /tmp/hybrid-inputs --shards /tmp/shards --output /tmp/hybrid-predictions/predictions.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-predictions
+          path: /tmp/hybrid-predictions/predictions.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+  grade:
+    needs: merge
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        window: [development,evaluation]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6bbae198dc08265a4c23e2d3ae38c1b5bd444c96
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-inputs
+          run-id: '47486084066'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-labels
+          run-id: '47486084066'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-labels
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-predictions
+          path: /tmp/hybrid-predictions
+      - run: python tools/run_hybrid_ai_v02_benchmark.py grade --window ${{ matrix.window }} --inputs /tmp/hybrid-inputs --predictions /tmp/hybrid-predictions/predictions.json --labels /tmp/hybrid-labels/labels.json --output /tmp/hybrid-grade/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-grade
+          path: /tmp/hybrid-grade/report.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
