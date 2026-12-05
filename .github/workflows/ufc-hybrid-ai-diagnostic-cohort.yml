@@ -1,0 +1,40 @@
+name: UFC hybrid AI historical diagnostic cohort
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-diagnostic-cohort.yml"]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ce37e8a78b38d8ee28b567c6e21ea29ada950732
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py
+      - run: python tools/prepare_hybrid_ai_v01_diagnostic.py --output /tmp/hybrid-diagnostic
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          path: |
+            /tmp/hybrid-diagnostic/inputs.json
+            /tmp/hybrid-diagnostic/manifest.json
+          if-no-files-found: error
+          overwrite: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-labels
+          path: /tmp/hybrid-diagnostic/labels.json
+          if-no-files-found: error
+          overwrite: false
