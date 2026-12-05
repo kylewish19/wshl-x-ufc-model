@@ -1,0 +1,151 @@
+name: UFC hybrid AI v0.1 sharded diagnostic recovery
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-v01-sharded-recovery.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: hybrid-ai-v01-diagnostic-recovery
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify original execution cancelled without published predictions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,urllib.request
+          base="https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/actions/runs/47478109816"
+          def get(url):
+              req=urllib.request.Request(url,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              return json.load(urllib.request.urlopen(req))
+          d=get(base)
+          assert d["status"]=="completed" and d["conclusion"]=="cancelled" and d["run_attempt"]==1
+          assert get(base+"/artifacts")["total_count"]==0
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: 5d7a12c84aa11f970c12a2c13f4f0bd9c84895be
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py tests/test_hybrid_shard_recovery.py
+  infer:
+    needs: gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        shard: [0,1,2,3]
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5d7a12c84aa11f970c12a2c13f4f0bd9c84895be
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - run: |
+          echo 'cd37ef7c6cb7bd46c3b0e96035abe5afe574325dc42071d46d74bafcd4410294  /tmp/hybrid-inputs/inputs.json' | sha256sum -c -
+          test ! -e /tmp/hybrid-inputs/labels.json
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 accelerate==1.8.1
+          python tools/recover_hybrid_ai_v01_sharded.py infer --index "$SHARD" --inputs /tmp/hybrid-inputs --output "/tmp/shard/shard-$SHARD.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-recovery-shard-${{ matrix.shard }}
+          path: /tmp/shard/shard-${{ matrix.shard }}.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+  merge:
+    needs: infer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5d7a12c84aa11f970c12a2c13f4f0bd9c84895be
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: hybrid-ai-v01-recovery-shard-*
+          merge-multiple: true
+          path: /tmp/shards
+      - run: python tools/recover_hybrid_ai_v01_sharded.py merge --inputs /tmp/hybrid-inputs --output /tmp/hybrid-predictions/predictions.json --shards /tmp/shards/shard-{0,1,2,3}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-recovery-predictions
+          path: /tmp/hybrid-predictions/predictions.json
+          if-no-files-found: error
+          overwrite: false
+  grade:
+    needs: merge
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5d7a12c84aa11f970c12a2c13f4f0bd9c84895be
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-labels
+          run-id: '47477737637'
+          github-token: ${{ github.token }}
+          path: /tmp/hybrid-labels
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-v01-recovery-predictions
+          path: /tmp/hybrid-predictions
+      - run: |
+          echo 'cd37ef7c6cb7bd46c3b0e96035abe5afe574325dc42071d46d74bafcd4410294  /tmp/hybrid-inputs/inputs.json' | sha256sum -c -
+          echo '8d807f809610fa03a491079a83cab92c1d0c5a54e3b08197c184e04ed84d6223  /tmp/hybrid-labels/labels.json' | sha256sum -c -
+          python tools/run_hybrid_ai_v01_diagnostic.py grade --inputs /tmp/hybrid-inputs --predictions /tmp/hybrid-predictions/predictions.json --labels /tmp/hybrid-labels/labels.json --output /tmp/hybrid-grade/report.json
+          python tools/analyze_hybrid_ai_v01_paired_errors.py --inputs /tmp/hybrid-inputs/inputs.json --labels /tmp/hybrid-labels/labels.json --predictions /tmp/hybrid-predictions/predictions.json --manifest /tmp/hybrid-inputs/manifest.json --output /tmp/hybrid-grade/paired-errors.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-recovery-grade
+          path: /tmp/hybrid-grade/
+          if-no-files-found: error
+          overwrite: false
