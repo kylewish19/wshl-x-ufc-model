@@ -89,7 +89,7 @@ def load_scorer():
                                                trust_remote_code=False)
     model = AutoModelForCausalLM.from_pretrained(
         MODEL_ID, revision=MODEL_REVISION, trust_remote_code=False,
-        torch_dtype=torch.float32, use_safetensors=True).eval()
+        torch_dtype=torch.bfloat16, low_cpu_mem_usage=True, use_safetensors=True).eval()
     ids = [tokenizer.encode(str(i), add_special_tokens=False) for i in range(1, 7)]
     if any(len(x) != 1 for x in ids) or len({x[0] for x in ids}) != 6:
         raise ValueError("Six distinct single-token labels required")
