@@ -1,0 +1,36 @@
+{
+  "schema": "WSHLX_HYBRID_BLEND_SENSITIVITY_V1",
+  "input_sha256": "cd37ef7c6cb7bd46c3b0e96035abe5afe574325dc42071d46d74bafcd4410294",
+  "ai_weight": 0.15,
+  "cohort_fights": 24,
+  "derivation": {
+    "winner_guaranteed_unchanged_if_baseline_probability_gt": 0.5882352941176471,
+    "method_guaranteed_unchanged_within_fixed_winner_if_joint_margin_gt": 0.17647058823529413
+  },
+  "groups": {
+    "all": {
+      "n": 24,
+      "winner_guaranteed_fixed": 16,
+      "winner_method_guaranteed_fixed": 5,
+      "joint_argmax_guaranteed_fixed": 5
+    },
+    "sparse_min_prior_bouts_lt_2": {
+      "n": 8,
+      "winner_guaranteed_fixed": 4,
+      "winner_method_guaranteed_fixed": 1,
+      "joint_argmax_guaranteed_fixed": 1
+    },
+    "established": {
+      "n": 16,
+      "winner_guaranteed_fixed": 12,
+      "winner_method_guaranteed_fixed": 4,
+      "joint_argmax_guaranteed_fixed": 4
+    }
+  },
+  "notes": [
+    "Calculated locally from hash-verified archived inputs; no labels opened.",
+    "Potential changes are upper bounds, not actual AI changes; any normalized six-outcome distribution allowed.",
+    "No adjustment to registered weight or predictions."
+  ],
+  "inference_run_id": 47478109816
+}
