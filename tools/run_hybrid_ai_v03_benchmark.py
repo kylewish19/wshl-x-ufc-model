@@ -13,7 +13,6 @@ from wshlx_ufc.hybrid_ai_v03 import METHODS, load_direct_scorer, score_both_winn
 WINDOW="april"
 prev.WINDOWS[WINDOW]=("2026-04-01","2026-05-01",48,4,"14031c23cc6a6fe7bd4f62a9894f1db1d03c723d4177141c3072e0812e888373","55df24a6a2c544562e284c3a5e578221dd6a567c5538fbdd3fa523139109faa3")
 SIZE=3
-prev.SIZE=SIZE
 ARMS=("baseline","hybrid","method_only","direct")
 require=prev.require
 write=prev.write
@@ -55,7 +54,12 @@ def check_direct(r):
         require(math.isclose(sum(r["direct"][k] for k in OUTCOMES if k[0]==side),sum(r["baseline"][k] for k in OUTCOMES if k[0]==side),rel_tol=0,abs_tol=1e-12),"Direct winner marginal drift")
 
 def combine(rows,parts):
-    merged=prev.combine(WINDOW,rows,parts)
+    old_size=prev.SIZE
+    try:
+        prev.SIZE=SIZE
+        merged=prev.combine(WINDOW,rows,parts)
+    finally:
+        prev.SIZE=old_size
     for r in merged["rows"]:check_direct(r)
     merged["schema"]="WSHLX_HYBRID_V03_PREDICTIONS_V1"
     return merged
