@@ -1,0 +1,1635 @@
+{
+  "schema": "WSHLX_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE_V1",
+  "event_date": "2026-12-05",
+  "review_date": "2026-12-07",
+  "source_runs": {
+    "stage_a": 46980347906,
+    "research": 46982426131,
+    "replacement": 46996382037,
+    "stage_b": 47531985219,
+    "chart_export": 47532405554
+  },
+  "frozen_stage_a_sha256": "4799df4a90711366d212bb0342f6323f5d5a051f301b3e18578e2b6a79709ba1",
+  "results_commit": "06039b73751f37559a2f86fb5ff224497ecd74d7",
+  "strict_original_13": {
+    "Reference": {
+      "n": 13,
+      "winner": 9,
+      "exact": 4,
+      "method_only": 4,
+      "double_chance": 6,
+      "ml_units": null,
+      "method_units": null,
+      "dc_units": null
+    },
+    "Historical": {
+      "n": 13,
+      "winner": 12,
+      "exact": 3,
+      "method_only": 3,
+      "double_chance": 12,
+      "ml_units": null,
+      "method_units": null,
+      "dc_units": null
+    },
+    "Unified": {
+      "n": 13,
+      "winner": 11,
+      "exact": 5,
+      "method_only": 5,
+      "double_chance": 10,
+      "ml_units": null,
+      "method_units": null,
+      "dc_units": null
+    },
+    "Refreshed Reference": {
+      "n": 13,
+      "winner": 6,
+      "exact": 1,
+      "method_only": 3
+    },
+    "Refreshed Historical": {
+      "n": 13,
+      "winner": 11,
+      "exact": 4,
+      "method_only": 4
+    },
+    "Refreshed Unified": {
+      "n": 13,
+      "winner": 11,
+      "exact": 6,
+      "method_only": 6
+    },
+    "Legacy": {
+      "n": 13,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 4
+    },
+    "Strict": {
+      "n": 13,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 4
+    },
+    "Round86": {
+      "n": 13,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    },
+    "Regional V5": {
+      "n": 13,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    }
+  },
+  "all_14_including_conditional": {
+    "Reference": {
+      "n": 14,
+      "winner": 10,
+      "exact": 4,
+      "method_only": 4,
+      "double_chance": 7,
+      "ml_units": null,
+      "method_units": null,
+      "dc_units": null
+    },
+    "Historical": {
+      "n": 14,
+      "winner": 12,
+      "exact": 3,
+      "method_only": 4,
+      "double_chance": 12,
+      "ml_units": null,
+      "method_units": null,
+      "dc_units": null
+    },
+    "Unified": {
+      "n": 14,
+      "winner": 11,
+      "exact": 5,
+      "method_only": 5,
+      "double_chance": 10,
+      "ml_units": null,
+      "method_units": null,
+      "dc_units": null
+    },
+    "Refreshed Reference": {
+      "n": 14,
+      "winner": 7,
+      "exact": 1,
+      "method_only": 3
+    },
+    "Refreshed Historical": {
+      "n": 14,
+      "winner": 11,
+      "exact": 4,
+      "method_only": 5
+    },
+    "Refreshed Unified": {
+      "n": 14,
+      "winner": 11,
+      "exact": 6,
+      "method_only": 7
+    },
+    "Legacy": {
+      "n": 14,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 5
+    },
+    "Strict": {
+      "n": 14,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 5
+    },
+    "Round86": {
+      "n": 14,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 7
+    },
+    "Regional V5": {
+      "n": 14,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    }
+  },
+  "timing_primary": {
+    "original_13": 9,
+    "all_14": 9
+  },
+  "stage_b_research_tiers": {
+    "top_5_best_bets": {
+      "wins": 5,
+      "losses": 0,
+      "units": 7.85,
+      "rows": [
+        {
+          "fight": 13,
+          "market": "Round 5 starts NO",
+          "odds": 186,
+          "hit": true,
+          "units": 1.86
+        },
+        {
+          "fight": 11,
+          "market": "Levan Chokheli ML",
+          "odds": 138,
+          "hit": true,
+          "units": 1.38
+        },
+        {
+          "fight": 3,
+          "market": "Pavel Andrusca SUB/DEC",
+          "odds": 175,
+          "hit": true,
+          "units": 1.75
+        },
+        {
+          "fight": 1,
+          "market": "GTD YES",
+          "odds": 172,
+          "hit": true,
+          "units": 1.72
+        },
+        {
+          "fight": 5,
+          "market": "Round 2 starts YES",
+          "odds": 114,
+          "hit": true,
+          "units": 1.14
+        }
+      ]
+    },
+    "top_5_longshots": {
+      "wins": 2,
+      "losses": 3,
+      "units": 10,
+      "rows": [
+        {
+          "fight": 3,
+          "market": "Pavel Andrusca SUB",
+          "odds": 2000,
+          "hit": false,
+          "units": -1
+        },
+        {
+          "fight": 10,
+          "market": "Mairon Santos KO_TKO/SUB",
+          "odds": 500,
+          "hit": true,
+          "units": 5
+        },
+        {
+          "fight": 13,
+          "market": "Round 2 starts NO",
+          "odds": 740,
+          "hit": false,
+          "units": -1
+        },
+        {
+          "fight": 11,
+          "market": "Levan Chokheli DEC",
+          "odds": 800,
+          "hit": true,
+          "units": 8
+        },
+        {
+          "fight": 5,
+          "market": "Modestino Rodrigues SUB",
+          "odds": 1700,
+          "hit": false,
+          "units": -1
+        }
+      ]
+    }
+  },
+  "official_approved_wagers": 0,
+  "official_units": 0,
+  "unit_assumption": "Hypothetical flat 1u risk per frozen selection at user screenshot prices; no timestamp verification, not actual wager profit. DC selected as top two joint methods of each model's own winner.",
+  "outcomes": [
+    {
+      "fight_no": 1,
+      "actual": [
+        "A",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "KO"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "B",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "B",
+          "DEC"
+        ],
+        "Strict": [
+          "B",
+          "DEC"
+        ],
+        "Round86": [
+          "B",
+          "DEC"
+        ],
+        "Regional V5": [
+          "B",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Anvarbek Daniyalbekov ML",
+          "method_odds": "Anvarbek Daniyalbekov KO_TKO",
+          "dc_odds": "Anvarbek Daniyalbekov SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Anvarbek Daniyalbekov ML",
+          "method_odds": "Anvarbek Daniyalbekov KO_TKO",
+          "dc_odds": "Anvarbek Daniyalbekov KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Anvarbek Daniyalbekov ML",
+          "method_odds": "Anvarbek Daniyalbekov KO_TKO",
+          "dc_odds": "Anvarbek Daniyalbekov KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 2,
+      "actual": [
+        "B",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "KO"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "B",
+          "DEC"
+        ],
+        "Strict": [
+          "B",
+          "DEC"
+        ],
+        "Round86": [
+          "B",
+          "DEC"
+        ],
+        "Regional V5": [
+          "B",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Marco Tulio ML",
+          "method_odds": "Marco Tulio KO_TKO",
+          "dc_odds": "Marco Tulio SUB/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Marco Tulio ML",
+          "method_odds": "Marco Tulio KO_TKO",
+          "dc_odds": "Marco Tulio KO_TKO/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Marco Tulio ML",
+          "method_odds": "Marco Tulio KO_TKO",
+          "dc_odds": "Marco Tulio KO_TKO/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 3,
+      "actual": [
+        "A",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "DEC"
+        ],
+        "Historical": [
+          "A",
+          "SUB"
+        ],
+        "Unified": [
+          "A",
+          "DEC"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "SUB"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "DEC"
+        ],
+        "Legacy": [
+          "A",
+          "DEC"
+        ],
+        "Strict": [
+          "A",
+          "DEC"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "DEC",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Pavel Andrusca ML",
+          "method_odds": "Pavel Andrusca DEC",
+          "dc_odds": "Pavel Andrusca KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Pavel Andrusca ML",
+          "method_odds": "Pavel Andrusca SUB",
+          "dc_odds": "Pavel Andrusca KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "DEC",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Pavel Andrusca ML",
+          "method_odds": "Pavel Andrusca DEC",
+          "dc_odds": "Pavel Andrusca SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 4,
+      "actual": [
+        "B",
+        "SUB"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "DEC"
+        ],
+        "Historical": [
+          "B",
+          "SUB"
+        ],
+        "Unified": [
+          "B",
+          "SUB"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "DEC"
+        ],
+        "Refreshed Historical": [
+          "B",
+          "SUB"
+        ],
+        "Refreshed Unified": [
+          "B",
+          "SUB"
+        ],
+        "Legacy": [
+          "B",
+          "SUB"
+        ],
+        "Strict": [
+          "B",
+          "SUB"
+        ],
+        "Round86": [
+          "B",
+          "SUB"
+        ],
+        "Regional V5": [
+          "B",
+          "SUB"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "DEC",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Bruno Silva ML",
+          "method_odds": "Bruno Silva DEC",
+          "dc_odds": "Bruno Silva KO_TKO/SUB",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "B",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Jafel Filho ML",
+          "method_odds": "Jafel Filho SUB",
+          "dc_odds": "Jafel Filho SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        },
+        {
+          "side": "B",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Jafel Filho ML",
+          "method_odds": "Jafel Filho SUB",
+          "dc_odds": "Jafel Filho SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": false
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 5,
+      "actual": [
+        "B",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "B",
+          "KO"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "B",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "B",
+          "KO"
+        ],
+        "Strict": [
+          "B",
+          "KO"
+        ],
+        "Round86": [
+          "B",
+          "KO"
+        ],
+        "Regional V5": [
+          "B",
+          "KO"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Modestino Rodrigues ML",
+          "method_odds": "Modestino Rodrigues KO_TKO",
+          "dc_odds": "Modestino Rodrigues SUB/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "B",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Matthieu Duclos ML",
+          "method_odds": "Matthieu Duclos KO_TKO",
+          "dc_odds": "Matthieu Duclos KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Modestino Rodrigues ML",
+          "method_odds": "Modestino Rodrigues KO_TKO",
+          "dc_odds": "Modestino Rodrigues KO_TKO/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        }
+      ],
+      "timing": {
+        "key": "GTD_NO",
+        "hit": false
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 6,
+      "actual": [
+        "B",
+        "KO"
+      ],
+      "picks": {
+        "Reference": [
+          "B",
+          "KO"
+        ],
+        "Historical": [
+          "B",
+          "KO"
+        ],
+        "Unified": [
+          "B",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "DEC"
+        ],
+        "Refreshed Historical": [
+          "B",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "B",
+          "KO"
+        ],
+        "Legacy": [
+          "A",
+          "DEC"
+        ],
+        "Strict": [
+          "A",
+          "DEC"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "B",
+          "method": "KO",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Elves Brener ML",
+          "method_odds": "Elves Brener KO_TKO",
+          "dc_odds": "Elves Brener KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        },
+        {
+          "side": "B",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Elves Brener ML",
+          "method_odds": "Elves Brener KO_TKO",
+          "dc_odds": "Elves Brener KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        },
+        {
+          "side": "B",
+          "method": "KO",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Elves Brener ML",
+          "method_odds": "Elves Brener KO_TKO",
+          "dc_odds": "Elves Brener KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 7,
+      "actual": [
+        "A",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "SUB"
+        ],
+        "Historical": [
+          "A",
+          "SUB"
+        ],
+        "Unified": [
+          "A",
+          "SUB"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "SUB"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "SUB"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "SUB"
+        ],
+        "Legacy": [
+          "A",
+          "SUB"
+        ],
+        "Strict": [
+          "A",
+          "SUB"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "SUB"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Abdul Hussein ML",
+          "method_odds": "Abdul Hussein SUB",
+          "dc_odds": "Abdul Hussein KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Abdul Hussein ML",
+          "method_odds": "Abdul Hussein SUB",
+          "dc_odds": "Abdul Hussein SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Abdul Hussein ML",
+          "method_odds": "Abdul Hussein SUB",
+          "dc_odds": "Abdul Hussein SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 8,
+      "actual": [
+        "A",
+        "KO"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "SUB"
+        ],
+        "Unified": [
+          "A",
+          "SUB"
+        ],
+        "Refreshed Reference": [
+          "B",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "SUB"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "A",
+          "DEC"
+        ],
+        "Strict": [
+          "A",
+          "DEC"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Uran Satybaldiev ML",
+          "method_odds": "Uran Satybaldiev KO_TKO",
+          "dc_odds": "Uran Satybaldiev SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Uran Satybaldiev ML",
+          "method_odds": "Uran Satybaldiev SUB",
+          "dc_odds": "Uran Satybaldiev KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Uran Satybaldiev ML",
+          "method_odds": "Uran Satybaldiev SUB",
+          "dc_odds": "Uran Satybaldiev KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "GTD_NO",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 9,
+      "actual": [
+        "A",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "SUB"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "DEC"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "A",
+          "SUB"
+        ],
+        "Strict": [
+          "A",
+          "SUB"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Magomed Tuchalov ML",
+          "method_odds": "Magomed Tuchalov KO_TKO",
+          "dc_odds": "Magomed Tuchalov SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Magomed Tuchalov ML",
+          "method_odds": "Magomed Tuchalov SUB",
+          "dc_odds": "Magomed Tuchalov KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Magomed Tuchalov ML",
+          "method_odds": "Magomed Tuchalov KO_TKO",
+          "dc_odds": "Magomed Tuchalov KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": false
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 10,
+      "actual": [
+        "A",
+        "KO"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "DEC"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "DEC"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "A",
+          "DEC"
+        ],
+        "Strict": [
+          "A",
+          "DEC"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Mairon Santos ML",
+          "method_odds": "Mairon Santos KO_TKO",
+          "dc_odds": "Mairon Santos KO_TKO/SUB",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "DEC",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Mairon Santos ML",
+          "method_odds": "Mairon Santos DEC",
+          "dc_odds": "Mairon Santos KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Mairon Santos ML",
+          "method_odds": "Mairon Santos KO_TKO",
+          "dc_odds": "Mairon Santos KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": false
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 11,
+      "actual": [
+        "A",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "KO"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "A",
+          "KO"
+        ],
+        "Strict": [
+          "A",
+          "KO"
+        ],
+        "Round86": [
+          "A",
+          "KO"
+        ],
+        "Regional V5": [
+          "A",
+          "KO"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Levan Chokheli ML",
+          "method_odds": "Levan Chokheli KO_TKO",
+          "dc_odds": "Levan Chokheli SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Levan Chokheli ML",
+          "method_odds": "Levan Chokheli KO_TKO",
+          "dc_odds": "Levan Chokheli KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Levan Chokheli ML",
+          "method_odds": "Levan Chokheli KO_TKO",
+          "dc_odds": "Levan Chokheli KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "GTD_NO",
+        "hit": false
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 12,
+      "actual": [
+        "A",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "A",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "KO"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "B",
+          "DEC"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "A",
+          "KO"
+        ],
+        "Strict": [
+          "A",
+          "KO"
+        ],
+        "Round86": [
+          "A",
+          "KO"
+        ],
+        "Regional V5": [
+          "A",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Luke Riley ML",
+          "method_odds": "Luke Riley KO_TKO",
+          "dc_odds": "Luke Riley SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Luke Riley ML",
+          "method_odds": "Luke Riley KO_TKO",
+          "dc_odds": "Luke Riley KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Luke Riley ML",
+          "method_odds": "Luke Riley KO_TKO",
+          "dc_odds": "Luke Riley KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "OVER_1.5",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 13,
+      "actual": [
+        "A",
+        "KO"
+      ],
+      "picks": {
+        "Reference": [
+          "B",
+          "SUB"
+        ],
+        "Historical": [
+          "A",
+          "KO"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "B",
+          "SUB"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "KO"
+        ],
+        "Legacy": [
+          "B",
+          "DEC"
+        ],
+        "Strict": [
+          "B",
+          "DEC"
+        ],
+        "Round86": [
+          "B",
+          "DEC"
+        ],
+        "Regional V5": [
+          "B",
+          "DEC"
+        ]
+      },
+      "primary": [
+        {
+          "side": "B",
+          "method": "SUB",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": "Yaroslav Amosov ML",
+          "method_odds": "Yaroslav Amosov SUB",
+          "dc_odds": "Yaroslav Amosov KO_TKO/SUB",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Ian Machado Garry ML",
+          "method_odds": "Ian Machado Garry KO_TKO",
+          "dc_odds": "Ian Machado Garry KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Ian Machado Garry ML",
+          "method_odds": "Ian Machado Garry KO_TKO",
+          "dc_odds": "Ian Machado Garry KO_TKO/DEC",
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        }
+      ],
+      "timing": {
+        "key": "GTD_NO",
+        "hit": true
+      },
+      "conditional": false
+    },
+    {
+      "fight_no": 14,
+      "actual": [
+        "B",
+        "DEC"
+      ],
+      "picks": {
+        "Reference": [
+          "B",
+          "KO"
+        ],
+        "Historical": [
+          "A",
+          "DEC"
+        ],
+        "Unified": [
+          "A",
+          "KO"
+        ],
+        "Refreshed Reference": [
+          "B",
+          "KO"
+        ],
+        "Refreshed Historical": [
+          "A",
+          "DEC"
+        ],
+        "Refreshed Unified": [
+          "A",
+          "DEC"
+        ],
+        "Legacy": [
+          "A",
+          "DEC"
+        ],
+        "Strict": [
+          "A",
+          "DEC"
+        ],
+        "Round86": [
+          "A",
+          "DEC"
+        ],
+        "Regional V5": [
+          "A",
+          "KO"
+        ]
+      },
+      "primary": [
+        {
+          "side": "B",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": "Roman Kopylov ML",
+          "method_odds": "Roman Kopylov KO_TKO",
+          "dc_odds": "Roman Kopylov SUB/DEC",
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "DEC",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Israel Adesanya ML",
+          "method_odds": "Israel Adesanya DEC",
+          "dc_odds": "Israel Adesanya KO_TKO/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        },
+        {
+          "side": "A",
+          "method": "KO",
+          "dc": [
+            "DEC",
+            "KO"
+          ],
+          "ml_odds": "Israel Adesanya ML",
+          "method_odds": "Israel Adesanya KO_TKO",
+          "dc_odds": "Israel Adesanya KO_TKO/DEC",
+          "winner_hit": false,
+          "exact_hit": false,
+          "dc_hit": false
+        }
+      ],
+      "timing": {
+        "key": "GTD_NO",
+        "hit": false
+      },
+      "conditional": true
+    }
+  ],
+  "limitations": [
+    "Main event only conditional; not official prospective sample.",
+    "Research panel seven configurations not individually priced.",
+    "No training ingestion until primary detailed stats reconcile.",
+    "Chart export uses frozen picks and rounded probabilities; DC chosen using rounded joint values."
+  ]
+}
