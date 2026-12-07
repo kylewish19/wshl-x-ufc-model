@@ -1,0 +1,40 @@
+name: UFC December 5 method offsets refit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-dec05-method-offsets.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  offsets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ea8a6af5e5712d05ae0566ec4993e2f5cc3d3795
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: identity-safe-history-through-dec05
+          run-id: '47936202141'
+          github-token: ${{ github.token }}
+          path: /tmp/history-dec05
+      - run: python tools/refit_dec05_method_offsets.py --dataset /tmp/history-dec05 --output /tmp/offsets
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dec05-reference-method-offsets
+          path: /tmp/offsets/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
