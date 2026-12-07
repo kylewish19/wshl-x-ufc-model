@@ -1,0 +1,797 @@
+{
+  "schema": "WSHLX_RIYADH_METHOD_ERROR_DECOMPOSITION_V1",
+  "source_grade_commit": "1853f684d0821b11899b01669d54dac1f9f2244c",
+  "source_chart_run": 47532405554,
+  "conditional_replacement_included": true,
+  "method_counts_and_errors": {
+    "Reference": {
+      "predicted_methods": {
+        "KO": 10,
+        "SUB": 2,
+        "DEC": 2
+      },
+      "actual_methods": {
+        "KO": 4,
+        "SUB": 1,
+        "DEC": 9
+      },
+      "correct_winner_wrong_method": [
+        1,
+        7,
+        9,
+        11,
+        12,
+        14
+      ],
+      "wrong_winner": [
+        2,
+        4,
+        5,
+        13
+      ],
+      "decision_correct_given_winner": 1,
+      "decision_winner_correct": 7,
+      "mean_method_joint_finish": 0.7125857142857143,
+      "mean_timing_finish_paired": 0.5890076923076923,
+      "mean_method_finish_paired": 0.7206,
+      "actual_finish_paired": 0.3076923076923077,
+      "paired_n": 13,
+      "method_finish_brier": 0.38372433076923074,
+      "timing_finish_brier": 0.31392555615384615,
+      "rows": [
+        {
+          "n": 1,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7179,
+          "timing_finish": 0.5113,
+          "actual_finish": 0
+        },
+        {
+          "n": 2,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.6696000000000001,
+          "timing_finish": 0.5871999999999999,
+          "actual_finish": 0
+        },
+        {
+          "n": 3,
+          "pick": [
+            "A",
+            "DEC"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6313000000000001,
+          "timing_finish": 0.5045000000000001,
+          "actual_finish": 0
+        },
+        {
+          "n": 4,
+          "pick": [
+            "A",
+            "DEC"
+          ],
+          "actual": [
+            "B",
+            "SUB"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.6084,
+          "timing_finish": null,
+          "actual_finish": 1
+        },
+        {
+          "n": 5,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.8436000000000001,
+          "timing_finish": 0.7502,
+          "actual_finish": 0
+        },
+        {
+          "n": 6,
+          "pick": [
+            "B",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6516000000000001,
+          "timing_finish": 0.449,
+          "actual_finish": 1
+        },
+        {
+          "n": 7,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6638999999999999,
+          "timing_finish": 0.43439999999999995,
+          "actual_finish": 0
+        },
+        {
+          "n": 8,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.7837000000000001,
+          "timing_finish": 0.6429,
+          "actual_finish": 1
+        },
+        {
+          "n": 9,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7034,
+          "timing_finish": 0.6091,
+          "actual_finish": 0
+        },
+        {
+          "n": 10,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6706,
+          "timing_finish": 0.498,
+          "actual_finish": 1
+        },
+        {
+          "n": 11,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6814,
+          "timing_finish": 0.6395000000000001,
+          "actual_finish": 0
+        },
+        {
+          "n": 12,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7295,
+          "timing_finish": 0.5775,
+          "actual_finish": 0
+        },
+        {
+          "n": 13,
+          "pick": [
+            "B",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.8043,
+          "timing_finish": 0.6931999999999999,
+          "actual_finish": 1
+        },
+        {
+          "n": 14,
+          "pick": [
+            "B",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.817,
+          "timing_finish": 0.7603,
+          "actual_finish": 0
+        }
+      ]
+    },
+    "Historical": {
+      "predicted_methods": {
+        "KO": 7,
+        "SUB": 5,
+        "DEC": 2
+      },
+      "actual_methods": {
+        "KO": 4,
+        "SUB": 1,
+        "DEC": 9
+      },
+      "correct_winner_wrong_method": [
+        1,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "wrong_winner": [
+        2,
+        14
+      ],
+      "decision_correct_given_winner": 0,
+      "decision_winner_correct": 7,
+      "mean_method_joint_finish": 0.6584071428571427,
+      "mean_timing_finish_paired": 0.6121923076923077,
+      "mean_method_finish_paired": 0.6593230769230769,
+      "actual_finish_paired": 0.3076923076923077,
+      "paired_n": 13,
+      "method_finish_brier": 0.3484947138461539,
+      "timing_finish_brier": 0.3041777084615384,
+      "rows": [
+        {
+          "n": 1,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6387,
+          "timing_finish": 0.6384000000000001,
+          "actual_finish": 0
+        },
+        {
+          "n": 2,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.6721,
+          "timing_finish": 0.6960999999999999,
+          "actual_finish": 0
+        },
+        {
+          "n": 3,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.5810000000000001,
+          "timing_finish": 0.3775,
+          "actual_finish": 0
+        },
+        {
+          "n": 4,
+          "pick": [
+            "B",
+            "SUB"
+          ],
+          "actual": [
+            "B",
+            "SUB"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6465000000000001,
+          "timing_finish": null,
+          "actual_finish": 1
+        },
+        {
+          "n": 5,
+          "pick": [
+            "B",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7106000000000001,
+          "timing_finish": 0.7877,
+          "actual_finish": 0
+        },
+        {
+          "n": 6,
+          "pick": [
+            "B",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6454,
+          "timing_finish": 0.5887,
+          "actual_finish": 1
+        },
+        {
+          "n": 7,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.5969,
+          "timing_finish": 0.4021,
+          "actual_finish": 0
+        },
+        {
+          "n": 8,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7683,
+          "timing_finish": 0.6945,
+          "actual_finish": 1
+        },
+        {
+          "n": 9,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7335,
+          "timing_finish": 0.4988,
+          "actual_finish": 0
+        },
+        {
+          "n": 10,
+          "pick": [
+            "A",
+            "DEC"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.5287,
+          "timing_finish": 0.5489999999999999,
+          "actual_finish": 1
+        },
+        {
+          "n": 11,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6894999999999999,
+          "timing_finish": 0.7304999999999999,
+          "actual_finish": 0
+        },
+        {
+          "n": 12,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7359,
+          "timing_finish": 0.6751999999999999,
+          "actual_finish": 0
+        },
+        {
+          "n": 13,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6459999999999999,
+          "timing_finish": 0.7229000000000001,
+          "actual_finish": 1
+        },
+        {
+          "n": 14,
+          "pick": [
+            "A",
+            "DEC"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.6245999999999999,
+          "timing_finish": 0.5971,
+          "actual_finish": 0
+        }
+      ]
+    },
+    "Unified": {
+      "predicted_methods": {
+        "KO": 10,
+        "SUB": 3,
+        "DEC": 1
+      },
+      "actual_methods": {
+        "KO": 4,
+        "SUB": 1,
+        "DEC": 9
+      },
+      "correct_winner_wrong_method": [
+        1,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "wrong_winner": [
+        2,
+        5,
+        14
+      ],
+      "decision_correct_given_winner": 1,
+      "decision_winner_correct": 6,
+      "mean_method_joint_finish": 0.6774071428571429,
+      "mean_timing_finish_paired": 0.5956692307692308,
+      "mean_method_finish_paired": 0.6821153846153846,
+      "actual_finish_paired": 0.3076923076923077,
+      "paired_n": 13,
+      "method_finish_brier": 0.36055425769230776,
+      "timing_finish_brier": 0.3102702823076923,
+      "rows": [
+        {
+          "n": 1,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6716,
+          "timing_finish": 0.5381,
+          "actual_finish": 0
+        },
+        {
+          "n": 2,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.6638,
+          "timing_finish": 0.6126,
+          "actual_finish": 0
+        },
+        {
+          "n": 3,
+          "pick": [
+            "A",
+            "DEC"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.5936,
+          "timing_finish": 0.465,
+          "actual_finish": 0
+        },
+        {
+          "n": 4,
+          "pick": [
+            "B",
+            "SUB"
+          ],
+          "actual": [
+            "B",
+            "SUB"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6162000000000001,
+          "timing_finish": null,
+          "actual_finish": 1
+        },
+        {
+          "n": 5,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.7662000000000001,
+          "timing_finish": 0.7672,
+          "actual_finish": 0
+        },
+        {
+          "n": 6,
+          "pick": [
+            "B",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.6445,
+          "timing_finish": 0.4877,
+          "actual_finish": 1
+        },
+        {
+          "n": 7,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6183,
+          "timing_finish": 0.4326,
+          "actual_finish": 0
+        },
+        {
+          "n": 8,
+          "pick": [
+            "A",
+            "SUB"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7713,
+          "timing_finish": 0.6511,
+          "actual_finish": 1
+        },
+        {
+          "n": 9,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7162999999999999,
+          "timing_finish": 0.5796,
+          "actual_finish": 0
+        },
+        {
+          "n": 10,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.5821999999999998,
+          "timing_finish": 0.5162,
+          "actual_finish": 1
+        },
+        {
+          "n": 11,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.6997,
+          "timing_finish": 0.6733,
+          "actual_finish": 0
+        },
+        {
+          "n": 12,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "DEC"
+          ],
+          "winner_correct": true,
+          "exact_correct": false,
+          "method_joint_finish": 0.7290000000000001,
+          "timing_finish": 0.5992999999999999,
+          "actual_finish": 0
+        },
+        {
+          "n": 13,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "A",
+            "KO"
+          ],
+          "winner_correct": true,
+          "exact_correct": true,
+          "method_joint_finish": 0.7045,
+          "timing_finish": 0.6999,
+          "actual_finish": 1
+        },
+        {
+          "n": 14,
+          "pick": [
+            "A",
+            "KO"
+          ],
+          "actual": [
+            "B",
+            "DEC"
+          ],
+          "winner_correct": false,
+          "exact_correct": false,
+          "method_joint_finish": 0.7065,
+          "timing_finish": 0.7211,
+          "actual_finish": 0
+        }
+      ]
+    }
+  },
+  "decision": "Single-card diagnostic only. Do not change coefficients, class weights or gates on these labels. Evaluate coherence and method calibration on independent chronological cohorts before selecting a challenger.",
+  "limitations": [
+    "Rounded probabilities from existing read-only chart export; GTD quote missing for fight 4, excluded in paired Brier comparison.",
+    "No direct probability of method given specific finish round.",
+    "Not an independent model promotion evaluation."
+  ]
+}
