@@ -17,30 +17,30 @@
       "winner": 9,
       "exact": 4,
       "method_only": 4,
-      "double_chance": 6,
-      "ml_units": null,
-      "method_units": null,
-      "dc_units": null
+      "double_chance": 9,
+      "ml_units": 4.687118550004107,
+      "method_units": 5.6,
+      "dc_units": 6.869230769230771
     },
     "Historical": {
       "n": 13,
       "winner": 12,
       "exact": 3,
       "method_only": 3,
-      "double_chance": 12,
-      "ml_units": null,
-      "method_units": null,
-      "dc_units": null
+      "double_chance": 11,
+      "ml_units": 9.889220047880254,
+      "method_units": 1.6999999999999997,
+      "dc_units": 11.717184265010353
     },
     "Unified": {
       "n": 13,
       "winner": 11,
       "exact": 5,
       "method_only": 5,
-      "double_chance": 10,
-      "ml_units": null,
-      "method_units": null,
-      "dc_units": null
+      "double_chance": 11,
+      "ml_units": 8.095569254229458,
+      "method_units": 11.2,
+      "dc_units": 12.08385093167702
     },
     "Refreshed Reference": {
       "n": 13,
@@ -91,30 +91,30 @@
       "winner": 10,
       "exact": 4,
       "method_only": 4,
-      "double_chance": 7,
-      "ml_units": null,
-      "method_units": null,
-      "dc_units": null
+      "double_chance": 10,
+      "ml_units": 6.107118550004107,
+      "method_units": 4.6,
+      "dc_units": 8.369230769230771
     },
     "Historical": {
       "n": 14,
       "winner": 12,
       "exact": 3,
       "method_only": 4,
-      "double_chance": 12,
-      "ml_units": null,
-      "method_units": null,
-      "dc_units": null
+      "double_chance": 11,
+      "ml_units": 8.889220047880254,
+      "method_units": 0.6999999999999997,
+      "dc_units": 10.717184265010353
     },
     "Unified": {
       "n": 14,
       "winner": 11,
       "exact": 5,
       "method_only": 5,
-      "double_chance": 10,
-      "ml_units": null,
-      "method_units": null,
-      "dc_units": null
+      "double_chance": 11,
+      "ml_units": 7.095569254229458,
+      "method_units": 10.2,
+      "dc_units": 11.08385093167702
     },
     "Refreshed Reference": {
       "n": 14,
@@ -307,11 +307,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Anvarbek Daniyalbekov ML",
-          "method_odds": "Anvarbek Daniyalbekov KO_TKO",
-          "dc_odds": "Anvarbek Daniyalbekov SUB/DEC",
+          "ml_odds": -275,
+          "method_odds": 125,
+          "dc_odds": -240,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -323,9 +323,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Anvarbek Daniyalbekov ML",
-          "method_odds": "Anvarbek Daniyalbekov KO_TKO",
-          "dc_odds": "Anvarbek Daniyalbekov KO_TKO/DEC",
+          "ml_odds": -275,
+          "method_odds": 125,
+          "dc_odds": -240,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -337,9 +337,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Anvarbek Daniyalbekov ML",
-          "method_odds": "Anvarbek Daniyalbekov KO_TKO",
-          "dc_odds": "Anvarbek Daniyalbekov KO_TKO/DEC",
+          "ml_odds": -275,
+          "method_odds": 125,
+          "dc_odds": -240,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -405,11 +405,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Marco Tulio ML",
-          "method_odds": "Marco Tulio KO_TKO",
-          "dc_odds": "Marco Tulio SUB/DEC",
+          "ml_odds": -190,
+          "method_odds": 170,
+          "dc_odds": -180,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -421,9 +421,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Marco Tulio ML",
-          "method_odds": "Marco Tulio KO_TKO",
-          "dc_odds": "Marco Tulio KO_TKO/DEC",
+          "ml_odds": -190,
+          "method_odds": 170,
+          "dc_odds": -180,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -435,9 +435,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Marco Tulio ML",
-          "method_odds": "Marco Tulio KO_TKO",
-          "dc_odds": "Marco Tulio KO_TKO/DEC",
+          "ml_odds": -190,
+          "method_odds": 170,
+          "dc_odds": -180,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -502,26 +502,26 @@
           "side": "A",
           "method": "DEC",
           "dc": [
-            "KO",
-            "SUB"
+            "DEC",
+            "KO"
           ],
-          "ml_odds": "Pavel Andrusca ML",
-          "method_odds": "Pavel Andrusca DEC",
-          "dc_odds": "Pavel Andrusca KO_TKO/SUB",
+          "ml_odds": -134,
+          "method_odds": 200,
+          "dc_odds": -130,
           "winner_hit": true,
           "exact_hit": true,
-          "dc_hit": false
+          "dc_hit": true
         },
         {
           "side": "A",
           "method": "SUB",
           "dc": [
             "DEC",
-            "KO"
+            "SUB"
           ],
-          "ml_odds": "Pavel Andrusca ML",
-          "method_odds": "Pavel Andrusca SUB",
-          "dc_odds": "Pavel Andrusca KO_TKO/DEC",
+          "ml_odds": -134,
+          "method_odds": 2000,
+          "dc_odds": 175,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -533,9 +533,9 @@
             "DEC",
             "SUB"
           ],
-          "ml_odds": "Pavel Andrusca ML",
-          "method_odds": "Pavel Andrusca DEC",
-          "dc_odds": "Pavel Andrusca SUB/DEC",
+          "ml_odds": -134,
+          "method_odds": 200,
+          "dc_odds": 175,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -600,12 +600,12 @@
           "side": "A",
           "method": "DEC",
           "dc": [
-            "KO",
-            "SUB"
+            "DEC",
+            "KO"
           ],
-          "ml_odds": "Bruno Silva ML",
-          "method_odds": "Bruno Silva DEC",
-          "dc_odds": "Bruno Silva KO_TKO/SUB",
+          "ml_odds": 120,
+          "method_odds": 350,
+          "dc_odds": 165,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -617,9 +617,9 @@
             "DEC",
             "SUB"
           ],
-          "ml_odds": "Jafel Filho ML",
-          "method_odds": "Jafel Filho SUB",
-          "dc_odds": "Jafel Filho SUB/DEC",
+          "ml_odds": -142,
+          "method_odds": 290,
+          "dc_odds": -115,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -631,9 +631,9 @@
             "DEC",
             "SUB"
           ],
-          "ml_odds": "Jafel Filho ML",
-          "method_odds": "Jafel Filho SUB",
-          "dc_odds": "Jafel Filho SUB/DEC",
+          "ml_odds": -142,
+          "method_odds": 290,
+          "dc_odds": -115,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -699,11 +699,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Modestino Rodrigues ML",
-          "method_odds": "Modestino Rodrigues KO_TKO",
-          "dc_odds": "Modestino Rodrigues SUB/DEC",
+          "ml_odds": 108,
+          "method_odds": 170,
+          "dc_odds": 110,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -715,9 +715,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Matthieu Duclos ML",
-          "method_odds": "Matthieu Duclos KO_TKO",
-          "dc_odds": "Matthieu Duclos KO_TKO/DEC",
+          "ml_odds": -126,
+          "method_odds": 145,
+          "dc_odds": -120,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -729,9 +729,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Modestino Rodrigues ML",
-          "method_odds": "Modestino Rodrigues KO_TKO",
-          "dc_odds": "Modestino Rodrigues KO_TKO/DEC",
+          "ml_odds": 108,
+          "method_odds": 170,
+          "dc_odds": 110,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -796,26 +796,12 @@
           "side": "B",
           "method": "KO",
           "dc": [
-            "KO",
-            "SUB"
-          ],
-          "ml_odds": "Elves Brener ML",
-          "method_odds": "Elves Brener KO_TKO",
-          "dc_odds": "Elves Brener KO_TKO/SUB",
-          "winner_hit": true,
-          "exact_hit": true,
-          "dc_hit": true
-        },
-        {
-          "side": "B",
-          "method": "KO",
-          "dc": [
             "DEC",
             "KO"
           ],
-          "ml_odds": "Elves Brener ML",
-          "method_odds": "Elves Brener KO_TKO",
-          "dc_odds": "Elves Brener KO_TKO/DEC",
+          "ml_odds": 122,
+          "method_odds": 460,
+          "dc_odds": 175,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -827,9 +813,23 @@
             "KO",
             "SUB"
           ],
-          "ml_odds": "Elves Brener ML",
-          "method_odds": "Elves Brener KO_TKO",
-          "dc_odds": "Elves Brener KO_TKO/SUB",
+          "ml_odds": 122,
+          "method_odds": 460,
+          "dc_odds": 240,
+          "winner_hit": true,
+          "exact_hit": true,
+          "dc_hit": true
+        },
+        {
+          "side": "B",
+          "method": "KO",
+          "dc": [
+            "KO",
+            "SUB"
+          ],
+          "ml_odds": 122,
+          "method_odds": 460,
+          "dc_odds": 240,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -894,26 +894,12 @@
           "side": "A",
           "method": "SUB",
           "dc": [
-            "KO",
-            "SUB"
-          ],
-          "ml_odds": "Abdul Hussein ML",
-          "method_odds": "Abdul Hussein SUB",
-          "dc_odds": "Abdul Hussein KO_TKO/SUB",
-          "winner_hit": true,
-          "exact_hit": false,
-          "dc_hit": false
-        },
-        {
-          "side": "A",
-          "method": "SUB",
-          "dc": [
             "DEC",
             "SUB"
           ],
-          "ml_odds": "Abdul Hussein ML",
-          "method_odds": "Abdul Hussein SUB",
-          "dc_odds": "Abdul Hussein SUB/DEC",
+          "ml_odds": -196,
+          "method_odds": 360,
+          "dc_odds": -120,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -925,9 +911,23 @@
             "DEC",
             "SUB"
           ],
-          "ml_odds": "Abdul Hussein ML",
-          "method_odds": "Abdul Hussein SUB",
-          "dc_odds": "Abdul Hussein SUB/DEC",
+          "ml_odds": -196,
+          "method_odds": 360,
+          "dc_odds": -120,
+          "winner_hit": true,
+          "exact_hit": false,
+          "dc_hit": true
+        },
+        {
+          "side": "A",
+          "method": "SUB",
+          "dc": [
+            "DEC",
+            "SUB"
+          ],
+          "ml_odds": -196,
+          "method_odds": 360,
+          "dc_odds": -120,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -992,15 +992,15 @@
           "side": "A",
           "method": "KO",
           "dc": [
-            "DEC",
+            "KO",
             "SUB"
           ],
-          "ml_odds": "Uran Satybaldiev ML",
-          "method_odds": "Uran Satybaldiev KO_TKO",
-          "dc_odds": "Uran Satybaldiev SUB/DEC",
+          "ml_odds": -152,
+          "method_odds": 250,
+          "dc_odds": 110,
           "winner_hit": true,
           "exact_hit": true,
-          "dc_hit": false
+          "dc_hit": true
         },
         {
           "side": "A",
@@ -1009,9 +1009,9 @@
             "KO",
             "SUB"
           ],
-          "ml_odds": "Uran Satybaldiev ML",
-          "method_odds": "Uran Satybaldiev SUB",
-          "dc_odds": "Uran Satybaldiev KO_TKO/SUB",
+          "ml_odds": -152,
+          "method_odds": 410,
+          "dc_odds": 110,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1023,9 +1023,9 @@
             "KO",
             "SUB"
           ],
-          "ml_odds": "Uran Satybaldiev ML",
-          "method_odds": "Uran Satybaldiev SUB",
-          "dc_odds": "Uran Satybaldiev KO_TKO/SUB",
+          "ml_odds": -152,
+          "method_odds": 410,
+          "dc_odds": 110,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1091,11 +1091,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Magomed Tuchalov ML",
-          "method_odds": "Magomed Tuchalov KO_TKO",
-          "dc_odds": "Magomed Tuchalov SUB/DEC",
+          "ml_odds": -194,
+          "method_odds": 250,
+          "dc_odds": 120,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1104,29 +1104,29 @@
           "side": "A",
           "method": "SUB",
           "dc": [
-            "DEC",
-            "KO"
+            "KO",
+            "SUB"
           ],
-          "ml_odds": "Magomed Tuchalov ML",
-          "method_odds": "Magomed Tuchalov SUB",
-          "dc_odds": "Magomed Tuchalov KO_TKO/DEC",
+          "ml_odds": -194,
+          "method_odds": 300,
+          "dc_odds": -110,
           "winner_hit": true,
           "exact_hit": false,
-          "dc_hit": true
+          "dc_hit": false
         },
         {
           "side": "A",
           "method": "KO",
           "dc": [
-            "KO",
-            "SUB"
+            "DEC",
+            "KO"
           ],
-          "ml_odds": "Magomed Tuchalov ML",
-          "method_odds": "Magomed Tuchalov KO_TKO",
-          "dc_odds": "Magomed Tuchalov KO_TKO/SUB",
+          "ml_odds": -194,
+          "method_odds": 250,
+          "dc_odds": 120,
           "winner_hit": true,
           "exact_hit": false,
-          "dc_hit": false
+          "dc_hit": true
         }
       ],
       "timing": {
@@ -1188,12 +1188,12 @@
           "side": "A",
           "method": "KO",
           "dc": [
-            "KO",
-            "SUB"
+            "DEC",
+            "KO"
           ],
-          "ml_odds": "Mairon Santos ML",
-          "method_odds": "Mairon Santos KO_TKO",
-          "dc_odds": "Mairon Santos KO_TKO/SUB",
+          "ml_odds": 250,
+          "method_odds": 550,
+          "dc_odds": 260,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -1205,9 +1205,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Mairon Santos ML",
-          "method_odds": "Mairon Santos DEC",
-          "dc_odds": "Mairon Santos KO_TKO/DEC",
+          "ml_odds": 250,
+          "method_odds": 550,
+          "dc_odds": 260,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1219,9 +1219,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Mairon Santos ML",
-          "method_odds": "Mairon Santos KO_TKO",
-          "dc_odds": "Mairon Santos KO_TKO/DEC",
+          "ml_odds": 250,
+          "method_odds": 550,
+          "dc_odds": 260,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -1287,11 +1287,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Levan Chokheli ML",
-          "method_odds": "Levan Chokheli KO_TKO",
-          "dc_odds": "Levan Chokheli SUB/DEC",
+          "ml_odds": 138,
+          "method_odds": 220,
+          "dc_odds": 140,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1303,9 +1303,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Levan Chokheli ML",
-          "method_odds": "Levan Chokheli KO_TKO",
-          "dc_odds": "Levan Chokheli KO_TKO/DEC",
+          "ml_odds": 138,
+          "method_odds": 220,
+          "dc_odds": 140,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1317,9 +1317,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Levan Chokheli ML",
-          "method_odds": "Levan Chokheli KO_TKO",
-          "dc_odds": "Levan Chokheli KO_TKO/DEC",
+          "ml_odds": 138,
+          "method_odds": 220,
+          "dc_odds": 140,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1385,11 +1385,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Luke Riley ML",
-          "method_odds": "Luke Riley KO_TKO",
-          "dc_odds": "Luke Riley SUB/DEC",
+          "ml_odds": -126,
+          "method_odds": 200,
+          "dc_odds": -125,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1401,9 +1401,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Luke Riley ML",
-          "method_odds": "Luke Riley KO_TKO",
-          "dc_odds": "Luke Riley KO_TKO/DEC",
+          "ml_odds": -126,
+          "method_odds": 200,
+          "dc_odds": -125,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1415,9 +1415,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Luke Riley ML",
-          "method_odds": "Luke Riley KO_TKO",
-          "dc_odds": "Luke Riley KO_TKO/DEC",
+          "ml_odds": -126,
+          "method_odds": 200,
+          "dc_odds": -125,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1482,12 +1482,12 @@
           "side": "B",
           "method": "SUB",
           "dc": [
-            "KO",
+            "DEC",
             "SUB"
           ],
-          "ml_odds": "Yaroslav Amosov ML",
-          "method_odds": "Yaroslav Amosov SUB",
-          "dc_odds": "Yaroslav Amosov KO_TKO/SUB",
+          "ml_odds": 120,
+          "method_odds": 550,
+          "dc_odds": 135,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -1499,9 +1499,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Ian Machado Garry ML",
-          "method_odds": "Ian Machado Garry KO_TKO",
-          "dc_odds": "Ian Machado Garry KO_TKO/DEC",
+          "ml_odds": -142,
+          "method_odds": 420,
+          "dc_odds": -140,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -1513,9 +1513,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Ian Machado Garry ML",
-          "method_odds": "Ian Machado Garry KO_TKO",
-          "dc_odds": "Ian Machado Garry KO_TKO/DEC",
+          "ml_odds": -142,
+          "method_odds": 420,
+          "dc_odds": -140,
           "winner_hit": true,
           "exact_hit": true,
           "dc_hit": true
@@ -1581,11 +1581,11 @@
           "method": "KO",
           "dc": [
             "DEC",
-            "SUB"
+            "KO"
           ],
-          "ml_odds": "Roman Kopylov ML",
-          "method_odds": "Roman Kopylov KO_TKO",
-          "dc_odds": "Roman Kopylov SUB/DEC",
+          "ml_odds": 142,
+          "method_odds": 240,
+          "dc_odds": 150,
           "winner_hit": true,
           "exact_hit": false,
           "dc_hit": true
@@ -1597,9 +1597,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Israel Adesanya ML",
-          "method_odds": "Israel Adesanya DEC",
-          "dc_odds": "Israel Adesanya KO_TKO/DEC",
+          "ml_odds": -168,
+          "method_odds": 180,
+          "dc_odds": -175,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -1611,9 +1611,9 @@
             "DEC",
             "KO"
           ],
-          "ml_odds": "Israel Adesanya ML",
-          "method_odds": "Israel Adesanya KO_TKO",
-          "dc_odds": "Israel Adesanya KO_TKO/DEC",
+          "ml_odds": -168,
+          "method_odds": 240,
+          "dc_odds": -175,
           "winner_hit": false,
           "exact_hit": false,
           "dc_hit": false
@@ -1631,5 +1631,6 @@
     "Research panel seven configurations not individually priced.",
     "No training ingestion until primary detailed stats reconcile.",
     "Chart export uses frozen picks and rounded probabilities; DC chosen using rounded joint values."
-  ]
+  ],
+  "correction": "Corrected price-export column offsets (label, odds, reference, historical, unified, break-even). Recomputed all three double chance and hypothetical units columns. Supersedes initial 649de45a7ec3137c6503ce1490dbb73fa8b828a2."
 }
