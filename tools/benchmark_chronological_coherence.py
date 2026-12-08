@@ -63,7 +63,8 @@ def main():
     # uses only the pre-2022 period, and winner stays at 0.5 for this baseline.
     prev=np.bincount(y[~test]%3,minlength=3)/int((~test).sum())
     base=np.tile(np.r_[prev*.5,prev*.5],(int(test.sum()),1))
-    report["earlier_prevalence_baseline"]=metrics(m.loc[test],base,np.full(int(test.sum()),.5))
+    yt=y[test]; it=np.arange(len(yt))
+    report["earlier_prevalence_baseline"]=dict(n=len(yt),logloss=float(-np.log(base[it,yt]).mean()),brier=float(((base-np.eye(6)[yt])**2).sum(1).mean()),expected_random_side_exact_accuracy=float(.5*(yt%3==prev.argmax()).mean()),note="Proper scores only; 0.5 winner tie must not exploit winner-first source orientation.")
     for name,pp,qq,gg in zip(("current_style","historical","unified"),p,q,gtd):
         require(np.isfinite(qq).all() and (qq>0).all() and np.allclose(qq.sum(1),1),"Invalid joint")
         require(np.isfinite(pp).all() and ((pp>0)&(pp<1)).all() and np.isfinite(gg).all() and ((gg>0)&(gg<1)).all(),"Invalid marginal")
