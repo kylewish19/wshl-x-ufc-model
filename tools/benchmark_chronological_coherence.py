@@ -50,7 +50,14 @@ def main():
         require((w[c].to_numpy()==m[c].to_numpy()).all() and (w[c].to_numpy()==g[c].to_numpy()).all(),"Identity drift "+c)
     for c in ("a","b"):
         require((w[c].to_numpy()==m[c].to_numpy()).all(),"Orientation drift")
-    require((w.actual_a_win.to_numpy()==(y<3)).all() and (g.actual.to_numpy()==(y%3==2)).all(),"Outcome mismatch")
+    require((w.actual_a_win.to_numpy()==(y<3)).all(),"Winner outcome mismatch")
+    gtd_actual=g.actual.to_numpy(int)
+    require(np.isin(gtd_actual,[0,1]).all(),"Invalid timing outcome")
+    # Archived GTD requires DEC AND scheduled duration; method DEC alone does not.
+    # Keep all six-way targets unchanged, reject the opposite impossible direction.
+    require(not ((gtd_actual==1)&(y%3!=2)).any(),"Non-decision labelled GTD")
+    target_disagreement=(gtd_actual!=(y%3==2))
+    print("GTD_TARGET_AUDIT",json.dumps({"total":int(target_disagreement.sum()),"test":int((target_disagreement&(m.year.to_numpy()>=2022)).sum()),"rows":m.loc[target_disagreement,["fight_key","date","a","b"]].to_dict("records")}))
     require((pd.to_datetime(m.date).dt.year==m.year).all(),"Date drift")
     test=m.year.to_numpy()>=2022
     require(test.sum()==2479,"Test population drift")
@@ -59,6 +66,7 @@ def main():
     gtd=[g[k+"_probability"].to_numpy(float) for k in ("current","historical")]
     p.append(binary_logit_pool(*p,.3));q.append(multiclass_log_pool(*q,.375));gtd.append(binary_logit_pool(*gtd,.75))
     report=dict(schema="WSHLX_CHRONOLOGICAL_COHERENCE_ABLATION_V1",research_only=True,prospective_credit=0,previously_examined_cohort=True,new_training=False,prices_used=False,no_model_promoted=True,source_sha256={k:hashlib.sha256(v.read_bytes()).hexdigest() for k,v in paths.items()},test_n=int(test.sum()),models={},limitations="Unified timing uses market-level logit pool, not live hazard pooling. Historical current-style reconstruction is not a live Reference freeze. No independent holdout claim.")
+    report["target_definition_audit"]={"all_disagreements":int(target_disagreement.sum()),"test_disagreements":int((target_disagreement&test).sum()),"rows":m.loc[target_disagreement,["fight_key","date","a","b"]].to_dict("records"),"policy":"Retain all six-class method outcomes. GTD requires decision and full scheduled duration; projection is an approximation, not an exact identity when these differ. No outcome-based filtering."}
     # Symmetric fixed winner/earlier-method prevalence comparator; method frequency
     # uses only the pre-2022 period, and winner stays at 0.5 for this baseline.
     prev=np.bincount(y[~test]%3,minlength=3)/int((~test).sum())
