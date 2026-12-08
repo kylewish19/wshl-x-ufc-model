@@ -1,0 +1,26 @@
+name: UFC missing paired stats inventory
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-missing-paired-stats.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 603f73b3a323900ddb0f3b92b1f07b7ebd8bb080
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/audit_missing_paired_stats_inventory.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: missing-paired-stats-inventory
+          path: missing_paired_stats_inventory.json
+          if-no-files-found: error
