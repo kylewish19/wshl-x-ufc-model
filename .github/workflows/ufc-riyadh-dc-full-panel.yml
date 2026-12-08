@@ -1,0 +1,46 @@
+name: UFC Riyadh full panel double chance grading
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-dc-full-panel.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2cbbcdac34ea517208676201c43a7f54cbb5b03d
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-legacy-stage-a-46980347906-1
+          run-id: '46980347906'
+          github-token: ${{ github.token }}
+          path: /tmp/original
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-prospective-research-46982426131-1
+          run-id: '46982426131'
+          github-token: ${{ github.token }}
+          path: /tmp/research
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-replacement-conditional-46996382037-1
+          run-id: '46996382037'
+          github-token: ${{ github.token }}
+          path: /tmp/replacement
+      - run: python tools/grade_riyadh_dc_full_panel.py --official /tmp/original/stage_a_model_raw_three_view.json --research /tmp/research/predictions.json --replacement /tmp/replacement/predictions.json --results data/results/ufcriyadh_2026-12-05_results_and_secondary_totals.json --quotes data/quotes/ufcriyadh_2026-12-05_fanduel_user_screenshots.json --output /tmp/dc/grade.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-dc-full-panel-diagnostic
+          path: /tmp/dc/grade.json
+          if-no-files-found: error
+          overwrite: false
