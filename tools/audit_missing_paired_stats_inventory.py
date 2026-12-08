@@ -2,7 +2,7 @@
 Uses the same Nov21 identity-corrected source as the Dec5 extension's
 verified prior coverage. Dec5 added 14 paired bouts, no additional missing.
 """
-import json,tempfile
+import json,tempfile,math
 from pathlib import Path
 from collections import Counter
 import pandas as pd
@@ -42,15 +42,17 @@ def main():
         url=by_url.get(source_id(f.fight_url))
         names=[] if raw is None else sorted(set(raw.FIGHTER.astype(str)))
         url_names=[] if url is None else sorted(set(url.FIGHTER.astype(str)))
-        if f.duration_seconds<=0:reason="NONPOSITIVE_DURATION"
+        duration=float(f.duration_seconds)
+        if not math.isfinite(duration):reason="MISSING_OR_INVALID_DURATION"
+        elif duration<=0:reason="NONPOSITIVE_DURATION"
         elif raw is None and url is not None:reason="FIGHT_ID_MATCH_BOUT_KEY_MISMATCH"
         elif raw is None:reason="NO_MATCHING_RAW_ROUND_ROWS"
         elif not any(present):reason="BOTH_FIGHTER_KEYS_UNMATCHED"
         else:reason="ONE_FIGHTER_KEY_UNMATCHED"
         counts[reason]+=1
         missing.append(dict(fight_key=f.fight_key,event=f.event,date=f.event_date.date().isoformat(),
-            fighter_a=f.fighter_a,fighter_b=f.fighter_b,method=f.method,duration_seconds=float(f.duration_seconds),
-            fight_url=f.fight_url,aggregate_a_present=present[0],aggregate_b_present=present[1],
+            fighter_a=f.fighter_a,fighter_b=f.fighter_b,method=f.method,duration_seconds=duration if math.isfinite(duration) else None,
+            fight_url=None if pd.isna(f.fight_url) else str(f.fight_url),aggregate_a_present=present[0],aggregate_b_present=present[1],
             raw_bout_rows=0 if raw is None else len(raw),raw_bout_fighters=names,
             raw_fight_id_rows=0 if url is None else len(url),raw_fight_id_fighters=url_names,reason=reason))
     require(paired==8786 and len(missing)==45,"Missing coverage drift")
