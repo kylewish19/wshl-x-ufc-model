@@ -6,6 +6,7 @@ import json,tempfile,math
 from pathlib import Path
 from collections import Counter
 import pandas as pd
+import numpy as np
 import rebuild_v027 as rb
 from refit_reference_identity_corrected import source,FILES
 
@@ -16,7 +17,32 @@ def source_id(x):
     if pd.isna(x):return ""
     return str(x).strip().rstrip("/").rsplit("/",1)[-1]
 
+def json_safe(value,path="$",missing=None):
+    """Convert only missing/nonfinite scalar values; keep an explicit path audit."""
+    if missing is None:missing=[]
+    if isinstance(value,dict):
+        return {str(k):json_safe(v,path+"."+str(k),missing) for k,v in value.items()}
+    if isinstance(value,(list,tuple)):
+        return [json_safe(v,path+"["+str(i)+"]",missing) for i,v in enumerate(value)]
+    if isinstance(value,np.generic):value=value.item()
+    if value is None:return None
+    if isinstance(value,float) and not math.isfinite(value):
+        missing.append(path);return None
+    if pd.isna(value):
+        missing.append(path);return None
+    if not isinstance(value,(str,int,float,bool)):
+        raise TypeError("Unexpected JSON field "+path+": "+str(type(value)))
+    return value
+
+def selfcheck():
+    paths=[]
+    v=json_safe({"nested":[np.float64(float("nan")),float("inf"),pd.NA,0,False,"known"]},missing=paths)
+    require(v=={"nested":[None,None,None,0,False,"known"]},"Serialization regression")
+    require(len(paths)==3,"Missing path audit regression")
+    json.dumps(v,allow_nan=False)
+
 def main():
+    selfcheck()
     t=source()
     with tempfile.TemporaryDirectory() as tmp:
         p=Path(tmp)
@@ -60,6 +86,10 @@ def main():
         prior_decisive=8831,prior_paired=paired,missing=45,reason_counts=dict(counts),
         missing_by_year=dict(Counter(x["date"][:4] for x in missing)),rows=missing,
         no_repairs=True,no_training=True,no_promotion=True,limitations="Existing aggregate pairing flag is not per-field completeness. Source ID matches are candidates only; no name-only repairs or zero imputation. Dec5 extension previously verified same missing count.")
+    missing_paths=[]
+    report=json_safe(report,missing=missing_paths)
+    report["nonfinite_export_fields"]=missing_paths
+    print("MISSING_EXPORT_FIELDS",json.dumps(missing_paths))
     print("MISSING_PAIRED_STATS",json.dumps(report,allow_nan=False))
     with Path("missing_paired_stats_inventory.json").open("x") as f:json.dump(report,f,indent=2,allow_nan=False)
 if __name__=="__main__":main()
