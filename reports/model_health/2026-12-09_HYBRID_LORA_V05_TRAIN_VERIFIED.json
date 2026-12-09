@@ -1,0 +1,940 @@
+{
+  "schema": "WSHLX_HYBRID_LORA_V05_TRAIN_VERIFIED_V1",
+  "date": "2026-12-09",
+  "run_id": 47527750683,
+  "job_id": 145697972923,
+  "artifact": {
+    "id": 15936904082,
+    "name": "hybrid-ai-lora-v05-trained",
+    "size_in_bytes": 116677,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/15936904082",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/15936904082/zip",
+    "expired": false,
+    "created_at": "2026-12-05T14:30:53Z",
+    "expires_at": "2027-03-05T13:56:56Z",
+    "updated_at": "2026-12-05T14:30:53Z",
+    "digest": "sha256:acf690045ba950d0a545ebf201bdab2ac62d26290c0d0909d3de2ef043e4a91d",
+    "workflow_run": {
+      "id": 47527750683,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "47643df1cded44f9ebea672d0269c6988acbb1e8"
+    }
+  },
+  "verification": "Successful original Dec5 training execution log and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_HYBRID_LORA_V05_TRAIN_V1",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+    "training_hash": "1749a86cffca279d574761e6162084ccc083c355a1c3210ddd811698c5d2e848",
+    "seed": 604,
+    "training_fights": 96,
+    "training_examples": 192,
+    "optimizer_steps": 96,
+    "trainable_parameters": 28672,
+    "frozen_backbone": true,
+    "rank": 4,
+    "alpha": 8,
+    "target_modules": [
+      "model.layers.27.self_attn.q_proj",
+      "model.layers.27.self_attn.v_proj"
+    ],
+    "learning_rate": 0.0001,
+    "training_objective": "Inverse-frequency weighted restricted three-token cross entropy on observed winner's method",
+    "class_weights": {
+      "1": 0.9411764705882353,
+      "2": 1.7777777777777777,
+      "3": 0.7272727272727273
+    },
+    "history": [
+      {
+        "step": 1,
+        "fight_id": "22914aaaff5142d3b513552ac4b1e5c1c100887a3491180af9fa69f3f8a5cbe3",
+        "label": "3",
+        "mean_training_loss": 0.6857660114765167,
+        "gradient_norm": 0.7587870359420776,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.49873891743746673
+      },
+      {
+        "step": 2,
+        "fight_id": "a4e8ad7aff01063ac1a528a15c71d5164b23c3a17632ad8e590b90233e646557",
+        "label": "2",
+        "mean_training_loss": 4.698596715927124,
+        "gradient_norm": 3.2960045337677,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 8.353060828314886
+      },
+      {
+        "step": 3,
+        "fight_id": "371b20901ba6afcabbf4c72ba3a5f48520f1d5122c3bdaef3408bc4ca91c1647",
+        "label": "1",
+        "mean_training_loss": 0.1275828294456005,
+        "gradient_norm": 0.19930672645568848,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.12007795712527107
+      },
+      {
+        "step": 4,
+        "fight_id": "213be26aea7ef8f90c0ba987ac546bcaa0d9cc3f26032239a415e70f69909785",
+        "label": "1",
+        "mean_training_loss": 0.21115264296531677,
+        "gradient_norm": 0.24643555283546448,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.1987318992614746
+      },
+      {
+        "step": 5,
+        "fight_id": "5b58b68d47502c1236aed5cc2dc7ac741fd49400a7235fd0d4d09b2a8fc1076d",
+        "label": "2",
+        "mean_training_loss": 5.3602519035339355,
+        "gradient_norm": 3.729396343231201,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 9.529336717393663
+      },
+      {
+        "step": 6,
+        "fight_id": "305e69e387eb98aa29185fa458a90b36b34c64dbab038d8a7068a72432cbdc53",
+        "label": "3",
+        "mean_training_loss": 1.2106105089187622,
+        "gradient_norm": 0.751957893371582,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.8804440064863726
+      },
+      {
+        "step": 7,
+        "fight_id": "3842b9b45abd5f80f7366a1f06569abf88133c2b787b65bde3dbc9b2c6fab502",
+        "label": "3",
+        "mean_training_loss": 4.019626140594482,
+        "gradient_norm": 1.2943907976150513,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 2.9233644658868965
+      },
+      {
+        "step": 8,
+        "fight_id": "bd3bc2646f585c2f8e171948f2dde3ede4cdb5efb38e613c49b9abac34893b80",
+        "label": "3",
+        "mean_training_loss": 1.6649252772331238,
+        "gradient_norm": 0.868620753288269,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.2108547470786355
+      },
+      {
+        "step": 9,
+        "fight_id": "31b617482f89567275f845327dc272af03396880a5100638ff1fc503eed1f658",
+        "label": "3",
+        "mean_training_loss": 1.3779595494270325,
+        "gradient_norm": 0.9302085041999817,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.0021523995832964
+      },
+      {
+        "step": 10,
+        "fight_id": "f301966989d2ad285e1dcd41bbea3a8a403b8426a31107e8bc61339d72bb277c",
+        "label": "1",
+        "mean_training_loss": 0.6839324235916138,
+        "gradient_norm": 0.8556269407272339,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.643701104556813
+      },
+      {
+        "step": 11,
+        "fight_id": "ae534f7f14c21f0e4d1e6553ef2138c82525a310f0c1f985c49368a9e35df0f1",
+        "label": "1",
+        "mean_training_loss": 0.31986361742019653,
+        "gradient_norm": 0.46829545497894287,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.30104811051312613
+      },
+      {
+        "step": 12,
+        "fight_id": "0d123d83832f3060b95484acc138cb7c206b01726e095c6ed6c328352ea8f7ea",
+        "label": "3",
+        "mean_training_loss": 2.029477298259735,
+        "gradient_norm": 1.329895257949829,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.4759834896434438
+      },
+      {
+        "step": 13,
+        "fight_id": "5c7ee3c8b4dcdd107eb0b778bbe59f9480e17be7db9b70930fd93c385f3314df",
+        "label": "1",
+        "mean_training_loss": 0.3154861479997635,
+        "gradient_norm": 0.4746839106082916,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.29692813929389505
+      },
+      {
+        "step": 14,
+        "fight_id": "3cbd0a753b73e9419c0d0b39fe0bfb15f0cbe63b4aeede9c9de435dc36d41410",
+        "label": "3",
+        "mean_training_loss": 1.1299266517162323,
+        "gradient_norm": 0.9314858317375183,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.8217648376118053
+      },
+      {
+        "step": 15,
+        "fight_id": "41b8df5f4b6230ab0ad60c1fd3b16ba2ebec84208194fe7fe1c2d403e0864f7c",
+        "label": "1",
+        "mean_training_loss": 0.3223700076341629,
+        "gradient_norm": 0.5024176836013794,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.3034070660086239
+      },
+      {
+        "step": 16,
+        "fight_id": "88487fbb581263380783890776ecfd2d553627c9bee9c9ed6265e99dc849c1e9",
+        "label": "3",
+        "mean_training_loss": 1.3429179787635803,
+        "gradient_norm": 1.1541814804077148,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.9766676209189675
+      },
+      {
+        "step": 17,
+        "fight_id": "27c112bd2ed2d6df7ce78b7b01bd57e00581f024d01434421148f671e5d876a3",
+        "label": "1",
+        "mean_training_loss": 0.19159172475337982,
+        "gradient_norm": 0.35129880905151367,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.18032162329729864
+      },
+      {
+        "step": 18,
+        "fight_id": "4adc6b8f10241ad2bb546b9d274082bf307191d12e5347a81c3b5b587e3f78f0",
+        "label": "1",
+        "mean_training_loss": 0.45397019386291504,
+        "gradient_norm": 0.7746078372001648,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.42726606481215534
+      },
+      {
+        "step": 19,
+        "fight_id": "c316243ebebd9b6a1ac4aa48cb7a88f253b68b03be2be2db859b2848041d12f1",
+        "label": "3",
+        "mean_training_loss": 0.9481334686279297,
+        "gradient_norm": 1.1403088569641113,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.6895516135475852
+      },
+      {
+        "step": 20,
+        "fight_id": "dc8e89ebae05e443e5bf2892748c4379cb86c486621ad9beb9c1c3938db5d216",
+        "label": "1",
+        "mean_training_loss": 0.5409781336784363,
+        "gradient_norm": 0.9180431962013245,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.5091558905208812
+      },
+      {
+        "step": 21,
+        "fight_id": "b18ad85a9d9e48de69f37f1223b45daaa006db1547cde9c5bfcdc1c75b8260a0",
+        "label": "3",
+        "mean_training_loss": 1.6274299025535583,
+        "gradient_norm": 1.314949870109558,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.1835853836753152
+      },
+      {
+        "step": 22,
+        "fight_id": "df0e040286393c99bbd2fea6fafdd0a9264555b341dc617c59be2a06d4d9fb53",
+        "label": "1",
+        "mean_training_loss": 0.3686074763536453,
+        "gradient_norm": 0.6809796094894409,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.34692468362696033
+      },
+      {
+        "step": 23,
+        "fight_id": "20224aa507d39a77a54e4befddfb200542f1903749a1e2dc4dda84173fa4d706",
+        "label": "3",
+        "mean_training_loss": 1.6126681566238403,
+        "gradient_norm": 1.3944544792175293,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.1728495684537021
+      },
+      {
+        "step": 24,
+        "fight_id": "c9161139b1bcd3bc458f72c5b9a7b666095b372a6e5fe3db87e257901b8d929e",
+        "label": "1",
+        "mean_training_loss": 0.20627013221383095,
+        "gradient_norm": 0.45199552178382874,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.19413659502478206
+      },
+      {
+        "step": 25,
+        "fight_id": "73e75743b569cfd2ee06fa23664fde0d8b48bf01ae70d12031a949783445ceee",
+        "label": "2",
+        "mean_training_loss": 4.178185701370239,
+        "gradient_norm": 3.5240020751953125,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 7.427885691324869
+      },
+      {
+        "step": 26,
+        "fight_id": "729b1dfe4b62dd3df9ce5d1637498d3ac7553bc976d8dd41640d55d908f6fb80",
+        "label": "3",
+        "mean_training_loss": 1.0006040632724762,
+        "gradient_norm": 1.2055162191390991,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7277120460163463
+      },
+      {
+        "step": 27,
+        "fight_id": "614f90cec490b4888dd153cb1123d578308b30b0d11a7006cdbfcdbb14e236ff",
+        "label": "3",
+        "mean_training_loss": 0.6765198707580566,
+        "gradient_norm": 0.9909980893135071,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.49201445146040484
+      },
+      {
+        "step": 28,
+        "fight_id": "9b89d24febdf094c02505b61c55bacbe78485adce2eddab0c8eebf15a4573b54",
+        "label": "3",
+        "mean_training_loss": 1.0490387380123138,
+        "gradient_norm": 1.2838239669799805,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7629372640089556
+      },
+      {
+        "step": 29,
+        "fight_id": "c168ce0c5735449d2f4e26b86b6f060f58113aa244c66e28f8e6ad985207f551",
+        "label": "3",
+        "mean_training_loss": 1.8115251660346985,
+        "gradient_norm": 1.6463669538497925,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.3174728480252353
+      },
+      {
+        "step": 30,
+        "fight_id": "7c2da5775e7d036369c13c8ea6016e72f1bc622ca55cbae70d42d3250950afa9",
+        "label": "1",
+        "mean_training_loss": 0.022708128672093153,
+        "gradient_norm": 0.078254833817482,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.021372356397264144
+      },
+      {
+        "step": 31,
+        "fight_id": "4147846db36ad0decc01e599ec5ae4d613349a30e2fb8534f81c736718dcf6b9",
+        "label": "3",
+        "mean_training_loss": 3.774722933769226,
+        "gradient_norm": 2.6867687702178955,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 2.7452530427412554
+      },
+      {
+        "step": 32,
+        "fight_id": "b882a48d161b5af8a939f6b7efc26311cb0afd601a15053e53cf30e77fcca96b",
+        "label": "3",
+        "mean_training_loss": 1.761678397655487,
+        "gradient_norm": 1.7936286926269531,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.2812206528403542
+      },
+      {
+        "step": 33,
+        "fight_id": "1c4682ab485a2894e17212ec7f97e79a0ea7f9ebe43127f9b3925bdffbc34e5c",
+        "label": "1",
+        "mean_training_loss": 0.33637066185474396,
+        "gradient_norm": 0.8791244626045227,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.31658415233387666
+      },
+      {
+        "step": 34,
+        "fight_id": "9aac50b765f006963e235616b8405177bcf8c460e0da8d8cd4277efc498b1d7e",
+        "label": "1",
+        "mean_training_loss": 0.6913046389818192,
+        "gradient_norm": 2.6461105346679688,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.6506396602181828
+      },
+      {
+        "step": 35,
+        "fight_id": "aa3f7e12ff24605cbfbc58d9317489a83c3d742783b9cd4ada2fd9a974db093d",
+        "label": "1",
+        "mean_training_loss": 0.2948821783065796,
+        "gradient_norm": 0.7872328162193298,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.27753616781795726
+      },
+      {
+        "step": 36,
+        "fight_id": "56f3b9e43664bcc7211e67de659b852f7c3d5c61dacd54810c8028757fc34545",
+        "label": "1",
+        "mean_training_loss": 0.7078424692153931,
+        "gradient_norm": 2.624239683151245,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.6662046769086052
+      },
+      {
+        "step": 37,
+        "fight_id": "375c22fc9f6b6c2b9f3540ab38a43bbb1776feec4b7d479973dd7ef6227fe8eb",
+        "label": "3",
+        "mean_training_loss": 1.5298702120780945,
+        "gradient_norm": 1.9544825553894043,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.1126328815113415
+      },
+      {
+        "step": 38,
+        "fight_id": "68af4f2ef31e88a1f8b80258bde5129c0285e017514610fa0a1972bbb7c1fda1",
+        "label": "1",
+        "mean_training_loss": 0.7267744541168213,
+        "gradient_norm": 1.9008803367614746,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.6840230156393612
+      },
+      {
+        "step": 39,
+        "fight_id": "fd993e07ed3f833ba25ca66df6d8ba5a5c2df5bfa785b58ef58c368d4851d08d",
+        "label": "1",
+        "mean_training_loss": 0.7382467091083527,
+        "gradient_norm": 1.9945615530014038,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.694820432101979
+      },
+      {
+        "step": 40,
+        "fight_id": "f8d7058eba44a19f0d4884a5d92774fde9376ebcb8fc3aae80a145d236ae68fe",
+        "label": "3",
+        "mean_training_loss": 1.0749806761741638,
+        "gradient_norm": 1.6771776676177979,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7818041281266647
+      },
+      {
+        "step": 41,
+        "fight_id": "87f6e38d0a3ddd28101a78d8c9c7ff41e811ebb7f13dbe68670f9cd99686779e",
+        "label": "2",
+        "mean_training_loss": 3.9073269367218018,
+        "gradient_norm": 5.134166240692139,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.946358998616536
+      },
+      {
+        "step": 42,
+        "fight_id": "98bec130c8e8c88f9487a447dc53f40c136dbb08f21eb3706c286fbad06d9706",
+        "label": "3",
+        "mean_training_loss": 1.7601885795593262,
+        "gradient_norm": 2.442608594894409,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.2801371487704192
+      },
+      {
+        "step": 43,
+        "fight_id": "90318f2845bf35977de15b5212e31b89e7c4f02d073aed81d2ebf8a208fe0001",
+        "label": "1",
+        "mean_training_loss": 0.24267029017210007,
+        "gradient_norm": 0.8884947896003723,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.22839556722080007
+      },
+      {
+        "step": 44,
+        "fight_id": "eafdb92924c79f0ee6fae8b887c6ab5dbfba421dd7062fd89d4f37e958559a82",
+        "label": "3",
+        "mean_training_loss": 1.4346750974655151,
+        "gradient_norm": 2.0904762744903564,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.043400070884011
+      },
+      {
+        "step": 45,
+        "fight_id": "be83646536406b1540d61157d4f94ac6b25ec3b34cbda361d8df6602d11db778",
+        "label": "1",
+        "mean_training_loss": 0.33239831030368805,
+        "gradient_norm": 0.9752829670906067,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.31284546852111816
+      },
+      {
+        "step": 46,
+        "fight_id": "36bdcfb9d8804d1da9652b64ffeb0ad43255f879a34fdf348409670ea308331e",
+        "label": "3",
+        "mean_training_loss": 1.2075174450874329,
+        "gradient_norm": 2.0104167461395264,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.878194505518133
+      },
+      {
+        "step": 47,
+        "fight_id": "c1f81b27c893b5bf02a4bace0752309d673c45f41594bac61460e99270e63da8",
+        "label": "2",
+        "mean_training_loss": 4.324439287185669,
+        "gradient_norm": 6.878748893737793,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 7.687892066107856
+      },
+      {
+        "step": 48,
+        "fight_id": "b8fa38b6f768eea396129fd9aebe43cbd5a65c263791b172c23fde1402a522d1",
+        "label": "2",
+        "mean_training_loss": 3.907172918319702,
+        "gradient_norm": 5.732354164123535,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.946085188123915
+      },
+      {
+        "step": 49,
+        "fight_id": "318c4b822dd3694c947c80b315c82e1eefef2024a9fe62fec58095cd10949883",
+        "label": "3",
+        "mean_training_loss": 1.4737412929534912,
+        "gradient_norm": 2.3304967880249023,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.071811849420721
+      },
+      {
+        "step": 50,
+        "fight_id": "5d51dc7f1706654aca80b9282136435f902c4928de121879edcd7022a180dd01",
+        "label": "2",
+        "mean_training_loss": 3.8326884508132935,
+        "gradient_norm": 6.0999298095703125,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.8136683570014105
+      },
+      {
+        "step": 51,
+        "fight_id": "17740f44e7f1391998c12debf8df35b4376bfc8893c1e3bbb3c3da098bf6c460",
+        "label": "3",
+        "mean_training_loss": 1.0341657996177673,
+        "gradient_norm": 2.0114104747772217,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7521205815401945
+      },
+      {
+        "step": 52,
+        "fight_id": "1ca22c82c45ae6185b9a1e1988e6bb0814fafbb6a51f179d87f0cacb19d54b5e",
+        "label": "1",
+        "mean_training_loss": 0.3280888721346855,
+        "gradient_norm": 1.0478836297988892,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.30878952671499815
+      },
+      {
+        "step": 53,
+        "fight_id": "59510316e14b2995fc2289d81c3963a642ba71b6a9617f8be7e4fb7a739f166b",
+        "label": "2",
+        "mean_training_loss": 4.072357654571533,
+        "gradient_norm": 7.198740482330322,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 7.239746941460503
+      },
+      {
+        "step": 54,
+        "fight_id": "8f83cc427110c7aff06fc8dcd57fafd95016fe1bec2feaa2015a4dfd08c62b6f",
+        "label": "3",
+        "mean_training_loss": 1.1617364883422852,
+        "gradient_norm": 2.346541404724121,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.8448992642489347
+      },
+      {
+        "step": 55,
+        "fight_id": "ac0fbdd86f66a4cd4b6678018db10b1cc931d904efaf7eb3128cbb33a14aef5e",
+        "label": "3",
+        "mean_training_loss": 1.578264057636261,
+        "gradient_norm": 2.6312382221221924,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.1478284055536443
+      },
+      {
+        "step": 56,
+        "fight_id": "c9f02fda7a819bd375fc496432ee449faa64bc7d2caede93cdc3b9898b680fbc",
+        "label": "3",
+        "mean_training_loss": 1.0403442978858948,
+        "gradient_norm": 2.3836026191711426,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7566140348261053
+      },
+      {
+        "step": 57,
+        "fight_id": "0c26335c613ab0170c5d76ff2527b44734ba0b6e8d4746fdd65a3ba2bd1531fe",
+        "label": "1",
+        "mean_training_loss": 0.3215201273560524,
+        "gradient_norm": 1.38112211227417,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.3026071786880493
+      },
+      {
+        "step": 58,
+        "fight_id": "6a9597d366f718eaf61c7590773b4d2ce88075689211bf6c4d57da042e214760",
+        "label": "2",
+        "mean_training_loss": 3.9167966842651367,
+        "gradient_norm": 8.113594055175781,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.963194105360243
+      },
+      {
+        "step": 59,
+        "fight_id": "a058ee7d4b724fd5362b70411e9fe11503542fed3122032df835020303107aea",
+        "label": "3",
+        "mean_training_loss": 1.6882990002632141,
+        "gradient_norm": 2.9123730659484863,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 1.2278538183732466
+      },
+      {
+        "step": 60,
+        "fight_id": "6bb205d3cad15bc48b446a1821969324dfdfce5e6ff30c75eae122146b5e324a",
+        "label": "3",
+        "mean_training_loss": 0.5049007534980774,
+        "gradient_norm": 1.7826921939849854,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.36720054799860175
+      },
+      {
+        "step": 61,
+        "fight_id": "c88f5a1a1fb8d891287d8804f7d840c477366e8316d536cf290c801be3964042",
+        "label": "1",
+        "mean_training_loss": 0.2408844381570816,
+        "gradient_norm": 1.0725104808807373,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.2267147653243121
+      },
+      {
+        "step": 62,
+        "fight_id": "2418028216041288de612b71d2bb0c035d557ec7d0a4aa4934385151c178e9e4",
+        "label": "3",
+        "mean_training_loss": 0.735810250043869,
+        "gradient_norm": 2.12394642829895,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.5351347273046321
+      },
+      {
+        "step": 63,
+        "fight_id": "34d1bcade440bb1e537b1bedc403a9d1e552be05916182dd2c96911de19e99e7",
+        "label": "1",
+        "mean_training_loss": 0.4106309115886688,
+        "gradient_norm": 1.7609752416610718,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.386476152083453
+      },
+      {
+        "step": 64,
+        "fight_id": "91f1f6d7b225270b131f56ce4cf7c03cc526ba0d23681642106570fa589e0143",
+        "label": "3",
+        "mean_training_loss": 0.7566825747489929,
+        "gradient_norm": 2.3426599502563477,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.5503145998174495
+      },
+      {
+        "step": 65,
+        "fight_id": "ff8df034edaf378ab19d6eae51c78eca1a6103827292a07ab25898c0a8f1937c",
+        "label": "1",
+        "mean_training_loss": 0.7822033166885376,
+        "gradient_norm": 3.097322463989258,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.7361913568833295
+      },
+      {
+        "step": 66,
+        "fight_id": "76377e9ceefdb8f0f239e0a88cd73cc4e8b9088bf69279b43790a8b9614ec00e",
+        "label": "3",
+        "mean_training_loss": 0.37113524973392487,
+        "gradient_norm": 1.5562390089035034,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.26991654526103626
+      },
+      {
+        "step": 67,
+        "fight_id": "8d5c45337b788ffdf0349a17586ad3e911eb05f78e62814736d4eca61795ec81",
+        "label": "1",
+        "mean_training_loss": 0.3124469071626663,
+        "gradient_norm": 1.8947579860687256,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.2940676773295683
+      },
+      {
+        "step": 68,
+        "fight_id": "5c74a900c62e6e2bdd256c3d31ce1d2e1c12797a2f16f2dbf2b4143c9cff0c20",
+        "label": "3",
+        "mean_training_loss": 0.6252450942993164,
+        "gradient_norm": 2.125792980194092,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.4547237049449574
+      },
+      {
+        "step": 69,
+        "fight_id": "64fa2132fda957e177d0b555eb0915e61a98a41bbee2c591154353552b0adb93",
+        "label": "3",
+        "mean_training_loss": 0.9945204257965088,
+        "gradient_norm": 2.7657382488250732,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7232875823974609
+      },
+      {
+        "step": 70,
+        "fight_id": "ccdf8fbb04629248d905da6955a2eff901d16aabd63737c186422a751d85d2c3",
+        "label": "2",
+        "mean_training_loss": 4.814638614654541,
+        "gradient_norm": 16.883014678955078,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 8.559357537163628
+      },
+      {
+        "step": 71,
+        "fight_id": "58da3f67e18fb84d9e2b1134c6f7c6fa283b835cdf58f639c4f3f0b27fcb963b",
+        "label": "3",
+        "mean_training_loss": 0.8054730296134949,
+        "gradient_norm": 3.161559581756592,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.5857985669916327
+      },
+      {
+        "step": 72,
+        "fight_id": "a158a399056c5edfb2c436f4efad38854eb338f80cd0b25d6b942e3483b61122",
+        "label": "2",
+        "mean_training_loss": 3.6880286931991577,
+        "gradient_norm": 10.705162048339844,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.55649545457628
+      },
+      {
+        "step": 73,
+        "fight_id": "c6b434e155b5dc49dc84b8de93bdf24ae6f9cb23586c56d0ab13de033efa1c33",
+        "label": "1",
+        "mean_training_loss": 0.030869491398334503,
+        "gradient_norm": 0.2611486315727234,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.029053638963138357
+      },
+      {
+        "step": 74,
+        "fight_id": "2848e20da9e74068e08794e640476c924814114bcedbda093511ef15df019067",
+        "label": "1",
+        "mean_training_loss": 1.2047931849956512,
+        "gradient_norm": 6.9068217277526855,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 1.133922997642966
+      },
+      {
+        "step": 75,
+        "fight_id": "146b6fe702b1ce01a1607c4d962ef8fb19b3bff34e9fecc2ac3789821460ecc7",
+        "label": "2",
+        "mean_training_loss": 3.847948431968689,
+        "gradient_norm": 10.698223114013672,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.84079721238878
+      },
+      {
+        "step": 76,
+        "fight_id": "834d4061e208fde6be78961c965655bf04584c84667df4aa63a5037517cbe210",
+        "label": "2",
+        "mean_training_loss": 3.6039615869522095,
+        "gradient_norm": 11.147185325622559,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.407042821248372
+      },
+      {
+        "step": 77,
+        "fight_id": "386b61af611e80a2ef1fe2f8bc961d5f405d78723cf380bd57000c52239cb536",
+        "label": "3",
+        "mean_training_loss": 1.1857382953166962,
+        "gradient_norm": 3.502183675765991,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.8623551238666881
+      },
+      {
+        "step": 78,
+        "fight_id": "7bf42fe5a8b31bb088df77f2b6b1f9eb5e91231de26262d906b241b3321edf0e",
+        "label": "2",
+        "mean_training_loss": 4.2635955810546875,
+        "gradient_norm": 14.841498374938965,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 7.579725477430555
+      },
+      {
+        "step": 79,
+        "fight_id": "4dc620bb827dd0ea6c602d717fd9b8bbbd2d8b91010fac4fa01538c124085080",
+        "label": "2",
+        "mean_training_loss": 3.831061840057373,
+        "gradient_norm": 12.628402709960938,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.81077660454644
+      },
+      {
+        "step": 80,
+        "fight_id": "c831e83f4a44c92bd1d323cb89ac456624d32ee325f9e744d361449180a61a98",
+        "label": "2",
+        "mean_training_loss": 3.6403846740722656,
+        "gradient_norm": 13.403847694396973,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.471794976128471
+      },
+      {
+        "step": 81,
+        "fight_id": "cbeefaca5bc60b982ae82a67e105c630b2554ae030a9d7104b9e2b85d5e3bfbb",
+        "label": "3",
+        "mean_training_loss": 0.9704377949237823,
+        "gradient_norm": 3.8282253742218018,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.7057729417627508
+      },
+      {
+        "step": 82,
+        "fight_id": "fa6b7bba672d22b936d8db856d871dba0c5bb2bce4c0dba1308d5bde454160c7",
+        "label": "1",
+        "mean_training_loss": 1.390701413154602,
+        "gradient_norm": 6.342517375946045,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 1.3088954476749195
+      },
+      {
+        "step": 83,
+        "fight_id": "f11cb123a16bdf100c3c4b5b6c21f4cfc40c83f6ca41c065b8ac5ad2314e46c2",
+        "label": "3",
+        "mean_training_loss": 0.7868755161762238,
+        "gradient_norm": 3.2796785831451416,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.5722731026736173
+      },
+      {
+        "step": 84,
+        "fight_id": "5c9e1b18a8925127b1386efec8519ec932066a39763b42856288fcb738092a6f",
+        "label": "3",
+        "mean_training_loss": 0.34133706986904144,
+        "gradient_norm": 1.9115440845489502,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.24824514172293924
+      },
+      {
+        "step": 85,
+        "fight_id": "d963f4990abad0831d088aaae5dfcc31a0177f8a6c08e1dd0d590b2c96f06a9f",
+        "label": "1",
+        "mean_training_loss": 0.9302143454551697,
+        "gradient_norm": 7.640826225280762,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.8754958545460421
+      },
+      {
+        "step": 86,
+        "fight_id": "351caa717ccd9d2959679dd9c0f77a4288ce202e344820aa9de9e0544fe0689f",
+        "label": "1",
+        "mean_training_loss": 0.38073305785655975,
+        "gradient_norm": 3.2591426372528076,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.3583369956297033
+      },
+      {
+        "step": 87,
+        "fight_id": "0021761138c3387b766b0d230c97ba6c673520aa2fccaca8dfdaa4a85edd3e00",
+        "label": "1",
+        "mean_training_loss": 0.7696288526058197,
+        "gradient_norm": 4.57768440246582,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.7243565671584186
+      },
+      {
+        "step": 88,
+        "fight_id": "1e5be2c486b5c9f84778619dd15856da2d6e48841dc9c83aa0e156d82f0dfee8",
+        "label": "3",
+        "mean_training_loss": 0.802230715751648,
+        "gradient_norm": 3.8980872631073,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.5834405205466531
+      },
+      {
+        "step": 89,
+        "fight_id": "133b04f82eb4ecc60b1cab2c8534778224adcdacee4c5d46f6ffea65357ef602",
+        "label": "1",
+        "mean_training_loss": 0.38415348529815674,
+        "gradient_norm": 3.2378671169281006,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.3615562214570887
+      },
+      {
+        "step": 90,
+        "fight_id": "296bfdb577f565ef8b6dabf6a32f993e13f6428e3859ae6c32d58a83c91f796b",
+        "label": "3",
+        "mean_training_loss": 0.6209123432636261,
+        "gradient_norm": 3.268033981323242,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.45157261328263715
+      },
+      {
+        "step": 91,
+        "fight_id": "ca9ca428feb89bdeaf03f87b6b8ca42a4a24630144c892cb048e494223027a5d",
+        "label": "3",
+        "mean_training_loss": 0.5505166947841644,
+        "gradient_norm": 3.0774123668670654,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.40037577802484686
+      },
+      {
+        "step": 92,
+        "fight_id": "60218609829f9d9cfb9c0cbe8b4520d58b330c57dde320412ddb96a8bbe8d8c2",
+        "label": "3",
+        "mean_training_loss": 1.1207538843154907,
+        "gradient_norm": 4.558774948120117,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.8150937340476296
+      },
+      {
+        "step": 93,
+        "fight_id": "d3558cfd8a338dc416c2133133ed18059c66daeb2705860e3deffb64b2a9d0b1",
+        "label": "2",
+        "mean_training_loss": 3.4221030473709106,
+        "gradient_norm": 16.278682708740234,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 6.0837387508816185
+      },
+      {
+        "step": 94,
+        "fight_id": "90df148c1fbcb384d85dd7a8510fa5380b4af52021507f3f2f906986bcb88c1a",
+        "label": "3",
+        "mean_training_loss": 0.8369581997394562,
+        "gradient_norm": 4.206258773803711,
+        "weight": 0.7272727272727273,
+        "weighted_training_loss": 0.6086968725377864
+      },
+      {
+        "step": 95,
+        "fight_id": "129c2104f4ee94d5290fd8a581b11ee7f5e83e45d87bc512c3097c2bd0bd93a3",
+        "label": "1",
+        "mean_training_loss": 0.5028277635574341,
+        "gradient_norm": 3.638960361480713,
+        "weight": 0.9411764705882353,
+        "weighted_training_loss": 0.4732496598187615
+      },
+      {
+        "step": 96,
+        "fight_id": "920db670717716953ad6c4bbb3fc4d345ef2ce3c723279b98ea3a09516bfffa9",
+        "label": "2",
+        "mean_training_loss": 3.267890214920044,
+        "gradient_norm": 17.749303817749023,
+        "weight": 1.7777777777777777,
+        "weighted_training_loss": 5.8095826043023004
+      }
+    ],
+    "training_sample_method_counts": {
+      "1": 34,
+      "2": 18,
+      "3": 44
+    },
+    "parameter_change_norms": {
+      "base_model.model.model.layers.27.self_attn.q_proj.lora_A.default.weight": 0.287234365940094,
+      "base_model.model.model.layers.27.self_attn.q_proj.lora_B.default.weight": 0.25138014554977417,
+      "base_model.model.model.layers.27.self_attn.v_proj.lora_A.default.weight": 0.293715238571167,
+      "base_model.model.model.layers.27.self_attn.v_proj.lora_B.default.weight": 0.15626566112041473
+    },
+    "adapter_sha256": "a4b47144280b8f336fa5d7903864030e34bc47e97376c2ebbe647c4213e4c162",
+    "validation_performed": false,
+    "actual_gradient_updates": true,
+    "research_only": true,
+    "promotion_authorized": false,
+    "limitations": [
+      "Fixed 96-fight subset; not full corpus training.",
+      "Base weights unchanged; only low-rank adapter trained.",
+      "No validation or 2026 outcomes used."
+    ]
+  },
+  "validation_run_id": 48405323623,
+  "decision": "Reuse registered trained v0.5 adapter, no repeat training or changes to registered validation. Conditional on observed winner only; promotion not authorized."
+}
