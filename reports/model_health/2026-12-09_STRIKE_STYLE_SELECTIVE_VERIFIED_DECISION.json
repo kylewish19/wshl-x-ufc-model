@@ -1,0 +1,371 @@
+{
+  "schema": "WSHLX_STRIKE_STYLE_SELECTIVE_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48423307616,
+  "job_id": 148730096020,
+  "artifact": {
+    "id": 16343618689,
+    "name": "strike-style-selective-research",
+    "size_in_bytes": 1191,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343618689",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343618689/zip",
+    "expired": false,
+    "created_at": "2026-12-09T22:44:20Z",
+    "expires_at": "2027-03-09T22:43:56Z",
+    "updated_at": "2026-12-09T22:44:20Z",
+    "digest": "sha256:160a46891894c99e414aaa1eb6a7d7b1cdc40de47e9503687b5d3b5362adb650",
+    "workflow_run": {
+      "id": 48423307616,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "bfbff28fca98b49920543dc0fde7fa2fecbecb31"
+    }
+  },
+  "implementation_commit": "611ca10890585e75a69c90d164cd88588a8ba312",
+  "workflow_commit": "bfbff28fca98b49920543dc0fde7fa2fecbecb31",
+  "verification": "Successful workflow log and artifact metadata verified; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_STRIKE_STYLE_SELECTIVE_V1",
+    "source_sha256": "b0e2318a805d623bef2a199293746815055a2992ee52e0fd94e69fe245b635fb",
+    "source_run": 48422335858,
+    "calibration_year": 2024,
+    "evaluation_years": [
+      2025,
+      2026
+    ],
+    "eligible_card_count": 112,
+    "models": {
+      "linear_joint": {
+        "calibration_top5": {
+          "cards": 37,
+          "picks": 185,
+          "hits": 62,
+          "accuracy": 0.33513513513513515,
+          "nonempty_cards": 37,
+          "cards_two_to_five": 37,
+          "perfect_two_to_five_cards": 0,
+          "selection_sizes": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 37
+          }
+        },
+        "calibration_lower_95": 0.2810810810810811,
+        "qualified": false,
+        "diagnostic_top_k": {
+          "2": {
+            "cards": 75,
+            "picks": 150,
+            "hits": 63,
+            "accuracy": 0.42,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 15,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 75,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "3": {
+            "cards": 75,
+            "picks": 225,
+            "hits": 91,
+            "accuracy": 0.40444444444444444,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 6,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 75,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "4": {
+            "cards": 75,
+            "picks": 300,
+            "hits": 115,
+            "accuracy": 0.38333333333333336,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 2,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 75,
+              "5": 0
+            }
+          },
+          "5": {
+            "cards": 75,
+            "picks": 375,
+            "hits": 130,
+            "accuracy": 0.3466666666666667,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 0,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 75
+            }
+          }
+        },
+        "strict": {
+          "cards": 75,
+          "picks": 0,
+          "hits": 0,
+          "accuracy": null,
+          "nonempty_cards": 0,
+          "cards_two_to_five": 0,
+          "perfect_two_to_five_cards": 0,
+          "selection_sizes": {
+            "0": 75,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        }
+      },
+      "strike_style_joint": {
+        "calibration_top5": {
+          "cards": 37,
+          "picks": 185,
+          "hits": 65,
+          "accuracy": 0.35135135135135137,
+          "nonempty_cards": 37,
+          "cards_two_to_five": 37,
+          "perfect_two_to_five_cards": 1,
+          "selection_sizes": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 37
+          }
+        },
+        "calibration_lower_95": 0.2972972972972973,
+        "qualified": false,
+        "diagnostic_top_k": {
+          "2": {
+            "cards": 75,
+            "picks": 150,
+            "hits": 68,
+            "accuracy": 0.4533333333333333,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 16,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 75,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "3": {
+            "cards": 75,
+            "picks": 225,
+            "hits": 97,
+            "accuracy": 0.4311111111111111,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 9,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 75,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "4": {
+            "cards": 75,
+            "picks": 300,
+            "hits": 120,
+            "accuracy": 0.4,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 3,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 75,
+              "5": 0
+            }
+          },
+          "5": {
+            "cards": 75,
+            "picks": 375,
+            "hits": 148,
+            "accuracy": 0.39466666666666667,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 2,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 75
+            }
+          }
+        },
+        "strict": {
+          "cards": 75,
+          "picks": 0,
+          "hits": 0,
+          "accuracy": null,
+          "nonempty_cards": 0,
+          "cards_two_to_five": 0,
+          "perfect_two_to_five_cards": 0,
+          "selection_sizes": {
+            "0": 75,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        }
+      },
+      "agreement": {
+        "calibration_top5": {
+          "cards": 37,
+          "picks": 185,
+          "hits": 63,
+          "accuracy": 0.34054054054054056,
+          "nonempty_cards": 37,
+          "cards_two_to_five": 37,
+          "perfect_two_to_five_cards": 1,
+          "selection_sizes": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 37
+          }
+        },
+        "calibration_lower_95": 0.2918918918918919,
+        "qualified": false,
+        "diagnostic_top_k": {
+          "2": {
+            "cards": 75,
+            "picks": 150,
+            "hits": 64,
+            "accuracy": 0.4266666666666667,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 15,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 75,
+              "3": 0,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "3": {
+            "cards": 75,
+            "picks": 225,
+            "hits": 93,
+            "accuracy": 0.41333333333333333,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 9,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 75,
+              "4": 0,
+              "5": 0
+            }
+          },
+          "4": {
+            "cards": 75,
+            "picks": 300,
+            "hits": 121,
+            "accuracy": 0.4033333333333333,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 2,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 75,
+              "5": 0
+            }
+          },
+          "5": {
+            "cards": 75,
+            "picks": 375,
+            "hits": 145,
+            "accuracy": 0.38666666666666666,
+            "nonempty_cards": 75,
+            "cards_two_to_five": 75,
+            "perfect_two_to_five_cards": 1,
+            "selection_sizes": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 75
+            }
+          }
+        },
+        "strict": {
+          "cards": 75,
+          "picks": 0,
+          "hits": 0,
+          "accuracy": null,
+          "nonempty_cards": 0,
+          "cards_two_to_five": 0,
+          "perfect_two_to_five_cards": 0,
+          "selection_sizes": {
+            "0": 75,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          }
+        }
+      }
+    },
+    "prospective_credit": 0,
+    "promotion": false,
+    "limits": "Previously examined historical forecasts; 11–14 eligible bouts is not verified full card size. Ranking by selected fighter exact-method probability; agreement uses minimum matched probability, not independent votes. Top-k diagnostic may force picks; strict policy permits zero and requires earlier top-five event-cluster lower bound >=60%. No odds or wager authorization."
+  },
+  "decision": "Retain Strike Style v1 for prospective research; ranking improves top-2, top-3, top-5 historical descriptive accuracy, but no model qualifies under predeclared 60% lower-bound strict gate. No mandatory picks or authorized wagers. Do not tune thresholds on reused evaluation sample.",
+  "prospective_fights": 0,
+  "production_migrated": false
+}
