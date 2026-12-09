@@ -1,0 +1,40 @@
+name: UFC recovered statistics historical rebuild
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-recovered-stats-history.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 59602a9768b446667bb9600ec72750fbbc7e40f6
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: identity-safe-history-through-dec05
+          run-id: '47936202141'
+          github-token: ${{ github.token }}
+          path: /tmp/base
+      - uses: actions/download-artifact@v4
+        with:
+          name: recovered-recent-stats-reconciliation
+          run-id: '48403771344'
+          github-token: ${{ github.token }}
+          path: /tmp/reconciled
+      - run: python tools/rebuild_dec05_recovered_stats.py --dataset /tmp/base --reconciled /tmp/reconciled/reconciled.json --output /tmp/rebuilt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          path: /tmp/rebuilt/
+          if-no-files-found: error
+          retention-days: 90
