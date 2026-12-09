@@ -1,0 +1,44 @@
+name: UFC strike style future query smoke
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-strike-style-query.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 91d80a2eb3f4b6e661a747800e70cba32cea660f
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "scikit-learn==1.9.1"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - uses: actions/download-artifact@v4
+        with:
+          name: strike-style-dec05-research-heads
+          run-id: '48423462703'
+          github-token: ${{ github.token }}
+          path: /tmp/heads
+      - run: python tools/smoke_strike_style_query.py --dataset /tmp/history --heads /tmp/heads --output /tmp/query/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strike-style-query-smoke
+          path: /tmp/query/report.json
+          if-no-files-found: error
+          overwrite: false
