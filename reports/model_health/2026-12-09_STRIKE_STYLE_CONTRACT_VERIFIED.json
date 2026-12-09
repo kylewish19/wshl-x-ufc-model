@@ -1,0 +1,64 @@
+{
+  "schema": "WSHLX_STRIKE_STYLE_CONTRACT_VERIFIED_V1",
+  "date": "2026-12-09",
+  "run_id": 48424708034,
+  "job_id": 148735067036,
+  "artifact": {
+    "id": 16344157243,
+    "name": "strike-style-contract-smoke",
+    "size_in_bytes": 767,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16344157243",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16344157243/zip",
+    "expired": false,
+    "created_at": "2026-12-09T22:52:48Z",
+    "expires_at": "2027-03-09T22:52:02Z",
+    "updated_at": "2026-12-09T22:52:48Z",
+    "digest": "sha256:d70b9267c097df68bdaa3e0520cea6d8155c16aade1e6ca138f1735aabaabe80",
+    "workflow_run": {
+      "id": 48424708034,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "43fda20dd0e3028a2cd2dd504234f784d097b362"
+    }
+  },
+  "implementation_commit": "edfdf81146143477cd05adfd0f29df86cb6bed5c",
+  "workflow_commit": "43fda20dd0e3028a2cd2dd504234f784d097b362",
+  "standard_tests_run": 48424718242,
+  "standard_test_summary": {
+    "passed": 551,
+    "skipped": 1,
+    "warnings": 3
+  },
+  "historical_benchmark_run": 48424707721,
+  "verification": "Successful execution log and artifact metadata verified; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_STRIKE_STYLE_CONTRACT_SMOKE_V1",
+    "resolved_fixture_fighters": 28,
+    "fixture_decisive": 13,
+    "excluded_NC": 1,
+    "tamper_rejected": true,
+    "late_publication_rejected": true,
+    "synthetic_lock_rejected": true,
+    "synthetic_grade_rejected": true,
+    "training_fights": 2999,
+    "artifact_hashes": {
+      "training_matrix.npz": "0aefb115e70c9b940dd2df4ab1e824c501aa53011ac194859243d9668c81e944",
+      "strike_style_joint.joblib": "7d787a109ad23f23fe4f6162e589a42b78a1614d5462eb077f9f523de6a873ba",
+      "linear_joint.joblib": "bd296de214ff505e70a0b64c3926a8f3268dfb84fec237d618e449a87f5ba4cc",
+      "timing_priors.json": "237fd06c54bf25e401f0fb751a4c7565a91ab2d17de21c37447a068820da49d5"
+    },
+    "fictional_bouts": 14,
+    "recovered_fixture_fighters": 28,
+    "model_views": 28,
+    "three_round_fixtures": 12,
+    "five_round_fixtures": 2,
+    "simulation_trials_per_view": 10000,
+    "mirror_checks": true,
+    "same_day_cutoff_rejected": true,
+    "actual_predictions": 0,
+    "production_migrated": false,
+    "limits": "Fictional matchups and labels only. External publication authenticity remains caller responsibility."
+  },
+  "decision": "Fixed matched Strike Style and linear sidecar passes synthetic inference, identity, grading and cumulative contracts. Eligible for registered future research only. No real publication or independent predictive evidence; no production change."
+}
