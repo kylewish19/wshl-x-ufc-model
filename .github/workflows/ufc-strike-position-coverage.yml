@@ -1,0 +1,34 @@
+name: UFC strike position measurement coverage audit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-strike-position-coverage.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e64e7a94cb2430018887824e1e4894e364d913a3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - run: python tools/audit_strike_position_coverage.py --dataset /tmp/history --output /tmp/audit/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strike-position-coverage-audit
+          path: /tmp/audit/report.json
+          if-no-files-found: error
+          overwrite: false
