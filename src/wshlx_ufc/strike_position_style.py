@@ -52,7 +52,7 @@ def snapshot(hist):
     a=np.asarray(v,float)
     if a.shape!=(N,) or not np.isfinite(a).all():raise ValueError("Invalid style vector")
     return a
-def build(records,rows):
+def build(records,rows,*,query_date=None,query_bouts=()):
     history=defaultdict(list);out={};covered=ambiguous=0
     for day,batch in groupby(sorted(records,key=lambda r:(r["date"],r["event"],r["a"],r["b"])),key=lambda r:r["date"]):
         updates=[]
@@ -70,4 +70,13 @@ def build(records,rows):
             updates.append((a,b,sec,u,v));covered+=1
         for a,b,sec,u,v in updates:
             history[a].append((sec,u,v));history[b].append((sec,v,u))
+    if query_bouts:
+        from datetime import date
+        if query_date is None or any(r["date"]>=date.fromisoformat(query_date) for r in records):raise ValueError("Query must follow historical records")
+        seen=set()
+        for a,b in query_bouts:
+            if not a or not b or a==b or a in seen or b in seen:raise ValueError("Invalid query identities")
+            seen.update((a,b))
+            k=(query_date,"__PREFIGHT_QUERY_NO_RESULTS__",*sorted((a,b)))
+            out[k]=(a,b,snapshot(history[a]),snapshot(history[b]))
     return out,dict(paired_style_bouts=covered,ambiguous_bouts_excluded=ambiguous,features_per_fighter=N,same_day_excluded=True)
