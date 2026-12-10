@@ -1,0 +1,83 @@
+{
+  "schema": "WSHLX_UFC335_WRITTEN_REVIEW_DRAFT_V1",
+  "date": "2026-12-09",
+  "status": "PRE_FREEZE_REVIEW_NOT_AUTHORIZATION",
+  "sources": [
+    "reports/model_health/2026-12-09_UFC335_STAGE_A_INPUT_AUDIT_VERIFIED.json",
+    "reports/model_health/2026-12-09_UFC335_PRELIMINARY_STAGE_A_VERIFIED.json",
+    "reports/model_health/2026-12-09_UFC335_PRELIMINARY_CHALLENGERS_VERIFIED.json",
+    "reports/model_health/2026-12-09_UFC335_PHYSICAL_SENSITIVITY_VERIFIED.json",
+    "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes",
+    "https://www.ufc.com/news/how-watch-and-stream-ufc",
+    "https://www.ufc.com/news/quentin-pasley-debut-to-watch-ufc-335",
+    "https://www.ufc.com/news/cody-haddon-thrilled-with-an-opportunity-to-climb-the-ladder-ufc-335"
+  ],
+  "fights": [
+    {
+      "fight_no": 1,
+      "written_review": "Both fighters have sparse UFC statistical histories (0 and 1 recorded bouts). Regional source: Conceição 12–3, eight KO and three submission wins; Rojas 9–0 outside UFC, seven KO wins. UFC preview notes Conceição's contract-winning submission and Rojas's prior short-notice debut. Incomplete reach comparison and extreme Reference sensitivity; no high-confidence interpretation.",
+      "manual_downgrade_reason": "Sparse evidence and 37-point Reference swing."
+    },
+    {
+      "fight_no": 2,
+      "written_review": "Hill has 30 recorded UFC bouts against Dyer's two. UFC preview describes Hill's win over Xiong and Dyer's two stoppage victories. Winner agreement is strong, but the original Reference KO differs from other method heads favoring DEC.",
+      "manual_downgrade_reason": "Method disagreement; no certainty from two UFC bouts."
+    },
+    {
+      "fight_no": 3,
+      "written_review": "Yannis has nine regional wins including five KO; Wellmaker has eight regional wins, four KO and two SUB. Official preview detailed section and official event list name Yannis, not Romero. Original models near a coin flip despite challenger agreement.",
+      "manual_downgrade_reason": "Short-notice opponent change and weak original winner margins."
+    },
+    {
+      "fight_no": 4,
+      "written_review": "Cavalcanti has six recorded UFC bouts; Montague two. Montague's six regional wins were submissions. Original and four challengers favor Cavalcanti, style pair favor Montague. All selected methods DEC, but winner disagreement remains.",
+      "manual_downgrade_reason": "Grappling threat and research winner disagreement."
+    },
+    {
+      "fight_no": 5,
+      "written_review": "Gutierrez has 15 recorded UFC bouts, Haddon two. Haddon seven regional wins, five KO and two SUB; official fight-week interview confirms he is prepared for a decision. Original Reference KO differs from DEC majority.",
+      "manual_downgrade_reason": "Small Haddon sample and wide winner probability spread."
+    },
+    {
+      "fight_no": 6,
+      "written_review": "Hooper has four regional submission wins and Padilla four, with seven regional KO wins for Padilla. Hooper has 14 and Padilla six recorded UFC bouts. Six configurations select each fighter; the original three favor Hooper but the other families favor Padilla.",
+      "manual_downgrade_reason": "Even split across panel; method and winner disagreement."
+    },
+    {
+      "fight_no": 7,
+      "written_review": "Phillips has ten and Ewing two recorded UFC bouts. UFC preview describes Phillips' three-fight losing streak and Ewing's ten consecutive wins. Physical rerun changes two original methods to DEC; Reference probability falls around ten points.",
+      "manual_downgrade_reason": "Physical sensitivity and limited Ewing sample."
+    },
+    {
+      "fight_no": 8,
+      "written_review": "Pasley is a debutant with four regional KO wins, Tafa has nine recorded UFC bouts and four regional KO wins. UFC debut feature describes Pasley's DWCS stoppage via ground strikes. Physical measurements change Unified side, Historical remains Tafa.",
+      "manual_downgrade_reason": "Debutant and unstable model side; no timing promotion."
+    },
+    {
+      "fight_no": 9,
+      "written_review": "Pinas three recorded UFC bouts; Ewert none. Regional Pinas eight wins (six KO, two SUB); Ewert nine wins (seven KO, two DEC). All twelve configurations choose Pinas KO, but Ewert's missing UFC sample requires the existing sparse-history gate.",
+      "manual_downgrade_reason": "Debutant opponent; consensus is not a lock."
+    },
+    {
+      "fight_no": 10,
+      "written_review": "Green has 31 and Gordon 18 recorded UFC bouts, with respective regional histories of 19–5 and 12–1. Catchweight at 165 lb and short notice as previously documented. Winner agreement but exact method split.",
+      "manual_downgrade_reason": "Short-notice catchweight and method disagreement."
+    },
+    {
+      "fight_no": 11,
+      "written_review": "Moreno has 21 and Johnson 16 recorded UFC bouts. Regional Moreno 12 wins with eight SUB, Johnson 11 with four KO and four SUB. All twelve configurations select Moreno DEC; original Reference winner margin is modest.",
+      "manual_downgrade_reason": "Exact agreement does not imply high probability."
+    },
+    {
+      "fight_no": 12,
+      "written_review": "Pereira and Pavlovich have verified distinct profile histories, with 17 and 24 recorded professional bouts in the regional source. UFC preview notes Pavlovich's recent quick KO of Teixeira. Pereira moving through heavyweight context; six configurations pick each fighter and all choose KO.",
+      "manual_downgrade_reason": "Even winner split; five rounds and heavyweight context."
+    },
+    {
+      "fight_no": 13,
+      "written_review": "Oliveira has 48 and Lopes 36 known professional bouts in the regional source. UFC preview describes Oliveira's wrestling-heavy win over Holloway and Lopes' move up after KO of Garcia. Original three pick Lopes KO, while style pair select Oliveira SUB.",
+      "manual_downgrade_reason": "New weight division for Lopes and opposing winner/method signals."
+    }
+  ],
+  "limits": "Written source and model audit only, not visual tape review. Regional counts refer to pinned source rather than guaranteed complete career records. Official preview body used where accessible through search extract; no injury or training camp speculation. No odds, no model override, no freeze authorization."
+}
