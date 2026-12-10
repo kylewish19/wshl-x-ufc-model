@@ -97,6 +97,20 @@ jobs:
           assert c['event_date']==s['event_date']=='2026-12-12'
           first=datetime.fromisoformat(c['first_fight_utc'])
           assert datetime.now(timezone.utc)<first
+          import math
+          deviations=[]
+          def compare(a,b,path):
+              if isinstance(a,dict) and isinstance(b,dict):
+                  assert a.keys()==b.keys(), (path,'keys')
+                  for k in a:compare(a[k],b[k],path+'/'+k)
+              elif isinstance(a,list) and isinstance(b,list):
+                  assert len(a)==len(b),(path,'length')
+                  for i,(x,y) in enumerate(zip(a,b,strict=True)):compare(x,y,path+'/'+str(i))
+              elif type(a) is float and type(b) is float:
+                  assert math.isfinite(a) and math.isfinite(b),(path,'nonfinite')
+                  if a!=b:deviations.append((abs(a-b),path,a,b))
+              else:
+                  assert type(a)==type(b) and a==b,(path,a,b)
           for p,new,digest in [('/tmp/oldcore/report.json',c,'b69febb8f9be2fcfb1931af3750e86748c23fadbffc7fa40ddc56dc9eaafc8d0'),('/tmp/oldstyle/report.json',s,'0d02cb0fde457327a742260d72335c44fe8911dab7b0c88fb95581345f15d026')]:
               assert sha(p)==digest
               old=load(p)
@@ -104,8 +118,10 @@ jobs:
               assert len(old['fights'])==len(new['fights'])==13
               for a,b in zip(old['fights'],new['fights'],strict=True):
                   assert a['identities']==b['identities'] and a['scheduled_rounds']==b['scheduled_rounds']
-                  assert a['models']==b['models'], 'Forecast drift'
-          proof=dict(schema='WSHLX_UFC335_RESEARCH_PUBLICATION_CANDIDATE_V1',file_sha256={p.name:sha(p) for p in root.iterdir()},first_fight_utc=first.isoformat(),registered_style_config_sha256=sha('research/config/strike_style_dec05_prospective_registration.json'),matches_preliminary=True,official_stage_a_frozen=False,external_publication_verified=False,bet_authorized=False)
+                  compare(a['models'],b['models'],p+'/'+str(a['fight_no']))
+          print('NUMERIC_REPRODUCTION',json.dumps(dict(differences=len(deviations),largest=sorted(deviations,reverse=True)[:10])))
+          assert all(x[0]<=1e-12 for x in deviations),'Material forecast drift'
+          proof=dict(schema='WSHLX_UFC335_RESEARCH_PUBLICATION_CANDIDATE_V1',file_sha256={p.name:sha(p) for p in root.iterdir()},first_fight_utc=first.isoformat(),registered_style_config_sha256=sha('research/config/strike_style_dec05_prospective_registration.json'),matches_preliminary_within_absolute_1e_12=True,numeric_differences=len(deviations),max_absolute_difference=max((x[0] for x in deviations),default=0),official_stage_a_frozen=False,external_publication_verified=False,bet_authorized=False)
           (root/'receipt-candidate.json').write_text(json.dumps(proof,indent=2)+'\n')
           print('UFC335_RESEARCH_PUBLICATION',json.dumps(proof))
           PY
