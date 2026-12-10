@@ -1,0 +1,1932 @@
+{
+  "schema": "WSHLX_UFC335_PHYSICAL_SENSITIVITY_VERIFIED_V1",
+  "run_id": 48439500841,
+  "runner_commit": "bb84ac7ff042d33d040521189d65962c2b349125",
+  "workflow_commit": "624b848a77ac7afd0c418a70928c62117111d27b",
+  "verification": "Completed jobs and log summaries verified; unaffected ten bouts unchanged within numerical tolerance in selected probability summaries. Artifact metadata checked, archive bytes not independently inspected.",
+  "reports": [
+    {
+      "job_id": 148787084657,
+      "artifact": {
+        "id": 16351042190,
+        "name": "ufc335-physical-sensitivity-legacy",
+        "size_in_bytes": 27918,
+        "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16351042190",
+        "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16351042190/zip",
+        "expired": false,
+        "created_at": "2026-12-10T00:26:13Z",
+        "expires_at": "2027-03-10T00:24:50Z",
+        "updated_at": "2026-12-10T00:26:13Z",
+        "digest": "sha256:90ccc0d8d10f8e45d63b91cddf5412a3db0a9ddec6bd83950d304760b6518593",
+        "workflow_run": {
+          "id": 48439500841,
+          "repository_id": 1376472284,
+          "head_repository_id": 1376472284,
+          "head_branch": "feature/historical-conditional-rates",
+          "head_sha": "624b848a77ac7afd0c418a70928c62117111d27b"
+        }
+      },
+      "report": {
+        "mode": "legacy",
+        "ledger": [
+          {
+            "regional_id": 129770,
+            "ufcstats_profile_id": "b4ebc1539a08054b",
+            "source_name": "Roque Conceicao",
+            "field": "height",
+            "old": null,
+            "new": 65,
+            "source_url": "https://www.ufc.com/athlete/roque-conceicao",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 129770,
+            "ufcstats_profile_id": "b4ebc1539a08054b",
+            "source_name": "Roque Conceicao",
+            "field": "reach",
+            "old": null,
+            "new": 68,
+            "source_url": "https://www.ufc.com/athlete/roque-conceicao",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 121949,
+            "ufcstats_profile_id": "bf60dd3256801649",
+            "source_name": "Nilson Rojas",
+            "field": "height",
+            "old": null,
+            "new": 65,
+            "source_url": "https://www.ufc.com/athlete/nilson-rojas",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 160966,
+            "ufcstats_profile_id": "15b1f83a90302adf",
+            "source_name": "Quentin Pasley",
+            "field": "height",
+            "old": null,
+            "new": 76,
+            "source_url": "https://www.ufc.com/athlete/quentin-pasley",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 160966,
+            "ufcstats_profile_id": "15b1f83a90302adf",
+            "source_name": "Quentin Pasley",
+            "field": "reach",
+            "old": null,
+            "new": 78,
+            "source_url": "https://www.ufc.com/athlete/quentin-pasley",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 138627,
+            "ufcstats_profile_id": "d776b5814f2400b4",
+            "source_name": "Ethyn Ewing",
+            "field": "height",
+            "old": null,
+            "new": 66.5,
+            "source_url": "https://www.ufc.com/athlete/ethyn-ewing",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 138627,
+            "ufcstats_profile_id": "d776b5814f2400b4",
+            "source_name": "Ethyn Ewing",
+            "field": "reach",
+            "old": null,
+            "new": 69.5,
+            "source_url": "https://www.ufc.com/athlete/ethyn-ewing",
+            "observed_date": "2026-12-09"
+          }
+        ],
+        "summary": [
+          {
+            "fight_no": 1,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.9669012494919984,
+                "method": "KO",
+                "exact_probability": 0.5472308964010111
+              },
+              "legacy_historical": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.6380893813487485,
+                "method": "SUB",
+                "exact_probability": 0.23967075797935833
+              },
+              "legacy_unified": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.8036613531981855,
+                "method": "KO",
+                "exact_probability": 0.3232095941990193
+              }
+            }
+          },
+          {
+            "fight_no": 2,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8690488035944275,
+                "method": "KO",
+                "exact_probability": 0.42177056397552165
+              },
+              "legacy_historical": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.86492705723906,
+                "method": "DEC",
+                "exact_probability": 0.45608606972366084
+              },
+              "legacy_unified": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.866174946885068,
+                "method": "DEC",
+                "exact_probability": 0.4521513058374161
+              }
+            }
+          },
+          {
+            "fight_no": 3,
+            "picks": {
+              "legacy_reference": {
+                "winner": "John Yannis",
+                "winner_probability": 0.527098883573584,
+                "method": "KO",
+                "exact_probability": 0.3283817399140132
+              },
+              "legacy_historical": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5070664689855446,
+                "method": "KO",
+                "exact_probability": 0.3003722293043219
+              },
+              "legacy_unified": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5130815108129636,
+                "method": "KO",
+                "exact_probability": 0.31259568363908413
+              }
+            }
+          },
+          {
+            "fight_no": 4,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.5747015720407029,
+                "method": "DEC",
+                "exact_probability": 0.28369182953595706
+              },
+              "legacy_historical": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.5545076003099392,
+                "method": "DEC",
+                "exact_probability": 0.2684879949776539
+              },
+              "legacy_unified": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.5605878531563703,
+                "method": "DEC",
+                "exact_probability": 0.27545670723012433
+              }
+            }
+          },
+          {
+            "fight_no": 5,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.6127739389450528,
+                "method": "KO",
+                "exact_probability": 0.3025978968100858
+              },
+              "legacy_historical": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.8167607619533177,
+                "method": "DEC",
+                "exact_probability": 0.4400008283793169
+              },
+              "legacy_unified": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7656453955161355,
+                "method": "DEC",
+                "exact_probability": 0.3760558038617358
+              }
+            }
+          },
+          {
+            "fight_no": 6,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5484703113703502,
+                "method": "KO",
+                "exact_probability": 0.24895644419301957
+              },
+              "legacy_historical": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5813849978197887,
+                "method": "SUB",
+                "exact_probability": 0.2487071143319737
+              },
+              "legacy_unified": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.571572714806723,
+                "method": "SUB",
+                "exact_probability": 0.22022465571343755
+              }
+            }
+          },
+          {
+            "fight_no": 7,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6327355045681136,
+                "method": "KO",
+                "exact_probability": 0.3185546343500172
+              },
+              "legacy_historical": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6122111107096901,
+                "method": "DEC",
+                "exact_probability": 0.2915530085286959
+              },
+              "legacy_unified": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6184141027391872,
+                "method": "DEC",
+                "exact_probability": 0.29395050125046407
+              }
+            }
+          },
+          {
+            "fight_no": 8,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.76132183473699,
+                "method": "KO",
+                "exact_probability": 0.5051645420096931
+              },
+              "legacy_historical": {
+                "winner": "Junior Tafa",
+                "winner_probability": 0.5533502987416782,
+                "method": "KO",
+                "exact_probability": 0.2612194388075312
+              },
+              "legacy_unified": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.5493464397457715,
+                "method": "KO",
+                "exact_probability": 0.3945324583841494
+              }
+            }
+          },
+          {
+            "fight_no": 9,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8400008965975537,
+                "method": "KO",
+                "exact_probability": 0.6550334560665139
+              },
+              "legacy_historical": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.7586899721147314,
+                "method": "KO",
+                "exact_probability": 0.4674327223702373
+              },
+              "legacy_unified": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.7857218498687824,
+                "method": "KO",
+                "exact_probability": 0.5416035765130471
+              }
+            }
+          },
+          {
+            "fight_no": 10,
+            "picks": {
+              "legacy_reference": {
+                "winner": "King Green",
+                "winner_probability": 0.5694685098484864,
+                "method": "KO",
+                "exact_probability": 0.3120340368683292
+              },
+              "legacy_historical": {
+                "winner": "King Green",
+                "winner_probability": 0.627673365315491,
+                "method": "SUB",
+                "exact_probability": 0.2639610597217387
+              },
+              "legacy_unified": {
+                "winner": "King Green",
+                "winner_probability": 0.6105153021930456,
+                "method": "KO",
+                "exact_probability": 0.2398664034652009
+              }
+            }
+          },
+          {
+            "fight_no": 11,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.5721147258891427,
+                "method": "DEC",
+                "exact_probability": 0.28605081850303077
+              },
+              "legacy_historical": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.662234488550239,
+                "method": "DEC",
+                "exact_probability": 0.4267431143410687
+              },
+              "legacy_unified": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6360898412149846,
+                "method": "DEC",
+                "exact_probability": 0.3757612886411907
+              }
+            }
+          },
+          {
+            "fight_no": 12,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5492216285924321,
+                "method": "KO",
+                "exact_probability": 0.4724671305320477
+              },
+              "legacy_historical": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5104481815186808,
+                "method": "KO",
+                "exact_probability": 0.36550028535162116
+              },
+              "legacy_unified": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5221148230571258,
+                "method": "KO",
+                "exact_probability": 0.4151911616755782
+              }
+            }
+          },
+          {
+            "fight_no": 13,
+            "picks": {
+              "legacy_reference": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5020039536821823,
+                "method": "KO",
+                "exact_probability": 0.35441789369432614
+              },
+              "legacy_historical": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5729663072715574,
+                "method": "KO",
+                "exact_probability": 0.33257583154293063
+              },
+              "legacy_unified": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.551857736859622,
+                "method": "KO",
+                "exact_probability": 0.3491872669316792
+              }
+            }
+          }
+        ],
+        "report_sha256": "cba47829957c0a22f896202130494877c39d0c7c0896f10297b987e7a9a795d6",
+        "odds_used": false,
+        "official_stage_a_frozen": false
+      },
+      "changes": [
+        {
+          "fight_no": 1,
+          "configuration": "legacy_reference",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5933396138725466,
+            "method": "KO",
+            "exact_probability": 0.4112082023975007
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.9669012494919984,
+            "method": "KO",
+            "exact_probability": 0.5472308964010111
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "legacy_historical",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5939739411422094,
+            "method": "SUB",
+            "exact_probability": 0.27173653438961565
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.6380893813487485,
+            "method": "SUB",
+            "exact_probability": 0.23967075797935833
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "legacy_unified",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5937836757813263,
+            "method": "KO",
+            "exact_probability": 0.3020268998038977
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.8036613531981855,
+            "method": "KO",
+            "exact_probability": 0.3232095941990193
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 7,
+          "configuration": "legacy_reference",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.7297141848156692,
+            "method": "KO",
+            "exact_probability": 0.48900028341435403
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6327355045681136,
+            "method": "KO",
+            "exact_probability": 0.3185546343500172
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 7,
+          "configuration": "legacy_historical",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6076824865801493,
+            "method": "KO",
+            "exact_probability": 0.2734149284360556
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6122111107096901,
+            "method": "DEC",
+            "exact_probability": 0.2915530085286959
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "legacy_unified",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.646630002228711,
+            "method": "KO",
+            "exact_probability": 0.3540048244920698
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6184141027391872,
+            "method": "DEC",
+            "exact_probability": 0.29395050125046407
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 8,
+          "configuration": "legacy_reference",
+          "before": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.5694738447006715,
+            "method": "KO",
+            "exact_probability": 0.37048770772537876
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.76132183473699,
+            "method": "KO",
+            "exact_probability": 0.5051645420096931
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "legacy_historical",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5954896875933942,
+            "method": "KO",
+            "exact_probability": 0.2954808504046254
+          },
+          "after": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5533502987416782,
+            "method": "KO",
+            "exact_probability": 0.2612194388075312
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "legacy_unified",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5465605503981685,
+            "method": "KO",
+            "exact_probability": 0.3220004323043408
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.5493464397457715,
+            "method": "KO",
+            "exact_probability": 0.3945324583841494
+          },
+          "winner_flip": true,
+          "method_flip": false
+        }
+      ]
+    },
+    {
+      "job_id": 148787085012,
+      "artifact": {
+        "id": 16350957422,
+        "name": "ufc335-physical-sensitivity-core",
+        "size_in_bytes": 54662,
+        "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16350957422",
+        "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16350957422/zip",
+        "expired": false,
+        "created_at": "2026-12-10T00:26:17Z",
+        "expires_at": "2027-03-10T00:24:50Z",
+        "updated_at": "2026-12-10T00:26:17Z",
+        "digest": "sha256:7a4ad9337545e292178d601eec209eb85d227441cef6938a0cfc4d7530c33278",
+        "workflow_run": {
+          "id": 48439500841,
+          "repository_id": 1376472284,
+          "head_repository_id": 1376472284,
+          "head_branch": "feature/historical-conditional-rates",
+          "head_sha": "624b848a77ac7afd0c418a70928c62117111d27b"
+        }
+      },
+      "report": {
+        "mode": "core",
+        "ledger": [
+          {
+            "regional_id": 129770,
+            "ufcstats_profile_id": "b4ebc1539a08054b",
+            "source_name": "Roque Conceicao",
+            "field": "height",
+            "old": null,
+            "new": 65,
+            "source_url": "https://www.ufc.com/athlete/roque-conceicao",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 129770,
+            "ufcstats_profile_id": "b4ebc1539a08054b",
+            "source_name": "Roque Conceicao",
+            "field": "reach",
+            "old": null,
+            "new": 68,
+            "source_url": "https://www.ufc.com/athlete/roque-conceicao",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 121949,
+            "ufcstats_profile_id": "bf60dd3256801649",
+            "source_name": "Nilson Rojas",
+            "field": "height",
+            "old": null,
+            "new": 65,
+            "source_url": "https://www.ufc.com/athlete/nilson-rojas",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 160966,
+            "ufcstats_profile_id": "15b1f83a90302adf",
+            "source_name": "Quentin Pasley",
+            "field": "height",
+            "old": null,
+            "new": 76,
+            "source_url": "https://www.ufc.com/athlete/quentin-pasley",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 160966,
+            "ufcstats_profile_id": "15b1f83a90302adf",
+            "source_name": "Quentin Pasley",
+            "field": "reach",
+            "old": null,
+            "new": 78,
+            "source_url": "https://www.ufc.com/athlete/quentin-pasley",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 138627,
+            "ufcstats_profile_id": "d776b5814f2400b4",
+            "source_name": "Ethyn Ewing",
+            "field": "height",
+            "old": null,
+            "new": 66.5,
+            "source_url": "https://www.ufc.com/athlete/ethyn-ewing",
+            "observed_date": "2026-12-09"
+          },
+          {
+            "regional_id": 138627,
+            "ufcstats_profile_id": "d776b5814f2400b4",
+            "source_name": "Ethyn Ewing",
+            "field": "reach",
+            "old": null,
+            "new": 69.5,
+            "source_url": "https://www.ufc.com/athlete/ethyn-ewing",
+            "observed_date": "2026-12-09"
+          }
+        ],
+        "summary": [
+          {
+            "fight_no": 1,
+            "picks": {
+              "reference:raw": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.9674723990496176,
+                "method": "KO",
+                "exact_probability": 0.5095829226011312
+              },
+              "reference:winner_aligned": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.9674723990496176,
+                "method": "KO",
+                "exact_probability": 0.5095829226011314
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.9674723990496176,
+                "method": "KO",
+                "exact_probability": 0.4162227271549429
+              },
+              "historical:raw": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.6435707063444275,
+                "method": "SUB",
+                "exact_probability": 0.22011203183782085
+              },
+              "historical:winner_aligned": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.6435707063444275,
+                "method": "SUB",
+                "exact_probability": 0.24215579872071877
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.6435707063444275,
+                "method": "DEC",
+                "exact_probability": 0.23627632516922303
+              },
+              "unified:raw": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.807120382865552,
+                "method": "KO",
+                "exact_probability": 0.307147300421374
+              },
+              "unified:winner_aligned": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.807120382865552,
+                "method": "KO",
+                "exact_probability": 0.3052590540987637
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Roque Conceição",
+                "winner_probability": 0.807120382865552,
+                "method": "DEC",
+                "exact_probability": 0.30363680354045913
+              }
+            }
+          },
+          {
+            "fight_no": 2,
+            "picks": {
+              "reference:raw": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8715619638260224,
+                "method": "DEC",
+                "exact_probability": 0.4995226380823416
+              },
+              "reference:winner_aligned": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8715619638260224,
+                "method": "DEC",
+                "exact_probability": 0.4995226380823416
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8715619638260224,
+                "method": "DEC",
+                "exact_probability": 0.5956917817167428
+              },
+              "historical:raw": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8582132620586786,
+                "method": "DEC",
+                "exact_probability": 0.4497437350839265
+              },
+              "historical:winner_aligned": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8582132620586786,
+                "method": "DEC",
+                "exact_probability": 0.4832302542952088
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.8582132620586786,
+                "method": "DEC",
+                "exact_probability": 0.4848473831510563
+              },
+              "unified:raw": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.862335174060799,
+                "method": "DEC",
+                "exact_probability": 0.4746496013776925
+              },
+              "unified:winner_aligned": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.862335174060799,
+                "method": "DEC",
+                "exact_probability": 0.4944772186788751
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Shanelle Dyer",
+                "winner_probability": 0.862335174060799,
+                "method": "DEC",
+                "exact_probability": 0.567158316734679
+              }
+            }
+          },
+          {
+            "fight_no": 3,
+            "picks": {
+              "reference:raw": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5293962248728237,
+                "method": "KO",
+                "exact_probability": 0.28910468299412356
+              },
+              "reference:winner_aligned": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5293962248728237,
+                "method": "KO",
+                "exact_probability": 0.28910468299412356
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5293962248728237,
+                "method": "DEC",
+                "exact_probability": 0.2595088425294157
+              },
+              "historical:raw": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5133541408539128,
+                "method": "KO",
+                "exact_probability": 0.2786551378599519
+              },
+              "historical:winner_aligned": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5133541408539128,
+                "method": "KO",
+                "exact_probability": 0.258215530397203
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "John Yannis",
+                "winner_probability": 0.5133541408539128,
+                "method": "KO",
+                "exact_probability": 0.23071862939150217
+              },
+              "unified:raw": {
+                "winner": "John Yannis",
+                "winner_probability": 0.518171165522235,
+                "method": "KO",
+                "exact_probability": 0.28483702737880734
+              },
+              "unified:winner_aligned": {
+                "winner": "John Yannis",
+                "winner_probability": 0.518171165522235,
+                "method": "KO",
+                "exact_probability": 0.27218787718337123
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "John Yannis",
+                "winner_probability": 0.518171165522235,
+                "method": "DEC",
+                "exact_probability": 0.24928654269586087
+              }
+            }
+          },
+          {
+            "fight_no": 4,
+            "picks": {
+              "reference:raw": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.565783788321943,
+                "method": "DEC",
+                "exact_probability": 0.32589163798547277
+              },
+              "reference:winner_aligned": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.565783788321943,
+                "method": "DEC",
+                "exact_probability": 0.3258916379854727
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.565783788321943,
+                "method": "DEC",
+                "exact_probability": 0.33214856654563446
+              },
+              "historical:raw": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.57474534514292,
+                "method": "DEC",
+                "exact_probability": 0.2933493810633786
+              },
+              "historical:winner_aligned": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.57474534514292,
+                "method": "DEC",
+                "exact_probability": 0.3051167416440864
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.57474534514292,
+                "method": "DEC",
+                "exact_probability": 0.33115122180755546
+              },
+              "unified:raw": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.5720617534596338,
+                "method": "DEC",
+                "exact_probability": 0.3080908081268409
+              },
+              "unified:winner_aligned": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.5720617534596338,
+                "method": "DEC",
+                "exact_probability": 0.3140268124110936
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Jacqueline Cavalcanti",
+                "winner_probability": 0.5720617534596338,
+                "method": "DEC",
+                "exact_probability": 0.34722422549781196
+              }
+            }
+          },
+          {
+            "fight_no": 5,
+            "picks": {
+              "reference:raw": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.6107539803667175,
+                "method": "DEC",
+                "exact_probability": 0.31892264044054613
+              },
+              "reference:winner_aligned": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.6107539803667175,
+                "method": "DEC",
+                "exact_probability": 0.31892264044054613
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.6107539803667175,
+                "method": "DEC",
+                "exact_probability": 0.37971659378988243
+              },
+              "historical:raw": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7894196574935112,
+                "method": "DEC",
+                "exact_probability": 0.4247853935745681
+              },
+              "historical:winner_aligned": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7894196574935112,
+                "method": "DEC",
+                "exact_probability": 0.4498905295794808
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7894196574935112,
+                "method": "DEC",
+                "exact_probability": 0.4228106039195365
+              },
+              "unified:raw": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7427185138153471,
+                "method": "DEC",
+                "exact_probability": 0.3870776091118813
+              },
+              "unified:winner_aligned": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7427185138153471,
+                "method": "DEC",
+                "exact_probability": 0.4123580412146198
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Cody Haddon",
+                "winner_probability": 0.7427185138153471,
+                "method": "DEC",
+                "exact_probability": 0.447327789450135
+              }
+            }
+          },
+          {
+            "fight_no": 6,
+            "picks": {
+              "reference:raw": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5554074922599086,
+                "method": "KO",
+                "exact_probability": 0.2297853847511089
+              },
+              "reference:winner_aligned": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5554074922599086,
+                "method": "KO",
+                "exact_probability": 0.2297853847511089
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5554074922599086,
+                "method": "DEC",
+                "exact_probability": 0.24375849703603608
+              },
+              "historical:raw": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5789890656648451,
+                "method": "SUB",
+                "exact_probability": 0.24262020011261556
+              },
+              "historical:winner_aligned": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5789890656648451,
+                "method": "SUB",
+                "exact_probability": 0.24808151744338208
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5789890656648451,
+                "method": "DEC",
+                "exact_probability": 0.2359750351329331
+              },
+              "unified:raw": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5719472975220952,
+                "method": "SUB",
+                "exact_probability": 0.21114417456974865
+              },
+              "unified:winner_aligned": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5719472975220952,
+                "method": "SUB",
+                "exact_probability": 0.2162888018409608
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Chase Hooper",
+                "winner_probability": 0.5719472975220952,
+                "method": "DEC",
+                "exact_probability": 0.24884375751238838
+              }
+            }
+          },
+          {
+            "fight_no": 7,
+            "picks": {
+              "reference:raw": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6225354296708462,
+                "method": "DEC",
+                "exact_probability": 0.341010165045114
+              },
+              "reference:winner_aligned": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6225354296708462,
+                "method": "DEC",
+                "exact_probability": 0.34101016504511394
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6225354296708462,
+                "method": "DEC",
+                "exact_probability": 0.42964422253085627
+              },
+              "historical:raw": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6333514231147681,
+                "method": "DEC",
+                "exact_probability": 0.30290633054638333
+              },
+              "historical:winner_aligned": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6333514231147681,
+                "method": "DEC",
+                "exact_probability": 0.30230167352953685
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6333514231147681,
+                "method": "DEC",
+                "exact_probability": 0.3677424992230085
+              },
+              "unified:raw": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6301201455752969,
+                "method": "DEC",
+                "exact_probability": 0.3197926868012384
+              },
+              "unified:winner_aligned": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6301201455752969,
+                "method": "DEC",
+                "exact_probability": 0.31945263956493175
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Ethyn Ewing",
+                "winner_probability": 0.6301201455752969,
+                "method": "DEC",
+                "exact_probability": 0.4148666866311317
+              }
+            }
+          },
+          {
+            "fight_no": 8,
+            "picks": {
+              "reference:raw": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.7797373162327467,
+                "method": "KO",
+                "exact_probability": 0.5041880440145923
+              },
+              "reference:winner_aligned": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.7797373162327467,
+                "method": "KO",
+                "exact_probability": 0.5041880440145923
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.7797373162327467,
+                "method": "KO",
+                "exact_probability": 0.5307575273878624
+              },
+              "historical:raw": {
+                "winner": "Junior Tafa",
+                "winner_probability": 0.5396885083294174,
+                "method": "KO",
+                "exact_probability": 0.266150248344435
+              },
+              "historical:winner_aligned": {
+                "winner": "Junior Tafa",
+                "winner_probability": 0.5396885083294174,
+                "method": "KO",
+                "exact_probability": 0.2875774126793629
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Junior Tafa",
+                "winner_probability": 0.5396885083294174,
+                "method": "KO",
+                "exact_probability": 0.2961305296144252
+              },
+              "unified:raw": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.566572071404011,
+                "method": "KO",
+                "exact_probability": 0.3852399460581629
+              },
+              "unified:winner_aligned": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.566572071404011,
+                "method": "KO",
+                "exact_probability": 0.3505849500520343
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Quentin Pasley",
+                "winner_probability": 0.566572071404011,
+                "method": "KO",
+                "exact_probability": 0.37782564006620123
+              }
+            }
+          },
+          {
+            "fight_no": 9,
+            "picks": {
+              "reference:raw": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8438706261917879,
+                "method": "KO",
+                "exact_probability": 0.6287231465661188
+              },
+              "reference:winner_aligned": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8438706261917879,
+                "method": "KO",
+                "exact_probability": 0.6287231465661188
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8438706261917879,
+                "method": "KO",
+                "exact_probability": 0.5844875304815611
+              },
+              "historical:raw": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.7868696185387138,
+                "method": "KO",
+                "exact_probability": 0.457379837812339
+              },
+              "historical:winner_aligned": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.7868696185387138,
+                "method": "KO",
+                "exact_probability": 0.48005270096080804
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.7868696185387138,
+                "method": "KO",
+                "exact_probability": 0.5287501906512454
+              },
+              "unified:raw": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8054176022795211,
+                "method": "KO",
+                "exact_probability": 0.5239123972878831
+              },
+              "unified:winner_aligned": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8054176022795211,
+                "method": "KO",
+                "exact_probability": 0.5349323545163072
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Damian Pinas",
+                "winner_probability": 0.8054176022795211,
+                "method": "KO",
+                "exact_probability": 0.538378205127843
+              }
+            }
+          },
+          {
+            "fight_no": 10,
+            "picks": {
+              "reference:raw": {
+                "winner": "King Green",
+                "winner_probability": 0.5681841341643755,
+                "method": "KO",
+                "exact_probability": 0.2735251976636058
+              },
+              "reference:winner_aligned": {
+                "winner": "King Green",
+                "winner_probability": 0.5681841341643755,
+                "method": "KO",
+                "exact_probability": 0.2735251976636057
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "King Green",
+                "winner_probability": 0.5681841341643755,
+                "method": "DEC",
+                "exact_probability": 0.2565852902208704
+              },
+              "historical:raw": {
+                "winner": "King Green",
+                "winner_probability": 0.633518011817948,
+                "method": "SUB",
+                "exact_probability": 0.24723253271985868
+              },
+              "historical:winner_aligned": {
+                "winner": "King Green",
+                "winner_probability": 0.633518011817948,
+                "method": "SUB",
+                "exact_probability": 0.24359328766033117
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "King Green",
+                "winner_probability": 0.633518011817948,
+                "method": "DEC",
+                "exact_probability": 0.293968462976646
+              },
+              "unified:raw": {
+                "winner": "King Green",
+                "winner_probability": 0.614311297605645,
+                "method": "DEC",
+                "exact_probability": 0.2202346897180127
+              },
+              "unified:winner_aligned": {
+                "winner": "King Green",
+                "winner_probability": 0.614311297605645,
+                "method": "DEC",
+                "exact_probability": 0.22256414395513271
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "King Green",
+                "winner_probability": 0.614311297605645,
+                "method": "DEC",
+                "exact_probability": 0.28826574997862253
+              }
+            }
+          },
+          {
+            "fight_no": 11,
+            "picks": {
+              "reference:raw": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.5822219844445811,
+                "method": "DEC",
+                "exact_probability": 0.34299880462331045
+              },
+              "reference:winner_aligned": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.5822219844445811,
+                "method": "DEC",
+                "exact_probability": 0.34299880462331045
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.5822219844445811,
+                "method": "DEC",
+                "exact_probability": 0.3960856132384641
+              },
+              "historical:raw": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6886506317312108,
+                "method": "DEC",
+                "exact_probability": 0.38110559124091214
+              },
+              "historical:winner_aligned": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6886506317312108,
+                "method": "DEC",
+                "exact_probability": 0.4329184782570857
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6886506317312108,
+                "method": "DEC",
+                "exact_probability": 0.5076849920931122
+              },
+              "unified:raw": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6581910685857003,
+                "method": "DEC",
+                "exact_probability": 0.3710284872529613
+              },
+              "unified:winner_aligned": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6581910685857003,
+                "method": "DEC",
+                "exact_probability": 0.41167738282351507
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Brandon Moreno",
+                "winner_probability": 0.6581910685857003,
+                "method": "DEC",
+                "exact_probability": 0.45777394088275275
+              }
+            }
+          },
+          {
+            "fight_no": 12,
+            "picks": {
+              "reference:raw": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5578483903618799,
+                "method": "KO",
+                "exact_probability": 0.457840613996196
+              },
+              "reference:winner_aligned": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5578483903618799,
+                "method": "KO",
+                "exact_probability": 0.457840613996196
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5578483903618799,
+                "method": "KO",
+                "exact_probability": 0.47557583258085784
+              },
+              "historical:raw": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5484384682527489,
+                "method": "KO",
+                "exact_probability": 0.36111666376400187
+              },
+              "historical:winner_aligned": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5484384682527489,
+                "method": "KO",
+                "exact_probability": 0.3699304496493523
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5484384682527489,
+                "method": "KO",
+                "exact_probability": 0.3708032893241632
+              },
+              "unified:raw": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5512653970212442,
+                "method": "KO",
+                "exact_probability": 0.4033655250405413
+              },
+              "unified:winner_aligned": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5512653970212442,
+                "method": "KO",
+                "exact_probability": 0.40593411946705416
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Sergei Pavlovich",
+                "winner_probability": 0.5512653970212442,
+                "method": "KO",
+                "exact_probability": 0.4410459052875673
+              }
+            }
+          },
+          {
+            "fight_no": 13,
+            "picks": {
+              "reference:raw": {
+                "winner": "Charles Oliveira",
+                "winner_probability": 0.5106184964204696,
+                "method": "KO",
+                "exact_probability": 0.22064853252202937
+              },
+              "reference:winner_aligned": {
+                "winner": "Charles Oliveira",
+                "winner_probability": 0.5106184964204696,
+                "method": "KO",
+                "exact_probability": 0.22064853252202937
+              },
+              "reference:winner_and_timing_aligned": {
+                "winner": "Charles Oliveira",
+                "winner_probability": 0.5106184964204696,
+                "method": "DEC",
+                "exact_probability": 0.18912085289652766
+              },
+              "historical:raw": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5676641595887642,
+                "method": "KO",
+                "exact_probability": 0.3053342714336632
+              },
+              "historical:winner_aligned": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5676641595887642,
+                "method": "KO",
+                "exact_probability": 0.3006002346423259
+              },
+              "historical:winner_and_timing_aligned": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5676641595887642,
+                "method": "KO",
+                "exact_probability": 0.306768106883882
+              },
+              "unified:raw": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5443543488684451,
+                "method": "KO",
+                "exact_probability": 0.31842411777748997
+              },
+              "unified:winner_aligned": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5443543488684451,
+                "method": "KO",
+                "exact_probability": 0.31625614610816966
+              },
+              "unified:winner_and_timing_aligned": {
+                "winner": "Diego Lopes",
+                "winner_probability": 0.5443543488684451,
+                "method": "KO",
+                "exact_probability": 0.2997407955096454
+              }
+            }
+          }
+        ],
+        "report_sha256": "719cec667ffab4d4f151f579dbe90f4f89893ce472e3a6f3f9ef04474e90d342",
+        "odds_used": false,
+        "official_stage_a_frozen": false
+      },
+      "changes": [
+        {
+          "fight_no": 1,
+          "configuration": "reference:raw",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5162984004370412,
+            "method": "KO",
+            "exact_probability": 0.3292956654355642
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.9674723990496176,
+            "method": "KO",
+            "exact_probability": 0.5095829226011312
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "reference:winner_aligned",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5162984004370412,
+            "method": "KO",
+            "exact_probability": 0.3292956654355642
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.9674723990496176,
+            "method": "KO",
+            "exact_probability": 0.5095829226011314
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "reference:winner_and_timing_aligned",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5162984004370412,
+            "method": "KO",
+            "exact_probability": 0.2997765265530068
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.9674723990496176,
+            "method": "KO",
+            "exact_probability": 0.4162227271549429
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "historical:raw",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5994479572427157,
+            "method": "SUB",
+            "exact_probability": 0.2488057896944709
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.6435707063444275,
+            "method": "SUB",
+            "exact_probability": 0.22011203183782085
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "historical:winner_aligned",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5994479572427157,
+            "method": "SUB",
+            "exact_probability": 0.24877441815671109
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.6435707063444275,
+            "method": "SUB",
+            "exact_probability": 0.24215579872071877
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "historical:winner_and_timing_aligned",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5994479572427157,
+            "method": "SUB",
+            "exact_probability": 0.2720660282850275
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.6435707063444275,
+            "method": "DEC",
+            "exact_probability": 0.23627632516922303
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 1,
+          "configuration": "unified:raw",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5748777983294582,
+            "method": "KO",
+            "exact_probability": 0.27030741681427406
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.807120382865552,
+            "method": "KO",
+            "exact_probability": 0.307147300421374
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "unified:winner_aligned",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5748777983294582,
+            "method": "KO",
+            "exact_probability": 0.2768296794826954
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.807120382865552,
+            "method": "KO",
+            "exact_probability": 0.3052590540987637
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 1,
+          "configuration": "unified:winner_and_timing_aligned",
+          "before": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5748777983294582,
+            "method": "KO",
+            "exact_probability": 0.26790317954302173
+          },
+          "after": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.807120382865552,
+            "method": "DEC",
+            "exact_probability": 0.30363680354045913
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "reference:raw",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6786118206529002,
+            "method": "KO",
+            "exact_probability": 0.36229222764830704
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6225354296708462,
+            "method": "DEC",
+            "exact_probability": 0.341010165045114
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "reference:winner_aligned",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6786118206529002,
+            "method": "KO",
+            "exact_probability": 0.36229222764830704
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6225354296708462,
+            "method": "DEC",
+            "exact_probability": 0.34101016504511394
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "reference:winner_and_timing_aligned",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6786118206529002,
+            "method": "DEC",
+            "exact_probability": 0.4200323966090432
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6225354296708462,
+            "method": "DEC",
+            "exact_probability": 0.42964422253085627
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 7,
+          "configuration": "historical:raw",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6189994971224084,
+            "method": "KO",
+            "exact_probability": 0.29826900267803946
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6333514231147681,
+            "method": "DEC",
+            "exact_probability": 0.30290633054638333
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "historical:winner_aligned",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6189994971224084,
+            "method": "KO",
+            "exact_probability": 0.2882350076823374
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6333514231147681,
+            "method": "DEC",
+            "exact_probability": 0.30230167352953685
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "historical:winner_and_timing_aligned",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6189994971224084,
+            "method": "DEC",
+            "exact_probability": 0.32273831114995427
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6333514231147681,
+            "method": "DEC",
+            "exact_probability": 0.3677424992230085
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 7,
+          "configuration": "unified:raw",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6373619591811539,
+            "method": "KO",
+            "exact_probability": 0.32742916007710166
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6301201455752969,
+            "method": "DEC",
+            "exact_probability": 0.3197926868012384
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "unified:winner_aligned",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6373619591811539,
+            "method": "KO",
+            "exact_probability": 0.3148329730106642
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6301201455752969,
+            "method": "DEC",
+            "exact_probability": 0.31945263956493175
+          },
+          "winner_flip": false,
+          "method_flip": true
+        },
+        {
+          "fight_no": 7,
+          "configuration": "unified:winner_and_timing_aligned",
+          "before": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6373619591811539,
+            "method": "DEC",
+            "exact_probability": 0.37960761262693243
+          },
+          "after": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.6301201455752969,
+            "method": "DEC",
+            "exact_probability": 0.4148666866311317
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "reference:raw",
+          "before": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6449247890390262,
+            "method": "KO",
+            "exact_probability": 0.38968547071753207
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.7797373162327467,
+            "method": "KO",
+            "exact_probability": 0.5041880440145923
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "reference:winner_aligned",
+          "before": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6449247890390262,
+            "method": "KO",
+            "exact_probability": 0.38968547071753207
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.7797373162327467,
+            "method": "KO",
+            "exact_probability": 0.5041880440145923
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "reference:winner_and_timing_aligned",
+          "before": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6449247890390262,
+            "method": "KO",
+            "exact_probability": 0.3986531060991348
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.7797373162327467,
+            "method": "KO",
+            "exact_probability": 0.5307575273878624
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "historical:raw",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.6049981822234201,
+            "method": "KO",
+            "exact_probability": 0.30701978885028003
+          },
+          "after": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5396885083294174,
+            "method": "KO",
+            "exact_probability": 0.266150248344435
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "historical:winner_aligned",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.6049981822234201,
+            "method": "KO",
+            "exact_probability": 0.3278192228773055
+          },
+          "after": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5396885083294174,
+            "method": "KO",
+            "exact_probability": 0.2875774126793629
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "historical:winner_and_timing_aligned",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.6049981822234201,
+            "method": "KO",
+            "exact_probability": 0.3637033308689596
+          },
+          "after": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5396885083294174,
+            "method": "KO",
+            "exact_probability": 0.2961305296144252
+          },
+          "winner_flip": false,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "unified:raw",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5298129282397684,
+            "method": "KO",
+            "exact_probability": 0.3054793632001215
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.566572071404011,
+            "method": "KO",
+            "exact_probability": 0.3852399460581629
+          },
+          "winner_flip": true,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "unified:winner_aligned",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5298129282397684,
+            "method": "KO",
+            "exact_probability": 0.3375369384960263
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.566572071404011,
+            "method": "KO",
+            "exact_probability": 0.3505849500520343
+          },
+          "winner_flip": true,
+          "method_flip": false
+        },
+        {
+          "fight_no": 8,
+          "configuration": "unified:winner_and_timing_aligned",
+          "before": {
+            "winner": "Junior Tafa",
+            "winner_probability": 0.5298129282397684,
+            "method": "KO",
+            "exact_probability": 0.36628717899908386
+          },
+          "after": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.566572071404011,
+            "method": "KO",
+            "exact_probability": 0.37782564006620123
+          },
+          "winner_flip": true,
+          "method_flip": false
+        }
+      ]
+    }
+  ],
+  "decision": "Retain all original forecasts and seven-field sensitivity separately. No automatic adoption based on favorable picks; extreme sparse-history Reference jump requires caution. Rojas reach and Pasley DOB unresolved. No official freeze, no wagers."
+}
