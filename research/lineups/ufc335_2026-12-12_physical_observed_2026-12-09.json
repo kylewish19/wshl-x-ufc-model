@@ -1,0 +1,54 @@
+{
+  "schema": "WSHLX_PHYSICAL_PROFILE_SOURCE_OBSERVATION_V1",
+  "status": "FIELD_VERIFIED_OBSERVATION_NOT_MODEL_INPUT",
+  "units": "inches",
+  "observed_date": "2026-12-09",
+  "event_date": "2026-12-12",
+  "fighters": [
+    {
+      "fighter": "Roque Conceição",
+      "regional_id": 129770,
+      "ufcstats_profile_id": "b4ebc1539a08054b",
+      "source_url": "https://www.ufc.com/athlete/roque-conceicao",
+      "height_in": 65,
+      "reach_in": 68,
+      "height_status": "OFFICIAL_PUBLISHED",
+      "reach_status": "OFFICIAL_PUBLISHED",
+      "applied_to_frozen_model_inputs": false
+    },
+    {
+      "fighter": "Nilson Rojas",
+      "regional_id": 121949,
+      "ufcstats_profile_id": "bf60dd3256801649",
+      "source_url": "https://www.ufc.com/athlete/nilson-rojas",
+      "height_in": 65,
+      "reach_in": null,
+      "height_status": "OFFICIAL_PUBLISHED",
+      "reach_status": "UNCONFIRMED",
+      "applied_to_frozen_model_inputs": false
+    },
+    {
+      "fighter": "Quentin Pasley",
+      "regional_id": 160966,
+      "ufcstats_profile_id": "15b1f83a90302adf",
+      "source_url": "https://www.ufc.com/athlete/quentin-pasley",
+      "height_in": 76,
+      "reach_in": 78,
+      "height_status": "OFFICIAL_PUBLISHED",
+      "reach_status": "OFFICIAL_PUBLISHED",
+      "applied_to_frozen_model_inputs": false
+    },
+    {
+      "fighter": "Ethyn Ewing",
+      "regional_id": 138627,
+      "ufcstats_profile_id": "d776b5814f2400b4",
+      "source_url": "https://www.ufc.com/athlete/ethyn-ewing",
+      "height_in": 66.5,
+      "reach_in": 69.5,
+      "height_status": "OFFICIAL_PUBLISHED",
+      "reach_status": "OFFICIAL_PUBLISHED",
+      "applied_to_frozen_model_inputs": false
+    }
+  ],
+  "notes": "Official UFC athlete profile observations, seven fields. Rojas reach 63 inches reported by secondary sources but not officially verified; excluded. Pasley age 25 official, exact DOB not verified; excluded. Conceicao official height 65 supersedes earlier secondary candidate 64; no existing archive measurements overwritten. Do not change historical inputs or frozen models; preliminary sensitivity only."
+}
