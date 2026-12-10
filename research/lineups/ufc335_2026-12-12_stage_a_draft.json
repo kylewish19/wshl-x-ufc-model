@@ -1,0 +1,117 @@
+{
+  "schema": "WSHLX_UFC335_STAGE_A_INPUT_DRAFT_V1",
+  "event": "UFC 335: Oliveira vs Lopes",
+  "event_date": "2026-12-12",
+  "first_fight_utc": "2026-12-12T22:00:00Z",
+  "lineup_source_url": "https://www.ufc.com/event/ufc-335",
+  "source_references": [
+    "User provided 13 distinct matchups and two five-round bouts; odds excluded.",
+    "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes",
+    "https://www.paramountpressexpress.com/cbs-entertainment/releases/?view=113692-ufc-335-oliveira-vs-lopes-streaming-live-on-paramount-from-t-mobile-arena-in-las-vegas-this-saturday-dec-12",
+    "https://www.sherdog.com/news/news/UFC-335-adds-two-fights-to-card-headlined-by-Oliveira-vs-Lopes-203896",
+    "https://www.ufc.com/events?eid=195&fa=eventdetail.fightCard"
+  ],
+  "notes": [
+    "Wellmaker/Yannis verified in detailed preview and short-notice report; summary list stale.",
+    "Pinas/Ewert LHW per user and broadcaster; secondary report conflicts.",
+    "Green/Gordon 165 lb catchweight, short notice.",
+    "Oliveira/Lopes BMF championship, not undisputed divisional championship."
+  ],
+  "last_completed_event_date_observed": "2026-12-05",
+  "identity_verification_complete": false,
+  "odds_used": false,
+  "stage_a_frozen": false,
+  "fights": [
+    {
+      "fight_no": 1,
+      "a": "Roque Conceição",
+      "b": "Nilson Rojas",
+      "weight_class": "Flyweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 2,
+      "a": "Angela Hill",
+      "b": "Shanelle Dyer",
+      "weight_class": "Women's Strawweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 3,
+      "a": "Malcolm Wellmaker",
+      "b": "John Yannis",
+      "weight_class": "Featherweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 4,
+      "a": "Jacqueline Cavalcanti",
+      "b": "Michelle Montague",
+      "weight_class": "Women's Bantamweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 5,
+      "a": "Chris Gutierrez",
+      "b": "Cody Haddon",
+      "weight_class": "Bantamweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 6,
+      "a": "Chase Hooper",
+      "b": "Chris Padilla",
+      "weight_class": "Lightweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 7,
+      "a": "Kyler Phillips",
+      "b": "Ethyn Ewing",
+      "weight_class": "Bantamweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 8,
+      "a": "Quentin Pasley",
+      "b": "Junior Tafa",
+      "weight_class": "Light Heavyweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 9,
+      "a": "Damian Pinas",
+      "b": "Chris Ewert",
+      "weight_class": "Light Heavyweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 10,
+      "a": "King Green",
+      "b": "Jared Gordon",
+      "weight_class": "Catchweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 11,
+      "a": "Brandon Moreno",
+      "b": "Charles Johnson",
+      "weight_class": "Flyweight Bout",
+      "scheduled_rounds": 3
+    },
+    {
+      "fight_no": 12,
+      "a": "Alex Pereira",
+      "b": "Sergei Pavlovich",
+      "weight_class": "Heavyweight Bout",
+      "scheduled_rounds": 5
+    },
+    {
+      "fight_no": 13,
+      "a": "Charles Oliveira",
+      "b": "Diego Lopes",
+      "weight_class": "Lightweight Bout",
+      "scheduled_rounds": 5
+    }
+  ]
+}
