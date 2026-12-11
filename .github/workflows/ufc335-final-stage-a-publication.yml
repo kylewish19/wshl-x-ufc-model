@@ -1,0 +1,59 @@
+name: UFC 335 final Friday Stage A publication
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-final-stage-a-publication.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ufc335-final-stage-a-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f5d6ea6cabddd8115626542b5c9d6b85cdabdbef
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-initial-stage-a-48441263631-1
+          run-id: '48441263631'
+          github-token: ${{ github.token }}
+          path: /tmp/initial
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-friday-catchweight-sensitivity-legacy
+          run-id: '48888440300'
+          github-token: ${{ github.token }}
+          path: /tmp/legacy
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-friday-catchweight-sensitivity-core
+          run-id: '48888440300'
+          github-token: ${{ github.token }}
+          path: /tmp/core
+      - run: python tools/publish_ufc335_final_stage_a.py --initial /tmp/initial --legacy /tmp/legacy/report.json --core /tmp/core/report.json --output /tmp/final
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-final-stage-a-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/final/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+      - name: Post-upload deadline check
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          d=json.load(open('/tmp/final/receipt-candidate.json'))
+          assert datetime.now(timezone.utc)<datetime.fromisoformat(d['first_fight_utc'])
+          PY
