@@ -1,0 +1,1527 @@
+{
+  "schema": "WSHLX_UFC335_STAGE_B_VERIFIED_DECISION_V1",
+  "run_id": 48892785623,
+  "job_id": 150363408773,
+  "artifact": {
+    "id": 16578001807,
+    "name": "ufc335-fanduel-stage-b-research",
+    "size_in_bytes": 28105,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16578001807",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16578001807/zip",
+    "expired": false,
+    "created_at": "2026-12-11T22:51:48Z",
+    "expires_at": "2027-03-11T22:51:22Z",
+    "updated_at": "2026-12-11T22:51:48Z",
+    "digest": "sha256:babac6cd8bc24385e08a629d8ec3bbaa4b1a7f14231e80035a747077ad4bb384",
+    "workflow_run": {
+      "id": 48892785623,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "0ccc1990276d8f3474767fe1ab3929ef0f26e53c"
+    }
+  },
+  "runner_commit": "9955a2908c3c2624de9fd093e39a8aad2e52e5ed",
+  "workflow_commit": "0ccc1990276d8f3474767fe1ab3929ef0f26e53c",
+  "verification": "Successful execution log summary and artifact metadata checked. Source Friday archive independently downloaded and verified by runner. Screenshot capture timestamps not independently authenticated.",
+  "report": {
+    "schema": "WSHLX_UFC335_SCREENSHOT_RESEARCH_AUDIT_V1",
+    "event_date": "2026-12-12",
+    "stage_sha256": "d7dd314a56c43fda3654a0f79bfd4d9d33c0afda30bbe2653501684b9cf2e583",
+    "raw_sha256": "d789de2454773d360752b04907f2992756d016928a311032284c84a40fc01013",
+    "quote_sha256": "e9ff66eb8d401e55f46d9982ae03af45599a604c391fc257253bebb4e346e98a",
+    "receipt": {
+      "schema": "WSHLX_UFC335_FINAL_VERIFIED_RECEIPT_V1",
+      "source_run_id": 48888982823,
+      "artifact_id": 16575482907,
+      "archive_sha256": "1d1fbcf36e5d0b651e838f109accf24386105f2728a335b1274e706c7559312e",
+      "stage_a_sha256": "d7dd314a56c43fda3654a0f79bfd4d9d33c0afda30bbe2653501684b9cf2e583",
+      "raw_sha256": "d789de2454773d360752b04907f2992756d016928a311032284c84a40fc01013",
+      "runner_commit": "f5d6ea6cabddd8115626542b5c9d6b85cdabdbef",
+      "publication_commit": "8d1b12506796c1be8d57a0b8627173a2b00c79db",
+      "frozen_at_utc": "2026-12-11T22:26:56.122023+00:00",
+      "published_at_utc": "2026-12-11T22:26:57+00:00",
+      "completed_at_utc": "2026-12-11T22:27:00+00:00",
+      "first_fight_utc": "2026-12-12T22:00:00+00:00",
+      "retrieved_at_utc": "2026-12-11T22:51:47.347894+00:00",
+      "evidence_url": "https://github.com/kylewish19/wshl-x-ufc-model/actions/runs/48888982823",
+      "externally_verified_by_caller": true,
+      "external_publication_verified": true,
+      "stage_a_frozen": true,
+      "posture_counts": {
+        "PASS": 7,
+        "LEAN": 6
+      },
+      "fights": 13,
+      "odds_used": false,
+      "bet_authorized": false
+    },
+    "generated_at_utc": "2026-12-11T22:51:47.347894+00:00",
+    "quote_count": 357,
+    "modeled_count": 331,
+    "official_approved_wagers": 0,
+    "stage_a_unchanged": true,
+    "quote_time_verified": false,
+    "market_counts": {
+      "moneyline": 26,
+      "method": 117,
+      "double_chance": 78,
+      "timing": 110
+    },
+    "positive_raw_two_view_counts": {
+      "moneyline": 11,
+      "method": 31,
+      "double_chance": 26,
+      "timing": 29
+    },
+    "overview": [
+      {
+        "n": 1,
+        "a": "Roque Conceição",
+        "b": "Nilson Rojas",
+        "posture": "PASS",
+        "reference": 0.9669012494919984,
+        "historical": 0.6380893813487485,
+        "unified": 0.8036613531981855,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "SUB",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.6132,
+          "unified_shadow_probability": 0.613,
+          "min_two_model_probability": 0.613,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 19.832575687556986,
+        "density": [
+          0,
+          1
+        ]
+      },
+      {
+        "n": 2,
+        "a": "Angela Hill",
+        "b": "Shanelle Dyer",
+        "posture": "LEAN",
+        "reference": 0.13095119640557254,
+        "historical": 0.13507294276093995,
+        "unified": 0.13382505311493195,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "DEC",
+          "unified_own_fighter": "DEC",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.8083,
+          "unified_shadow_probability": 0.7915,
+          "min_two_model_probability": 0.7915,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 19.60258403820775,
+        "density": [
+          30,
+          2
+        ]
+      },
+      {
+        "n": 3,
+        "a": "Malcolm Wellmaker",
+        "b": "John Yannis",
+        "posture": "PASS",
+        "reference": 0.47290111642641597,
+        "historical": 0.4929335310144553,
+        "unified": 0.48691848918703634,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "KO",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.6446,
+          "unified_shadow_probability": 0.6359,
+          "min_two_model_probability": 0.6359,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 14.960608705028044,
+        "density": [
+          5,
+          3
+        ]
+      },
+      {
+        "n": 4,
+        "a": "Jacqueline Cavalcanti",
+        "b": "Michelle Montague",
+        "posture": "LEAN",
+        "reference": 0.5747015720407029,
+        "historical": 0.5545076003099392,
+        "unified": 0.5605878531563703,
+        "method": {
+          "reference": "DEC",
+          "historical_own_fighter": "DEC",
+          "unified_own_fighter": "DEC",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.787,
+          "unified_shadow_probability": 0.7758,
+          "min_two_model_probability": 0.7758,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 7.1837569901197496,
+        "density": [
+          6,
+          2
+        ]
+      },
+      {
+        "n": 5,
+        "a": "Chris Gutierrez",
+        "b": "Cody Haddon",
+        "posture": "LEAN",
+        "reference": 0.3872260610549471,
+        "historical": 0.18323923804668227,
+        "unified": 0.23435460448386453,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "DEC",
+          "unified_own_fighter": "DEC",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.7477,
+          "unified_shadow_probability": 0.7335,
+          "min_two_model_probability": 0.7335,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 16.675533842961233,
+        "density": [
+          14,
+          2
+        ]
+      },
+      {
+        "n": 6,
+        "a": "Chase Hooper",
+        "b": "Chris Padilla",
+        "posture": "PASS",
+        "reference": 0.5484703113703502,
+        "historical": 0.5813849978197887,
+        "unified": 0.571572714806723,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "SUB",
+          "unified_own_fighter": "SUB",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.644,
+          "unified_shadow_probability": 0.6391,
+          "min_two_model_probability": 0.6391,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 21.369567866256077,
+        "density": [
+          14,
+          5
+        ]
+      },
+      {
+        "n": 7,
+        "a": "Kyler Phillips",
+        "b": "Ethyn Ewing",
+        "posture": "LEAN",
+        "reference": 0.3672644954318865,
+        "historical": 0.3877888892903098,
+        "unified": 0.38158589726081277,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "DEC",
+          "unified_own_fighter": "DEC",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.8137,
+          "unified_shadow_probability": 0.7961,
+          "min_two_model_probability": 0.7961,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 23.31893999681838,
+        "density": [
+          10,
+          2
+        ]
+      },
+      {
+        "n": 8,
+        "a": "Quentin Pasley",
+        "b": "Junior Tafa",
+        "posture": "PASS",
+        "reference": 0.76132183473699,
+        "historical": 0.44665204032668215,
+        "unified": 0.5493480798162725,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "KO",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "GTD_NO",
+          "market": "Fight goes distance NO",
+          "family": "goes_distance",
+          "current_probability": 0.8452,
+          "unified_shadow_probability": 0.8052,
+          "min_two_model_probability": 0.8052,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 1.9574345900174706,
+        "density": [
+          0,
+          9
+        ]
+      },
+      {
+        "n": 9,
+        "a": "Damian Pinas",
+        "b": "Chris Ewert",
+        "posture": "PASS",
+        "reference": 0.8400008965975537,
+        "historical": 0.7586899721147314,
+        "unified": 0.7857218498687824,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "KO",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "GTD_NO",
+          "market": "Fight goes distance NO",
+          "family": "goes_distance",
+          "current_probability": 0.7542,
+          "unified_shadow_probability": 0.769,
+          "min_two_model_probability": 0.7542,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 10.823702315231065,
+        "density": [
+          3,
+          0
+        ]
+      },
+      {
+        "n": 10,
+        "a": "King Green",
+        "b": "Jared Gordon",
+        "posture": "LEAN",
+        "reference": 0.5694685098484864,
+        "historical": 0.627673365315491,
+        "unified": 0.6105153021930456,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "SUB",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.708,
+          "unified_shadow_probability": 0.7021,
+          "min_two_model_probability": 0.7021,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 15.723164082815321,
+        "density": [
+          30,
+          18
+        ]
+      },
+      {
+        "n": 11,
+        "a": "Brandon Moreno",
+        "b": "Charles Johnson",
+        "posture": "LEAN",
+        "reference": 0.5721147258891427,
+        "historical": 0.662234488550239,
+        "unified": 0.6360898412149846,
+        "method": {
+          "reference": "DEC",
+          "historical_own_fighter": "DEC",
+          "unified_own_fighter": "DEC",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.7997,
+          "unified_shadow_probability": 0.8003,
+          "min_two_model_probability": 0.7997,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 17.73345322448161,
+        "density": [
+          19,
+          16
+        ]
+      },
+      {
+        "n": 12,
+        "a": "Alex Pereira",
+        "b": "Sergei Pavlovich",
+        "posture": "PASS",
+        "reference": 0.450778371407568,
+        "historical": 0.4895518184813193,
+        "unified": 0.4778851769428743,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "KO",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "GTD_NO",
+          "market": "Fight goes distance NO",
+          "family": "goes_distance",
+          "current_probability": 0.8612,
+          "unified_shadow_probability": 0.8251999999999999,
+          "min_two_model_probability": 0.8251999999999999,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 0.6602328050335893,
+        "density": [
+          13,
+          12
+        ]
+      },
+      {
+        "n": 13,
+        "a": "Charles Oliveira",
+        "b": "Diego Lopes",
+        "posture": "PASS",
+        "reference": 0.49799604631781763,
+        "historical": 0.42703369272844255,
+        "unified": 0.448142263140378,
+        "method": {
+          "reference": "KO/TKO",
+          "historical_own_fighter": "KO",
+          "unified_own_fighter": "KO",
+          "all_three_model_methods_use_own_selected_fighter": true
+        },
+        "timing": {
+          "market_key": "OVER_1.5",
+          "market": "Over 1.5 rounds",
+          "family": "total_rounds",
+          "current_probability": 0.6791,
+          "unified_shadow_probability": 0.6791,
+          "min_two_model_probability": 0.6791,
+          "selected_pre_fanduel_prop_prices": true,
+          "selection_policy": "maximize min(current and unified simulated timing P), then reference P, then deterministic metric label; eligible standard GTD, O/U 1.5 or 2.5, Round3 starts; never routine Round2 YES chalk",
+          "not_a_betting_recommendation": true,
+          "stage_a_primary_timing_for_grade": true
+        },
+        "gap": 15.832970137395685,
+        "density": [
+          36,
+          10
+        ]
+      }
+    ],
+    "moneyline": [
+      {
+        "n": 1,
+        "market": "Roque Conceição ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -225,
+        "ref": 0.9669012494919984,
+        "hist": 0.6380893813487485,
+        "unified": 0.8036613531981855,
+        "break_even": 0.6923076923076923,
+        "raw_two_view_min": 0.8036613531981855,
+        "raw_min_ev": 0.16084417684182356,
+        "tier": null,
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 1,
+        "market": "Nilson Rojas ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 188,
+        "ref": 0.033098750508001595,
+        "hist": 0.3619106186512515,
+        "unified": 0.19633864680181445,
+        "break_even": 0.3472222222222222,
+        "raw_two_view_min": 0.033098750508001595,
+        "raw_min_ev": -0.9046755985369554,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive"
+        ]
+      },
+      {
+        "n": 2,
+        "market": "Angela Hill ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 235,
+        "ref": 0.13095119640557254,
+        "hist": 0.13507294276093995,
+        "unified": 0.13382505311493195,
+        "break_even": 0.29850746268656714,
+        "raw_two_view_min": 0.13095119640557254,
+        "raw_min_ev": -0.5613134920413321,
+        "tier": "top_5_longshots",
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive"
+        ]
+      },
+      {
+        "n": 2,
+        "market": "Shanelle Dyer ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -290,
+        "ref": 0.8690488035944275,
+        "hist": 0.86492705723906,
+        "unified": 0.866174946885068,
+        "break_even": 0.7435897435897436,
+        "raw_two_view_min": 0.866174946885068,
+        "raw_min_ev": 0.16485596305233285,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 3,
+        "market": "Malcolm Wellmaker ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -164,
+        "ref": 0.47290111642641597,
+        "hist": 0.4929335310144553,
+        "unified": 0.48691848918703634,
+        "break_even": 0.6212121212121212,
+        "raw_two_view_min": 0.47290111642641597,
+        "raw_min_ev": -0.23874454428918407,
+        "tier": null,
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 3,
+        "market": "John Yannis ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 134,
+        "ref": 0.527098883573584,
+        "hist": 0.5070664689855446,
+        "unified": 0.5130815108129636,
+        "break_even": 0.42735042735042733,
+        "raw_two_view_min": 0.5130815108129636,
+        "raw_min_ev": 0.20061073530233486,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS"
+        ]
+      },
+      {
+        "n": 4,
+        "market": "Jacqueline Cavalcanti ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 134,
+        "ref": 0.5747015720407029,
+        "hist": 0.5545076003099392,
+        "unified": 0.5605878531563703,
+        "break_even": 0.42735042735042733,
+        "raw_two_view_min": 0.5605878531563703,
+        "raw_min_ev": 0.31177557638590647,
+        "tier": "top_5_best_bets",
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified"
+        ]
+      },
+      {
+        "n": 4,
+        "market": "Michelle Montague ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -164,
+        "ref": 0.42529842795929707,
+        "hist": 0.4454923996900608,
+        "unified": 0.4394121468436297,
+        "break_even": 0.6212121212121212,
+        "raw_two_view_min": 0.42529842795929707,
+        "raw_min_ev": -0.31537326230942425,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 5,
+        "market": "Chris Gutierrez ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 285,
+        "ref": 0.3872260610549471,
+        "hist": 0.18323923804668227,
+        "unified": 0.23435460448386453,
+        "break_even": 0.2597402597402597,
+        "raw_two_view_min": 0.23435460448386453,
+        "raw_min_ev": -0.09773477273712161,
+        "tier": "top_5_longshots",
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive"
+        ]
+      },
+      {
+        "n": 5,
+        "market": "Cody Haddon ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -385,
+        "ref": 0.6127739389450528,
+        "hist": 0.8167607619533177,
+        "unified": 0.7656453955161355,
+        "break_even": 0.7938144329896907,
+        "raw_two_view_min": 0.6127739389450528,
+        "raw_min_ev": -0.2280639989912971,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 6,
+        "market": "Chase Hooper ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 152,
+        "ref": 0.5484703113703502,
+        "hist": 0.5813849978197887,
+        "unified": 0.571572714806723,
+        "break_even": 0.3968253968253968,
+        "raw_two_view_min": 0.5484703113703502,
+        "raw_min_ev": 0.3821451846532825,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS"
+        ]
+      },
+      {
+        "n": 6,
+        "market": "Chris Padilla ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -188,
+        "ref": 0.4515296886296498,
+        "hist": 0.4186150021802113,
+        "unified": 0.428427285193277,
+        "break_even": 0.6527777777777778,
+        "raw_two_view_min": 0.428427285193277,
+        "raw_min_ev": -0.34368586098051185,
+        "tier": null,
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 7,
+        "market": "Kyler Phillips ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 235,
+        "ref": 0.3672644954318865,
+        "hist": 0.3877888892903098,
+        "unified": 0.38158589726081277,
+        "break_even": 0.29850746268656714,
+        "raw_two_view_min": 0.3672644954318865,
+        "raw_min_ev": 0.2303360596968197,
+        "tier": "top_5_longshots",
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "opposes_reference"
+        ]
+      },
+      {
+        "n": 7,
+        "market": "Ethyn Ewing ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -300,
+        "ref": 0.6327355045681136,
+        "hist": 0.6122111107096901,
+        "unified": 0.6184141027391872,
+        "break_even": 0.75,
+        "raw_two_view_min": 0.6184141027391872,
+        "raw_min_ev": -0.17544786301441712,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 8,
+        "market": "Quentin Pasley ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -355,
+        "ref": 0.76132183473699,
+        "hist": 0.44665204032668215,
+        "unified": 0.5493480798162725,
+        "break_even": 0.7802197802197802,
+        "raw_two_view_min": 0.5493480798162725,
+        "raw_min_ev": -0.2959059822073127,
+        "tier": null,
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 8,
+        "market": "Junior Tafa ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 270,
+        "ref": 0.23867816526301,
+        "hist": 0.5533479596733178,
+        "unified": 0.45065192018372746,
+        "break_even": 0.2702702702702703,
+        "raw_two_view_min": 0.23867816526301,
+        "raw_min_ev": -0.11689078852686297,
+        "tier": "top_5_longshots",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive"
+        ]
+      },
+      {
+        "n": 9,
+        "market": "Damian Pinas ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -900,
+        "ref": 0.8400008965975537,
+        "hist": 0.7586899721147314,
+        "unified": 0.7857218498687824,
+        "break_even": 0.9,
+        "raw_two_view_min": 0.7857218498687824,
+        "raw_min_ev": -0.12697572236801963,
+        "tier": null,
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 9,
+        "market": "Chris Ewert ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 570,
+        "ref": 0.15999910340244627,
+        "hist": 0.24131002788526856,
+        "unified": 0.21427815013121765,
+        "break_even": 0.14925373134328357,
+        "raw_two_view_min": 0.15999910340244627,
+        "raw_min_ev": 0.07199399279639007,
+        "tier": "top_5_longshots",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence",
+          "opposes_reference"
+        ]
+      },
+      {
+        "n": 10,
+        "market": "King Green ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -250,
+        "ref": 0.5694685098484864,
+        "hist": 0.627673365315491,
+        "unified": 0.6105153021930456,
+        "break_even": 0.7142857142857143,
+        "raw_two_view_min": 0.5694685098484864,
+        "raw_min_ev": -0.20274408621211903,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 10,
+        "market": "Jared Gordon ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 198,
+        "ref": 0.4305314901515136,
+        "hist": 0.372326634684509,
+        "unified": 0.3894846978069544,
+        "break_even": 0.33557046979865773,
+        "raw_two_view_min": 0.3894846978069544,
+        "raw_min_ev": 0.1606643994647241,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "opposes_reference",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 11,
+        "market": "Brandon Moreno ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": -260,
+        "ref": 0.5721147258891427,
+        "hist": 0.662234488550239,
+        "unified": 0.6360898412149846,
+        "break_even": 0.7222222222222222,
+        "raw_two_view_min": 0.5721147258891427,
+        "raw_min_ev": -0.20784114876887932,
+        "tier": null,
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 11,
+        "market": "Charles Johnson ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 3,
+        "family": "moneyline",
+        "price": 205,
+        "ref": 0.4278852741108573,
+        "hist": 0.33776551144976097,
+        "unified": 0.3639101587850154,
+        "break_even": 0.32786885245901637,
+        "raw_two_view_min": 0.3639101587850154,
+        "raw_min_ev": 0.10992598429429701,
+        "tier": "top_5_longshots",
+        "posture": "LEAN",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "opposes_reference"
+        ]
+      },
+      {
+        "n": 12,
+        "market": "Alex Pereira ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 5,
+        "family": "moneyline",
+        "price": 152,
+        "ref": 0.450778371407568,
+        "hist": 0.4895518184813193,
+        "unified": 0.4778851769428743,
+        "break_even": 0.3968253968253968,
+        "raw_two_view_min": 0.450778371407568,
+        "raw_min_ev": 0.1359614959470713,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "opposes_reference"
+        ]
+      },
+      {
+        "n": 12,
+        "market": "Sergei Pavlovich ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 5,
+        "family": "moneyline",
+        "price": -188,
+        "ref": 0.5492216285924321,
+        "hist": 0.5104481815186808,
+        "unified": 0.5221148230571258,
+        "break_even": 0.6527777777777778,
+        "raw_two_view_min": 0.5221148230571258,
+        "raw_min_ev": -0.2001645263805733,
+        "tier": null,
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "two_view_raw_edge_nonpositive",
+          "outside_two_tier_price_bands"
+        ]
+      },
+      {
+        "n": 13,
+        "market": "Charles Oliveira ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "a"
+        },
+        "rounds": 5,
+        "family": "moneyline",
+        "price": -148,
+        "ref": 0.49799604631781763,
+        "hist": 0.42703369272844255,
+        "unified": 0.448142263140378,
+        "break_even": 0.5967741935483871,
+        "raw_two_view_min": 0.448142263140378,
+        "raw_min_ev": -0.24905891041342065,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "opposes_reference",
+          "two_view_raw_edge_nonpositive"
+        ]
+      },
+      {
+        "n": 13,
+        "market": "Diego Lopes ML",
+        "spec": {
+          "kind": "moneyline",
+          "side": "b"
+        },
+        "rounds": 5,
+        "family": "moneyline",
+        "price": 120,
+        "ref": 0.5020039536821823,
+        "hist": 0.5729663072715574,
+        "unified": 0.551857736859622,
+        "break_even": 0.45454545454545453,
+        "raw_two_view_min": 0.5020039536821823,
+        "raw_min_ev": 0.10440869810080111,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS"
+        ]
+      }
+    ],
+    "raw_ranked_research_only": {
+      "top_5_best_bets": [
+        {
+          "n": 9,
+          "market": "Round 2 starts YES",
+          "spec": {
+            "kind": "round_to_start",
+            "round": 2,
+            "outcome": "YES"
+          },
+          "rounds": 3,
+          "family": "timing",
+          "price": 182,
+          "ref": 0.5894,
+          "hist": 0.5116072094227377,
+          "unified": 0.5691,
+          "break_even": 0.3546099290780142,
+          "raw_two_view_min": 0.5691,
+          "raw_min_ev": 0.6048620000000001,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence"
+          ]
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 152,
+          "ref": 0.5484703113703502,
+          "hist": 0.5813849978197887,
+          "unified": 0.571572714806723,
+          "break_even": 0.3968253968253968,
+          "raw_two_view_min": 0.5484703113703502,
+          "raw_min_ev": 0.3821451846532825,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ]
+        },
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.5747015720407029,
+          "hist": 0.5545076003099392,
+          "unified": 0.5605878531563703,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5605878531563703,
+          "raw_min_ev": 0.31177557638590647,
+          "tier": "top_5_best_bets",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified"
+          ]
+        },
+        {
+          "n": 1,
+          "market": "Roque Conceição KO_TKO/SUB",
+          "spec": {
+            "kind": "double_chance",
+            "side": "a",
+            "methods": [
+              "KO_TKO",
+              "SUB"
+            ]
+          },
+          "rounds": 3,
+          "family": "double_chance",
+          "price": 115,
+          "ref": 0.7719972271728932,
+          "hist": 0.42375630653758123,
+          "unified": 0.5962277836310865,
+          "break_even": 0.46511627906976744,
+          "raw_two_view_min": 0.5962277836310865,
+          "raw_min_ev": 0.281889734806836,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ]
+        },
+        {
+          "n": 13,
+          "market": "Diego Lopes KO_TKO/DEC",
+          "spec": {
+            "kind": "double_chance",
+            "side": "b",
+            "methods": [
+              "DEC",
+              "KO_TKO"
+            ]
+          },
+          "rounds": 5,
+          "family": "double_chance",
+          "price": 185,
+          "ref": 0.4418747998460344,
+          "hist": 0.48728716687124224,
+          "unified": 0.477252864561856,
+          "break_even": 0.3508771929824561,
+          "raw_two_view_min": 0.4418747998460344,
+          "raw_min_ev": 0.259343179561198,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ]
+        }
+      ],
+      "top_5_longshots": [
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti KO_TKO/SUB",
+          "spec": {
+            "kind": "double_chance",
+            "side": "a",
+            "methods": [
+              "KO_TKO",
+              "SUB"
+            ]
+          },
+          "rounds": 3,
+          "family": "double_chance",
+          "price": 850,
+          "ref": 0.29100974250474587,
+          "hist": 0.2889144500463498,
+          "unified": 0.28978885496380735,
+          "break_even": 0.10526315789473684,
+          "raw_two_view_min": 0.28978885496380735,
+          "raw_min_ev": 1.7529941221561698,
+          "tier": "top_5_longshots",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "method_calibration_not_validated"
+          ]
+        },
+        {
+          "n": 5,
+          "market": "Chris Gutierrez SUB",
+          "spec": {
+            "kind": "method",
+            "side": "a",
+            "method": "SUB"
+          },
+          "rounds": 3,
+          "family": "method",
+          "price": 4500,
+          "ref": 0.06897762587574442,
+          "hist": 0.04512939761656344,
+          "unified": 0.05447379939203255,
+          "break_even": 0.021739130434782608,
+          "raw_two_view_min": 0.05447379939203255,
+          "raw_min_ev": 1.5057947720334972,
+          "tier": "top_5_longshots",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ]
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper KO_TKO",
+          "spec": {
+            "kind": "method",
+            "side": "a",
+            "method": "KO_TKO"
+          },
+          "rounds": 3,
+          "family": "method",
+          "price": 1200,
+          "ref": 0.24895644419301957,
+          "hist": 0.1393059153681832,
+          "unified": 0.17588737601637647,
+          "break_even": 0.07692307692307693,
+          "raw_two_view_min": 0.17588737601637647,
+          "raw_min_ev": 1.286535888212894,
+          "tier": "top_5_longshots",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ]
+        },
+        {
+          "n": 9,
+          "market": "GTD YES",
+          "spec": {
+            "kind": "goes_distance",
+            "outcome": "YES"
+          },
+          "rounds": 3,
+          "family": "timing",
+          "price": 700,
+          "ref": 0.2458,
+          "hist": 0.17426500512770304,
+          "unified": 0.231,
+          "break_even": 0.125,
+          "raw_two_view_min": 0.231,
+          "raw_min_ev": 0.848,
+          "tier": "top_5_longshots",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "timing_edge_under_12pp"
+          ]
+        },
+        {
+          "n": 7,
+          "market": "Kyler Phillips KO_TKO/SUB",
+          "spec": {
+            "kind": "double_chance",
+            "side": "a",
+            "methods": [
+              "KO_TKO",
+              "SUB"
+            ]
+          },
+          "rounds": 3,
+          "family": "double_chance",
+          "price": 800,
+          "ref": 0.2002085989426669,
+          "hist": 0.19172885789579797,
+          "unified": 0.1917311263488254,
+          "break_even": 0.1111111111111111,
+          "raw_two_view_min": 0.1917311263488254,
+          "raw_min_ev": 0.7255801371394285,
+          "tier": "top_5_longshots",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ]
+        }
+      ]
+    },
+    "timing_raw_12pp": [
+      {
+        "n": 9,
+        "market": "Round 2 starts YES",
+        "spec": {
+          "kind": "round_to_start",
+          "round": 2,
+          "outcome": "YES"
+        },
+        "rounds": 3,
+        "family": "timing",
+        "price": 182,
+        "ref": 0.5894,
+        "hist": 0.5116072094227377,
+        "unified": 0.5691,
+        "break_even": 0.3546099290780142,
+        "raw_two_view_min": 0.5691,
+        "raw_min_ev": 0.6048620000000001,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence"
+        ]
+      },
+      {
+        "n": 9,
+        "market": "Round 3 starts YES",
+        "spec": {
+          "kind": "round_to_start",
+          "round": 3,
+          "outcome": "YES"
+        },
+        "rounds": 3,
+        "family": "timing",
+        "price": 430,
+        "ref": 0.3684,
+        "hist": 0.2869364657116787,
+        "unified": 0.3474,
+        "break_even": 0.18867924528301888,
+        "raw_two_view_min": 0.3474,
+        "raw_min_ev": 0.8412199999999999,
+        "tier": "top_5_longshots",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence"
+        ]
+      }
+    ],
+    "limits": "Raw min of Reference and Unified (timing simulations), NOT calibrated conservative probability; Historical timing is direct, not simulated. No official bets. All quotes user screenshots; independent capture timestamps missing. No odds inferred."
+  },
+  "decision": "331 modeled quotes of 357; official zero approved; top 5 raw research displays per band only, not recommendations or actual bets. Preserve for post-event grading separate from official ledger."
+}
