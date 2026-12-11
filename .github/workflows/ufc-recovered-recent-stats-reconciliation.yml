@@ -1,0 +1,32 @@
+name: UFC recovered recent stats reconciliation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-recovered-recent-stats-reconciliation.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 768b4d4ceb324fb67ad269c084bbaebdc622c652
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: missing-stats-canonical-quarantine
+          run-id: '48171677832'
+          github-token: ${{ github.token }}
+          path: /tmp/quarantine
+      - run: python tools/reconcile_recovered_recent_stats.py --quarantine /tmp/quarantine/recovery.json --output /tmp/reconciled/reconciled.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-recent-stats-reconciliation
+          path: /tmp/reconciled/reconciled.json
+          if-no-files-found: error

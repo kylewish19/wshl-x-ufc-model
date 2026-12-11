@@ -1,0 +1,38 @@
+name: UFC strike style recovered history refit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-strike-style-refit.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  refit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1c21da93af4fb90d0d0337ff6909e492d07adeaf
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - run: python tools/refit_strike_style_dec05.py --dataset /tmp/history --output /tmp/strike-style
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strike-style-dec05-research-heads
+          path: /tmp/strike-style/
+          if-no-files-found: error
+          overwrite: false

@@ -1,0 +1,41 @@
+{
+  "schema": "WSHLX_HYBRID_DIAGNOSTIC_INPUT_AUDIT_V1",
+  "cohort_run_id": 47477737637,
+  "input_artifact_id": 15915435619,
+  "archive_sha256": "6d0c1b200627572b3093b98a43bfd1da75ba29419c3d7c2c650a89c877452408",
+  "inputs_sha256": "cd37ef7c6cb7bd46c3b0e96035abe5afe574325dc42071d46d74bafcd4410294",
+  "input_archive_and_manifest_verified": true,
+  "labels_opened": false,
+  "cohort_fights": 24,
+  "unique_ids": 24,
+  "rounds": {
+    "3": 22,
+    "5": 2
+  },
+  "profiles": 48,
+  "fields_per_profile": 32,
+  "valid_six_outcome_baselines": 24,
+  "sparse_matchups_min_prior_bouts_lt_2": 8,
+  "baseline_selected_winner_method_counts": {
+    "KO": 9,
+    "SUB": 3,
+    "DEC": 12
+  },
+  "missing_fields": {
+    "paired_stats_bouts": 48,
+    "paired_stats_minutes": 48,
+    "r3_retention": 22,
+    "td_defense": 14,
+    "td_accuracy": 12,
+    "age_years": 1,
+    "height_inches": 1,
+    "reach_inches": 1
+  },
+  "limitations": [
+    "Coverage fields are null for every profile; not 32 measured statistics per fighter.",
+    "Only two events, eight sparse matchups; subgroup analysis descriptive only.",
+    "No label file was opened in this input audit.",
+    "No accuracy or promotion decision yet."
+  ],
+  "inference_run_id": 47478109816
+}

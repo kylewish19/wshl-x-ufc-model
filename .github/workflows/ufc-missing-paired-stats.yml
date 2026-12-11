@@ -1,0 +1,31 @@
+name: UFC missing paired stats inventory
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-missing-paired-stats.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fa1358f5acf68d92c406f1397944beca2d1a1132
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - name: Retrieve pinned identity database and verify digest
+        run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          echo 'e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db' | sha256sum -c -
+      - run: python tools/audit_missing_paired_stats_inventory.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: missing-paired-stats-inventory
+          path: missing_paired_stats_inventory.json
+          if-no-files-found: error

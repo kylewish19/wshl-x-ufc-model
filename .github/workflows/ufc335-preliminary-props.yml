@@ -1,0 +1,52 @@
+name: UFC 335 preliminary prop comparison
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-preliminary-props.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cd9d96126fde86b9a7bd115581a81ab3dce166a0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-core
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/core
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-style
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/style
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-legacy
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/legacy
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-challengers
+          run-id: '48438618458'
+          github-token: ${{ github.token }}
+          path: /tmp/challengers
+      - run: python tools/audit_ufc335_preliminary_props.py --core /tmp/core/report.json --style /tmp/style/report.json --legacy /tmp/legacy/report.json --challengers /tmp/challengers/report.json --output /tmp/props/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-preliminary-prop-comparison
+          path: /tmp/props/report.json
+          if-no-files-found: error
+          overwrite: false

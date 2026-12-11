@@ -1,0 +1,57 @@
+name: UFC hybrid AI v0.1 technical smoke
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-v01-smoke.yml"]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 73b20958921ff8157fe3c6e0950cd07c2a0fc019
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py
+      - run: |
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 accelerate==1.8.1
+      - name: Actual pinned-weight inference on fictional inputs
+        run: |
+          mkdir -p /tmp/hybrid-ai-smoke
+          python - <<'PY'
+          import json, math, pathlib, torch
+          from wshlx_ufc.hybrid_ai_v01 import MODEL_ID, MODEL_REVISION, OUTCOMES, load_scorer, symmetric_scores, blend, derive
+          torch.set_num_threads(2)
+          score=load_scorer()
+          a=dict(prior_bouts=12,win_rate=.75,ko_win_rate=.5,sub_win_rate=.08,ko_loss_rate=.08,sig_landed_per_min=5.2,sig_absorbed_per_min=2.8,td_defense=.8,paired_stats_bouts=12,paired_stats_minutes=130)
+          b=dict(prior_bouts=10,win_rate=.6,ko_win_rate=.1,sub_win_rate=.4,td_landed_per15=4.2,sub_att_per15=2.3,td_defense=.6,paired_stats_bouts=10,paired_stats_minutes=105)
+          rows=[]
+          for x,y,r in [(a,b,3),(a,{},5)]:
+              f,fm=score(x,y,r)
+              rev,rm=score(y,x,r)
+              assert all(math.isfinite(m) and 0<=m<=1 for m in (fm,rm))
+              q=symmetric_scores(f,rev)
+              p=blend(dict.fromkeys(OUTCOMES,1/6),q)
+              rows.append(dict(synthetic=True,rounds=r,forward=f,reverse=rev,forward_label_mass=fm,reverse_label_mass=rm,standalone=derive(q),uniform_baseline_hybrid_fixture=derive(p)))
+          result=dict(model=MODEL_ID,revision=MODEL_REVISION,actual_weight_inference=True,synthetic_matchups=2,actual_fight_predictions=0,research_only=True,bet_authorized=False,rows=rows)
+          pathlib.Path('/tmp/hybrid-ai-smoke/report.json').write_text(json.dumps(result,indent=2,allow_nan=False))
+          print(json.dumps(result,allow_nan=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-technical-smoke
+          path: /tmp/hybrid-ai-smoke/report.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

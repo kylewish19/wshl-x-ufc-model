@@ -1,0 +1,39 @@
+name: UFC 335 FanDuel Stage B screenshot audit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-fanduel-stage-b.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9955a2908c3c2624de9fd093e39a8aad2e52e5ed
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - name: Retrieve exact verified Friday lock
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir /tmp/evidence
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$base/runs/48888982823" -o /tmp/evidence/run.json
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$base/artifacts/16575482907" -o /tmp/evidence/artifact.json
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/16575482907/zip" -o /tmp/evidence/archive.zip
+      - run: python tools/audit_ufc335_fanduel_snapshot.py --run /tmp/evidence/run.json --artifact /tmp/evidence/artifact.json --archive /tmp/evidence/archive.zip --quotes data/quotes/ufc335_2026-12-12_fanduel_user_screenshots.json --output /tmp/stageb/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-fanduel-stage-b-research
+          path: /tmp/stageb/report.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

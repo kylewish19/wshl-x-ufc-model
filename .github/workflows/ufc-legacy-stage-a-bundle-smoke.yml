@@ -1,0 +1,31 @@
+name: UFC legacy Stage A full bundle smoke
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/prepare_legacy_stage_a.py", "tools/smoke_legacy_stage_a_bundle.py", ".github/workflows/ufc-legacy-stage-a-bundle-smoke.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      NUMEXPR_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_prepare_legacy_stage_a.py tests/test_stage_a_publication_receipt.py tests/test_stage_b_frozen_audit.py
+      - run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+      - run: python tools/smoke_legacy_stage_a_bundle.py
+      - run: git diff --exit-code -- data/locks data/shadow_locks artifacts

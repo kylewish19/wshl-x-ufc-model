@@ -1,0 +1,164 @@
+{
+  "schema": "WSHLX_STAGE_B_PROVENANCE_CHECKPOINT_V1",
+  "date": "2026-12-08",
+  "source_commit": "43186316d26dab564868a0c2fbf9ce7193434b68",
+  "source_git_blobs": {
+    "data/results/official_timing_wager_record_2026-10-10.json": "1c65dc5239d70b179c30bdf03a88473e4eb5d678",
+    "data/results/ufcvegas124_2026-11-07_top5_research_unit_grade.json": "2244b0acd15c0d48c81feda608c8da5247b6bf18",
+    "data/results/ufc334_2026-11-14_all_models_grading.json": "9d69b60fb77c008a8a67dec3586e690b654705db",
+    "reports/model_health/2026-11-30_FROZEN_TIMING_PRICE_RECONSTRUCTION.json": "79c290f5e4687d415be253592259f83bd3832ebe",
+    "data/results/ufc334_2026-11-14_all_334_fanduel_markets_settlement_diagnostic.json": "72656c5d8ff3c0a7490df92c3de0a377a060e62a"
+  },
+  "official_timing_through_2026_10_10": {
+    "record": "0-5",
+    "wins": 0,
+    "losses": 5,
+    "risked_units": 3,
+    "pnl_units": -3,
+    "roi": -1
+  },
+  "official_timing_probation": {
+    "minimum_probability_edge": 0.12,
+    "sparse_block": "No official timing promotion if either fighter has fewer than 2 prior UFC bouts.",
+    "probation": "Until 20 graded official timing wagers are reached and cumulative timing P/L is non-negative, cap official timing stake at 0.25u.",
+    "status": "KEEP PROBATION ACTIVE; DO NOT RELAX AFTER 0-5 OFFICIAL START."
+  },
+  "research_top5_two_event_only": {
+    "top_5_best_bets": {
+      "w": 5,
+      "l": 5,
+      "units": 1.329672,
+      "risk": 10,
+      "roi": 0.1329672
+    },
+    "top_5_longshots": {
+      "w": 1,
+      "l": 9,
+      "units": -6.15,
+      "risk": 10,
+      "roi": -0.615
+    }
+  },
+  "combined": {
+    "w": 6,
+    "l": 14,
+    "risk": 20,
+    "units": -4.820328,
+    "roi": -0.2410164
+  },
+  "timing_reconstruction": {
+    "reference_timing": {
+      "w": 191,
+      "l": 81,
+      "n": 272,
+      "priced_w": 68,
+      "priced_l": 34,
+      "priced_n": 102,
+      "units": 10.01912,
+      "roi": 0.09822661828583214,
+      "missing_price": 170
+    },
+    "historical": {
+      "w": 176,
+      "l": 96,
+      "n": 272,
+      "priced_w": 61,
+      "priced_l": 41,
+      "priced_n": 102,
+      "units": -3.75523,
+      "roi": -0.03681597394373748,
+      "missing_price": 170
+    },
+    "unified": {
+      "w": 189,
+      "l": 83,
+      "n": 272,
+      "priced_w": 66,
+      "priced_l": 36,
+      "priced_n": 102,
+      "units": 5.08368,
+      "roi": 0.04983996410333388,
+      "missing_price": 170
+    }
+  },
+  "timing_consensus": {
+    "0.5": {
+      "w": 36,
+      "l": 16,
+      "n": 52,
+      "priced_w": 5,
+      "priced_l": 7,
+      "priced_n": 12,
+      "units": -4.39996,
+      "roi": -0.3666637376057329,
+      "missing_price": 40
+    },
+    "0.6": {
+      "w": 33,
+      "l": 11,
+      "n": 44,
+      "priced_w": 4,
+      "priced_l": 5,
+      "priced_n": 9,
+      "units": -3.41996,
+      "roi": -0.37999609458542166,
+      "missing_price": 35
+    },
+    "0.65": {
+      "w": 26,
+      "l": 6,
+      "n": 32,
+      "priced_w": 3,
+      "priced_l": 3,
+      "priced_n": 6,
+      "units": -1.45996,
+      "roi": -0.2433274752114658,
+      "missing_price": 26
+    },
+    "0.7": {
+      "w": 12,
+      "l": 2,
+      "n": 14,
+      "priced_w": 1,
+      "priced_l": 1,
+      "priced_n": 2,
+      "units": -0.76744,
+      "roi": -0.38372093023255816,
+      "missing_price": 12
+    },
+    "0.75": {
+      "w": 7,
+      "l": 1,
+      "n": 8,
+      "priced_w": 1,
+      "priced_l": 1,
+      "priced_n": 2,
+      "units": -0.76744,
+      "roi": -0.38372093023255816,
+      "missing_price": 6
+    },
+    "0.8": {
+      "w": 2,
+      "l": 0,
+      "n": 2,
+      "priced_w": 0,
+      "priced_l": 0,
+      "priced_n": 0,
+      "units": 0,
+      "roi": null,
+      "missing_price": 2
+    }
+  },
+  "ufc334_quote_diagnostic": {
+    "quotes": 334,
+    "settlements": {
+      "W": 108,
+      "L": 185,
+      "UNMODELED_DRAW_QUOTE": 24,
+      "UNRESOLVED_DRAW_BOOK_RULE": 17
+    }
+  },
+  "decision": "Keep existing Stage B calibration, price freshness, timing probation and no forced selections. Missing personal ticket evidence means no actual bettor ROI inferred. No pooling overlapping timing, quote and top5 ledgers. Next verify Riyadh full quote settlement.",
+  "new_riyadh_workflow_commit": "28247484f6da78552b3a4d532b825c40bca08a6b",
+  "limitations": "Not a comprehensive all-time ledger. Source git blob IDs verified by connector, not independently recomputed. Research Top5 are pre-event watchlists, related selections correlated, prices capture times not authenticated."
+}

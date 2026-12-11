@@ -1,0 +1,27 @@
+name: UFC chronological coherence ablation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-chronological-coherence.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5d1c839098d36d62cde1daa4544e167c7873cc36
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_chronological_coherence.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chronological-coherence-ablation
+          path: chronological_coherence_ablation.json
+          if-no-files-found: error
+          overwrite: false

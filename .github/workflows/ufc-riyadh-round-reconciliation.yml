@@ -1,0 +1,30 @@
+name: UFC Riyadh round statistics reconciliation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-round-reconciliation.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 65b0338be8f490ec6b2fa6911bd6ed111f79530b
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-dec06-canonical-source-quarantine
+          run-id: '47934959356'
+          github-token: ${{ github.token }}
+          path: /tmp/riyadh-raw
+      - run: python tools/reconcile_riyadh_round_stats.py --raw /tmp/riyadh-raw/raw.json --secondary data/results/ufcriyadh_2026-12-05_results_and_secondary_totals.json --lineup research/lineups/ufcriyadh_2026-12-05_verified.json --output /tmp/reconciled/rounds.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-reconciled-ufcstats-rounds
+          path: /tmp/reconciled/rounds.json
+          if-no-files-found: error
+          overwrite: false

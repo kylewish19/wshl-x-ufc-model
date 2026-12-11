@@ -1,0 +1,77 @@
+{
+  "schema": "WSHLX_DOUBLE_CHANCE_OPERATIONAL_REGISTRATION_V1",
+  "registered_date": "2026-11-30",
+  "parent_config": "research/config/refreshed_2026-11-25_operational_revision.json",
+  "validated_commit": "cb86acd3d780ff992c7f6445a05e890b9f880536",
+  "source_blob_sha1": {
+    "src/wshlx_ufc/double_chance_tracking.py": "db8e9f7a4420f0546111a9190a5db29a1f35351b",
+    "src/wshlx_ufc/double_chance_price_ledger.py": "bf45aa10f295bec270c0b12ba37eab5ff0aeb599",
+    "tools/audit_archived_double_chance.py": "d4b4dcdf30ca4834d20b9fc1f3c0cb2661873e06",
+    "tools/track_double_chance_prices.py": "f185d4acde07b7775b22507bbcd3a22e032a244c",
+    "src/wshlx_ufc/combined_research_grade.py": "88f40e3fa6d9fdae326a80716f0e03ad4e41df34",
+    "src/wshlx_ufc/combined_research_cumulative.py": "68baaa56e6715de62d7997a507b550f52e24298d",
+    "tools/run_combined_refreshed_research.py": "a2d5925727babf02c336a1a81e1bd6f9c4a85b6a",
+    "tools/run_refreshed_three_view_card.py": "22f8afbd38aafcd2e204ae7f574fcedf2f5a5db2"
+  },
+  "validation": {
+    "regression": {
+      "run_id": 46460084678,
+      "job_id": 141993598025,
+      "passed": 354,
+      "skipped": 1,
+      "warnings": 3
+    },
+    "historical_benchmark": 46460067690,
+    "combined": {
+      "run_id": 46460067622,
+      "job_id": 141993537822,
+      "focused_tests": 6,
+      "fictional_bouts": 14,
+      "graded_fixture_bouts": 13,
+      "registered_arms": 13,
+      "actual_prospective_bouts": 0
+    }
+  },
+  "archive": {
+    "artifact_id": 15397603948,
+    "run_id": 46460067622,
+    "digest": "sha256:914ebadfd2d247eda9942555f6d164fd48d3f569c22fbca3df165b952b7bd1a8",
+    "expires_at": "2027-02-28T16:16:58Z",
+    "reproducible_from_tracked_inputs": true,
+    "decisive": 52,
+    "priced": 25,
+    "reference": {
+      "W": 33,
+      "L": 19,
+      "priced_W": 16,
+      "priced_L": 9,
+      "net_units": 6.452155603199247
+    },
+    "historical": {
+      "W": 35,
+      "L": 17,
+      "priced_W": 15,
+      "priced_L": 10,
+      "net_units": 6.784167522808497
+    },
+    "unified": {
+      "W": 35,
+      "L": 17,
+      "priced_W": 16,
+      "priced_L": 9,
+      "net_units": 6.415043098845364
+    }
+  },
+  "policy": {
+    "select": "own winner head then highest same-fighter two-method sum; deterministic ties",
+    "stage_a_odds_blind": true,
+    "stage_b": "separate caller-verified FanDuel exact market snapshot after model publication, frozen before event start",
+    "settlement": "verified decisive outcomes only; nondecisive unresolved, missing price excluded",
+    "flat_hypothetical_units": 1,
+    "actual_wagers": false,
+    "archive_counted_prospective": false
+  },
+  "production_migrated": false,
+  "model_weights_changed": false,
+  "actual_forecasts": 0
+}

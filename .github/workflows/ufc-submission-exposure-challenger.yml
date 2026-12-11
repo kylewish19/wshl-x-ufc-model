@@ -1,0 +1,31 @@
+name: UFC submission exposure challenger
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-submission-exposure-challenger.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5541953def37bee19782ec99957c9b451f473740
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_submission_round_exposure.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: submission-exposure-challenger
+          path: reports/model_health/2026-12-08_submission_exposure_research/
+          if-no-files-found: error
+          overwrite: false

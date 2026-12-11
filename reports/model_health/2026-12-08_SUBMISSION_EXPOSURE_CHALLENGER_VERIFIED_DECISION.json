@@ -1,0 +1,224 @@
+{
+  "schema": "WSHLX_SUBMISSION_EXPOSURE_CHALLENGER_VERIFIED_DECISION_V1",
+  "date": "2026-12-08",
+  "run_id": 48167960806,
+  "job_id": 147837859022,
+  "source_commit": "3a07a76bfa77fcd2e5bac2a04a3451298605a512",
+  "artifact": {
+    "id": 16222020878,
+    "name": "submission-exposure-challenger",
+    "size_in_bytes": 372832,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16222020878",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16222020878/zip",
+    "expired": false,
+    "created_at": "2026-12-08T21:42:04Z",
+    "expires_at": "2027-03-08T21:41:02Z",
+    "updated_at": "2026-12-08T21:42:04Z",
+    "digest": "sha256:03fa10db40b20de9c807bf1fd7c1d5ffdbd34d305cc0e8611a1b538ba0668088",
+    "workflow_run": {
+      "id": 48167960806,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "3a07a76bfa77fcd2e5bac2a04a3451298605a512"
+    }
+  },
+  "verification": "Verified execution log summaries and artifact metadata, not archive bytes.",
+  "cohort": {
+    "n": 1512,
+    "year_counts": [
+      511,
+      513,
+      488
+    ],
+    "previously_examined": true,
+    "prospective_credit": 0
+  },
+  "coverage": {
+    "missing_fighter_rounds": 0,
+    "observed_fighter_rounds": 41062,
+    "partial_observed_fighter_rounds": 8862,
+    "same_day_frozen": true
+  },
+  "yearly": {
+    "2024": {
+      "baseline_UFC38": {
+        "exact": 167,
+        "ll": 1.6024078562715622,
+        "sub_exact": 12,
+        "winner": 310
+      },
+      "hierarchical_round86": {
+        "exact": 175,
+        "ll": 1.5839637712959391,
+        "sub_exact": 13,
+        "winner": 310
+      },
+      "hierarchical_round_exposure118": {
+        "exact": 176,
+        "ll": 1.5837459720629623,
+        "sub_exact": 15,
+        "winner": 310
+      },
+      "historical_method_mix54": {
+        "exact": 176,
+        "ll": 1.5850687780363732,
+        "sub_exact": 13,
+        "winner": 310
+      },
+      "legacy_UFC38_C020": {
+        "exact": 168,
+        "ll": 1.6047548607549817,
+        "sub_exact": 12,
+        "winner": 310
+      },
+      "round_exposure118": {
+        "exact": 171,
+        "ll": 1.5906331885115133,
+        "sub_exact": 13,
+        "winner": 310
+      },
+      "round_mix86": {
+        "exact": 172,
+        "ll": 1.589366339215594,
+        "sub_exact": 13,
+        "winner": 310
+      }
+    },
+    "2025": {
+      "baseline_UFC38": {
+        "exact": 168,
+        "ll": 1.5967575079504586,
+        "sub_exact": 7,
+        "winner": 314
+      },
+      "hierarchical_round86": {
+        "exact": 172,
+        "ll": 1.5875988568107742,
+        "sub_exact": 10,
+        "winner": 314
+      },
+      "hierarchical_round_exposure118": {
+        "exact": 170,
+        "ll": 1.5880147125216546,
+        "sub_exact": 9,
+        "winner": 314
+      },
+      "historical_method_mix54": {
+        "exact": 168,
+        "ll": 1.579594243214678,
+        "sub_exact": 8,
+        "winner": 314
+      },
+      "legacy_UFC38_C020": {
+        "exact": 169,
+        "ll": 1.6011595673457293,
+        "sub_exact": 9,
+        "winner": 314
+      },
+      "round_exposure118": {
+        "exact": 174,
+        "ll": 1.5843864236615177,
+        "sub_exact": 11,
+        "winner": 314
+      },
+      "round_mix86": {
+        "exact": 177,
+        "ll": 1.5843405415947636,
+        "sub_exact": 12,
+        "winner": 314
+      }
+    },
+    "2026_retrospective": {
+      "baseline_UFC38": {
+        "exact": 146,
+        "ll": 1.6292733708714398,
+        "sub_exact": 8,
+        "winner": 303
+      },
+      "hierarchical_round86": {
+        "exact": 157,
+        "ll": 1.6127142377626142,
+        "sub_exact": 11,
+        "winner": 303
+      },
+      "hierarchical_round_exposure118": {
+        "exact": 156,
+        "ll": 1.6113850074503444,
+        "sub_exact": 10,
+        "winner": 303
+      },
+      "historical_method_mix54": {
+        "exact": 153,
+        "ll": 1.6151782829302388,
+        "sub_exact": 10,
+        "winner": 303
+      },
+      "legacy_UFC38_C020": {
+        "exact": 157,
+        "ll": 1.628300480631332,
+        "sub_exact": 12,
+        "winner": 303
+      },
+      "round_exposure118": {
+        "exact": 158,
+        "ll": 1.609761270720663,
+        "sub_exact": 12,
+        "winner": 303
+      },
+      "round_mix86": {
+        "exact": 158,
+        "ll": 1.6096489589530873,
+        "sub_exact": 11,
+        "winner": 303
+      }
+    }
+  },
+  "totals": {
+    "baseline_UFC38": {
+      "exact": 481,
+      "sub_exact": 27,
+      "winner": 927,
+      "weighted_ll": 1.6091616541789786
+    },
+    "hierarchical_round86": {
+      "exact": 504,
+      "sub_exact": 34,
+      "winner": 927,
+      "weighted_ll": 1.5944763549631666
+    },
+    "hierarchical_round_exposure118": {
+      "exact": 502,
+      "sub_exact": 34,
+      "winner": 927,
+      "weighted_ll": 1.594114829949438
+    },
+    "historical_method_mix54": {
+      "exact": 497,
+      "sub_exact": 31,
+      "winner": 927,
+      "weighted_ll": 1.5929292291108947
+    },
+    "legacy_UFC38_C020": {
+      "exact": 494,
+      "sub_exact": 33,
+      "winner": 927,
+      "weighted_ll": 1.6111344090226485
+    },
+    "round_exposure118": {
+      "exact": 503,
+      "sub_exact": 36,
+      "winner": 927,
+      "weighted_ll": 1.5946873642721067
+    },
+    "round_mix86": {
+      "exact": 507,
+      "sub_exact": 36,
+      "winner": 927,
+      "weighted_ll": 1.5942074002290931
+    }
+  },
+  "decision": "Reject both Exposure118 extensions for promotion: 503 vs 507 and 502 vs 504 exact; exact submission totals unchanged at 36 and 34 respectively. Preserve features for research only and unchanged official model configurations.",
+  "limitations": "Historical matched reconstruction, not independent holdout. No paired uncertainty read from full artifact. Terminal rates subject to informative stopping. No direct escapes or positions measured.",
+  "next": "Prioritize Stage B qualification and price audit without changing frozen forecasts or retuning exhausted historical cohort. Separate actual wagers, hypothetical priced selections, price coverage, and no-price passes. Independent future prospective validation remains pending."
+}

@@ -1,0 +1,116 @@
+{
+  "schema": "WSHLX_REVERSAL_RESEARCH_DECISION_V1",
+  "date": "2026-11-30",
+  "validated_commit": "0b5c4dc40a3a1884307d61edb04de7b2b600a467",
+  "run_id": 46532146209,
+  "job_id": 142248571038,
+  "tests_passed": 3,
+  "artifact": {
+    "id": 15433010809,
+    "digest": "sha256:f0dc165485b07bd4e77676bf56778efb440b58089586da46e69769c988b7ba29",
+    "expires_at": "2027-02-28T22:57:42Z",
+    "verification": "GitHub metadata observed; artifact contents not independently downloaded in this checkpoint"
+  },
+  "source": {
+    "historical_archive_prior_bouts": 8871,
+    "paired_measured_bouts": 8608,
+    "source_round_rows": 42310,
+    "duplicate_keys_removed": 2,
+    "bouts_with_reversal": 1543
+  },
+  "corrected_full_archive_audit": {
+    "run_id": 46531643279,
+    "decisive_bouts": 8831,
+    "paired_reversal_bouts": 8785,
+    "nonzero_reversal_bouts": 1569,
+    "recorded_reversals": 2350,
+    "matched_written_fields": 70,
+    "excluded_DQ": 1
+  },
+  "folds": [
+    {
+      "year": 2024,
+      "n": 511,
+      "winner_hits": 310,
+      "round86": {
+        "exact": 172,
+        "sub_exact": 13,
+        "logloss": 1.5893663392737836
+      },
+      "round90": {
+        "exact": 173,
+        "sub_exact": 14,
+        "logloss": 1.5893971743868798
+      },
+      "round102": {
+        "exact": 174,
+        "sub_exact": 14,
+        "logloss": 1.5901310183262802
+      }
+    },
+    {
+      "year": 2025,
+      "n": 513,
+      "winner_hits": 314,
+      "round86": {
+        "exact": 177,
+        "sub_exact": 12,
+        "logloss": 1.5843405415948302
+      },
+      "round90": {
+        "exact": 177,
+        "sub_exact": 12,
+        "logloss": 1.584226180159021
+      },
+      "round102": {
+        "exact": 176,
+        "sub_exact": 14,
+        "logloss": 1.5836578358682962
+      }
+    },
+    {
+      "year": 2026,
+      "n": 488,
+      "winner_hits": 303,
+      "round86": {
+        "exact": 158,
+        "sub_exact": 11,
+        "logloss": 1.609648959033412
+      },
+      "round90": {
+        "exact": 158,
+        "sub_exact": 11,
+        "logloss": 1.6097176490123468
+      },
+      "round102": {
+        "exact": 162,
+        "sub_exact": 12,
+        "logloss": 1.6083053342951705
+      }
+    }
+  ],
+  "aggregate": {
+    "n": 1512,
+    "winner_hits": 927,
+    "round86": {
+      "exact": 507,
+      "sub_exact": 36,
+      "weighted_six_logloss": 1.5942074002747066
+    },
+    "round90": {
+      "exact": 508,
+      "sub_exact": 37,
+      "weighted_six_logloss": 1.5942011899810176
+    },
+    "round102": {
+      "exact": 512,
+      "sub_exact": 40,
+      "weighted_six_logloss": 1.5938005445113812
+    }
+  },
+  "decision": "RETAIN_RESEARCH_ONLY_NO_PROMOTION",
+  "rationale": "Only five additional exact hits versus Round86 and four versus coverage control; tiny log-loss gain; inconsistent exact improvement by year; reused retrospective cohort. Do not tune on these results or alter registered December 5 models. Reversal counts are not getups or direct escape probabilities. Event-cluster intervals are in uploaded report but not independently retrieved here; no statistical significance claim. Prioritize new independent prospective samples, durable retrieval of full benchmark, and actual event preparation.",
+  "actual_forecasts": 0,
+  "production_changed": false,
+  "prospective_registration_changed": false
+}

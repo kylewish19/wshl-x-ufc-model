@@ -1,0 +1,66 @@
+{
+  "schema": "WSHLX_UFC335_STAGE_A_EVIDENCE_V1",
+  "date": "2026-12-09",
+  "lineup_source": "https://www.ufc.com/event/ufc-335",
+  "schedule_source": "https://www.ufc.com/news/how-watch-and-stream-ufc",
+  "identity_disambiguation": [
+    {
+      "name": "Alex Pereira",
+      "sherdog_id": "224511",
+      "source": "https://www.sherdog.com/fighter/Alex-Pereira-224511",
+      "official": "https://www.ufc.com/athlete/alex-pereira",
+      "prior_opponent": "Ciryl Gane",
+      "prior_date": "2026-06-14"
+    },
+    {
+      "name": "Charles Oliveira",
+      "sherdog_id": "30300",
+      "source": "https://www.sherdog.com/fighter/Charles-Oliveira-30300",
+      "official": "https://www.ufc.com/athlete/charles-oliveira",
+      "prior_opponent": "Max Holloway",
+      "prior_date": "2026-03-07"
+    }
+  ],
+  "missing_physical_candidates": [
+    {
+      "name": "Roque Conceição",
+      "height_in": 64,
+      "reach_in": null,
+      "source": "https://www.sherdog.com/fighter/Roque-Conceicao-Moreira-Junior-239909",
+      "record": "12-3",
+      "record_source": "https://www.themmalab.com/fighters/roque-conceicao"
+    },
+    {
+      "name": "Nilson Rojas",
+      "height_in": 65,
+      "reach_in": null,
+      "source": "https://www.sherdog.com/fighter/Nilson-Rojas-232247",
+      "record": "9-1",
+      "record_source": "https://themmalab.com/fighters/nilson-rojas"
+    },
+    {
+      "name": "Quentin Pasley",
+      "height_in": 76,
+      "reach_in": 78,
+      "dob": "2001-10-15",
+      "source": "https://www.sherdog.com/fighter/Quentin-Pasley-400375",
+      "secondary_source": "https://mmastats.fyi/fighters/quentin-pasley",
+      "record": "4-0",
+      "record_source": "https://www.themmalab.com/fighters/quentin-pasley"
+    },
+    {
+      "name": "Ethyn Ewing",
+      "height_in": null,
+      "reach_in": null,
+      "notes": "Conflicting secondary height and reach values; do not fill.",
+      "sources": [
+        "https://www.sherdog.com/fighter/Ethyn-Ewing-312049",
+        "https://thefightlife.com/athletes/ethyn-ewing/",
+        "https://mma-official.com/en/combattants/ethyn-ewing/"
+      ]
+    }
+  ],
+  "physical_policy": "Evidence inventory only. No new physical input authorization; missing values remain missing in preliminary models.",
+  "odds_used": false,
+  "stage_a_frozen": false
+}

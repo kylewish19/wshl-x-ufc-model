@@ -1,0 +1,144 @@
+{
+  "schema": "WSHLX_TIMING_CHALLENGER_DECISION_V1",
+  "date": "2026-11-30",
+  "source_commit": "7e8e1f109e8edbc41ca623ea082b875d85238cdf",
+  "run_id": 46536096016,
+  "job_id": 142262318785,
+  "tests_passed": 2,
+  "artifact": {
+    "id": 15434555832,
+    "sha256": "09e5cc9c87d71ad1443eb45af4db26a0ec7c9ce42349cb10ee02b0a83bcade63",
+    "archive_bytes_verified": true,
+    "internal_csv_digests_verified": true,
+    "expires_at": "2027-02-28T23:22:55Z",
+    "durable_repo_copy": false
+  },
+  "eligible_training_and_test": 2985,
+  "excluded": 30,
+  "test_fights": 1497,
+  "test_five_round_fights": 149,
+  "test_market_rows_per_arm": 9574,
+  "forecast_csv_rows": 43089,
+  "survival_csv_rows": 4491,
+  "models": {
+    "baseline76": {
+      "hits": 6507,
+      "logloss": 0.5862891575203422,
+      "duration_logloss": 1.550034178490366,
+      "three_round_hits": 5466,
+      "five_round_hits": 1041
+    },
+    "round_pace140": {
+      "hits": 6504,
+      "logloss": 0.587612806251834,
+      "duration_logloss": 1.5556465915338142,
+      "three_round_hits": 5422,
+      "five_round_hits": 1082
+    },
+    "round_finish190": {
+      "hits": 6530,
+      "logloss": 0.585638922130697,
+      "duration_logloss": 1.5521038054500216,
+      "three_round_hits": 5464,
+      "five_round_hits": 1066
+    }
+  },
+  "bootstrap": {
+    "seed": 113026,
+    "reps": 10000,
+    "unit": "event_date,event",
+    "weighting": "market rows; resample entire events",
+    "versus_baseline76": {
+      "all": {
+        "events": 123,
+        "pace140": {
+          "accuracy_delta": -0.0003133486526007938,
+          "accuracy_ci": [
+            -0.007020492951685637,
+            0.00648276195038709
+          ],
+          "logloss_delta": 0.0013236487314918738,
+          "logloss_ci": [
+            -0.00391852272796197,
+            0.006638705437850922
+          ]
+        },
+        "finish190": {
+          "accuracy_delta": 0.0024023396699394193,
+          "accuracy_ci": [
+            -0.005468158870387341,
+            0.01020530565064824
+          ],
+          "logloss_delta": -0.0006502353896450739,
+          "logloss_ci": [
+            -0.007001038997194051,
+            0.005735859097138577
+          ]
+        }
+      },
+      "three_round": {
+        "events": 123,
+        "pace140": {
+          "accuracy_delta": -0.0054428500742206825,
+          "accuracy_ci": [
+            -0.01192379107162338,
+            0.0013402624109977526
+          ],
+          "logloss_delta": 0.006318779751322114,
+          "logloss_ci": [
+            0.0006553099057165032,
+            0.012069760414010006
+          ]
+        },
+        "finish190": {
+          "accuracy_delta": -0.00024740227610094015,
+          "accuracy_ci": [
+            -0.0075814358602185805,
+            0.007164153187269172
+          ],
+          "logloss_delta": 0.0019002375975768256,
+          "logloss_ci": [
+            -0.004423391678671166,
+            0.00827572047208373
+          ]
+        }
+      },
+      "five_round": {
+        "events": 121,
+        "pace140": {
+          "accuracy_delta": 0.027516778523489934,
+          "accuracy_ci": [
+            0.005844155844155844,
+            0.04968949044585976
+          ],
+          "logloss_delta": -0.025777451378781725,
+          "logloss_ci": [
+            -0.03886879507770746,
+            -0.013040392692161461
+          ]
+        },
+        "finish190": {
+          "accuracy_delta": 0.016778523489932886,
+          "accuracy_ci": [
+            -0.013572278911564624,
+            0.04687553879310344
+          ],
+          "logloss_delta": -0.014487835140451686,
+          "logloss_ci": [
+            -0.039300993856884146,
+            0.011117900917637145
+          ]
+        }
+      }
+    }
+  },
+  "decision": "RESEARCH_ONLY_NO_PROMOTION",
+  "next": "Compare old OOF predictions on exact same bouts and archived markets; investigate prespecified chronological schedule-specific model only with prior-year selection; do not retroactively choose models from 2024-26 test outcomes.",
+  "limitations": [
+    "Exploratory subgroup intervals not adjusted for multiple comparisons; same reused retrospective cohort.",
+    "No comparison against legacy timing on matched market rows yet; overall benchmark includes extra O/U0.5 and late totals.",
+    "No exact finish-round multiclass top-pick evaluation in this checkpoint.",
+    "No odds, actual wagers or prospective predictions."
+  ],
+  "production_changed": false
+}

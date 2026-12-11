@@ -1,0 +1,26 @@
+{
+  "schema": "WSHLX_UFC335_STAGE_A_PUBLICATION_POLICY_V1",
+  "status": "INITIAL_STAGE_A_SNAPSHOT_BEFORE_WEIGH_INS",
+  "event_date": "2026-12-12",
+  "history_through": "2026-12-05",
+  "lineup_path": "research/lineups/ufc335_2026-12-12_verified_research_lineup.json",
+  "physical_policy": "OFFICIAL_UFC_MISSING_FIELDS_ONLY",
+  "physical_observation_path": "research/lineups/ufc335_2026-12-12_physical_observed_2026-12-09.json",
+  "review_path": "research/lineups/ufc335_2026-12-12_written_review_draft.json",
+  "primary_source": "physical",
+  "source_sha256": {
+    "original": "04ff83eb948a4a910ffefb278ea1bf012ed9338de72ef1ece6383ed8ee3224a8",
+    "physical": "cba47829957c0a22f896202130494877c39d0c7c0896f10297b987e7a9a795d6",
+    "core": "b69febb8f9be2fcfb1931af3750e86748c23fadbffc7fa40ddc56dc9eaafc8d0",
+    "style": "0d02cb0fde457327a742260d72335c44fe8911dab7b0c88fb95581345f15d026",
+    "challengers": "741344819ba4ca85469eef097c7fb44057049b1bc3150324a095874976b3c32b"
+  },
+  "policy_reason": "Use all seven already verified official missing measurements, irrespective of direction of probability change. No secondary measurements or inferred DOB, no manual winner overrides. Preserve source-only comparison and fixed research inputs unchanged. User requested continuation of Stage A workflow; this is the assistant-selected source policy, not a claim of separate explicit user approval of every physical field.",
+  "reference_is_primary": true,
+  "historical_and_unified_shadow_only": true,
+  "all_research_sidecars_unpromoted": true,
+  "odds_used": false,
+  "bet_authorized": false,
+  "weigh_in_review_pending": true,
+  "do_not_overwrite": true
+}

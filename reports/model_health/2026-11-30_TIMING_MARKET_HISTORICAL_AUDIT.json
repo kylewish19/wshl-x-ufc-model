@@ -1,0 +1,2396 @@
+{
+  "schema": "WSHLX_TIMING_MARKET_AUDIT_V1",
+  "source_sha256": "2b761bd87ac133fd80e693463982bf9e931053c272e6cd2e3c90b4ae2862ce73",
+  "train_through": 2021,
+  "test_years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "test_unique_fights": 2479,
+  "test_market_rows": 12881,
+  "market_groups": {
+    "all": {
+      "n_rows": 12881,
+      "unique_fights": 2479,
+      "models": {
+        "current_style": {
+          "n": 12881,
+          "wins": 8234,
+          "losses": 4647,
+          "accuracy": 0.6392360841549569,
+          "log_loss": 0.6386938724252212,
+          "brier": 0.22256850174330275
+        },
+        "historical": {
+          "n": 12881,
+          "wins": 8211,
+          "losses": 4670,
+          "accuracy": 0.6374505085008928,
+          "log_loss": 0.6641354587215813,
+          "brier": 0.22411271717353423
+        },
+        "unified": {
+          "n": 12881,
+          "wins": 8281,
+          "losses": 4600,
+          "accuracy": 0.6428848691871749,
+          "log_loss": 0.6392405905205036,
+          "brier": 0.22232538862638862
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 10988,
+          "wins": 7276,
+          "losses": 3712,
+          "accuracy": 0.6621769202766654,
+          "unique_fights": 2465,
+          "yes_calls": 8994,
+          "no_calls": 1994
+        },
+        "0.6": {
+          "n": 6953,
+          "wins": 4975,
+          "losses": 1978,
+          "accuracy": 0.7155184812311233,
+          "unique_fights": 2426,
+          "yes_calls": 6243,
+          "no_calls": 710
+        },
+        "0.65": {
+          "n": 5133,
+          "wins": 3822,
+          "losses": 1311,
+          "accuracy": 0.744593804792519,
+          "unique_fights": 2258,
+          "yes_calls": 4751,
+          "no_calls": 382
+        },
+        "0.7": {
+          "n": 3486,
+          "wins": 2699,
+          "losses": 787,
+          "accuracy": 0.7742398164084912,
+          "unique_fights": 1861,
+          "yes_calls": 3300,
+          "no_calls": 186
+        },
+        "0.75": {
+          "n": 2018,
+          "wins": 1642,
+          "losses": 376,
+          "accuracy": 0.8136769078295342,
+          "unique_fights": 1274,
+          "yes_calls": 1922,
+          "no_calls": 96
+        },
+        "0.8": {
+          "n": 922,
+          "wins": 785,
+          "losses": 137,
+          "accuracy": 0.851409978308026,
+          "unique_fights": 695,
+          "yes_calls": 881,
+          "no_calls": 41
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 12881,
+        "wins": 7691,
+        "losses": 5190,
+        "accuracy": 0.5970809719742256,
+        "log_loss": 0.6741780666734648,
+        "brier": 0.24057556060380897
+      }
+    },
+    "GTD_YES": {
+      "n_rows": 2479,
+      "unique_fights": 2479,
+      "models": {
+        "current_style": {
+          "n": 2479,
+          "wins": 1460,
+          "losses": 1019,
+          "accuracy": 0.5889471561113352,
+          "log_loss": 0.6809343986126076,
+          "brier": 0.2406779298563003
+        },
+        "historical": {
+          "n": 2479,
+          "wins": 1435,
+          "losses": 1044,
+          "accuracy": 0.5788624445340863,
+          "log_loss": 0.7072349700928846,
+          "brier": 0.24277133488375927
+        },
+        "unified": {
+          "n": 2479,
+          "wins": 1478,
+          "losses": 1001,
+          "accuracy": 0.5962081484469545,
+          "log_loss": 0.6800178786180214,
+          "brier": 0.24055828060736048
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 1882,
+          "wins": 1149,
+          "losses": 733,
+          "accuracy": 0.6105207226354942,
+          "unique_fights": 1882,
+          "yes_calls": 929,
+          "no_calls": 953
+        },
+        "0.6": {
+          "n": 769,
+          "wins": 526,
+          "losses": 243,
+          "accuracy": 0.6840052015604682,
+          "unique_fights": 769,
+          "yes_calls": 381,
+          "no_calls": 388
+        },
+        "0.65": {
+          "n": 431,
+          "wins": 304,
+          "losses": 127,
+          "accuracy": 0.7053364269141531,
+          "unique_fights": 431,
+          "yes_calls": 210,
+          "no_calls": 221
+        },
+        "0.7": {
+          "n": 184,
+          "wins": 138,
+          "losses": 46,
+          "accuracy": 0.75,
+          "unique_fights": 184,
+          "yes_calls": 74,
+          "no_calls": 110
+        },
+        "0.75": {
+          "n": 70,
+          "wins": 54,
+          "losses": 16,
+          "accuracy": 0.7714285714285715,
+          "unique_fights": 70,
+          "yes_calls": 12,
+          "no_calls": 58
+        },
+        "0.8": {
+          "n": 26,
+          "wins": 22,
+          "losses": 4,
+          "accuracy": 0.8461538461538461,
+          "unique_fights": 26,
+          "yes_calls": 0,
+          "no_calls": 26
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2479,
+        "wins": 1288,
+        "losses": 1191,
+        "accuracy": 0.5195643404598629,
+        "log_loss": 0.6924260312446603,
+        "brier": 0.2496394989316377
+      }
+    },
+    "GTD_YES|3R": {
+      "n_rows": 2236,
+      "unique_fights": 2236,
+      "models": {
+        "current_style": {
+          "n": 2236,
+          "wins": 1311,
+          "losses": 925,
+          "accuracy": 0.5863148479427549,
+          "log_loss": 0.6846415757634314,
+          "brier": 0.24197404991373547
+        },
+        "historical": {
+          "n": 2236,
+          "wins": 1282,
+          "losses": 954,
+          "accuracy": 0.5733452593917711,
+          "log_loss": 0.7153850294694994,
+          "brier": 0.24495382605464816
+        },
+        "unified": {
+          "n": 2236,
+          "wins": 1330,
+          "losses": 906,
+          "accuracy": 0.5948121645796064,
+          "log_loss": 0.684670523260112,
+          "brier": 0.2423061597127469
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 1693,
+          "wins": 1025,
+          "losses": 668,
+          "accuracy": 0.6054341405788541,
+          "unique_fights": 1693,
+          "yes_calls": 897,
+          "no_calls": 796
+        },
+        "0.6": {
+          "n": 672,
+          "wins": 457,
+          "losses": 215,
+          "accuracy": 0.6800595238095238,
+          "unique_fights": 672,
+          "yes_calls": 376,
+          "no_calls": 296
+        },
+        "0.65": {
+          "n": 363,
+          "wins": 251,
+          "losses": 112,
+          "accuracy": 0.6914600550964187,
+          "unique_fights": 363,
+          "yes_calls": 210,
+          "no_calls": 153
+        },
+        "0.7": {
+          "n": 138,
+          "wins": 101,
+          "losses": 37,
+          "accuracy": 0.7318840579710145,
+          "unique_fights": 138,
+          "yes_calls": 74,
+          "no_calls": 64
+        },
+        "0.75": {
+          "n": 42,
+          "wins": 29,
+          "losses": 13,
+          "accuracy": 0.6904761904761905,
+          "unique_fights": 42,
+          "yes_calls": 12,
+          "no_calls": 30
+        },
+        "0.8": {
+          "n": 9,
+          "wins": 6,
+          "losses": 3,
+          "accuracy": 0.6666666666666666,
+          "unique_fights": 9,
+          "yes_calls": 0,
+          "no_calls": 9
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2236,
+        "wins": 1156,
+        "losses": 1080,
+        "accuracy": 0.516994633273703,
+        "log_loss": 0.6929331841220243,
+        "brier": 0.24989300343797974
+      }
+    },
+    "GTD_YES|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 149,
+          "losses": 94,
+          "accuracy": 0.6131687242798354,
+          "log_loss": 0.6468222664758091,
+          "brier": 0.2287514917969374
+        },
+        "historical": {
+          "n": 243,
+          "wins": 153,
+          "losses": 90,
+          "accuracy": 0.6296296296296297,
+          "log_loss": 0.6322410080924296,
+          "brier": 0.22268882353352237
+        },
+        "unified": {
+          "n": 243,
+          "wins": 148,
+          "losses": 95,
+          "accuracy": 0.6090534979423868,
+          "log_loss": 0.6372058892364798,
+          "brier": 0.22447491567055333
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 189,
+          "wins": 124,
+          "losses": 65,
+          "accuracy": 0.656084656084656,
+          "unique_fights": 189,
+          "yes_calls": 32,
+          "no_calls": 157
+        },
+        "0.6": {
+          "n": 97,
+          "wins": 69,
+          "losses": 28,
+          "accuracy": 0.711340206185567,
+          "unique_fights": 97,
+          "yes_calls": 5,
+          "no_calls": 92
+        },
+        "0.65": {
+          "n": 68,
+          "wins": 53,
+          "losses": 15,
+          "accuracy": 0.7794117647058824,
+          "unique_fights": 68,
+          "yes_calls": 0,
+          "no_calls": 68
+        },
+        "0.7": {
+          "n": 46,
+          "wins": 37,
+          "losses": 9,
+          "accuracy": 0.8043478260869565,
+          "unique_fights": 46,
+          "yes_calls": 0,
+          "no_calls": 46
+        },
+        "0.75": {
+          "n": 28,
+          "wins": 25,
+          "losses": 3,
+          "accuracy": 0.8928571428571429,
+          "unique_fights": 28,
+          "yes_calls": 0,
+          "no_calls": 28
+        },
+        "0.8": {
+          "n": 17,
+          "wins": 16,
+          "losses": 1,
+          "accuracy": 0.9411764705882353,
+          "unique_fights": 17,
+          "yes_calls": 0,
+          "no_calls": 17
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 132,
+        "losses": 111,
+        "accuracy": 0.5432098765432098,
+        "log_loss": 0.7069962067165663,
+        "brier": 0.2565252357085247
+      }
+    },
+    "OVER_1.5": {
+      "n_rows": 2479,
+      "unique_fights": 2479,
+      "models": {
+        "current_style": {
+          "n": 2479,
+          "wins": 1670,
+          "losses": 809,
+          "accuracy": 0.6736587333602259,
+          "log_loss": 0.6129330603897618,
+          "brier": 0.21111652233603198
+        },
+        "historical": {
+          "n": 2479,
+          "wins": 1674,
+          "losses": 805,
+          "accuracy": 0.6752722872125857,
+          "log_loss": 0.642221759033728,
+          "brier": 0.21346921794135282
+        },
+        "unified": {
+          "n": 2479,
+          "wins": 1667,
+          "losses": 812,
+          "accuracy": 0.672448567970956,
+          "log_loss": 0.6151917579713455,
+          "brier": 0.21116501732458307
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 2281,
+          "wins": 1573,
+          "losses": 708,
+          "accuracy": 0.6896098202542744,
+          "unique_fights": 2281,
+          "yes_calls": 2217,
+          "no_calls": 64
+        },
+        "0.6": {
+          "n": 1746,
+          "wins": 1270,
+          "losses": 476,
+          "accuracy": 0.7273768613974799,
+          "unique_fights": 1746,
+          "yes_calls": 1738,
+          "no_calls": 8
+        },
+        "0.65": {
+          "n": 1301,
+          "wins": 979,
+          "losses": 322,
+          "accuracy": 0.7524980784012298,
+          "unique_fights": 1301,
+          "yes_calls": 1297,
+          "no_calls": 4
+        },
+        "0.7": {
+          "n": 875,
+          "wins": 676,
+          "losses": 199,
+          "accuracy": 0.7725714285714286,
+          "unique_fights": 875,
+          "yes_calls": 872,
+          "no_calls": 3
+        },
+        "0.75": {
+          "n": 463,
+          "wins": 382,
+          "losses": 81,
+          "accuracy": 0.8250539956803455,
+          "unique_fights": 463,
+          "yes_calls": 462,
+          "no_calls": 1
+        },
+        "0.8": {
+          "n": 178,
+          "wins": 155,
+          "losses": 23,
+          "accuracy": 0.8707865168539326,
+          "unique_fights": 178,
+          "yes_calls": 177,
+          "no_calls": 1
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2479,
+        "wins": 1663,
+        "losses": 816,
+        "accuracy": 0.6708350141185963,
+        "log_loss": 0.6336296074711271,
+        "brier": 0.22083487010828
+      }
+    },
+    "OVER_1.5|3R": {
+      "n_rows": 2236,
+      "unique_fights": 2236,
+      "models": {
+        "current_style": {
+          "n": 2236,
+          "wins": 1482,
+          "losses": 754,
+          "accuracy": 0.6627906976744186,
+          "log_loss": 0.6241092032129768,
+          "brier": 0.21614967983403846
+        },
+        "historical": {
+          "n": 2236,
+          "wins": 1479,
+          "losses": 757,
+          "accuracy": 0.6614490161001789,
+          "log_loss": 0.6587502020016498,
+          "brier": 0.21956581393205565
+        },
+        "unified": {
+          "n": 2236,
+          "wins": 1476,
+          "losses": 760,
+          "accuracy": 0.6601073345259392,
+          "log_loss": 0.6275033043978216,
+          "brier": 0.21657186980783233
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 2053,
+          "wins": 1389,
+          "losses": 664,
+          "accuracy": 0.6765708718947882,
+          "unique_fights": 2053,
+          "yes_calls": 1995,
+          "no_calls": 58
+        },
+        "0.6": {
+          "n": 1565,
+          "wins": 1118,
+          "losses": 447,
+          "accuracy": 0.7143769968051118,
+          "unique_fights": 1565,
+          "yes_calls": 1558,
+          "no_calls": 7
+        },
+        "0.65": {
+          "n": 1145,
+          "wins": 843,
+          "losses": 302,
+          "accuracy": 0.7362445414847162,
+          "unique_fights": 1145,
+          "yes_calls": 1141,
+          "no_calls": 4
+        },
+        "0.7": {
+          "n": 762,
+          "wins": 574,
+          "losses": 188,
+          "accuracy": 0.7532808398950132,
+          "unique_fights": 762,
+          "yes_calls": 759,
+          "no_calls": 3
+        },
+        "0.75": {
+          "n": 404,
+          "wins": 327,
+          "losses": 77,
+          "accuracy": 0.8094059405940595,
+          "unique_fights": 404,
+          "yes_calls": 403,
+          "no_calls": 1
+        },
+        "0.8": {
+          "n": 162,
+          "wins": 140,
+          "losses": 22,
+          "accuracy": 0.8641975308641975,
+          "unique_fights": 162,
+          "yes_calls": 161,
+          "no_calls": 1
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2236,
+        "wins": 1476,
+        "losses": 760,
+        "accuracy": 0.6601073345259392,
+        "log_loss": 0.6410177466270327,
+        "brier": 0.22438953055771438
+      }
+    },
+    "OVER_1.5|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 188,
+          "losses": 55,
+          "accuracy": 0.7736625514403292,
+          "log_loss": 0.5100941494732657,
+          "brier": 0.16480318832145424
+        },
+        "historical": {
+          "n": 243,
+          "wins": 195,
+          "losses": 48,
+          "accuracy": 0.8024691358024691,
+          "log_loss": 0.49013287641532055,
+          "brier": 0.1573704992779307
+        },
+        "unified": {
+          "n": 243,
+          "wins": 191,
+          "losses": 52,
+          "accuracy": 0.7860082304526749,
+          "log_loss": 0.501905264927721,
+          "brier": 0.16141307430999333
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 228,
+          "wins": 184,
+          "losses": 44,
+          "accuracy": 0.8070175438596491,
+          "unique_fights": 228,
+          "yes_calls": 222,
+          "no_calls": 6
+        },
+        "0.6": {
+          "n": 181,
+          "wins": 152,
+          "losses": 29,
+          "accuracy": 0.8397790055248618,
+          "unique_fights": 181,
+          "yes_calls": 180,
+          "no_calls": 1
+        },
+        "0.65": {
+          "n": 156,
+          "wins": 136,
+          "losses": 20,
+          "accuracy": 0.8717948717948718,
+          "unique_fights": 156,
+          "yes_calls": 156,
+          "no_calls": 0
+        },
+        "0.7": {
+          "n": 113,
+          "wins": 102,
+          "losses": 11,
+          "accuracy": 0.9026548672566371,
+          "unique_fights": 113,
+          "yes_calls": 113,
+          "no_calls": 0
+        },
+        "0.75": {
+          "n": 59,
+          "wins": 55,
+          "losses": 4,
+          "accuracy": 0.9322033898305084,
+          "unique_fights": 59,
+          "yes_calls": 59,
+          "no_calls": 0
+        },
+        "0.8": {
+          "n": 16,
+          "wins": 15,
+          "losses": 1,
+          "accuracy": 0.9375,
+          "unique_fights": 16,
+          "yes_calls": 16,
+          "no_calls": 0
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 187,
+        "losses": 56,
+        "accuracy": 0.7695473251028807,
+        "log_loss": 0.5587467092645524,
+        "brier": 0.18509152451029745
+      }
+    },
+    "OVER_2.5": {
+      "n_rows": 2479,
+      "unique_fights": 2479,
+      "models": {
+        "current_style": {
+          "n": 2479,
+          "wins": 1474,
+          "losses": 1005,
+          "accuracy": 0.5945945945945946,
+          "log_loss": 0.6756409618295102,
+          "brier": 0.2389041243539027
+        },
+        "historical": {
+          "n": 2479,
+          "wins": 1464,
+          "losses": 1015,
+          "accuracy": 0.590560709963695,
+          "log_loss": 0.7028092004295252,
+          "brier": 0.24070446858259303
+        },
+        "unified": {
+          "n": 2479,
+          "wins": 1488,
+          "losses": 991,
+          "accuracy": 0.600242033077854,
+          "log_loss": 0.6756558184360446,
+          "brier": 0.23875534697863898
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 1927,
+          "wins": 1193,
+          "losses": 734,
+          "accuracy": 0.6190970420342501,
+          "unique_fights": 1927,
+          "yes_calls": 1390,
+          "no_calls": 537
+        },
+        "0.6": {
+          "n": 862,
+          "wins": 576,
+          "losses": 286,
+          "accuracy": 0.6682134570765661,
+          "unique_fights": 862,
+          "yes_calls": 697,
+          "no_calls": 165
+        },
+        "0.65": {
+          "n": 467,
+          "wins": 335,
+          "losses": 132,
+          "accuracy": 0.7173447537473233,
+          "unique_fights": 467,
+          "yes_calls": 398,
+          "no_calls": 69
+        },
+        "0.7": {
+          "n": 225,
+          "wins": 170,
+          "losses": 55,
+          "accuracy": 0.7555555555555555,
+          "unique_fights": 225,
+          "yes_calls": 194,
+          "no_calls": 31
+        },
+        "0.75": {
+          "n": 66,
+          "wins": 51,
+          "losses": 15,
+          "accuracy": 0.7727272727272727,
+          "unique_fights": 66,
+          "yes_calls": 54,
+          "no_calls": 12
+        },
+        "0.8": {
+          "n": 9,
+          "wins": 7,
+          "losses": 2,
+          "accuracy": 0.7777777777777778,
+          "unique_fights": 9,
+          "yes_calls": 5,
+          "no_calls": 4
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2479,
+        "wins": 1320,
+        "losses": 1159,
+        "accuracy": 0.5324727712787414,
+        "log_loss": 0.6911665398211494,
+        "brier": 0.2490100497218621
+      }
+    },
+    "OVER_2.5|3R": {
+      "n_rows": 2236,
+      "unique_fights": 2236,
+      "models": {
+        "current_style": {
+          "n": 2236,
+          "wins": 1305,
+          "losses": 931,
+          "accuracy": 0.5836314847942755,
+          "log_loss": 0.6818050080035786,
+          "brier": 0.24160476120017918
+        },
+        "historical": {
+          "n": 2236,
+          "wins": 1292,
+          "losses": 944,
+          "accuracy": 0.5778175313059034,
+          "log_loss": 0.7137932281933056,
+          "brier": 0.2443642870157931
+        },
+        "unified": {
+          "n": 2236,
+          "wins": 1318,
+          "losses": 918,
+          "accuracy": 0.5894454382826476,
+          "log_loss": 0.682771433289644,
+          "brier": 0.24187016187717447
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 1725,
+          "wins": 1043,
+          "losses": 682,
+          "accuracy": 0.6046376811594203,
+          "unique_fights": 1725,
+          "yes_calls": 1232,
+          "no_calls": 493
+        },
+        "0.6": {
+          "n": 756,
+          "wins": 494,
+          "losses": 262,
+          "accuracy": 0.6534391534391535,
+          "unique_fights": 756,
+          "yes_calls": 609,
+          "no_calls": 147
+        },
+        "0.65": {
+          "n": 410,
+          "wins": 289,
+          "losses": 121,
+          "accuracy": 0.7048780487804878,
+          "unique_fights": 410,
+          "yes_calls": 348,
+          "no_calls": 62
+        },
+        "0.7": {
+          "n": 204,
+          "wins": 152,
+          "losses": 52,
+          "accuracy": 0.7450980392156863,
+          "unique_fights": 204,
+          "yes_calls": 178,
+          "no_calls": 26
+        },
+        "0.75": {
+          "n": 60,
+          "wins": 46,
+          "losses": 14,
+          "accuracy": 0.7666666666666667,
+          "unique_fights": 60,
+          "yes_calls": 49,
+          "no_calls": 11
+        },
+        "0.8": {
+          "n": 9,
+          "wins": 7,
+          "losses": 2,
+          "accuracy": 0.7777777777777778,
+          "unique_fights": 9,
+          "yes_calls": 5,
+          "no_calls": 4
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2236,
+        "wins": 1168,
+        "losses": 1068,
+        "accuracy": 0.5223613595706619,
+        "log_loss": 0.6928619086208917,
+        "brier": 0.24985575639110083
+      }
+    },
+    "OVER_2.5|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 169,
+          "losses": 74,
+          "accuracy": 0.6954732510288066,
+          "log_loss": 0.6189215904500163,
+          "brier": 0.21405381987540778
+        },
+        "historical": {
+          "n": 243,
+          "wins": 172,
+          "losses": 71,
+          "accuracy": 0.7078189300411523,
+          "log_loss": 0.6017380642986087,
+          "brier": 0.20702811460466983
+        },
+        "unified": {
+          "n": 243,
+          "wins": 170,
+          "losses": 73,
+          "accuracy": 0.6995884773662552,
+          "log_loss": 0.6101804488366692,
+          "brier": 0.2100939226447903
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 202,
+          "wins": 150,
+          "losses": 52,
+          "accuracy": 0.7425742574257426,
+          "unique_fights": 202,
+          "yes_calls": 158,
+          "no_calls": 44
+        },
+        "0.6": {
+          "n": 106,
+          "wins": 82,
+          "losses": 24,
+          "accuracy": 0.7735849056603774,
+          "unique_fights": 106,
+          "yes_calls": 88,
+          "no_calls": 18
+        },
+        "0.65": {
+          "n": 57,
+          "wins": 46,
+          "losses": 11,
+          "accuracy": 0.8070175438596491,
+          "unique_fights": 57,
+          "yes_calls": 50,
+          "no_calls": 7
+        },
+        "0.7": {
+          "n": 21,
+          "wins": 18,
+          "losses": 3,
+          "accuracy": 0.8571428571428571,
+          "unique_fights": 21,
+          "yes_calls": 16,
+          "no_calls": 5
+        },
+        "0.75": {
+          "n": 6,
+          "wins": 5,
+          "losses": 1,
+          "accuracy": 0.8333333333333334,
+          "unique_fights": 6,
+          "yes_calls": 5,
+          "no_calls": 1
+        },
+        "0.8": {
+          "n": 0,
+          "wins": 0,
+          "losses": 0,
+          "accuracy": null,
+          "unique_fights": 0,
+          "yes_calls": 0,
+          "no_calls": 0
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 152,
+        "losses": 91,
+        "accuracy": 0.6255144032921811,
+        "log_loss": 0.6787718657608784,
+        "brier": 0.24282194994401787
+      }
+    },
+    "ROUND_2_STARTS_YES": {
+      "n_rows": 2479,
+      "unique_fights": 2479,
+      "models": {
+        "current_style": {
+          "n": 2479,
+          "wins": 1827,
+          "losses": 652,
+          "accuracy": 0.7369907220653489,
+          "log_loss": 0.5549632069251383,
+          "brier": 0.1854741530217205
+        },
+        "historical": {
+          "n": 2479,
+          "wins": 1836,
+          "losses": 643,
+          "accuracy": 0.7406212182331585,
+          "log_loss": 0.579316678897149,
+          "brier": 0.1869784592763643
+        },
+        "unified": {
+          "n": 2479,
+          "wins": 1833,
+          "losses": 646,
+          "accuracy": 0.7394110528438886,
+          "log_loss": 0.5572194325026207,
+          "brier": 0.18540678441723443
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 2422,
+          "wins": 1803,
+          "losses": 619,
+          "accuracy": 0.7444260941370768,
+          "unique_fights": 2422,
+          "yes_calls": 2418,
+          "no_calls": 4
+        },
+        "0.6": {
+          "n": 2276,
+          "wins": 1714,
+          "losses": 562,
+          "accuracy": 0.7530755711775043,
+          "unique_fights": 2276,
+          "yes_calls": 2274,
+          "no_calls": 2
+        },
+        "0.65": {
+          "n": 2083,
+          "wins": 1600,
+          "losses": 483,
+          "accuracy": 0.7681228996639462,
+          "unique_fights": 2083,
+          "yes_calls": 2082,
+          "no_calls": 1
+        },
+        "0.7": {
+          "n": 1756,
+          "wins": 1382,
+          "losses": 374,
+          "accuracy": 0.7870159453302962,
+          "unique_fights": 1756,
+          "yes_calls": 1755,
+          "no_calls": 1
+        },
+        "0.75": {
+          "n": 1216,
+          "wins": 993,
+          "losses": 223,
+          "accuracy": 0.8166118421052632,
+          "unique_fights": 1216,
+          "yes_calls": 1216,
+          "no_calls": 0
+        },
+        "0.8": {
+          "n": 669,
+          "wins": 568,
+          "losses": 101,
+          "accuracy": 0.8490284005979073,
+          "unique_fights": 669,
+          "yes_calls": 669,
+          "no_calls": 0
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2479,
+        "wins": 1832,
+        "losses": 647,
+        "accuracy": 0.7390076643807987,
+        "log_loss": 0.574092312080765,
+        "brier": 0.1928753363896257
+      }
+    },
+    "ROUND_2_STARTS_YES|3R": {
+      "n_rows": 2236,
+      "unique_fights": 2236,
+      "models": {
+        "current_style": {
+          "n": 2236,
+          "wins": 1624,
+          "losses": 612,
+          "accuracy": 0.7262969588550984,
+          "log_loss": 0.5703477326601224,
+          "brier": 0.19199907548160602
+        },
+        "historical": {
+          "n": 2236,
+          "wins": 1628,
+          "losses": 608,
+          "accuracy": 0.7280858676207513,
+          "log_loss": 0.5990464779941459,
+          "brier": 0.19426770709351207
+        },
+        "unified": {
+          "n": 2236,
+          "wins": 1630,
+          "losses": 606,
+          "accuracy": 0.7289803220035778,
+          "log_loss": 0.5735288192190097,
+          "brier": 0.1921812447411862
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 2184,
+          "wins": 1600,
+          "losses": 584,
+          "accuracy": 0.7326007326007326,
+          "unique_fights": 2184,
+          "yes_calls": 2180,
+          "no_calls": 4
+        },
+        "0.6": {
+          "n": 2049,
+          "wins": 1516,
+          "losses": 533,
+          "accuracy": 0.7398731088335774,
+          "unique_fights": 2049,
+          "yes_calls": 2047,
+          "no_calls": 2
+        },
+        "0.65": {
+          "n": 1870,
+          "wins": 1411,
+          "losses": 459,
+          "accuracy": 0.7545454545454545,
+          "unique_fights": 1870,
+          "yes_calls": 1869,
+          "no_calls": 1
+        },
+        "0.7": {
+          "n": 1574,
+          "wins": 1219,
+          "losses": 355,
+          "accuracy": 0.7744599745870394,
+          "unique_fights": 1574,
+          "yes_calls": 1573,
+          "no_calls": 1
+        },
+        "0.75": {
+          "n": 1070,
+          "wins": 858,
+          "losses": 212,
+          "accuracy": 0.8018691588785046,
+          "unique_fights": 1070,
+          "yes_calls": 1070,
+          "no_calls": 0
+        },
+        "0.8": {
+          "n": 580,
+          "wins": 484,
+          "losses": 96,
+          "accuracy": 0.8344827586206897,
+          "unique_fights": 580,
+          "yes_calls": 580,
+          "no_calls": 0
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2236,
+        "wins": 1629,
+        "losses": 607,
+        "accuracy": 0.7285330948121646,
+        "log_loss": 0.5848878916404884,
+        "brier": 0.19784113887480578
+      }
+    },
+    "ROUND_2_STARTS_YES|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 203,
+          "losses": 40,
+          "accuracy": 0.8353909465020576,
+          "log_loss": 0.4134002458410889,
+          "brier": 0.12543412577767069
+        },
+        "historical": {
+          "n": 243,
+          "wins": 208,
+          "losses": 35,
+          "accuracy": 0.8559670781893004,
+          "log_loss": 0.397770050169226,
+          "brier": 0.1199053805967664
+        },
+        "unified": {
+          "n": 243,
+          "wins": 203,
+          "losses": 40,
+          "accuracy": 0.8353909465020576,
+          "log_loss": 0.4071462279847375,
+          "brier": 0.1230705980618591
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 238,
+          "wins": 203,
+          "losses": 35,
+          "accuracy": 0.8529411764705882,
+          "unique_fights": 238,
+          "yes_calls": 238,
+          "no_calls": 0
+        },
+        "0.6": {
+          "n": 227,
+          "wins": 198,
+          "losses": 29,
+          "accuracy": 0.8722466960352423,
+          "unique_fights": 227,
+          "yes_calls": 227,
+          "no_calls": 0
+        },
+        "0.65": {
+          "n": 213,
+          "wins": 189,
+          "losses": 24,
+          "accuracy": 0.8873239436619719,
+          "unique_fights": 213,
+          "yes_calls": 213,
+          "no_calls": 0
+        },
+        "0.7": {
+          "n": 182,
+          "wins": 163,
+          "losses": 19,
+          "accuracy": 0.8956043956043956,
+          "unique_fights": 182,
+          "yes_calls": 182,
+          "no_calls": 0
+        },
+        "0.75": {
+          "n": 146,
+          "wins": 135,
+          "losses": 11,
+          "accuracy": 0.9246575342465754,
+          "unique_fights": 146,
+          "yes_calls": 146,
+          "no_calls": 0
+        },
+        "0.8": {
+          "n": 89,
+          "wins": 84,
+          "losses": 5,
+          "accuracy": 0.9438202247191011,
+          "unique_fights": 89,
+          "yes_calls": 89,
+          "no_calls": 0
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 203,
+        "losses": 40,
+        "accuracy": 0.8353909465020576,
+        "log_loss": 0.46327620218545323,
+        "brier": 0.14286864671900204
+      }
+    },
+    "ROUND_3_STARTS_YES": {
+      "n_rows": 2479,
+      "unique_fights": 2479,
+      "models": {
+        "current_style": {
+          "n": 2479,
+          "wins": 1502,
+          "losses": 977,
+          "accuracy": 0.6058894715611134,
+          "log_loss": 0.6668807761320089,
+          "brier": 0.2354091685844823
+        },
+        "historical": {
+          "n": 2479,
+          "wins": 1504,
+          "losses": 975,
+          "accuracy": 0.6066962484872933,
+          "log_loss": 0.6939062891013194,
+          "brier": 0.23643178714652338
+        },
+        "unified": {
+          "n": 2479,
+          "wins": 1510,
+          "losses": 969,
+          "accuracy": 0.609116579265833,
+          "log_loss": 0.6676172840141575,
+          "brier": 0.23511068883539699
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 2099,
+          "wins": 1313,
+          "losses": 786,
+          "accuracy": 0.6255359695092901,
+          "unique_fights": 2099,
+          "yes_calls": 1847,
+          "no_calls": 252
+        },
+        "0.6": {
+          "n": 1138,
+          "wins": 767,
+          "losses": 371,
+          "accuracy": 0.6739894551845342,
+          "unique_fights": 1138,
+          "yes_calls": 1083,
+          "no_calls": 55
+        },
+        "0.65": {
+          "n": 760,
+          "wins": 531,
+          "losses": 229,
+          "accuracy": 0.6986842105263158,
+          "unique_fights": 760,
+          "yes_calls": 737,
+          "no_calls": 23
+        },
+        "0.7": {
+          "n": 405,
+          "wins": 301,
+          "losses": 104,
+          "accuracy": 0.7432098765432099,
+          "unique_fights": 405,
+          "yes_calls": 400,
+          "no_calls": 5
+        },
+        "0.75": {
+          "n": 182,
+          "wins": 144,
+          "losses": 38,
+          "accuracy": 0.7912087912087912,
+          "unique_fights": 182,
+          "yes_calls": 178,
+          "no_calls": 4
+        },
+        "0.8": {
+          "n": 32,
+          "wins": 26,
+          "losses": 6,
+          "accuracy": 0.8125,
+          "unique_fights": 32,
+          "yes_calls": 30,
+          "no_calls": 2
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2479,
+        "wins": 1423,
+        "losses": 1056,
+        "accuracy": 0.5740217829770069,
+        "log_loss": 0.6821735409289162,
+        "brier": 0.24453307849954806
+      }
+    },
+    "ROUND_3_STARTS_YES|3R": {
+      "n_rows": 2236,
+      "unique_fights": 2236,
+      "models": {
+        "current_style": {
+          "n": 2236,
+          "wins": 1332,
+          "losses": 904,
+          "accuracy": 0.5957066189624329,
+          "log_loss": 0.675409548173632,
+          "brier": 0.23925006060223436
+        },
+        "historical": {
+          "n": 2236,
+          "wins": 1331,
+          "losses": 905,
+          "accuracy": 0.5952593917710197,
+          "log_loss": 0.7072356672900918,
+          "brier": 0.24116428768357484
+        },
+        "unified": {
+          "n": 2236,
+          "wins": 1332,
+          "losses": 904,
+          "accuracy": 0.5957066189624329,
+          "log_loss": 0.6771145297531769,
+          "brier": 0.23931587068510057
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 1885,
+          "wins": 1156,
+          "losses": 729,
+          "accuracy": 0.613262599469496,
+          "unique_fights": 1885,
+          "yes_calls": 1657,
+          "no_calls": 228
+        },
+        "0.6": {
+          "n": 999,
+          "wins": 655,
+          "losses": 344,
+          "accuracy": 0.6556556556556556,
+          "unique_fights": 999,
+          "yes_calls": 950,
+          "no_calls": 49
+        },
+        "0.65": {
+          "n": 665,
+          "wins": 455,
+          "losses": 210,
+          "accuracy": 0.6842105263157895,
+          "unique_fights": 665,
+          "yes_calls": 645,
+          "no_calls": 20
+        },
+        "0.7": {
+          "n": 353,
+          "wins": 257,
+          "losses": 96,
+          "accuracy": 0.7280453257790368,
+          "unique_fights": 353,
+          "yes_calls": 348,
+          "no_calls": 5
+        },
+        "0.75": {
+          "n": 166,
+          "wins": 129,
+          "losses": 37,
+          "accuracy": 0.7771084337349398,
+          "unique_fights": 166,
+          "yes_calls": 162,
+          "no_calls": 4
+        },
+        "0.8": {
+          "n": 30,
+          "wins": 24,
+          "losses": 6,
+          "accuracy": 0.8,
+          "unique_fights": 30,
+          "yes_calls": 28,
+          "no_calls": 2
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 2236,
+        "wins": 1260,
+        "losses": 976,
+        "accuracy": 0.5635062611806798,
+        "log_loss": 0.6853950939951207,
+        "brier": 0.24613137708728558
+      }
+    },
+    "ROUND_3_STARTS_YES|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 170,
+          "losses": 73,
+          "accuracy": 0.6995884773662552,
+          "log_loss": 0.5884020342181435,
+          "brier": 0.20006663956516677
+        },
+        "historical": {
+          "n": 243,
+          "wins": 173,
+          "losses": 70,
+          "accuracy": 0.7119341563786008,
+          "log_loss": 0.5712540684013386,
+          "brier": 0.19288499208130927
+        },
+        "unified": {
+          "n": 243,
+          "wins": 178,
+          "losses": 65,
+          "accuracy": 0.7325102880658436,
+          "log_loss": 0.5802269898888615,
+          "brier": 0.19641609370808322
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 214,
+          "wins": 157,
+          "losses": 57,
+          "accuracy": 0.7336448598130841,
+          "unique_fights": 214,
+          "yes_calls": 190,
+          "no_calls": 24
+        },
+        "0.6": {
+          "n": 139,
+          "wins": 112,
+          "losses": 27,
+          "accuracy": 0.8057553956834532,
+          "unique_fights": 139,
+          "yes_calls": 133,
+          "no_calls": 6
+        },
+        "0.65": {
+          "n": 95,
+          "wins": 76,
+          "losses": 19,
+          "accuracy": 0.8,
+          "unique_fights": 95,
+          "yes_calls": 92,
+          "no_calls": 3
+        },
+        "0.7": {
+          "n": 52,
+          "wins": 44,
+          "losses": 8,
+          "accuracy": 0.8461538461538461,
+          "unique_fights": 52,
+          "yes_calls": 52,
+          "no_calls": 0
+        },
+        "0.75": {
+          "n": 16,
+          "wins": 15,
+          "losses": 1,
+          "accuracy": 0.9375,
+          "unique_fights": 16,
+          "yes_calls": 16,
+          "no_calls": 0
+        },
+        "0.8": {
+          "n": 2,
+          "wins": 2,
+          "losses": 0,
+          "accuracy": 1,
+          "unique_fights": 2,
+          "yes_calls": 2,
+          "no_calls": 0
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 163,
+        "losses": 80,
+        "accuracy": 0.6707818930041153,
+        "log_loss": 0.6473788485680033,
+        "brier": 0.22732158128380353
+      }
+    },
+    "ROUND_4_STARTS_YES": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 157,
+          "losses": 86,
+          "accuracy": 0.6460905349794238,
+          "log_loss": 0.6469985068319251,
+          "brier": 0.2274726806930701
+        },
+        "historical": {
+          "n": 243,
+          "wins": 152,
+          "losses": 91,
+          "accuracy": 0.6255144032921811,
+          "log_loss": 0.6368125765386001,
+          "brier": 0.22364738494171985
+        },
+        "unified": {
+          "n": 243,
+          "wins": 158,
+          "losses": 85,
+          "accuracy": 0.6502057613168725,
+          "log_loss": 0.6395570008314863,
+          "brier": 0.22415912951699307
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 194,
+          "wins": 130,
+          "losses": 64,
+          "accuracy": 0.6701030927835051,
+          "unique_fights": 194,
+          "yes_calls": 124,
+          "no_calls": 70
+        },
+        "0.6": {
+          "n": 83,
+          "wins": 64,
+          "losses": 19,
+          "accuracy": 0.7710843373493976,
+          "unique_fights": 83,
+          "yes_calls": 54,
+          "no_calls": 29
+        },
+        "0.65": {
+          "n": 43,
+          "wins": 35,
+          "losses": 8,
+          "accuracy": 0.813953488372093,
+          "unique_fights": 43,
+          "yes_calls": 22,
+          "no_calls": 21
+        },
+        "0.7": {
+          "n": 14,
+          "wins": 10,
+          "losses": 4,
+          "accuracy": 0.7142857142857143,
+          "unique_fights": 14,
+          "yes_calls": 5,
+          "no_calls": 9
+        },
+        "0.75": {
+          "n": 5,
+          "wins": 4,
+          "losses": 1,
+          "accuracy": 0.8,
+          "unique_fights": 5,
+          "yes_calls": 0,
+          "no_calls": 5
+        },
+        "0.8": {
+          "n": 2,
+          "wins": 2,
+          "losses": 0,
+          "accuracy": 1,
+          "unique_fights": 2,
+          "yes_calls": 0,
+          "no_calls": 2
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 104,
+        "losses": 139,
+        "accuracy": 0.4279835390946502,
+        "log_loss": 0.7005682354016848,
+        "brier": 0.25370790257353154
+      }
+    },
+    "ROUND_4_STARTS_YES|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 157,
+          "losses": 86,
+          "accuracy": 0.6460905349794238,
+          "log_loss": 0.6469985068319251,
+          "brier": 0.2274726806930701
+        },
+        "historical": {
+          "n": 243,
+          "wins": 152,
+          "losses": 91,
+          "accuracy": 0.6255144032921811,
+          "log_loss": 0.6368125765386001,
+          "brier": 0.22364738494171985
+        },
+        "unified": {
+          "n": 243,
+          "wins": 158,
+          "losses": 85,
+          "accuracy": 0.6502057613168725,
+          "log_loss": 0.6395570008314863,
+          "brier": 0.22415912951699307
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 194,
+          "wins": 130,
+          "losses": 64,
+          "accuracy": 0.6701030927835051,
+          "unique_fights": 194,
+          "yes_calls": 124,
+          "no_calls": 70
+        },
+        "0.6": {
+          "n": 83,
+          "wins": 64,
+          "losses": 19,
+          "accuracy": 0.7710843373493976,
+          "unique_fights": 83,
+          "yes_calls": 54,
+          "no_calls": 29
+        },
+        "0.65": {
+          "n": 43,
+          "wins": 35,
+          "losses": 8,
+          "accuracy": 0.813953488372093,
+          "unique_fights": 43,
+          "yes_calls": 22,
+          "no_calls": 21
+        },
+        "0.7": {
+          "n": 14,
+          "wins": 10,
+          "losses": 4,
+          "accuracy": 0.7142857142857143,
+          "unique_fights": 14,
+          "yes_calls": 5,
+          "no_calls": 9
+        },
+        "0.75": {
+          "n": 5,
+          "wins": 4,
+          "losses": 1,
+          "accuracy": 0.8,
+          "unique_fights": 5,
+          "yes_calls": 0,
+          "no_calls": 5
+        },
+        "0.8": {
+          "n": 2,
+          "wins": 2,
+          "losses": 0,
+          "accuracy": 1,
+          "unique_fights": 2,
+          "yes_calls": 0,
+          "no_calls": 2
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 104,
+        "losses": 139,
+        "accuracy": 0.4279835390946502,
+        "log_loss": 0.7005682354016848,
+        "brier": 0.25370790257353154
+      }
+    },
+    "ROUND_5_STARTS_YES": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 144,
+          "losses": 99,
+          "accuracy": 0.5925925925925926,
+          "log_loss": 0.6519856967416416,
+          "brier": 0.23052462562622789
+        },
+        "historical": {
+          "n": 243,
+          "wins": 146,
+          "losses": 97,
+          "accuracy": 0.6008230452674898,
+          "log_loss": 0.642372060312509,
+          "brier": 0.2267032362938981
+        },
+        "unified": {
+          "n": 243,
+          "wins": 147,
+          "losses": 96,
+          "accuracy": 0.6049382716049383,
+          "log_loss": 0.6440329713558315,
+          "brier": 0.22692710081183134
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 183,
+          "wins": 115,
+          "losses": 68,
+          "accuracy": 0.6284153005464481,
+          "unique_fights": 183,
+          "yes_calls": 69,
+          "no_calls": 114
+        },
+        "0.6": {
+          "n": 79,
+          "wins": 58,
+          "losses": 21,
+          "accuracy": 0.7341772151898734,
+          "unique_fights": 79,
+          "yes_calls": 16,
+          "no_calls": 63
+        },
+        "0.65": {
+          "n": 48,
+          "wins": 38,
+          "losses": 10,
+          "accuracy": 0.7916666666666666,
+          "unique_fights": 48,
+          "yes_calls": 5,
+          "no_calls": 43
+        },
+        "0.7": {
+          "n": 27,
+          "wins": 22,
+          "losses": 5,
+          "accuracy": 0.8148148148148148,
+          "unique_fights": 27,
+          "yes_calls": 0,
+          "no_calls": 27
+        },
+        "0.75": {
+          "n": 16,
+          "wins": 14,
+          "losses": 2,
+          "accuracy": 0.875,
+          "unique_fights": 16,
+          "yes_calls": 0,
+          "no_calls": 16
+        },
+        "0.8": {
+          "n": 6,
+          "wins": 5,
+          "losses": 1,
+          "accuracy": 0.8333333333333334,
+          "unique_fights": 6,
+          "yes_calls": 0,
+          "no_calls": 6
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 120,
+        "losses": 123,
+        "accuracy": 0.49382716049382713,
+        "log_loss": 0.7095056874100715,
+        "brier": 0.25806854993073947
+      }
+    },
+    "ROUND_5_STARTS_YES|5R": {
+      "n_rows": 243,
+      "unique_fights": 243,
+      "models": {
+        "current_style": {
+          "n": 243,
+          "wins": 144,
+          "losses": 99,
+          "accuracy": 0.5925925925925926,
+          "log_loss": 0.6519856967416416,
+          "brier": 0.23052462562622789
+        },
+        "historical": {
+          "n": 243,
+          "wins": 146,
+          "losses": 97,
+          "accuracy": 0.6008230452674898,
+          "log_loss": 0.642372060312509,
+          "brier": 0.2267032362938981
+        },
+        "unified": {
+          "n": 243,
+          "wins": 147,
+          "losses": 96,
+          "accuracy": 0.6049382716049383,
+          "log_loss": 0.6440329713558315,
+          "brier": 0.22692710081183134
+        }
+      },
+      "consensus": {
+        "0.5": {
+          "n": 183,
+          "wins": 115,
+          "losses": 68,
+          "accuracy": 0.6284153005464481,
+          "unique_fights": 183,
+          "yes_calls": 69,
+          "no_calls": 114
+        },
+        "0.6": {
+          "n": 79,
+          "wins": 58,
+          "losses": 21,
+          "accuracy": 0.7341772151898734,
+          "unique_fights": 79,
+          "yes_calls": 16,
+          "no_calls": 63
+        },
+        "0.65": {
+          "n": 48,
+          "wins": 38,
+          "losses": 10,
+          "accuracy": 0.7916666666666666,
+          "unique_fights": 48,
+          "yes_calls": 5,
+          "no_calls": 43
+        },
+        "0.7": {
+          "n": 27,
+          "wins": 22,
+          "losses": 5,
+          "accuracy": 0.8148148148148148,
+          "unique_fights": 27,
+          "yes_calls": 0,
+          "no_calls": 27
+        },
+        "0.75": {
+          "n": 16,
+          "wins": 14,
+          "losses": 2,
+          "accuracy": 0.875,
+          "unique_fights": 16,
+          "yes_calls": 0,
+          "no_calls": 16
+        },
+        "0.8": {
+          "n": 6,
+          "wins": 5,
+          "losses": 1,
+          "accuracy": 0.8333333333333334,
+          "unique_fights": 6,
+          "yes_calls": 0,
+          "no_calls": 6
+        }
+      },
+      "prior_rate_baseline": {
+        "n": 243,
+        "wins": 120,
+        "losses": 123,
+        "accuracy": 0.49382716049382713,
+        "log_loss": 0.7095056874100715,
+        "brier": 0.25806854993073947
+      }
+    }
+  },
+  "one_per_bout_consensus": {
+    "0.5": {
+      "all": {
+        "n": 2450,
+        "wins": 1723,
+        "losses": 727,
+        "accuracy": 0.703265306122449,
+        "unique_fights": 2450,
+        "yes_calls": 1941,
+        "no_calls": 509
+      },
+      "by_market": {
+        "GTD_YES": {
+          "n": 509,
+          "wins": 344,
+          "losses": 165,
+          "accuracy": 0.6758349705304518,
+          "unique_fights": 509,
+          "yes_calls": 0,
+          "no_calls": 509
+        },
+        "OVER_1.5": {
+          "n": 1941,
+          "wins": 1379,
+          "losses": 562,
+          "accuracy": 0.7104585265327151,
+          "unique_fights": 1941,
+          "yes_calls": 1941,
+          "no_calls": 0
+        }
+      },
+      "by_year": {
+        "2022": {
+          "n": 501,
+          "wins": 349,
+          "losses": 152,
+          "accuracy": 0.6966067864271457,
+          "unique_fights": 501,
+          "yes_calls": 414,
+          "no_calls": 87
+        },
+        "2023": {
+          "n": 499,
+          "wins": 355,
+          "losses": 144,
+          "accuracy": 0.7114228456913828,
+          "unique_fights": 499,
+          "yes_calls": 399,
+          "no_calls": 100
+        },
+        "2024": {
+          "n": 510,
+          "wins": 371,
+          "losses": 139,
+          "accuracy": 0.7274509803921568,
+          "unique_fights": 510,
+          "yes_calls": 406,
+          "no_calls": 104
+        },
+        "2025": {
+          "n": 499,
+          "wins": 365,
+          "losses": 134,
+          "accuracy": 0.7314629258517034,
+          "unique_fights": 499,
+          "yes_calls": 389,
+          "no_calls": 110
+        },
+        "2026": {
+          "n": 441,
+          "wins": 283,
+          "losses": 158,
+          "accuracy": 0.6417233560090703,
+          "unique_fights": 441,
+          "yes_calls": 333,
+          "no_calls": 108
+        }
+      }
+    },
+    "0.6": {
+      "all": {
+        "n": 2093,
+        "wins": 1513,
+        "losses": 580,
+        "accuracy": 0.7228858098423315,
+        "unique_fights": 2093,
+        "yes_calls": 1723,
+        "no_calls": 370
+      },
+      "by_market": {
+        "GTD_YES": {
+          "n": 370,
+          "wins": 261,
+          "losses": 109,
+          "accuracy": 0.7054054054054054,
+          "unique_fights": 370,
+          "yes_calls": 0,
+          "no_calls": 370
+        },
+        "OVER_1.5": {
+          "n": 1723,
+          "wins": 1252,
+          "losses": 471,
+          "accuracy": 0.726639582124202,
+          "unique_fights": 1723,
+          "yes_calls": 1723,
+          "no_calls": 0
+        }
+      },
+      "by_year": {
+        "2022": {
+          "n": 423,
+          "wins": 301,
+          "losses": 122,
+          "accuracy": 0.7115839243498818,
+          "unique_fights": 423,
+          "yes_calls": 365,
+          "no_calls": 58
+        },
+        "2023": {
+          "n": 426,
+          "wins": 309,
+          "losses": 117,
+          "accuracy": 0.7253521126760564,
+          "unique_fights": 426,
+          "yes_calls": 350,
+          "no_calls": 76
+        },
+        "2024": {
+          "n": 441,
+          "wins": 336,
+          "losses": 105,
+          "accuracy": 0.7619047619047619,
+          "unique_fights": 441,
+          "yes_calls": 363,
+          "no_calls": 78
+        },
+        "2025": {
+          "n": 429,
+          "wins": 322,
+          "losses": 107,
+          "accuracy": 0.7505827505827506,
+          "unique_fights": 429,
+          "yes_calls": 349,
+          "no_calls": 80
+        },
+        "2026": {
+          "n": 374,
+          "wins": 245,
+          "losses": 129,
+          "accuracy": 0.6550802139037433,
+          "unique_fights": 374,
+          "yes_calls": 296,
+          "no_calls": 78
+        }
+      }
+    },
+    "0.65": {
+      "all": {
+        "n": 1516,
+        "wins": 1133,
+        "losses": 383,
+        "accuracy": 0.7473614775725593,
+        "unique_fights": 1516,
+        "yes_calls": 1295,
+        "no_calls": 221
+      },
+      "by_market": {
+        "GTD_YES": {
+          "n": 221,
+          "wins": 159,
+          "losses": 62,
+          "accuracy": 0.7194570135746606,
+          "unique_fights": 221,
+          "yes_calls": 0,
+          "no_calls": 221
+        },
+        "OVER_1.5": {
+          "n": 1295,
+          "wins": 974,
+          "losses": 321,
+          "accuracy": 0.7521235521235521,
+          "unique_fights": 1295,
+          "yes_calls": 1295,
+          "no_calls": 0
+        }
+      },
+      "by_year": {
+        "2022": {
+          "n": 296,
+          "wins": 221,
+          "losses": 75,
+          "accuracy": 0.7466216216216216,
+          "unique_fights": 296,
+          "yes_calls": 263,
+          "no_calls": 33
+        },
+        "2023": {
+          "n": 304,
+          "wins": 226,
+          "losses": 78,
+          "accuracy": 0.743421052631579,
+          "unique_fights": 304,
+          "yes_calls": 260,
+          "no_calls": 44
+        },
+        "2024": {
+          "n": 333,
+          "wins": 260,
+          "losses": 73,
+          "accuracy": 0.7807807807807807,
+          "unique_fights": 333,
+          "yes_calls": 281,
+          "no_calls": 52
+        },
+        "2025": {
+          "n": 319,
+          "wins": 250,
+          "losses": 69,
+          "accuracy": 0.7836990595611285,
+          "unique_fights": 319,
+          "yes_calls": 276,
+          "no_calls": 43
+        },
+        "2026": {
+          "n": 264,
+          "wins": 176,
+          "losses": 88,
+          "accuracy": 0.6666666666666666,
+          "unique_fights": 264,
+          "yes_calls": 215,
+          "no_calls": 49
+        }
+      }
+    },
+    "0.7": {
+      "all": {
+        "n": 982,
+        "wins": 756,
+        "losses": 226,
+        "accuracy": 0.769857433808554,
+        "unique_fights": 982,
+        "yes_calls": 872,
+        "no_calls": 110
+      },
+      "by_market": {
+        "GTD_YES": {
+          "n": 110,
+          "wins": 82,
+          "losses": 28,
+          "accuracy": 0.7454545454545455,
+          "unique_fights": 110,
+          "yes_calls": 0,
+          "no_calls": 110
+        },
+        "OVER_1.5": {
+          "n": 872,
+          "wins": 674,
+          "losses": 198,
+          "accuracy": 0.7729357798165137,
+          "unique_fights": 872,
+          "yes_calls": 872,
+          "no_calls": 0
+        }
+      },
+      "by_year": {
+        "2022": {
+          "n": 206,
+          "wins": 160,
+          "losses": 46,
+          "accuracy": 0.7766990291262136,
+          "unique_fights": 206,
+          "yes_calls": 185,
+          "no_calls": 21
+        },
+        "2023": {
+          "n": 188,
+          "wins": 143,
+          "losses": 45,
+          "accuracy": 0.7606382978723404,
+          "unique_fights": 188,
+          "yes_calls": 168,
+          "no_calls": 20
+        },
+        "2024": {
+          "n": 215,
+          "wins": 177,
+          "losses": 38,
+          "accuracy": 0.8232558139534883,
+          "unique_fights": 215,
+          "yes_calls": 184,
+          "no_calls": 31
+        },
+        "2025": {
+          "n": 202,
+          "wins": 162,
+          "losses": 40,
+          "accuracy": 0.801980198019802,
+          "unique_fights": 202,
+          "yes_calls": 188,
+          "no_calls": 14
+        },
+        "2026": {
+          "n": 171,
+          "wins": 114,
+          "losses": 57,
+          "accuracy": 0.6666666666666666,
+          "unique_fights": 171,
+          "yes_calls": 147,
+          "no_calls": 24
+        }
+      }
+    },
+    "0.75": {
+      "all": {
+        "n": 520,
+        "wins": 427,
+        "losses": 93,
+        "accuracy": 0.8211538461538461,
+        "unique_fights": 520,
+        "yes_calls": 462,
+        "no_calls": 58
+      },
+      "by_market": {
+        "GTD_YES": {
+          "n": 58,
+          "wins": 45,
+          "losses": 13,
+          "accuracy": 0.7758620689655172,
+          "unique_fights": 58,
+          "yes_calls": 0,
+          "no_calls": 58
+        },
+        "OVER_1.5": {
+          "n": 462,
+          "wins": 382,
+          "losses": 80,
+          "accuracy": 0.8268398268398268,
+          "unique_fights": 462,
+          "yes_calls": 462,
+          "no_calls": 0
+        }
+      },
+      "by_year": {
+        "2022": {
+          "n": 111,
+          "wins": 88,
+          "losses": 23,
+          "accuracy": 0.7927927927927928,
+          "unique_fights": 111,
+          "yes_calls": 97,
+          "no_calls": 14
+        },
+        "2023": {
+          "n": 95,
+          "wins": 83,
+          "losses": 12,
+          "accuracy": 0.8736842105263158,
+          "unique_fights": 95,
+          "yes_calls": 83,
+          "no_calls": 12
+        },
+        "2024": {
+          "n": 106,
+          "wins": 96,
+          "losses": 10,
+          "accuracy": 0.9056603773584906,
+          "unique_fights": 106,
+          "yes_calls": 90,
+          "no_calls": 16
+        },
+        "2025": {
+          "n": 107,
+          "wins": 90,
+          "losses": 17,
+          "accuracy": 0.8411214953271028,
+          "unique_fights": 107,
+          "yes_calls": 103,
+          "no_calls": 4
+        },
+        "2026": {
+          "n": 101,
+          "wins": 70,
+          "losses": 31,
+          "accuracy": 0.693069306930693,
+          "unique_fights": 101,
+          "yes_calls": 89,
+          "no_calls": 12
+        }
+      }
+    },
+    "0.8": {
+      "all": {
+        "n": 203,
+        "wins": 177,
+        "losses": 26,
+        "accuracy": 0.8719211822660099,
+        "unique_fights": 203,
+        "yes_calls": 177,
+        "no_calls": 26
+      },
+      "by_market": {
+        "GTD_YES": {
+          "n": 26,
+          "wins": 22,
+          "losses": 4,
+          "accuracy": 0.8461538461538461,
+          "unique_fights": 26,
+          "yes_calls": 0,
+          "no_calls": 26
+        },
+        "OVER_1.5": {
+          "n": 177,
+          "wins": 155,
+          "losses": 22,
+          "accuracy": 0.8757062146892656,
+          "unique_fights": 177,
+          "yes_calls": 177,
+          "no_calls": 0
+        }
+      },
+      "by_year": {
+        "2022": {
+          "n": 44,
+          "wins": 41,
+          "losses": 3,
+          "accuracy": 0.9318181818181818,
+          "unique_fights": 44,
+          "yes_calls": 37,
+          "no_calls": 7
+        },
+        "2023": {
+          "n": 34,
+          "wins": 32,
+          "losses": 2,
+          "accuracy": 0.9411764705882353,
+          "unique_fights": 34,
+          "yes_calls": 27,
+          "no_calls": 7
+        },
+        "2024": {
+          "n": 43,
+          "wins": 41,
+          "losses": 2,
+          "accuracy": 0.9534883720930233,
+          "unique_fights": 43,
+          "yes_calls": 36,
+          "no_calls": 7
+        },
+        "2025": {
+          "n": 44,
+          "wins": 38,
+          "losses": 6,
+          "accuracy": 0.8636363636363636,
+          "unique_fights": 44,
+          "yes_calls": 42,
+          "no_calls": 2
+        },
+        "2026": {
+          "n": 38,
+          "wins": 25,
+          "losses": 13,
+          "accuracy": 0.6578947368421053,
+          "unique_fights": 38,
+          "yes_calls": 35,
+          "no_calls": 3
+        }
+      }
+    }
+  },
+  "monotonicity_all_years": {
+    "current_style": {
+      "adjacent_violations": 0,
+      "affected_fights": 0
+    },
+    "historical": {
+      "adjacent_violations": 0,
+      "affected_fights": 0
+    },
+    "unified": {
+      "adjacent_violations": 0,
+      "affected_fights": 0
+    }
+  },
+  "reconstructed_historical_only": true,
+  "prospective_fights": 0,
+  "actual_wagers": false,
+  "prices_used": false,
+  "promotion": false,
+  "limitations": "Previously inspected historical cohort. No selection threshold chosen on test data. Shared models and related markets are correlated. No moneyline or ROI inference. OOF unified is market probability logit pool, not live hazard pool. Only archived market rows; no exact-round or unrecorded totals extrapolation.",
+  "validation": {
+    "commit": "cf3778124e72d983ce324f020d0ceb850e8f5b34",
+    "run_id": 46533941554,
+    "job_id": 142254817107,
+    "artifact_id": 15431919846,
+    "artifact_digest": "sha256:ceecce971d686fbfcdb917dacd46b1630c57574c236786a050165a60ff0152e0",
+    "artifact_metadata_only": true
+  },
+  "decision": "RETAIN_EXISTING_MODELS_RESEARCH_CONSENSUS_ONLY",
+  "notes": "Full report copied from successful workflow log. Fixed threshold grid is descriptive, not validated betting gate. R2 starts and O/U1.5 accuracy should be compared with majority-side baseline. No independent 3.5/4.5 totals in archived OOF. Next check truly frozen original Stage A and archived FanDuel prices."
+}

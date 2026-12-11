@@ -1,0 +1,38 @@
+{
+  "schema": "WSHLX_HYBRID_SUPERVISED_METHOD_DATA_V1",
+  "status": "DATA_PREPARATION_ONLY",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+  "goal": "Prepare supervised conditional-method examples using observed methods of actual winners; no counterfactual labels.",
+  "train": {
+    "start": "2021-01-01",
+    "end_exclusive": "2025-01-01"
+  },
+  "validation": {
+    "start": "2025-01-01",
+    "end_exclusive": "2026-01-01"
+  },
+  "excluded_from_training": "All 2026 bouts, including January-April diagnostics and future holdouts.",
+  "future_evaluation": "Proposed May 2026 historical holdout; separate registration before inference. No May outcomes opened by this workflow.",
+  "examples": "For each decisive eligible bout, construct two anonymous profile orders with the actual winner designated; both share same fight ID and observed method label. No examples labeling the losing side's hypothetical win.",
+  "label_map": {
+    "KO": "1",
+    "SUB": "2",
+    "DEC": "3"
+  },
+  "prompt": "Unchanged v0.3 conditional_prompt",
+  "rules": [
+    "Use pinned corrected chronological reconstruction and pre-fight numeric fields only",
+    "Keep both orientations of a fight in the same partition",
+    "No class reweighting, resampling or adapter training in this data-preparation step",
+    "Archive counts, missingness and content hashes; separate train and validation artifacts",
+    "No odds or official forecast changes"
+  ],
+  "limitations": [
+    "Historical reconstruction uses latest archived physical profiles",
+    "Unobserved conditional method for losing fighter cannot be supervised directly",
+    "Conditional-on-actual-winner training does not imply unconditional fight accuracy",
+    "Pretrained contamination possible",
+    "Actual parameter training and compute feasibility remain unverified"
+  ]
+}

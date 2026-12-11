@@ -1,0 +1,67 @@
+name: UFC 335 initial Stage A snapshot
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-initial-stage-a-snapshot.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  snapshot:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e6c45b38408dcccf51afaeeee133772beae26ac4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-legacy
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/original
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-physical-sensitivity-legacy
+          run-id: '48439500841'
+          github-token: ${{ github.token }}
+          path: /tmp/physical
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-core
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/core
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-style
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/style
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-challengers
+          run-id: '48438618458'
+          github-token: ${{ github.token }}
+          path: /tmp/challengers
+      - run: python tools/publish_ufc335_initial_stage_a.py --original /tmp/original/report.json --physical /tmp/physical/report.json --core /tmp/core/report.json --style /tmp/style/report.json --challengers /tmp/challengers/report.json --output /tmp/snapshot
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-initial-stage-a-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/snapshot/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+      - run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          d=json.load(open('/tmp/snapshot/receipt-candidate.json'))
+          assert datetime.now(timezone.utc)<datetime.fromisoformat(d['first_fight_utc'])
+          PY

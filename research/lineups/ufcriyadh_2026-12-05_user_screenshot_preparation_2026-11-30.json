@@ -1,0 +1,376 @@
+{
+  "schema": "WSHLX_USER_SCREENSHOT_STAGE_A_PREPARATION_V1",
+  "event": "UFC Fight Night: Adesanya vs Magomedov",
+  "event_date": "2026-12-05",
+  "observed_date": "2026-11-30",
+  "source": "14 screenshots in current conversation; order first to last as supplied; no prices transcribed",
+  "user_confirmed_complete": true,
+  "first_fight_utc_candidate": "2026-12-05T15:00:00Z",
+  "earliest_freeze_utc_if_start_confirmed": "2026-12-02T15:00:00Z",
+  "main_card_utc_candidate": "2026-12-05T18:00:00Z",
+  "official_editorial_preview_all_pairs_match": true,
+  "official_event_page_index_conflict": "Indexed event listing still includes Spivac vs Pinto; user screenshots, November 30 UFC preview and SI cancellation report omit this fight.",
+  "sources": [
+    "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+    "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+    "https://www.mmafighting.com/ufc/519978/israel-adesanya-vs-shara-magomedov-ian-machado-garry-vs-yaroslav-amosov-set-for-ufc-saudi-arabia",
+    "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-loses-major-fight-less-than-a-week-out-from-event-"
+  ],
+  "source_blobs": [
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_daniyalbekov_bryczek_evidence_2026-11-30.json",
+      "git_blob_sha1": "7e9cb172461ab1a70243847091f67cf4ea6089b2"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+      "git_blob_sha1": "47d2af4d560717bc21a1a5f8bfdc646ddda923f1"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_andrusca_osmanli_evidence_2026-11-25.json",
+      "git_blob_sha1": "3cc676a35f4a852062d74b66dcdb2beccd9bb7f1"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+      "git_blob_sha1": "e3d4373a9951f34f6a447f5ced9a5b5eb34f257d"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+      "git_blob_sha1": "4d47545a4987176090438449b1d3e5c402e1707a"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_04_2026-11-25.json",
+      "git_blob_sha1": "3603b42c1a6aea60fa8abdcb18137d1fe9930bfc"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_official_preview_observation_2026-11-30.json",
+      "git_blob_sha1": "b5ff7316a7a81a16db428baa9934400ecac20107"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_round_identity_recheck_2026-11-30.json",
+      "git_blob_sha1": "f8f70db11593b76ac4180157aa2ecf45af1bcf46"
+    },
+    {
+      "path": "research/lineups/ufcriyadh_2026-12-05_physical_candidate_recheck_2026-11-30.json",
+      "git_blob_sha1": "3bb1de3a2b98876fb8835d4d8613e776fa798ad1"
+    }
+  ],
+  "fights": [
+    {
+      "fight_no": 1,
+      "a": "Anvarbek Daniyalbekov",
+      "b": "Robert Bryczek",
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_daniyalbekov_bryczek_evidence_2026-11-30.json",
+        "git_blob_sha1": "7e9cb172461ab1a70243847091f67cf4ea6089b2",
+        "matching_entry": [
+          "Anvarbek Daniyalbekov",
+          "Robert Bryczek"
+        ],
+        "observed_date": "2026-11-30"
+      },
+      "physical_fields_unresolved": [
+        "Anvarbek Daniyalbekov"
+      ],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 2,
+      "a": "Marco Tulio",
+      "b": "JunYong Park",
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "git_blob_sha1": "47d2af4d560717bc21a1a5f8bfdc646ddda923f1",
+        "matching_entry": [
+          "Marco Tulio",
+          "JunYong Park"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 3,
+      "a": "Pavel Andrusca",
+      "b": "Mahammadali Osmanli",
+      "weight_class": "Bantamweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_andrusca_osmanli_evidence_2026-11-25.json",
+        "git_blob_sha1": "3cc676a35f4a852062d74b66dcdb2beccd9bb7f1",
+        "matching_entry": [
+          "Pavel Andrusca",
+          "Mahammadali Osmanli"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 4,
+      "a": "Bruno Silva",
+      "b": "Jafel Filho",
+      "weight_class": "Flyweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "git_blob_sha1": "47d2af4d560717bc21a1a5f8bfdc646ddda923f1",
+        "matching_entry": [
+          "Bruno Silva",
+          "Jafel Filho"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 5,
+      "a": "Modestino Rodrigues",
+      "b": "Matthieu Duclos",
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+        "git_blob_sha1": "e3d4373a9951f34f6a447f5ced9a5b5eb34f257d",
+        "matching_entry": [
+          "Modestino Rodrigues",
+          "Matthieu Duclos"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 6,
+      "a": "Mateusz Rębecki",
+      "b": "Elves Brener",
+      "weight_class": "Lightweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "git_blob_sha1": "47d2af4d560717bc21a1a5f8bfdc646ddda923f1",
+        "matching_entry": [
+          "Mateusz Rębecki",
+          "Elves Brener"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 7,
+      "a": "Abdul Hussein",
+      "b": "Hecher Sosa",
+      "weight_class": "Bantamweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "git_blob_sha1": "47d2af4d560717bc21a1a5f8bfdc646ddda923f1",
+        "matching_entry": [
+          "Abdul Hussein",
+          "Hecher Sosa"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [
+        "Abdul Hussein"
+      ],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 8,
+      "a": "Uran Satybaldiev",
+      "b": "Ivan Gnizditskiy",
+      "weight_class": "Light Heavyweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+        "git_blob_sha1": "e3d4373a9951f34f6a447f5ced9a5b5eb34f257d",
+        "matching_entry": [
+          "Uran Satybaldiev",
+          "Ivan Gnizditskiy"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [
+        "Ivan Gnizditskiy"
+      ],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 9,
+      "a": "Magomed Tuchalov",
+      "b": "Ion Cutelaba",
+      "weight_class": "Light Heavyweight Bout",
+      "card_section": "main",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+        "git_blob_sha1": "4d47545a4987176090438449b1d3e5c402e1707a",
+        "matching_entry": [
+          "Magomed Tuchalov",
+          "Ion Cutelaba"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [
+        "Magomed Tuchalov"
+      ],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 10,
+      "a": "Mairon Santos",
+      "b": "Akbar Abdullaev",
+      "weight_class": "Lightweight Bout",
+      "card_section": "main",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+        "git_blob_sha1": "e3d4373a9951f34f6a447f5ced9a5b5eb34f257d",
+        "matching_entry": [
+          "Mairon Santos",
+          "Akbar Abdullaev"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [
+        "Akbar Abdullaev"
+      ],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 11,
+      "a": "Levan Chokheli",
+      "b": "Islam Dulatov",
+      "weight_class": "Welterweight Bout",
+      "card_section": "main",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+        "git_blob_sha1": "4d47545a4987176090438449b1d3e5c402e1707a",
+        "matching_entry": [
+          "Levan Chokheli",
+          "Islam Dulatov"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 12,
+      "a": "Luke Riley",
+      "b": "Gabriel Santos",
+      "weight_class": "Featherweight Bout",
+      "card_section": "main",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false,
+      "round_basis": "Standard non-title format provisional",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_04_2026-11-25.json",
+        "git_blob_sha1": "3603b42c1a6aea60fa8abdcb18137d1fe9930bfc",
+        "matching_entry": [
+          "Luke Riley",
+          "Gabriel Santos"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 13,
+      "a": "Ian Machado Garry",
+      "b": "Yaroslav Amosov",
+      "weight_class": "Welterweight Bout",
+      "card_section": "main",
+      "scheduled_rounds_candidate": 5,
+      "rounds_verified": false,
+      "round_basis": "MMA Fighting Nov8 reports five-round headline and co-main",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+        "git_blob_sha1": "4d47545a4987176090438449b1d3e5c402e1707a",
+        "matching_entry": [
+          "Ian Machado Garry",
+          "Yaroslav Amosov"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    },
+    {
+      "fight_no": 14,
+      "a": "Israel Adesanya",
+      "b": "Shara Magomedov",
+      "weight_class": "Middleweight Bout",
+      "card_section": "main",
+      "scheduled_rounds_candidate": 5,
+      "rounds_verified": false,
+      "round_basis": "MMA Fighting Nov8 reports five-round headline and co-main",
+      "written_evidence": {
+        "path": "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_04_2026-11-25.json",
+        "git_blob_sha1": "3603b42c1a6aea60fa8abdcb18137d1fe9930bfc",
+        "matching_entry": [
+          "Israel Adesanya",
+          "Shara Magomedov"
+        ],
+        "observed_date": "2026-11-25"
+      },
+      "physical_fields_unresolved": [],
+      "tape_reviewed": false
+    }
+  ],
+  "remaining_gates": [
+    "Reconfirm 14-fight official lineup and first fight time within freeze window",
+    "Verify rounds, including co-main conflict, using current authoritative bout listings",
+    "Resolve all required model identity crosswalks against pinned database",
+    "Reconcile written evidence to exact model runner input contract; distinguish visual tape from written accounts",
+    "Missing verified physical data remains missing; no invented measurements",
+    "Keep registered original and method shadow panel unchanged; experimental timing challengers not registered"
+  ],
+  "official_stage_a_frozen": false,
+  "actual_forecasts": 0,
+  "simulations_executed": 0,
+  "odds_used": false,
+  "bet_authorized": false
+}

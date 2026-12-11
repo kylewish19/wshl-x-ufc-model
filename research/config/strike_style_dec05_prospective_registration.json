@@ -1,0 +1,89 @@
+{
+  "schema": "WSHLX_STRIKE_STYLE_PROSPECTIVE_REGISTRATION_V1",
+  "date": "2026-12-09",
+  "status": "RESEARCH_READY_FIXED_ARTIFACTS",
+  "history_through": "2026-12-05",
+  "source_registration_sha256": "702850924b141dac64aecd36993e411773f5f1cef23c26508123d974e44f02a7",
+  "dataset_hashes": {
+    "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+    "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+    "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+    "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+  },
+  "training_fights": 2999,
+  "feature_dimensions": {
+    "linear_joint": 159,
+    "strike_style_joint": 219
+  },
+  "C": 0.005,
+  "runtime": {
+    "sklearn": "1.9.1",
+    "numpy": "2.4.6"
+  },
+  "heads": {
+    "run_id": 48423462703,
+    "artifact_id": 16343409216,
+    "artifact_name": "strike-style-dec05-research-heads",
+    "artifact_digest": "sha256:1f444355b5c328dde9c34c848287bda09c874e1983264e8f43996e804f0b0f8e",
+    "files": {
+      "training_matrix.npz": "0aefb115e70c9b940dd2df4ab1e824c501aa53011ac194859243d9668c81e944",
+      "strike_style_joint.joblib": "7d787a109ad23f23fe4f6162e589a42b78a1614d5462eb077f9f523de6a873ba",
+      "linear_joint.joblib": "bd296de214ff505e70a0b64c3926a8f3268dfb84fec237d618e449a87f5ba4cc",
+      "timing_priors.json": "237fd06c54bf25e401f0fb751a4c7565a91ab2d17de21c37447a068820da49d5"
+    }
+  },
+  "evidence": [
+    {
+      "path": "reports/model_health/2026-12-09_STRIKE_STYLE_JOINT_VERIFIED_DECISION.json",
+      "run_id": 48422335858,
+      "artifact_id": 16343642641,
+      "digest": "sha256:f03ff4fa720f7be4b8b49beaff893f86ebd82e748c8597aed9ea089a13dfc3eb"
+    },
+    {
+      "path": "reports/model_health/2026-12-09_STRIKE_STYLE_SELECTIVE_VERIFIED_DECISION.json",
+      "run_id": 48423307616,
+      "artifact_id": 16343618689,
+      "digest": "sha256:160a46891894c99e414aaa1eb6a7d7b1cdc40de47e9503687b5d3b5362adb650"
+    },
+    {
+      "path": "reports/model_health/2026-12-09_STRIKE_STYLE_REFIT_VERIFIED.json",
+      "run_id": 48423462703,
+      "artifact_id": 16343409216,
+      "digest": "sha256:1f444355b5c328dde9c34c848287bda09c874e1983264e8f43996e804f0b0f8e"
+    },
+    {
+      "path": "reports/model_health/2026-12-09_STRIKE_STYLE_QUERY_VERIFIED.json",
+      "run_id": 48424063697,
+      "artifact_id": 16342643853,
+      "digest": "sha256:493b82bed6e4bafaf5014ba41c8a7c682ce210a7fe6feb35ccc2a6c0151be2dc"
+    },
+    {
+      "path": "reports/model_health/2026-12-09_STRIKE_STYLE_CONTRACT_VERIFIED.json",
+      "run_id": 48424708034,
+      "artifact_id": 16344157243,
+      "digest": "sha256:d70b9267c097df68bdaa3e0520cea6d8155c16aade1e6ca138f1735aabaabe80"
+    }
+  ],
+  "runner": "tools/run_strike_style_research.py",
+  "grader": "src/wshlx_ufc/strike_style_grade.py",
+  "cumulative": "src/wshlx_ufc/strike_style_cumulative.py",
+  "primary_comparison": "strike_style_joint vs matched linear_joint",
+  "primary_metric": "six_log_loss",
+  "secondary_metrics": [
+    "six_brier",
+    "exact",
+    "winner_correct",
+    "method-specific exact",
+    "joint_logloss",
+    "round_hit"
+  ],
+  "minimum_unique_prospective_fights": 300,
+  "minimum_events_for_exploratory_interval": 10,
+  "strict_selection_qualified": false,
+  "prospective_fights": 0,
+  "real_publications": 0,
+  "official_panel_unchanged": true,
+  "production_migrated": false,
+  "bet_authorized": false,
+  "limitations": "Fixed version only. Refit requires separate registration and ledger; no pooling across refits. History freshness and independently verified real pre-event publication mandatory. Synthetic validation does not establish accuracy. Historical ranking diagnostic is not a qualified selection policy."
+}

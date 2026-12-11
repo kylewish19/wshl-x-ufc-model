@@ -1,0 +1,271 @@
+{
+  "schema": "WSHLX_HYBRID_V03_DECISION_V1",
+  "run_id": 47490594581,
+  "grade_artifact_id": 15921694967,
+  "grade_zip_sha256": "0a7f30333e829590b10e656cb9c914ba954249c88a410fc98f0f432071b1bf0d",
+  "predictions_artifact_id": 15922155810,
+  "tests_passed": 29,
+  "source": "Completed workflow logs and artifact metadata; no independent archive-byte inspection in this review.",
+  "grade": {
+    "window": "april",
+    "inputs_sha256": "14031c23cc6a6fe7bd4f62a9894f1db1d03c723d4177141c3072e0812e888373",
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+    "historical_diagnostic_only": true,
+    "bet_authorized": false,
+    "schema": "WSHLX_HYBRID_V03_GRADE_V1",
+    "events": 4,
+    "metrics": {
+      "baseline": {
+        "n": 48,
+        "six_log_loss": 1.56274150846728,
+        "six_brier": 0.7543991533609512,
+        "winner_correct": 24,
+        "winner_method_correct": 15,
+        "exact_argmax_correct": 17,
+        "method_correct_ignoring_winner": 25,
+        "predicted_methods": {
+          "SUB": 3,
+          "DEC": 33,
+          "KO": 12
+        },
+        "actual_methods": {
+          "SUB": 8,
+          "KO": 14,
+          "DEC": 26
+        },
+        "exact_correct_by_method": {
+          "SUB": 1,
+          "KO": 4,
+          "DEC": 10
+        },
+        "method_correct_by_method": {
+          "SUB": 1,
+          "KO": 5,
+          "DEC": 19
+        },
+        "paired": {
+          "winner": {
+            "changed": 0,
+            "corrected": 0,
+            "regressed": 0
+          },
+          "winner_method": {
+            "changed": 0,
+            "corrected": 0,
+            "regressed": 0
+          },
+          "argmax": {
+            "changed": 0,
+            "corrected": 0,
+            "regressed": 0
+          }
+        }
+      },
+      "hybrid": {
+        "n": 48,
+        "six_log_loss": 1.5579880822156138,
+        "six_brier": 0.7505477319334672,
+        "winner_correct": 25,
+        "winner_method_correct": 15,
+        "exact_argmax_correct": 18,
+        "method_correct_ignoring_winner": 26,
+        "predicted_methods": {
+          "SUB": 2,
+          "DEC": 35,
+          "KO": 11
+        },
+        "actual_methods": {
+          "SUB": 8,
+          "KO": 14,
+          "DEC": 26
+        },
+        "exact_correct_by_method": {
+          "SUB": 1,
+          "KO": 4,
+          "DEC": 10
+        },
+        "method_correct_by_method": {
+          "SUB": 1,
+          "KO": 5,
+          "DEC": 20
+        },
+        "paired": {
+          "winner": {
+            "changed": 1,
+            "corrected": 1,
+            "regressed": 0
+          },
+          "winner_method": {
+            "changed": 2,
+            "corrected": 0,
+            "regressed": 0
+          },
+          "argmax": {
+            "changed": 2,
+            "corrected": 1,
+            "regressed": 0
+          }
+        }
+      },
+      "method_only": {
+        "n": 48,
+        "six_log_loss": 1.5763218666921583,
+        "six_brier": 0.7566534013310863,
+        "winner_correct": 24,
+        "winner_method_correct": 15,
+        "exact_argmax_correct": 18,
+        "method_correct_ignoring_winner": 26,
+        "predicted_methods": {
+          "SUB": 2,
+          "DEC": 34,
+          "KO": 12
+        },
+        "actual_methods": {
+          "SUB": 8,
+          "KO": 14,
+          "DEC": 26
+        },
+        "exact_correct_by_method": {
+          "SUB": 1,
+          "KO": 4,
+          "DEC": 10
+        },
+        "method_correct_by_method": {
+          "SUB": 1,
+          "KO": 5,
+          "DEC": 20
+        },
+        "paired": {
+          "winner": {
+            "changed": 0,
+            "corrected": 0,
+            "regressed": 0
+          },
+          "winner_method": {
+            "changed": 1,
+            "corrected": 0,
+            "regressed": 0
+          },
+          "argmax": {
+            "changed": 2,
+            "corrected": 1,
+            "regressed": 0
+          }
+        }
+      },
+      "direct": {
+        "n": 48,
+        "six_log_loss": 1.58773983009178,
+        "six_brier": 0.7562226592058661,
+        "winner_correct": 24,
+        "winner_method_correct": 16,
+        "exact_argmax_correct": 17,
+        "method_correct_ignoring_winner": 28,
+        "predicted_methods": {
+          "SUB": 1,
+          "DEC": 32,
+          "KO": 15
+        },
+        "actual_methods": {
+          "SUB": 8,
+          "KO": 14,
+          "DEC": 26
+        },
+        "exact_correct_by_method": {
+          "SUB": 1,
+          "KO": 5,
+          "DEC": 10
+        },
+        "method_correct_by_method": {
+          "SUB": 1,
+          "KO": 7,
+          "DEC": 20
+        },
+        "paired": {
+          "winner": {
+            "changed": 0,
+            "corrected": 0,
+            "regressed": 0
+          },
+          "winner_method": {
+            "changed": 4,
+            "corrected": 1,
+            "regressed": 0
+          },
+          "argmax": {
+            "changed": 6,
+            "corrected": 1,
+            "regressed": 1
+          }
+        }
+      }
+    },
+    "submission": {
+      "baseline": {
+        "method_true_positive": 1,
+        "predicted": 3,
+        "actual": 8,
+        "recall": 0.125,
+        "precision": 0.3333333333333333,
+        "exact_correct": 1
+      },
+      "hybrid": {
+        "method_true_positive": 1,
+        "predicted": 2,
+        "actual": 8,
+        "recall": 0.125,
+        "precision": 0.5,
+        "exact_correct": 1
+      },
+      "method_only": {
+        "method_true_positive": 1,
+        "predicted": 2,
+        "actual": 8,
+        "recall": 0.125,
+        "precision": 0.5,
+        "exact_correct": 1
+      },
+      "direct": {
+        "method_true_positive": 1,
+        "predicted": 1,
+        "actual": 8,
+        "recall": 0.125,
+        "precision": 1,
+        "exact_correct": 1
+      }
+    },
+    "raw_direct_selected_side_predicted_methods": {
+      "DEC": 5,
+      "KO": 43
+    },
+    "raw_direct_selected_side_correct_methods": {
+      "DEC": 2,
+      "KO": 13
+    },
+    "mean_direct_orientation_tv": 0.15593255615385715,
+    "mean_direct_label_mass": 0.44399529619840905,
+    "prediction_sha256": "0a01c8faf764eb61276db5678dd4369c1f172d9ce29b85da6e4a461248eebc93",
+    "labels_sha256": "55df24a6a2c544562e284c3a5e578221dd6a567c5538fbdd3fa523139109faa3",
+    "research_screen_passed": false,
+    "promotion_authorized": false,
+    "limitations": [
+      "Latest archived physical profiles may differ from historical measurements",
+      "Pretrained language model may encode historical results despite anonymization",
+      "Paired stats count and minutes unavailable in rebuilt feature frame; emitted null",
+      "Source reconstruction retains legacy partial-row limitations",
+      "Only decisive three/five-round outcomes from pinned source",
+      "No prospective inference or wagering authorization",
+      "One retrospective month; no probability calibration or fine-tuning."
+    ]
+  },
+  "decision": "Failed registered research screen. Preserve v0.3 as an unchanged research comparator. No prompt or weight tuning on April. Proceed only to training-compute feasibility pilot, not deployment.",
+  "supervised_data_run_id": 47490800998,
+  "train_fights": 2014,
+  "validation_fights": 512,
+  "limitations": [
+    "Training corpus has missing exposure fields and latest archived physical profiles; two orientations per fight are correlated.",
+    "No prospective accuracy or betting return established.",
+    "No model weights trained in this result."
+  ]
+}

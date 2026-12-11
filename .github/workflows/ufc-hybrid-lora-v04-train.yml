@@ -1,0 +1,47 @@
+name: UFC hybrid LoRA v0.4 training screen
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-lora-v04-train.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ufc-hybrid-lora-v04-train
+  cancel-in-progress: false
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: d2a49e7ec7cedb0cae44f548ca8adc9828d79e73
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-supervised-method-train
+          run-id: '47490800998'
+          github-token: ${{ github.token }}
+          path: /tmp/supervised-train
+      - run: |
+          echo '1749a86cffca279d574761e6162084ccc083c355a1c3210ddd811698c5d2e848  /tmp/supervised-train/train.jsonl' | sha256sum -c -
+          test ! -e /tmp/supervised-train/validation.jsonl
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 accelerate==1.8.1 peft==0.15.2
+          python tools/train_hybrid_ai_lora_v04.py --data /tmp/supervised-train --output /tmp/lora-v04
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-lora-v04-trained
+          path: /tmp/lora-v04/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

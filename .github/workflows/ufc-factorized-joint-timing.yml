@@ -1,0 +1,30 @@
+name: UFC factorized joint timing research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-factorized-joint-timing.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 999032561fc7b93f8343fd225861413ce126752e
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_factorized_joint_timing.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: factorized-joint-timing-research
+          path: factorized_joint_research/
+          if-no-files-found: error

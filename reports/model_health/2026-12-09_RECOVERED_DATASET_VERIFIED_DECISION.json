@@ -1,0 +1,83 @@
+{
+  "schema": "WSHLX_RECOVERED_DATASET_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48404297325,
+  "job_id": 148662179441,
+  "artifact": {
+    "id": 16333772880,
+    "name": "dec05-recovered-stats-history",
+    "size_in_bytes": 1915674,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16333772880",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16333772880/zip",
+    "expired": false,
+    "created_at": "2026-12-09T21:02:52Z",
+    "expires_at": "2027-03-09T21:01:18Z",
+    "updated_at": "2026-12-09T21:02:52Z",
+    "digest": "sha256:aef430e99da054f5e6d04aa8b3c9f3ba1f37fb285c0171f51eb829b1a269d3bc",
+    "workflow_run": {
+      "id": 48404297325,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "1e2873fba86aed35826fb7e4ab6a666181e11c0c"
+    }
+  },
+  "verification": "Execution logs and artifact metadata verified, archive bytes not independently downloaded.",
+  "report": {
+    "schema": "WSHLX_DEC05_RECOVERED_STATS_DATASET_V1",
+    "history_through": "2026-12-05",
+    "base_hashes": {
+      "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+      "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+      "ufc_fight_stats.csv": "6ae972b2515dfc83b48e0dbec6f2f3ec6d9cb0c5576741c55589380dce45334a",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "files": {
+      "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+      "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+      "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "reconciliation_sha256": "0d17ac17ee317ccbcf2855e415fba677149eaaefa02e56b35a6693dc4f38a177",
+    "recovered_fights": 24,
+    "recovered_round_rows": 130,
+    "coverage_before": {
+      "paired": 8800,
+      "missing": 45
+    },
+    "coverage_after": {
+      "paired": 8824,
+      "missing": 21
+    },
+    "reference_fights": 8845,
+    "historical_perspectives": 17740,
+    "unchanged_through_first_recovery_event": true,
+    "changed_feature_rows": {
+      "winner": {
+        "changed": 0,
+        "by_date": {}
+      },
+      "method": {
+        "changed": 0,
+        "by_date": {}
+      },
+      "timing": {
+        "changed": 0,
+        "by_date": {}
+      },
+      "historical": {
+        "changed": 0,
+        "by_date": {}
+      }
+    },
+    "only_earlier_affected_fighter_history": true,
+    "results_and_profiles_unchanged": true,
+    "source_odds_used": false,
+    "research_only": true,
+    "production_migrated": false,
+    "model_refit_performed": false,
+    "limits": "Canonical UFCStats-derived, partial secondary overlap; 21 early fights remain missing. No new fight results or URL aliases invented."
+  },
+  "decision": "Accept versioned repaired history for research use. All prior training feature tables reported zero changed rows and nonstats CSV hashes unchanged; defer redundant model fitting pending exact serialized training-input parity and future history smoke check. No production migration or frozen forecast changes. Remaining 21 early fights unresolved.",
+  "next": "Verify on-disk training-input equivalence and future feature changes, then resume preregistered Hybrid AI v0.5."
+}

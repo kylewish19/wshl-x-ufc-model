@@ -1,0 +1,44 @@
+{
+  "schema": "WSHLX_HYBRID_AI_V01_REGISTRATION",
+  "status": "TECHNICAL_PROTOTYPE_ONLY",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+  "source": "https://huggingface.co/Qwen/Qwen3-1.7B/tree/026ef898ee93472ecf27df9ea89c651fba82ad6a",
+  "license": "Apache-2.0",
+  "trained_weights_changed": false,
+  "prompt": "src/wshlx_ufc/hybrid_ai_v01.py",
+  "arms": [
+    "standalone anonymized six-label score",
+    "Reference-only paired baseline",
+    "fixed 85% Reference + 15% AI arithmetic probability blend"
+  ],
+  "primary_endpoint": "paired six-outcome log loss",
+  "secondary_endpoints": [
+    "six-outcome Brier",
+    "winner accuracy",
+    "winner plus conditional method accuracy",
+    "exact-outcome argmax accuracy",
+    "method-specific calibration",
+    "coverage and abstention",
+    "label token mass",
+    "swapped orientation sensitivity"
+  ],
+  "rules": [
+    "No names, dates, opponents' names, final results, odds, other model outputs or future data in prompt",
+    "Only pre-fight numeric features; missing is null, not zero",
+    "Historical tests diagnostic only: pretrained weights may encode results, even when inputs anonymized",
+    "Time-ordered split and same-day cutoff; source and model revision pinned",
+    "No promotion from synthetic tests or retrospective outcomes alone",
+    "Register actual evaluation cohort, abstention rule and acceptance threshold before examining outcomes",
+    "Require prospective at least 300 paired decisive fights and at least ten events; report paired event-cluster bootstrap uncertainty",
+    "No changes to existing ten models or Riyadh card, no Stage B eligibility"
+  ],
+  "limitations": [
+    "No fine-tuning yet",
+    "Token scores not calibrated probabilities",
+    "No timing head: must test separately",
+    "No actual forecasts in initial smoke",
+    "No inference of style or opponent quality not present in evidence",
+    "No promise of profitability"
+  ]
+}
