@@ -1,0 +1,1476 @@
+{
+  "schema": "WSHLX_LEARNED_CONDITIONAL_METHOD_TIMING_VERIFIED_DECISION_V1",
+  "date": "2026-12-12",
+  "run_id": 49027693239,
+  "job_id": 150804017570,
+  "implementation_commit": "411066681c656453778db41b9a6fe132d1127b12",
+  "workflow_commit": "205fd3c0ef22114f9092ebfc2fe86816d78b33ea",
+  "artifact": {
+    "id": 16638813840,
+    "name": "conditional-method-timing-research",
+    "size_in_bytes": 3495600,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16638813840",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16638813840/zip",
+    "expired": false,
+    "created_at": "2026-12-12T21:21:00Z",
+    "expires_at": "2027-03-12T21:20:27Z",
+    "updated_at": "2026-12-12T21:21:00Z",
+    "digest": "sha256:a683720807221adabe6698702eafd9d5787259508d4208286840cb2c072089d1",
+    "workflow_run": {
+      "id": 49027693239,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "205fd3c0ef22114f9092ebfc2fe86816d78b33ea"
+    }
+  },
+  "verification": "Successful job log summary and artifact metadata verified; full archive bytes not independently inspected.",
+  "train_n": 5456,
+  "test_n": 2479,
+  "training_through": 2021,
+  "test_years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "results": [
+    {
+      "model": "current_style",
+      "arms": {
+        "raw": {
+          "n": 2479,
+          "winner_hits": 1535,
+          "exact_hits": 797,
+          "double_chance_hits": 1277,
+          "logloss": 1.7233125456170042,
+          "brier": 0.7923193181992636,
+          "method_counts": {
+            "KO": 736,
+            "SUB": 83,
+            "DEC": 1660
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 166,
+              "perfect_cards": 37
+            },
+            "3": {
+              "picks": 555,
+              "hits": 232,
+              "perfect_cards": 15
+            },
+            "5": {
+              "picks": 925,
+              "hits": 345,
+              "perfect_cards": 0
+            }
+          },
+          "exact_by_method": {
+            "KO": 222,
+            "SUB": 16,
+            "DEC": 559
+          },
+          "decision_brier": 0.23964582197809933,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 162,
+              "logloss": 1.6935968964646615,
+              "exact_by_method": {
+                "KO": 44,
+                "SUB": 2,
+                "DEC": 116
+              },
+              "decision_brier": 0.2411361652963783
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 150,
+              "logloss": 1.71487082712481,
+              "exact_by_method": {
+                "KO": 41,
+                "SUB": 1,
+                "DEC": 108
+              },
+              "decision_brier": 0.24257415218756848
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 174,
+              "logloss": 1.6372892660757448,
+              "exact_by_method": {
+                "KO": 35,
+                "SUB": 4,
+                "DEC": 135
+              },
+              "decision_brier": 0.23430680358797826
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 178,
+              "logloss": 1.7298530813999393,
+              "exact_by_method": {
+                "KO": 50,
+                "SUB": 3,
+                "DEC": 125
+              },
+              "decision_brier": 0.23654420757566105
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 133,
+              "logloss": 1.856932475858583,
+              "exact_by_method": {
+                "KO": 52,
+                "SUB": 6,
+                "DEC": 75
+              },
+              "decision_brier": 0.24431254407699757
+            }
+          }
+        },
+        "winner_aligned": {
+          "n": 2479,
+          "winner_hits": 1535,
+          "exact_hits": 797,
+          "double_chance_hits": 1277,
+          "logloss": 1.7233125456170042,
+          "brier": 0.7923193181992637,
+          "method_counts": {
+            "KO": 736,
+            "SUB": 83,
+            "DEC": 1660
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 166,
+              "perfect_cards": 37
+            },
+            "3": {
+              "picks": 555,
+              "hits": 232,
+              "perfect_cards": 15
+            },
+            "5": {
+              "picks": 925,
+              "hits": 345,
+              "perfect_cards": 0
+            }
+          },
+          "exact_by_method": {
+            "KO": 222,
+            "SUB": 16,
+            "DEC": 559
+          },
+          "decision_brier": 0.23964582197809933,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 162,
+              "logloss": 1.6935968964646615,
+              "exact_by_method": {
+                "KO": 44,
+                "SUB": 2,
+                "DEC": 116
+              },
+              "decision_brier": 0.2411361652963783
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 150,
+              "logloss": 1.7148708271248103,
+              "exact_by_method": {
+                "KO": 41,
+                "SUB": 1,
+                "DEC": 108
+              },
+              "decision_brier": 0.24257415218756848
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 174,
+              "logloss": 1.6372892660757448,
+              "exact_by_method": {
+                "KO": 35,
+                "SUB": 4,
+                "DEC": 135
+              },
+              "decision_brier": 0.23430680358797826
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 178,
+              "logloss": 1.7298530813999393,
+              "exact_by_method": {
+                "KO": 50,
+                "SUB": 3,
+                "DEC": 125
+              },
+              "decision_brier": 0.23654420757566103
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 133,
+              "logloss": 1.856932475858583,
+              "exact_by_method": {
+                "KO": 52,
+                "SUB": 6,
+                "DEC": 75
+              },
+              "decision_brier": 0.24431254407699757
+            }
+          }
+        },
+        "forced_timing": {
+          "n": 2479,
+          "winner_hits": 1535,
+          "exact_hits": 803,
+          "double_chance_hits": 1268,
+          "logloss": 1.7336276951252045,
+          "brier": 0.79519026181495,
+          "method_counts": {
+            "KO": 727,
+            "SUB": 68,
+            "DEC": 1684
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 147,
+              "perfect_cards": 30
+            },
+            "3": {
+              "picks": 555,
+              "hits": 212,
+              "perfect_cards": 12
+            },
+            "5": {
+              "picks": 925,
+              "hits": 348,
+              "perfect_cards": 2
+            }
+          },
+          "exact_by_method": {
+            "KO": 219,
+            "SUB": 15,
+            "DEC": 569
+          },
+          "decision_brier": 0.24094075965019485,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 158,
+              "logloss": 1.6992179981280362,
+              "exact_by_method": {
+                "KO": 41,
+                "SUB": 2,
+                "DEC": 115
+              },
+              "decision_brier": 0.2422994204176891
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 150,
+              "logloss": 1.7222960237465774,
+              "exact_by_method": {
+                "KO": 39,
+                "SUB": 1,
+                "DEC": 110
+              },
+              "decision_brier": 0.24238835124686237
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 184,
+              "logloss": 1.645309804566951,
+              "exact_by_method": {
+                "KO": 38,
+                "SUB": 2,
+                "DEC": 144
+              },
+              "decision_brier": 0.23166474663220524
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 188,
+              "logloss": 1.7350586950133817,
+              "exact_by_method": {
+                "KO": 52,
+                "SUB": 5,
+                "DEC": 131
+              },
+              "decision_brier": 0.23583487082519033
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 123,
+              "logloss": 1.8842404134723938,
+              "exact_by_method": {
+                "KO": 49,
+                "SUB": 5,
+                "DEC": 69
+              },
+              "decision_brier": 0.2541996781097631
+            }
+          }
+        },
+        "conditional_only": {
+          "n": 2479,
+          "winner_hits": 1535,
+          "exact_hits": 800,
+          "double_chance_hits": 1275,
+          "logloss": 1.7208811673806386,
+          "brier": 0.7906262623701831,
+          "method_counts": {
+            "KO": 442,
+            "SUB": 18,
+            "DEC": 2019
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 160,
+              "perfect_cards": 37
+            },
+            "3": {
+              "picks": 555,
+              "hits": 231,
+              "perfect_cards": 15
+            },
+            "5": {
+              "picks": 925,
+              "hits": 344,
+              "perfect_cards": 2
+            }
+          },
+          "exact_by_method": {
+            "KO": 150,
+            "SUB": 4,
+            "DEC": 646
+          },
+          "decision_brier": 0.23991860132841009,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 156,
+              "logloss": 1.6862456410249174,
+              "exact_by_method": {
+                "KO": 27,
+                "SUB": 0,
+                "DEC": 129
+              },
+              "decision_brier": 0.24073615425165776
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 151,
+              "logloss": 1.6972712946602446,
+              "exact_by_method": {
+                "KO": 25,
+                "SUB": 1,
+                "DEC": 125
+              },
+              "decision_brier": 0.2423954064069565
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 187,
+              "logloss": 1.639906851996531,
+              "exact_by_method": {
+                "KO": 23,
+                "SUB": 2,
+                "DEC": 162
+              },
+              "decision_brier": 0.23673640152133735
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 179,
+              "logloss": 1.7331874930302167,
+              "exact_by_method": {
+                "KO": 36,
+                "SUB": 0,
+                "DEC": 143
+              },
+              "decision_brier": 0.23797488422855398
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 127,
+              "logloss": 1.8647288084893288,
+              "exact_by_method": {
+                "KO": 39,
+                "SUB": 1,
+                "DEC": 87
+              },
+              "decision_brier": 0.2420672398904448
+            }
+          }
+        },
+        "conditional_timing": {
+          "n": 2479,
+          "winner_hits": 1535,
+          "exact_hits": 799,
+          "double_chance_hits": 1273,
+          "logloss": 1.7201566945174949,
+          "brier": 0.7905625828035511,
+          "method_counts": {
+            "KO": 435,
+            "SUB": 23,
+            "DEC": 2021
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 160,
+              "perfect_cards": 38
+            },
+            "3": {
+              "picks": 555,
+              "hits": 230,
+              "perfect_cards": 15
+            },
+            "5": {
+              "picks": 925,
+              "hits": 346,
+              "perfect_cards": 2
+            }
+          },
+          "exact_by_method": {
+            "KO": 149,
+            "SUB": 4,
+            "DEC": 646
+          },
+          "decision_brier": 0.23952560836751602,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 156,
+              "logloss": 1.6857004490298078,
+              "exact_by_method": {
+                "KO": 28,
+                "SUB": 1,
+                "DEC": 127
+              },
+              "decision_brier": 0.24048662260534542
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 153,
+              "logloss": 1.6946352446013175,
+              "exact_by_method": {
+                "KO": 26,
+                "SUB": 0,
+                "DEC": 127
+              },
+              "decision_brier": 0.24177009657662968
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 184,
+              "logloss": 1.6378772151685044,
+              "exact_by_method": {
+                "KO": 20,
+                "SUB": 2,
+                "DEC": 162
+              },
+              "decision_brier": 0.23612706766695613
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 177,
+              "logloss": 1.7333465101041559,
+              "exact_by_method": {
+                "KO": 35,
+                "SUB": 0,
+                "DEC": 142
+              },
+              "decision_brier": 0.23731459197747096
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 129,
+              "logloss": 1.8664275017632164,
+              "exact_by_method": {
+                "KO": 40,
+                "SUB": 1,
+                "DEC": 88
+              },
+              "decision_brier": 0.24232561937287564
+            }
+          }
+        }
+      },
+      "checks": {
+        "incremental_logloss": true,
+        "incremental_exact": false,
+        "submission_not_worse": false,
+        "yearly_logloss": false
+      }
+    },
+    {
+      "model": "historical",
+      "arms": {
+        "raw": {
+          "n": 2479,
+          "winner_hits": 1545,
+          "exact_hits": 812,
+          "double_chance_hits": 1288,
+          "logloss": 1.6184724390236864,
+          "brier": 0.7748632966754351,
+          "method_counts": {
+            "KO": 811,
+            "SUB": 291,
+            "DEC": 1377
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 164,
+              "perfect_cards": 34
+            },
+            "3": {
+              "picks": 555,
+              "hits": 243,
+              "perfect_cards": 16
+            },
+            "5": {
+              "picks": 925,
+              "hits": 363,
+              "perfect_cards": 3
+            }
+          },
+          "exact_by_method": {
+            "KO": 253,
+            "SUB": 74,
+            "DEC": 485
+          },
+          "decision_brier": 0.23910553378352983,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 151,
+              "logloss": 1.6539773403393516,
+              "exact_by_method": {
+                "KO": 46,
+                "SUB": 8,
+                "DEC": 97
+              },
+              "decision_brier": 0.23684744265081062
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 148,
+              "logloss": 1.6601599426000226,
+              "exact_by_method": {
+                "KO": 41,
+                "SUB": 12,
+                "DEC": 95
+              },
+              "decision_brier": 0.24106711562092903
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 177,
+              "logloss": 1.6007269011857268,
+              "exact_by_method": {
+                "KO": 45,
+                "SUB": 21,
+                "DEC": 111
+              },
+              "decision_brier": 0.2484174834125607
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 194,
+              "logloss": 1.583376178943896,
+              "exact_by_method": {
+                "KO": 57,
+                "SUB": 20,
+                "DEC": 117
+              },
+              "decision_brier": 0.2346275993333447
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 142,
+              "logloss": 1.591995799587843,
+              "exact_by_method": {
+                "KO": 64,
+                "SUB": 13,
+                "DEC": 65
+              },
+              "decision_brier": 0.23394472247967155
+            }
+          }
+        },
+        "winner_aligned": {
+          "n": 2479,
+          "winner_hits": 1545,
+          "exact_hits": 812,
+          "double_chance_hits": 1288,
+          "logloss": 1.6206127447021608,
+          "brier": 0.7748018181411969,
+          "method_counts": {
+            "KO": 811,
+            "SUB": 291,
+            "DEC": 1377
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 160,
+              "perfect_cards": 31
+            },
+            "3": {
+              "picks": 555,
+              "hits": 243,
+              "perfect_cards": 14
+            },
+            "5": {
+              "picks": 925,
+              "hits": 369,
+              "perfect_cards": 0
+            }
+          },
+          "exact_by_method": {
+            "KO": 253,
+            "SUB": 74,
+            "DEC": 485
+          },
+          "decision_brier": 0.23900828397267285,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 151,
+              "logloss": 1.651326809385139,
+              "exact_by_method": {
+                "KO": 46,
+                "SUB": 8,
+                "DEC": 97
+              },
+              "decision_brier": 0.23698811601778197
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 148,
+              "logloss": 1.6551814823828686,
+              "exact_by_method": {
+                "KO": 41,
+                "SUB": 12,
+                "DEC": 95
+              },
+              "decision_brier": 0.24110938714736316
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 177,
+              "logloss": 1.6044433488671404,
+              "exact_by_method": {
+                "KO": 45,
+                "SUB": 21,
+                "DEC": 111
+              },
+              "decision_brier": 0.2479163847941473
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 194,
+              "logloss": 1.5850243285142114,
+              "exact_by_method": {
+                "KO": 57,
+                "SUB": 20,
+                "DEC": 117
+              },
+              "decision_brier": 0.23435023903137084
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 142,
+              "logloss": 1.6062938889915028,
+              "exact_by_method": {
+                "KO": 64,
+                "SUB": 13,
+                "DEC": 65
+              },
+              "decision_brier": 0.23408910854973514
+            }
+          }
+        },
+        "forced_timing": {
+          "n": 2479,
+          "winner_hits": 1545,
+          "exact_hits": 783,
+          "double_chance_hits": 1276,
+          "logloss": 1.6565178695628318,
+          "brier": 0.7784034996516166,
+          "method_counts": {
+            "KO": 539,
+            "SUB": 145,
+            "DEC": 1795
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 157,
+              "perfect_cards": 36
+            },
+            "3": {
+              "picks": 555,
+              "hits": 232,
+              "perfect_cards": 14
+            },
+            "5": {
+              "picks": 925,
+              "hits": 361,
+              "perfect_cards": 1
+            }
+          },
+          "exact_by_method": {
+            "KO": 177,
+            "SUB": 30,
+            "DEC": 576
+          },
+          "decision_brier": 0.2427021114049567,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 152,
+              "logloss": 1.6755940962936642,
+              "exact_by_method": {
+                "KO": 36,
+                "SUB": 6,
+                "DEC": 110
+              },
+              "decision_brier": 0.2429376277365683
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 146,
+              "logloss": 1.6574144190201576,
+              "exact_by_method": {
+                "KO": 26,
+                "SUB": 4,
+                "DEC": 116
+              },
+              "decision_brier": 0.24255613133138818
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 165,
+              "logloss": 1.5842211546921896,
+              "exact_by_method": {
+                "KO": 24,
+                "SUB": 4,
+                "DEC": 137
+              },
+              "decision_brier": 0.2371490554251747
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 176,
+              "logloss": 1.5789743254547888,
+              "exact_by_method": {
+                "KO": 38,
+                "SUB": 8,
+                "DEC": 130
+              },
+              "decision_brier": 0.2310906915073166
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 144,
+              "logloss": 1.805092550380045,
+              "exact_by_method": {
+                "KO": 53,
+                "SUB": 8,
+                "DEC": 83
+              },
+              "decision_brier": 0.2622046802058528
+            }
+          }
+        },
+        "conditional_only": {
+          "n": 2479,
+          "winner_hits": 1545,
+          "exact_hits": 808,
+          "double_chance_hits": 1289,
+          "logloss": 1.6110177617631956,
+          "brier": 0.7720600159660062,
+          "method_counts": {
+            "KO": 568,
+            "SUB": 109,
+            "DEC": 1802
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 167,
+              "perfect_cards": 39
+            },
+            "3": {
+              "picks": 555,
+              "hits": 236,
+              "perfect_cards": 17
+            },
+            "5": {
+              "picks": 925,
+              "hits": 373,
+              "perfect_cards": 2
+            }
+          },
+          "exact_by_method": {
+            "KO": 191,
+            "SUB": 27,
+            "DEC": 590
+          },
+          "decision_brier": 0.2364444856910557,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 153,
+              "logloss": 1.6509391464177343,
+              "exact_by_method": {
+                "KO": 35,
+                "SUB": 3,
+                "DEC": 115
+              },
+              "decision_brier": 0.23726030596616024
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 159,
+              "logloss": 1.6452787620265943,
+              "exact_by_method": {
+                "KO": 31,
+                "SUB": 3,
+                "DEC": 125
+              },
+              "decision_brier": 0.23767578979990173
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 176,
+              "logloss": 1.5734236755867803,
+              "exact_by_method": {
+                "KO": 31,
+                "SUB": 7,
+                "DEC": 138
+              },
+              "decision_brier": 0.23551434265229804
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 189,
+              "logloss": 1.5783792528502345,
+              "exact_by_method": {
+                "KO": 43,
+                "SUB": 9,
+                "DEC": 137
+              },
+              "decision_brier": 0.23251552797134478
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 131,
+              "logloss": 1.6077318515322865,
+              "exact_by_method": {
+                "KO": 51,
+                "SUB": 5,
+                "DEC": 75
+              },
+              "decision_brier": 0.23969357997592125
+            }
+          }
+        },
+        "conditional_timing": {
+          "n": 2479,
+          "winner_hits": 1545,
+          "exact_hits": 805,
+          "double_chance_hits": 1291,
+          "logloss": 1.6119893996589905,
+          "brier": 0.7724638651261791,
+          "method_counts": {
+            "KO": 513,
+            "SUB": 114,
+            "DEC": 1852
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 161,
+              "perfect_cards": 35
+            },
+            "3": {
+              "picks": 555,
+              "hits": 242,
+              "perfect_cards": 17
+            },
+            "5": {
+              "picks": 925,
+              "hits": 367,
+              "perfect_cards": 4
+            }
+          },
+          "exact_by_method": {
+            "KO": 177,
+            "SUB": 29,
+            "DEC": 599
+          },
+          "decision_brier": 0.23646324397937865,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 156,
+              "logloss": 1.6498486239818775,
+              "exact_by_method": {
+                "KO": 34,
+                "SUB": 4,
+                "DEC": 118
+              },
+              "decision_brier": 0.23728845457881576
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 159,
+              "logloss": 1.6415151139216388,
+              "exact_by_method": {
+                "KO": 28,
+                "SUB": 3,
+                "DEC": 128
+              },
+              "decision_brier": 0.23618638442082796
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 168,
+              "logloss": 1.572873538867532,
+              "exact_by_method": {
+                "KO": 26,
+                "SUB": 7,
+                "DEC": 135
+              },
+              "decision_brier": 0.23492774588316812
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 186,
+              "logloss": 1.5790247300736815,
+              "exact_by_method": {
+                "KO": 41,
+                "SUB": 10,
+                "DEC": 135
+              },
+              "decision_brier": 0.2316018829393668
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 136,
+              "logloss": 1.6184531789780612,
+              "exact_by_method": {
+                "KO": 48,
+                "SUB": 5,
+                "DEC": 83
+              },
+              "decision_brier": 0.24315115778492524
+            }
+          }
+        }
+      },
+      "checks": {
+        "incremental_logloss": false,
+        "incremental_exact": false,
+        "submission_not_worse": false,
+        "yearly_logloss": false
+      }
+    },
+    {
+      "model": "unified",
+      "arms": {
+        "raw": {
+          "n": 2479,
+          "winner_hits": 1548,
+          "exact_hits": 825,
+          "double_chance_hits": 1298,
+          "logloss": 1.6272254824744712,
+          "brier": 0.7745401440414647,
+          "method_counts": {
+            "KO": 794,
+            "SUB": 174,
+            "DEC": 1511
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 169,
+              "perfect_cards": 36
+            },
+            "3": {
+              "picks": 555,
+              "hits": 244,
+              "perfect_cards": 14
+            },
+            "5": {
+              "picks": 925,
+              "hits": 370,
+              "perfect_cards": 1
+            }
+          },
+          "exact_by_method": {
+            "KO": 258,
+            "SUB": 44,
+            "DEC": 523
+          },
+          "decision_brier": 0.2367754586325244,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 163,
+              "logloss": 1.6444469749504196,
+              "exact_by_method": {
+                "KO": 51,
+                "SUB": 5,
+                "DEC": 107
+              },
+              "decision_brier": 0.23579946494560994
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 156,
+              "logloss": 1.6556523442091267,
+              "exact_by_method": {
+                "KO": 44,
+                "SUB": 6,
+                "DEC": 106
+              },
+              "decision_brier": 0.23944948040794606
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 177,
+              "logloss": 1.5876021154626963,
+              "exact_by_method": {
+                "KO": 46,
+                "SUB": 10,
+                "DEC": 121
+              },
+              "decision_brier": 0.24027762793549448
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 190,
+              "logloss": 1.6087980536515167,
+              "exact_by_method": {
+                "KO": 53,
+                "SUB": 13,
+                "DEC": 124
+              },
+              "decision_brier": 0.2333936179367055
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 139,
+              "logloss": 1.642151417625106,
+              "exact_by_method": {
+                "KO": 64,
+                "SUB": 10,
+                "DEC": 65
+              },
+              "decision_brier": 0.23474362332291782
+            }
+          }
+        },
+        "winner_aligned": {
+          "n": 2479,
+          "winner_hits": 1548,
+          "exact_hits": 825,
+          "double_chance_hits": 1298,
+          "logloss": 1.6259297786433204,
+          "brier": 0.7741266483305379,
+          "method_counts": {
+            "KO": 794,
+            "SUB": 174,
+            "DEC": 1511
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 167,
+              "perfect_cards": 36
+            },
+            "3": {
+              "picks": 555,
+              "hits": 239,
+              "perfect_cards": 13
+            },
+            "5": {
+              "picks": 925,
+              "hits": 365,
+              "perfect_cards": 1
+            }
+          },
+          "exact_by_method": {
+            "KO": 258,
+            "SUB": 44,
+            "DEC": 523
+          },
+          "decision_brier": 0.23673120418785326,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 163,
+              "logloss": 1.6431869055975676,
+              "exact_by_method": {
+                "KO": 51,
+                "SUB": 5,
+                "DEC": 107
+              },
+              "decision_brier": 0.2359718357334051
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 156,
+              "logloss": 1.6521907142119419,
+              "exact_by_method": {
+                "KO": 44,
+                "SUB": 6,
+                "DEC": 106
+              },
+              "decision_brier": 0.239500288665238
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 177,
+              "logloss": 1.5871942652225144,
+              "exact_by_method": {
+                "KO": 46,
+                "SUB": 10,
+                "DEC": 121
+              },
+              "decision_brier": 0.23991925136576445
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 190,
+              "logloss": 1.6050469099175328,
+              "exact_by_method": {
+                "KO": 53,
+                "SUB": 13,
+                "DEC": 124
+              },
+              "decision_brier": 0.23316099113352756
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 139,
+              "logloss": 1.6450408867743995,
+              "exact_by_method": {
+                "KO": 64,
+                "SUB": 10,
+                "DEC": 65
+              },
+              "decision_brier": 0.23492202685141125
+            }
+          }
+        },
+        "forced_timing": {
+          "n": 2479,
+          "winner_hits": 1548,
+          "exact_hits": 812,
+          "double_chance_hits": 1292,
+          "logloss": 1.6404282826427132,
+          "brier": 0.7794084218772784,
+          "method_counts": {
+            "KO": 648,
+            "SUB": 104,
+            "DEC": 1727
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 153,
+              "perfect_cards": 29
+            },
+            "3": {
+              "picks": 555,
+              "hits": 230,
+              "perfect_cards": 12
+            },
+            "5": {
+              "picks": 925,
+              "hits": 351,
+              "perfect_cards": 0
+            }
+          },
+          "exact_by_method": {
+            "KO": 211,
+            "SUB": 26,
+            "DEC": 575
+          },
+          "decision_brier": 0.24073875109722204,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 160,
+              "logloss": 1.6554023902010415,
+              "exact_by_method": {
+                "KO": 42,
+                "SUB": 2,
+                "DEC": 116
+              },
+              "decision_brier": 0.24159941712341376
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 154,
+              "logloss": 1.659197279902277,
+              "exact_by_method": {
+                "KO": 34,
+                "SUB": 4,
+                "DEC": 116
+              },
+              "decision_brier": 0.24058524558575228
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 181,
+              "logloss": 1.5788748909945507,
+              "exact_by_method": {
+                "KO": 37,
+                "SUB": 5,
+                "DEC": 139
+              },
+              "decision_brier": 0.2314821929844591
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 185,
+              "logloss": 1.6068162260712429,
+              "exact_by_method": {
+                "KO": 47,
+                "SUB": 9,
+                "DEC": 129
+              },
+              "decision_brier": 0.2325322803039672
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 132,
+              "logloss": 1.7110988767460331,
+              "exact_by_method": {
+                "KO": 51,
+                "SUB": 6,
+                "DEC": 75
+              },
+              "decision_brier": 0.2598780171034961
+            }
+          }
+        },
+        "conditional_only": {
+          "n": 2479,
+          "winner_hits": 1548,
+          "exact_hits": 821,
+          "double_chance_hits": 1283,
+          "logloss": 1.6242841378033785,
+          "brier": 0.7740238471290762,
+          "method_counts": {
+            "KO": 564,
+            "SUB": 77,
+            "DEC": 1838
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 176,
+              "perfect_cards": 46
+            },
+            "3": {
+              "picks": 555,
+              "hits": 243,
+              "perfect_cards": 17
+            },
+            "5": {
+              "picks": 925,
+              "hits": 372,
+              "perfect_cards": 2
+            }
+          },
+          "exact_by_method": {
+            "KO": 191,
+            "SUB": 20,
+            "DEC": 610
+          },
+          "decision_brier": 0.23644620995086466,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 159,
+              "logloss": 1.6486815339479972,
+              "exact_by_method": {
+                "KO": 37,
+                "SUB": 3,
+                "DEC": 119
+              },
+              "decision_brier": 0.23759383844954143
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 162,
+              "logloss": 1.649170003868027,
+              "exact_by_method": {
+                "KO": 31,
+                "SUB": 1,
+                "DEC": 130
+              },
+              "decision_brier": 0.23836030427271734
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 177,
+              "logloss": 1.5737338078777718,
+              "exact_by_method": {
+                "KO": 29,
+                "SUB": 5,
+                "DEC": 143
+              },
+              "decision_brier": 0.2342551807610087
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 185,
+              "logloss": 1.6042470061757927,
+              "exact_by_method": {
+                "KO": 44,
+                "SUB": 6,
+                "DEC": 135
+              },
+              "decision_brier": 0.2327889116210934
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 138,
+              "logloss": 1.6494001072269469,
+              "exact_by_method": {
+                "KO": 50,
+                "SUB": 5,
+                "DEC": 83
+              },
+              "decision_brier": 0.23968239482839943
+            }
+          }
+        },
+        "conditional_timing": {
+          "n": 2479,
+          "winner_hits": 1548,
+          "exact_hits": 819,
+          "double_chance_hits": 1286,
+          "logloss": 1.6247277919289123,
+          "brier": 0.7743176815073642,
+          "method_counts": {
+            "KO": 536,
+            "SUB": 90,
+            "DEC": 1853
+          },
+          "top": {
+            "2": {
+              "picks": 370,
+              "hits": 176,
+              "perfect_cards": 48
+            },
+            "3": {
+              "picks": 555,
+              "hits": 241,
+              "perfect_cards": 18
+            },
+            "5": {
+              "picks": 925,
+              "hits": 368,
+              "perfect_cards": 1
+            }
+          },
+          "exact_by_method": {
+            "KO": 187,
+            "SUB": 22,
+            "DEC": 610
+          },
+          "decision_brier": 0.23633840206496076,
+          "yearly": {
+            "2022": {
+              "n": 505,
+              "exact_hits": 158,
+              "logloss": 1.647969089859817,
+              "exact_by_method": {
+                "KO": 34,
+                "SUB": 3,
+                "DEC": 121
+              },
+              "decision_brier": 0.2376250834203773
+            },
+            "2023": {
+              "n": 503,
+              "exact_hits": 165,
+              "logloss": 1.6470116661800525,
+              "exact_by_method": {
+                "KO": 31,
+                "SUB": 2,
+                "DEC": 132
+              },
+              "decision_brier": 0.23755983385231735
+            },
+            "2024": {
+              "n": 511,
+              "exact_hits": 174,
+              "logloss": 1.573938295739496,
+              "exact_by_method": {
+                "KO": 30,
+                "SUB": 6,
+                "DEC": 138
+              },
+              "decision_brier": 0.23404933599220293
+            },
+            "2025": {
+              "n": 512,
+              "exact_hits": 180,
+              "logloss": 1.6053727860294926,
+              "exact_by_method": {
+                "KO": 40,
+                "SUB": 5,
+                "DEC": 135
+              },
+              "decision_brier": 0.23238608956400614
+            },
+            "2026": {
+              "n": 448,
+              "exact_hits": 142,
+              "logloss": 1.653561611950931,
+              "exact_by_method": {
+                "KO": 52,
+                "SUB": 6,
+                "DEC": 84
+              },
+              "decision_brier": 0.24064452369474273
+            }
+          }
+        }
+      },
+      "checks": {
+        "incremental_logloss": false,
+        "incremental_exact": false,
+        "submission_not_worse": false,
+        "yearly_logloss": false
+      }
+    }
+  ],
+  "decision": "Reject learned conditional method timing for promotion: no configuration passes all four fixed checks; exact submission calls regress materially versus winner-aligned baselines. Conditional-only and conditional-timing Unified top-two ranking are descriptive research signals (176/370 each), not validated selective gates. Preserve all official and registered configurations, UFC335 lock unchanged.",
+  "limitations": [
+    "Previously examined historical OOF cohort, not independent prospective validation.",
+    "Model design and fixed regularization selected by assistant; no test-year optimization.",
+    "Current-style reconstruction not live Reference. GTD feature differs from DEC for unusual outcomes.",
+    "No odds, no new UFC335 data, no promotion."
+  ],
+  "next": "Investigate a submission-preserving targeted decision-vs-finish calibration, with paired error and conditional SUB safeguards fixed before execution; avoid another broad recalibration that suppresses submission recognition."
+}
