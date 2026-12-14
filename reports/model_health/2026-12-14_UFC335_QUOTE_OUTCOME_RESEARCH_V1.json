@@ -1,0 +1,5339 @@
+{
+  "schema": "WSHLX_UFC335_QUOTE_OUTCOME_RESEARCH_V1",
+  "event_date": "2026-12-12",
+  "source_commit": "60a2bf54e6049200ecd985e32037c012b6a4c44f",
+  "source_frozen_sha": "d7dd314a56c43fda3654a0f79bfd4d9d33c0afda30bbe2653501684b9cf2e583",
+  "source_quote_sha": "e9ff66eb8d401e55f46d9982ae03af45599a604c391fc257253bebb4e346e98a",
+  "official_approved_wagers": 0,
+  "official_units": 0,
+  "quote_timestamp_verified": false,
+  "limits": "Outcome diagnostic only. All 331 modeled quotes expanded from existing frozen FanDuel transcription. All NC markets unresolved pending book rules; no draws or missing exact-round prices inferred. All-quote hypothetical units are correlated, not a betting strategy. Full raw-positive subset probabilities require original Stage B artifact.",
+  "all_quotes": {
+    "n": 331,
+    "w": 111,
+    "l": 195,
+    "unresolved": 25,
+    "units": -59.99430212945732,
+    "roi": -0.19605981088057947
+  },
+  "by_kind": {
+    "moneyline": {
+      "n": 26,
+      "w": 12,
+      "l": 12,
+      "unresolved": 2,
+      "units": 1.233000630805509,
+      "roi": 0.05137502628356288
+    },
+    "method": {
+      "n": 78,
+      "w": 12,
+      "l": 60,
+      "unresolved": 6,
+      "units": -26.422549019607843,
+      "roi": -0.36697984749455337
+    },
+    "double_chance": {
+      "n": 78,
+      "w": 24,
+      "l": 48,
+      "unresolved": 6,
+      "units": -9.432221446237465,
+      "roi": -0.13100307564218702
+    },
+    "goes_distance": {
+      "n": 26,
+      "w": 12,
+      "l": 12,
+      "unresolved": 2,
+      "units": -3.3407501964785586,
+      "roi": -0.13919792485327329
+    },
+    "total_rounds": {
+      "n": 24,
+      "w": 11,
+      "l": 11,
+      "unresolved": 2,
+      "units": -1.375778503536842,
+      "roi": -0.06253538652440191
+    },
+    "fight_end_method": {
+      "n": 39,
+      "w": 12,
+      "l": 24,
+      "unresolved": 3,
+      "units": -8.837380971281899,
+      "roi": -0.24548280475783052
+    },
+    "round_to_start": {
+      "n": 60,
+      "w": 28,
+      "l": 28,
+      "unresolved": 4,
+      "units": -11.818622623120225,
+      "roi": -0.2110468325557183
+    }
+  },
+  "unmodeled_draw_quotes": 26,
+  "raw_ranked_tiers": {
+    "top_5_best_bets": {
+      "summary": {
+        "n": 5,
+        "w": 1,
+        "l": 3,
+        "unresolved": 1,
+        "units": -1.15,
+        "roi": -0.2875
+      },
+      "rows": [
+        {
+          "n": 9,
+          "market": "Round 2 starts YES",
+          "spec": {
+            "kind": "round_to_start",
+            "round": 2,
+            "outcome": "YES"
+          },
+          "rounds": 3,
+          "family": "timing",
+          "price": 182,
+          "ref": 0.5894,
+          "hist": 0.5116072094227377,
+          "unified": 0.5691,
+          "break_even": 0.3546099290780142,
+          "raw_two_view_min": 0.5691,
+          "raw_min_ev": 0.6048620000000001,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 152,
+          "ref": 0.5484703113703502,
+          "hist": 0.5813849978197887,
+          "unified": 0.571572714806723,
+          "break_even": 0.3968253968253968,
+          "raw_two_view_min": 0.5484703113703502,
+          "raw_min_ev": 0.3821451846532825,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "UNRESOLVED_NC"
+        },
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.5747015720407029,
+          "hist": 0.5545076003099392,
+          "unified": 0.5605878531563703,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5605878531563703,
+          "raw_min_ev": 0.31177557638590647,
+          "tier": "top_5_best_bets",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 1,
+          "market": "Roque Conceição KO_TKO/SUB",
+          "spec": {
+            "kind": "double_chance",
+            "side": "a",
+            "methods": [
+              "KO_TKO",
+              "SUB"
+            ]
+          },
+          "rounds": 3,
+          "family": "double_chance",
+          "price": 115,
+          "ref": 0.7719972271728932,
+          "hist": 0.42375630653758123,
+          "unified": 0.5962277836310865,
+          "break_even": 0.46511627906976744,
+          "raw_two_view_min": 0.5962277836310865,
+          "raw_min_ev": 0.281889734806836,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 13,
+          "market": "Diego Lopes KO_TKO/DEC",
+          "spec": {
+            "kind": "double_chance",
+            "side": "b",
+            "methods": [
+              "DEC",
+              "KO_TKO"
+            ]
+          },
+          "rounds": 5,
+          "family": "double_chance",
+          "price": 185,
+          "ref": 0.4418747998460344,
+          "hist": 0.48728716687124224,
+          "unified": 0.477252864561856,
+          "break_even": 0.3508771929824561,
+          "raw_two_view_min": 0.4418747998460344,
+          "raw_min_ev": 0.259343179561198,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ],
+          "result": "W"
+        }
+      ]
+    },
+    "top_5_longshots": {
+      "summary": {
+        "n": 5,
+        "w": 0,
+        "l": 4,
+        "unresolved": 1,
+        "units": -4,
+        "roi": -1
+      },
+      "rows": [
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti KO_TKO/SUB",
+          "spec": {
+            "kind": "double_chance",
+            "side": "a",
+            "methods": [
+              "KO_TKO",
+              "SUB"
+            ]
+          },
+          "rounds": 3,
+          "family": "double_chance",
+          "price": 850,
+          "ref": 0.29100974250474587,
+          "hist": 0.2889144500463498,
+          "unified": 0.28978885496380735,
+          "break_even": 0.10526315789473684,
+          "raw_two_view_min": 0.28978885496380735,
+          "raw_min_ev": 1.7529941221561698,
+          "tier": "top_5_longshots",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "method_calibration_not_validated"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 5,
+          "market": "Chris Gutierrez SUB",
+          "spec": {
+            "kind": "method",
+            "side": "a",
+            "method": "SUB"
+          },
+          "rounds": 3,
+          "family": "method",
+          "price": 4500,
+          "ref": 0.06897762587574442,
+          "hist": 0.04512939761656344,
+          "unified": 0.05447379939203255,
+          "break_even": 0.021739130434782608,
+          "raw_two_view_min": 0.05447379939203255,
+          "raw_min_ev": 1.5057947720334972,
+          "tier": "top_5_longshots",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper KO_TKO",
+          "spec": {
+            "kind": "method",
+            "side": "a",
+            "method": "KO_TKO"
+          },
+          "rounds": 3,
+          "family": "method",
+          "price": 1200,
+          "ref": 0.24895644419301957,
+          "hist": 0.1393059153681832,
+          "unified": 0.17588737601637647,
+          "break_even": 0.07692307692307693,
+          "raw_two_view_min": 0.17588737601637647,
+          "raw_min_ev": 1.286535888212894,
+          "tier": "top_5_longshots",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ],
+          "result": "UNRESOLVED_NC"
+        },
+        {
+          "n": 9,
+          "market": "GTD YES",
+          "spec": {
+            "kind": "goes_distance",
+            "outcome": "YES"
+          },
+          "rounds": 3,
+          "family": "timing",
+          "price": 700,
+          "ref": 0.2458,
+          "hist": 0.17426500512770304,
+          "unified": 0.231,
+          "break_even": 0.125,
+          "raw_two_view_min": 0.231,
+          "raw_min_ev": 0.848,
+          "tier": "top_5_longshots",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "timing_edge_under_12pp"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 7,
+          "market": "Kyler Phillips KO_TKO/SUB",
+          "spec": {
+            "kind": "double_chance",
+            "side": "a",
+            "methods": [
+              "KO_TKO",
+              "SUB"
+            ]
+          },
+          "rounds": 3,
+          "family": "double_chance",
+          "price": 800,
+          "ref": 0.2002085989426669,
+          "hist": 0.19172885789579797,
+          "unified": 0.1917311263488254,
+          "break_even": 0.1111111111111111,
+          "raw_two_view_min": 0.1917311263488254,
+          "raw_min_ev": 0.7255801371394285,
+          "tier": "top_5_longshots",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "method_timing_conflict",
+            "method_calibration_not_validated"
+          ],
+          "result": "L"
+        }
+      ]
+    }
+  },
+  "model_moneyline": {
+    "ref": {
+      "summary": {
+        "n": 13,
+        "w": 7,
+        "l": 5,
+        "unresolved": 1,
+        "units": -0.9267554667554665,
+        "roi": -0.07722962222962221
+      },
+      "rows": [
+        {
+          "n": 1,
+          "market": "Roque Conceição ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -225,
+          "ref": 0.9669012494919984,
+          "hist": 0.6380893813487485,
+          "unified": 0.8036613531981855,
+          "break_even": 0.6923076923076923,
+          "raw_two_view_min": 0.8036613531981855,
+          "raw_min_ev": 0.16084417684182356,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 2,
+          "market": "Shanelle Dyer ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -290,
+          "ref": 0.8690488035944275,
+          "hist": 0.86492705723906,
+          "unified": 0.866174946885068,
+          "break_even": 0.7435897435897436,
+          "raw_two_view_min": 0.866174946885068,
+          "raw_min_ev": 0.16485596305233285,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 3,
+          "market": "John Yannis ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.527098883573584,
+          "hist": 0.5070664689855446,
+          "unified": 0.5130815108129636,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5130815108129636,
+          "raw_min_ev": 0.20061073530233486,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.5747015720407029,
+          "hist": 0.5545076003099392,
+          "unified": 0.5605878531563703,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5605878531563703,
+          "raw_min_ev": 0.31177557638590647,
+          "tier": "top_5_best_bets",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 5,
+          "market": "Cody Haddon ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -385,
+          "ref": 0.6127739389450528,
+          "hist": 0.8167607619533177,
+          "unified": 0.7656453955161355,
+          "break_even": 0.7938144329896907,
+          "raw_two_view_min": 0.6127739389450528,
+          "raw_min_ev": -0.2280639989912971,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 152,
+          "ref": 0.5484703113703502,
+          "hist": 0.5813849978197887,
+          "unified": 0.571572714806723,
+          "break_even": 0.3968253968253968,
+          "raw_two_view_min": 0.5484703113703502,
+          "raw_min_ev": 0.3821451846532825,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "UNRESOLVED_NC"
+        },
+        {
+          "n": 7,
+          "market": "Ethyn Ewing ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -300,
+          "ref": 0.6327355045681136,
+          "hist": 0.6122111107096901,
+          "unified": 0.6184141027391872,
+          "break_even": 0.75,
+          "raw_two_view_min": 0.6184141027391872,
+          "raw_min_ev": -0.17544786301441712,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 8,
+          "market": "Quentin Pasley ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -355,
+          "ref": 0.76132183473699,
+          "hist": 0.44665204032668215,
+          "unified": 0.5493480798162725,
+          "break_even": 0.7802197802197802,
+          "raw_two_view_min": 0.5493480798162725,
+          "raw_min_ev": -0.2959059822073127,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 9,
+          "market": "Damian Pinas ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -900,
+          "ref": 0.8400008965975537,
+          "hist": 0.7586899721147314,
+          "unified": 0.7857218498687824,
+          "break_even": 0.9,
+          "raw_two_view_min": 0.7857218498687824,
+          "raw_min_ev": -0.12697572236801963,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 10,
+          "market": "King Green ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -250,
+          "ref": 0.5694685098484864,
+          "hist": 0.627673365315491,
+          "unified": 0.6105153021930456,
+          "break_even": 0.7142857142857143,
+          "raw_two_view_min": 0.5694685098484864,
+          "raw_min_ev": -0.20274408621211903,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 11,
+          "market": "Brandon Moreno ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -260,
+          "ref": 0.5721147258891427,
+          "hist": 0.662234488550239,
+          "unified": 0.6360898412149846,
+          "break_even": 0.7222222222222222,
+          "raw_two_view_min": 0.5721147258891427,
+          "raw_min_ev": -0.20784114876887932,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 12,
+          "market": "Sergei Pavlovich ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 5,
+          "family": "moneyline",
+          "price": -188,
+          "ref": 0.5492216285924321,
+          "hist": 0.5104481815186808,
+          "unified": 0.5221148230571258,
+          "break_even": 0.6527777777777778,
+          "raw_two_view_min": 0.5221148230571258,
+          "raw_min_ev": -0.2001645263805733,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 13,
+          "market": "Diego Lopes ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 5,
+          "family": "moneyline",
+          "price": 120,
+          "ref": 0.5020039536821823,
+          "hist": 0.5729663072715574,
+          "unified": 0.551857736859622,
+          "break_even": 0.45454545454545453,
+          "raw_two_view_min": 0.5020039536821823,
+          "raw_min_ev": 0.10440869810080111,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "W"
+        }
+      ]
+    },
+    "hist": {
+      "summary": {
+        "n": 13,
+        "w": 8,
+        "l": 4,
+        "unresolved": 1,
+        "units": 2.773244533244533,
+        "roi": 0.23110371110371108
+      },
+      "rows": [
+        {
+          "n": 1,
+          "market": "Roque Conceição ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -225,
+          "ref": 0.9669012494919984,
+          "hist": 0.6380893813487485,
+          "unified": 0.8036613531981855,
+          "break_even": 0.6923076923076923,
+          "raw_two_view_min": 0.8036613531981855,
+          "raw_min_ev": 0.16084417684182356,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 2,
+          "market": "Shanelle Dyer ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -290,
+          "ref": 0.8690488035944275,
+          "hist": 0.86492705723906,
+          "unified": 0.866174946885068,
+          "break_even": 0.7435897435897436,
+          "raw_two_view_min": 0.866174946885068,
+          "raw_min_ev": 0.16485596305233285,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 3,
+          "market": "John Yannis ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.527098883573584,
+          "hist": 0.5070664689855446,
+          "unified": 0.5130815108129636,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5130815108129636,
+          "raw_min_ev": 0.20061073530233486,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.5747015720407029,
+          "hist": 0.5545076003099392,
+          "unified": 0.5605878531563703,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5605878531563703,
+          "raw_min_ev": 0.31177557638590647,
+          "tier": "top_5_best_bets",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 5,
+          "market": "Cody Haddon ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -385,
+          "ref": 0.6127739389450528,
+          "hist": 0.8167607619533177,
+          "unified": 0.7656453955161355,
+          "break_even": 0.7938144329896907,
+          "raw_two_view_min": 0.6127739389450528,
+          "raw_min_ev": -0.2280639989912971,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 152,
+          "ref": 0.5484703113703502,
+          "hist": 0.5813849978197887,
+          "unified": 0.571572714806723,
+          "break_even": 0.3968253968253968,
+          "raw_two_view_min": 0.5484703113703502,
+          "raw_min_ev": 0.3821451846532825,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "UNRESOLVED_NC"
+        },
+        {
+          "n": 7,
+          "market": "Ethyn Ewing ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -300,
+          "ref": 0.6327355045681136,
+          "hist": 0.6122111107096901,
+          "unified": 0.6184141027391872,
+          "break_even": 0.75,
+          "raw_two_view_min": 0.6184141027391872,
+          "raw_min_ev": -0.17544786301441712,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 8,
+          "market": "Junior Tafa ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 270,
+          "ref": 0.23867816526301,
+          "hist": 0.5533479596733178,
+          "unified": 0.45065192018372746,
+          "break_even": 0.2702702702702703,
+          "raw_two_view_min": 0.23867816526301,
+          "raw_min_ev": -0.11689078852686297,
+          "tier": "top_5_longshots",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "opposes_reference",
+            "two_view_raw_edge_nonpositive"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 9,
+          "market": "Damian Pinas ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -900,
+          "ref": 0.8400008965975537,
+          "hist": 0.7586899721147314,
+          "unified": 0.7857218498687824,
+          "break_even": 0.9,
+          "raw_two_view_min": 0.7857218498687824,
+          "raw_min_ev": -0.12697572236801963,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 10,
+          "market": "King Green ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -250,
+          "ref": 0.5694685098484864,
+          "hist": 0.627673365315491,
+          "unified": 0.6105153021930456,
+          "break_even": 0.7142857142857143,
+          "raw_two_view_min": 0.5694685098484864,
+          "raw_min_ev": -0.20274408621211903,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 11,
+          "market": "Brandon Moreno ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -260,
+          "ref": 0.5721147258891427,
+          "hist": 0.662234488550239,
+          "unified": 0.6360898412149846,
+          "break_even": 0.7222222222222222,
+          "raw_two_view_min": 0.5721147258891427,
+          "raw_min_ev": -0.20784114876887932,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 12,
+          "market": "Sergei Pavlovich ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 5,
+          "family": "moneyline",
+          "price": -188,
+          "ref": 0.5492216285924321,
+          "hist": 0.5104481815186808,
+          "unified": 0.5221148230571258,
+          "break_even": 0.6527777777777778,
+          "raw_two_view_min": 0.5221148230571258,
+          "raw_min_ev": -0.2001645263805733,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 13,
+          "market": "Diego Lopes ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 5,
+          "family": "moneyline",
+          "price": 120,
+          "ref": 0.5020039536821823,
+          "hist": 0.5729663072715574,
+          "unified": 0.551857736859622,
+          "break_even": 0.45454545454545453,
+          "raw_two_view_min": 0.5020039536821823,
+          "raw_min_ev": 0.10440869810080111,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "W"
+        }
+      ]
+    },
+    "unified": {
+      "summary": {
+        "n": 13,
+        "w": 7,
+        "l": 5,
+        "unresolved": 1,
+        "units": -0.9267554667554665,
+        "roi": -0.07722962222962221
+      },
+      "rows": [
+        {
+          "n": 1,
+          "market": "Roque Conceição ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -225,
+          "ref": 0.9669012494919984,
+          "hist": 0.6380893813487485,
+          "unified": 0.8036613531981855,
+          "break_even": 0.6923076923076923,
+          "raw_two_view_min": 0.8036613531981855,
+          "raw_min_ev": 0.16084417684182356,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 2,
+          "market": "Shanelle Dyer ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -290,
+          "ref": 0.8690488035944275,
+          "hist": 0.86492705723906,
+          "unified": 0.866174946885068,
+          "break_even": 0.7435897435897436,
+          "raw_two_view_min": 0.866174946885068,
+          "raw_min_ev": 0.16485596305233285,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 3,
+          "market": "John Yannis ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.527098883573584,
+          "hist": 0.5070664689855446,
+          "unified": 0.5130815108129636,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5130815108129636,
+          "raw_min_ev": 0.20061073530233486,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 4,
+          "market": "Jacqueline Cavalcanti ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 134,
+          "ref": 0.5747015720407029,
+          "hist": 0.5545076003099392,
+          "unified": 0.5605878531563703,
+          "break_even": 0.42735042735042733,
+          "raw_two_view_min": 0.5605878531563703,
+          "raw_min_ev": 0.31177557638590647,
+          "tier": "top_5_best_bets",
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 5,
+          "market": "Cody Haddon ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -385,
+          "ref": 0.6127739389450528,
+          "hist": 0.8167607619533177,
+          "unified": 0.7656453955161355,
+          "break_even": 0.7938144329896907,
+          "raw_two_view_min": 0.6127739389450528,
+          "raw_min_ev": -0.2280639989912971,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 6,
+          "market": "Chase Hooper ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": 152,
+          "ref": 0.5484703113703502,
+          "hist": 0.5813849978197887,
+          "unified": 0.571572714806723,
+          "break_even": 0.3968253968253968,
+          "raw_two_view_min": 0.5484703113703502,
+          "raw_min_ev": 0.3821451846532825,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "UNRESOLVED_NC"
+        },
+        {
+          "n": 7,
+          "market": "Ethyn Ewing ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -300,
+          "ref": 0.6327355045681136,
+          "hist": 0.6122111107096901,
+          "unified": 0.6184141027391872,
+          "break_even": 0.75,
+          "raw_two_view_min": 0.6184141027391872,
+          "raw_min_ev": -0.17544786301441712,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 8,
+          "market": "Quentin Pasley ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -355,
+          "ref": 0.76132183473699,
+          "hist": 0.44665204032668215,
+          "unified": 0.5493480798162725,
+          "break_even": 0.7802197802197802,
+          "raw_two_view_min": 0.5493480798162725,
+          "raw_min_ev": -0.2959059822073127,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 9,
+          "market": "Damian Pinas ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -900,
+          "ref": 0.8400008965975537,
+          "hist": 0.7586899721147314,
+          "unified": 0.7857218498687824,
+          "break_even": 0.9,
+          "raw_two_view_min": 0.7857218498687824,
+          "raw_min_ev": -0.12697572236801963,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "sparse_UFC_evidence",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 10,
+          "market": "King Green ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -250,
+          "ref": 0.5694685098484864,
+          "hist": 0.627673365315491,
+          "unified": 0.6105153021930456,
+          "break_even": 0.7142857142857143,
+          "raw_two_view_min": 0.5694685098484864,
+          "raw_min_ev": -0.20274408621211903,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 11,
+          "market": "Brandon Moreno ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "a"
+          },
+          "rounds": 3,
+          "family": "moneyline",
+          "price": -260,
+          "ref": 0.5721147258891427,
+          "hist": 0.662234488550239,
+          "unified": 0.6360898412149846,
+          "break_even": 0.7222222222222222,
+          "raw_two_view_min": 0.5721147258891427,
+          "raw_min_ev": -0.20784114876887932,
+          "tier": null,
+          "posture": "LEAN",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "W"
+        },
+        {
+          "n": 12,
+          "market": "Sergei Pavlovich ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 5,
+          "family": "moneyline",
+          "price": -188,
+          "ref": 0.5492216285924321,
+          "hist": 0.5104481815186808,
+          "unified": 0.5221148230571258,
+          "break_even": 0.6527777777777778,
+          "raw_two_view_min": 0.5221148230571258,
+          "raw_min_ev": -0.2001645263805733,
+          "tier": null,
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS",
+            "two_view_raw_edge_nonpositive",
+            "outside_two_tier_price_bands"
+          ],
+          "result": "L"
+        },
+        {
+          "n": 13,
+          "market": "Diego Lopes ML",
+          "spec": {
+            "kind": "moneyline",
+            "side": "b"
+          },
+          "rounds": 5,
+          "family": "moneyline",
+          "price": 120,
+          "ref": 0.5020039536821823,
+          "hist": 0.5729663072715574,
+          "unified": 0.551857736859622,
+          "break_even": 0.45454545454545453,
+          "raw_two_view_min": 0.5020039536821823,
+          "raw_min_ev": 0.10440869810080111,
+          "tier": "top_5_best_bets",
+          "posture": "PASS",
+          "approved": false,
+          "reasons": [
+            "no_independent_calibrated_conservative_probability",
+            "screenshot_capture_time_not_independently_verified",
+            "stage_a_PASS"
+          ],
+          "result": "W"
+        }
+      ]
+    }
+  },
+  "timing_raw_12pp": {
+    "summary": {
+      "n": 2,
+      "w": 0,
+      "l": 2,
+      "unresolved": 0,
+      "units": -2,
+      "roi": -1
+    },
+    "rows": [
+      {
+        "n": 9,
+        "market": "Round 2 starts YES",
+        "spec": {
+          "kind": "round_to_start",
+          "round": 2,
+          "outcome": "YES"
+        },
+        "rounds": 3,
+        "family": "timing",
+        "price": 182,
+        "ref": 0.5894,
+        "hist": 0.5116072094227377,
+        "unified": 0.5691,
+        "break_even": 0.3546099290780142,
+        "raw_two_view_min": 0.5691,
+        "raw_min_ev": 0.6048620000000001,
+        "tier": "top_5_best_bets",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence"
+        ],
+        "result": "L"
+      },
+      {
+        "n": 9,
+        "market": "Round 3 starts YES",
+        "spec": {
+          "kind": "round_to_start",
+          "round": 3,
+          "outcome": "YES"
+        },
+        "rounds": 3,
+        "family": "timing",
+        "price": 430,
+        "ref": 0.3684,
+        "hist": 0.2869364657116787,
+        "unified": 0.3474,
+        "break_even": 0.18867924528301888,
+        "raw_two_view_min": 0.3474,
+        "raw_min_ev": 0.8412199999999999,
+        "tier": "top_5_longshots",
+        "posture": "PASS",
+        "approved": false,
+        "reasons": [
+          "no_independent_calibrated_conservative_probability",
+          "screenshot_capture_time_not_independently_verified",
+          "stage_a_PASS",
+          "sparse_UFC_evidence"
+        ],
+        "result": "L"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "n": 1,
+      "market": "Roque Conceição ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -225,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Roque Conceição KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 270,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Roque Conceição KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 115,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Roque Conceição SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 380,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Roque Conceição KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -115,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Roque Conceição DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 270,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Roque Conceição SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 110,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 188,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 370,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 310,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2000,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 200,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 600,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Nilson Rojas SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 500,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 158,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": 116,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -205,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": -142,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 115,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 320,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 150,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -320,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 230,
+      "result": "L"
+    },
+    {
+      "n": 1,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -118,
+      "result": "W"
+    },
+    {
+      "n": 1,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": -108,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": 235,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 1600,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 1100,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 2500,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 240,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 310,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Angela Hill SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 270,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": -290,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 310,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 260,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2200,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -270,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": -105,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Shanelle Dyer SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": -125,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": -265,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": -310,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": 200,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": 245,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 250,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 1500,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": -280,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -1000,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 570,
+      "result": "L"
+    },
+    {
+      "n": 2,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -410,
+      "result": "W"
+    },
+    {
+      "n": 2,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 290,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -164,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 170,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 140,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 1700,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -155,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 310,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Malcolm Wellmaker SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 250,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 134,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 380,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 300,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 1700,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 145,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 370,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "John Yannis SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 300,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 130,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": 102,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -166,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": -124,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": -130,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 1000,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 120,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -320,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 230,
+      "result": "L"
+    },
+    {
+      "n": 3,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -128,
+      "result": "W"
+    },
+    {
+      "n": 3,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 102,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": 134,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 1000,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 850,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 2700,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 135,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 190,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Jacqueline Cavalcanti SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 165,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": -164,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 2000,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 210,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 250,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 165,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 195,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Michelle Montague SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": -160,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": -200,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": -240,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": 154,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": 192,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 750,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 230,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": -210,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -750,
+      "result": "W"
+    },
+    {
+      "n": 4,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 450,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -320,
+      "result": "L"
+    },
+    {
+      "n": 4,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 225,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": 285,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 800,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 750,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 4500,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 310,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 550,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Chris Gutierrez SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 500,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": -385,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 280,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 150,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 550,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -220,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 125,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Cody Haddon SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": -140,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": -138,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": -170,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": 108,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": 138,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 185,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 550,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": -150,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -600,
+      "result": "W"
+    },
+    {
+      "n": 5,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 370,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -215,
+      "result": "L"
+    },
+    {
+      "n": 5,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 168,
+      "result": "W"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": 152,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 1200,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 240,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 340,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 410,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 600,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chase Hooper SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 180,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": -188,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 175,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 115,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 850,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -145,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 340,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Chris Padilla SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 210,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 186,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "OVER 1.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 1.5
+      },
+      "price": -140,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -245,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "UNDER 1.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 1.5
+      },
+      "price": 116,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 135,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 220,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 175,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -220,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 172,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": 104,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 6,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": -132,
+      "result": "UNRESOLVED_NC"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": 235,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 1100,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 800,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 2000,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 260,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 380,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Kyler Phillips SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 310,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": -300,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 230,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 200,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2500,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -280,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 115,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "Ethyn Ewing SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 100,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": -186,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": -220,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": 144,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": 176,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 175,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 1400,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": -195,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -650,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 410,
+      "result": "L"
+    },
+    {
+      "n": 7,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -280,
+      "result": "W"
+    },
+    {
+      "n": 7,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 205,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -355,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 125,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": -260,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 230,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -110,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 1000,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Quentin Pasley SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 165,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 270,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 320,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 290,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 3500,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 280,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 2700,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Junior Tafa SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 1800,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 750,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "OVER 1.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 1.5
+      },
+      "price": 215,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -1600,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "UNDER 1.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 1.5
+      },
+      "price": -270,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": -190,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 210,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 750,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": 128,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": -164,
+      "result": "W"
+    },
+    {
+      "n": 8,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": 400,
+      "result": "L"
+    },
+    {
+      "n": 8,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": -650,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -900,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": -340,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": -550,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 800,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -450,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 1100,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Damian Pinas SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 500,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 570,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 1000,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 800,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2500,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 750,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 1900,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Chris Ewert SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 1300,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 700,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -1450,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": -450,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 650,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 700,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": 182,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": -240,
+      "result": "W"
+    },
+    {
+      "n": 9,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": 430,
+      "result": "L"
+    },
+    {
+      "n": 9,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": -700,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "King Green ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -250,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "King Green KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 195,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "King Green KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 110,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "King Green SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 600,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "King Green KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -160,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "King Green DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 250,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "King Green SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 140,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 198,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 500,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 420,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2200,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 210,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 500,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "Jared Gordon SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 420,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 132,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": 100,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -170,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": -122,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 100,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 500,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 120,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -350,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 250,
+      "result": "L"
+    },
+    {
+      "n": 10,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -136,
+      "result": "W"
+    },
+    {
+      "n": 10,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 108,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -260,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 700,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 400,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 900,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -190,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": -120,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Brandon Moreno SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": -175,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 205,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 1100,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 800,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2000,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 220,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 310,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Charles Johnson SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 250,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": -340,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": -390,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": 250,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": 290,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 460,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 700,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": -340,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -1100,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 610,
+      "result": "L"
+    },
+    {
+      "n": 11,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -550,
+      "result": "W"
+    },
+    {
+      "n": 11,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 340,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": 152,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 220,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 190,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 2000,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 165,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 1100,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Alex Pereira SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 800,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": -188,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": -115,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": -135,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 2000,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": -180,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 700,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Sergei Pavlovich SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 550,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 420,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "OVER 1.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 1.5
+      },
+      "price": -104,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -650,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "UNDER 1.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 1.5
+      },
+      "price": -118,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": -400,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 1200,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 410,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -172,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 134,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": 152,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": -196,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Round 4 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 4,
+        "outcome": "YES"
+      },
+      "price": 240,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Round 4 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 4,
+        "outcome": "NO"
+      },
+      "price": -340,
+      "result": "W"
+    },
+    {
+      "n": 12,
+      "market": "Round 5 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 5,
+        "outcome": "YES"
+      },
+      "price": 330,
+      "result": "L"
+    },
+    {
+      "n": 12,
+      "market": "Round 5 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 5,
+        "outcome": "NO"
+      },
+      "price": -480,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "a"
+      },
+      "price": -148,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "KO_TKO"
+      },
+      "price": 360,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 130,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira SUB",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "SUB"
+      },
+      "price": 350,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 145,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira DEC",
+      "spec": {
+        "kind": "method",
+        "side": "a",
+        "method": "DEC"
+      },
+      "price": 400,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Charles Oliveira SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "a",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 140,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes ML",
+      "spec": {
+        "kind": "moneyline",
+        "side": "b"
+      },
+      "price": 120,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes KO_TKO",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "KO_TKO"
+      },
+      "price": 340,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes KO_TKO/SUB",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "SUB"
+        ]
+      },
+      "price": 185,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes SUB",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "SUB"
+      },
+      "price": 600,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes KO_TKO/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "KO_TKO",
+          "DEC"
+        ]
+      },
+      "price": 185,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes DEC",
+      "spec": {
+        "kind": "method",
+        "side": "b",
+        "method": "DEC"
+      },
+      "price": 600,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Diego Lopes SUB/DEC",
+      "spec": {
+        "kind": "double_chance",
+        "side": "b",
+        "methods": [
+          "SUB",
+          "DEC"
+        ]
+      },
+      "price": 290,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "GTD YES",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "YES"
+      },
+      "price": 215,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "OVER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "OVER",
+        "threshold": 2.5
+      },
+      "price": -108,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "GTD NO",
+      "spec": {
+        "kind": "goes_distance",
+        "outcome": "NO"
+      },
+      "price": -290,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "UNDER 2.5",
+      "spec": {
+        "kind": "total_rounds",
+        "direction": "UNDER",
+        "threshold": 2.5
+      },
+      "price": -112,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Fight ends KO_TKO",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "KO_TKO"
+      },
+      "price": 130,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Fight ends SUB",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "SUB"
+      },
+      "price": 195,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Fight ends DEC",
+      "spec": {
+        "kind": "fight_end_method",
+        "method": "DEC"
+      },
+      "price": 200,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Round 2 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "YES"
+      },
+      "price": -340,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Round 2 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 2,
+        "outcome": "NO"
+      },
+      "price": 240,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Round 3 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "YES"
+      },
+      "price": -138,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Round 3 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 3,
+        "outcome": "NO"
+      },
+      "price": 108,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Round 4 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 4,
+        "outcome": "YES"
+      },
+      "price": 116,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Round 4 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 4,
+        "outcome": "NO"
+      },
+      "price": -148,
+      "result": "W"
+    },
+    {
+      "n": 13,
+      "market": "Round 5 starts YES",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 5,
+        "outcome": "YES"
+      },
+      "price": 158,
+      "result": "L"
+    },
+    {
+      "n": 13,
+      "market": "Round 5 starts NO",
+      "spec": {
+        "kind": "round_to_start",
+        "round": 5,
+        "outcome": "NO"
+      },
+      "price": -210,
+      "result": "W"
+    }
+  ]
+}
