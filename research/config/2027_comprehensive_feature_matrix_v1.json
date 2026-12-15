@@ -1,0 +1,42 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_FEATURE_MATRIX_V1",
+  "registered_date": "2026-12-15",
+  "direction": "research/config/2027_comprehensive_model_direction_v1.json",
+  "source_dataset_manifest": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+  "initial_blocks": {
+    "core_numeric": {
+      "count": 95,
+      "source": "historical_strict_day_shadow.py and METRICS"
+    },
+    "grappling": {
+      "count": 39,
+      "source": "opponent_grappling_shadow.py",
+      "status": "feasible; isolated predictive screen failed"
+    },
+    "knockdown": {
+      "count": 28,
+      "source": "audit_offseason_kd_head_exposure.py",
+      "status": "feasible; isolated predictive screen failed"
+    }
+  },
+  "initial_features": 162,
+  "cohort": "8598 decisive modern fights, 17196 fighter perspectives; 2570 fights in 2022–2026 historical comparison; sparse history retained.",
+  "rules": "One row per exact fight_id/fighter/date. Explicit non-overlapping namespace per block; mirrored counterpart identities validated. Canonical order. Separate outcome labels from predictor matrix; no odds, current-bout outcome/statistics, or future results in predictors. Preserve missing values; no full-cohort imputation, scaling, selection or training. Duplicate columns flagged, not removed on evaluated cohort. All feasible blocks retained in research library; no presumption of predictive value.",
+  "next_blocks": [
+    "round progression",
+    "striking style and count residuals",
+    "historical conditional-rate encodings built within folds",
+    "career/opponent quality",
+    "verified regional records",
+    "division/round schedule interactions",
+    "spatial measures only if validated"
+  ],
+  "limitations": [
+    "Initial matrix is not complete comprehensive model.",
+    "Historical physical and name identity snapshots not independently as-of validated; existing source archive scope retained.",
+    "Grappling and knockdown isolated research screens failed; combined interaction benefit unproven.",
+    "Canonical baseline audit must pass before combined model training."
+  ],
+  "production_changes": false,
+  "prospective_credit": 0
+}
