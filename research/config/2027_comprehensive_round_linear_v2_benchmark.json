@@ -1,0 +1,19 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_ROUND_PROGRESSION_LINEAR_V2_BENCHMARK",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_ROUND_MATRIX_V2_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "purpose": "Test incremental predictive value of round progression in the combined model, not standalone round-only forecasts.",
+  "primary": "Full round block, both winner and conditional method vs exact frozen Comprehensive V1 combined_both.",
+  "arms": {
+    "v1": "Frozen 158-input Comprehensive V1 forecasts",
+    "v2_three": "V1+44 three-round features",
+    "v2_full": "V1+132 full-round features",
+    "v2_method": "V1 frozen winner plus V2 full conditional method"
+  },
+  "evaluation": "Same 2570 fights, annual rolling origin 2022–2026, fit strictly before each evaluation year. Fixed C=.2 logistic, train-only median imputation and scaling, missing indicators, contiguous float64 and one thread. No tuning or simulations. Four redundant KD exposure fields excluded exactly as V1.",
+  "criteria": "Apply eight existing checks to v2_full vs v1. Three-round and method-only arms diagnostic, not substitute primary. Report exact KO/SUB/DEC, proper scores, double chance, top 2/3/5, three/five-round target strata and sample sizes. Preserve all individual forecasts. No promotion.",
+  "limitations": "Reused historical cohort; sparse five-round histories; round changes conditional on full-round survival, not causal fatigue. Fixed architecture and coefficients chosen before testing. No native model superiority or future accuracy claim.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
