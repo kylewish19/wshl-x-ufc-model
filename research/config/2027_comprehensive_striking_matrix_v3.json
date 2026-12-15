@@ -1,0 +1,31 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_STRIKING_MATRIX_V3",
+  "registered_date": "2026-12-15",
+  "previous_matrix": "reports/model_health/2026-12-15_COMPREHENSIVE_ROUND_MATRIX_V2_VERIFIED.json",
+  "prior_research": [
+    "reports/model_health/2026-12-09_STRIKE_STYLE_JOINT_VERIFIED_DECISION.json",
+    "reports/model_health/2026-12-09_STRIKE_OPPONENT_RESIDUAL_VERIFIED_DECISION.json"
+  ],
+  "blocks": {
+    "striking_style": {
+      "source": "src/wshlx_ufc/strike_position_style.py",
+      "inputs": 60
+    },
+    "striking_opponent_residual": {
+      "source": "src/wshlx_ufc/strike_opponent_residuals.py",
+      "inputs": 76
+    }
+  },
+  "proposed_total": 430,
+  "policy": "Reuse existing builders unchanged on verified Dec12 dataset; adapt exact date/event/fighter identity, mirrored columns and explicit missing history. Preserve all V2 rows/columns and hash. Historical result and raw round count sources only; source head/body/leg and distance/clinch/ground category sums checked by existing parser. No interpretation as cage location or pressure tracking; no fit. Keep rejected block for future combined architecture experiments, not proof of individual usefulness.",
+  "tests": [
+    "same-day independence",
+    "next-day sensitivity",
+    "source-order invariance",
+    "paired source identity",
+    "unchanged prior matrix and labels",
+    "finite measured values and coverage"
+  ],
+  "production_changes": false,
+  "prospective_credit": 0
+}
