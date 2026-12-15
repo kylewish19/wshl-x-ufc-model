@@ -1,0 +1,221 @@
+{
+  "schema": "WSHLX_UFC335_DATASET_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49652045835,
+  "job_id": 152927217411,
+  "artifact": {
+    "id": 16932507896,
+    "name": "identity-safe-history-through-ufc335",
+    "size_in_bytes": 1918623,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16932507896",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16932507896/zip",
+    "expired": false,
+    "created_at": "2026-12-15T21:31:20Z",
+    "expires_at": "2027-03-15T21:29:42Z",
+    "updated_at": "2026-12-15T21:31:20Z",
+    "digest": "sha256:b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0",
+    "workflow_run": {
+      "id": 49652045835,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "a76cde48d1960940a049e9ed4daeeb133b671c42"
+    }
+  },
+  "verification": "Successful job logs and artifact metadata verified. Dataset files verified within extension workflow; independent archive SHA256 verification required at refit.",
+  "report": {
+    "schema": "WSHLX_UFC335_IDENTITY_SAFE_DATASET_V1",
+    "history_through": "2026-12-12",
+    "prior_history_through": "2026-12-05",
+    "canonical_source": "db-2026-12-15-1804",
+    "canonical_sha256": "6e03b9188ebab43094c91a9550ba3167e80208561625b91e8fe131c97deeba92",
+    "audit_sha256": "ff7e9248f7f97398e393f09425b939915ab1d7353faaa9682ba05ad7dce23ef5",
+    "frozen_research_sha256": "0656937426c667350041c05cf85f6b32686b29b9d308ba66275fcf0b1a80aa04",
+    "appended_decisive_fights": 12,
+    "appended_round_rows": 54,
+    "reference_fights": 8857,
+    "historical_perspectives": 17764,
+    "coverage": {
+      "paired": 8836,
+      "missing": 21
+    },
+    "nc_quarantine": {
+      "fight_no": 6,
+      "names": [
+        "Chase Hooper",
+        "Chris Padilla"
+      ],
+      "canonical_method": "Could Not Continue",
+      "canonical_results": [
+        "NC",
+        "NC"
+      ],
+      "round": 2,
+      "end_time": "1:28",
+      "alias": "63022bcd62a4239d",
+      "excluded_from_training": true,
+      "round_rows": 4
+    },
+    "identity_ledger": [
+      {
+        "n": 1,
+        "ids": [
+          129770,
+          121949
+        ],
+        "names": [
+          "Roque Conceicao",
+          "Nilson Rojas"
+        ],
+        "alias": "ec9714f18c5015fc"
+      },
+      {
+        "n": 2,
+        "ids": [
+          84191,
+          155932
+        ],
+        "names": [
+          "Angela Hill",
+          "Shanelle Dyer"
+        ],
+        "alias": "fe91bf61d1bfa9b1"
+      },
+      {
+        "n": 3,
+        "ids": [
+          150363,
+          139971
+        ],
+        "names": [
+          "Malcolm Wellmaker",
+          "John Yannis"
+        ],
+        "alias": "85c24307662b6ee2"
+      },
+      {
+        "n": 4,
+        "ids": [
+          121207,
+          147971
+        ],
+        "names": [
+          "Jacqueline Cavalcanti",
+          "Michelle Montague"
+        ],
+        "alias": "0bd7e99a90215a2e"
+      },
+      {
+        "n": 5,
+        "ids": [
+          76224,
+          138292
+        ],
+        "names": [
+          "Chris Gutierrez",
+          "Cody Haddon"
+        ],
+        "alias": "1672a6875687af02"
+      },
+      {
+        "n": 7,
+        "ids": [
+          100686,
+          138627
+        ],
+        "names": [
+          "Kyler Phillips",
+          "Ethyn Ewing"
+        ],
+        "alias": "5943397217cca7ae"
+      },
+      {
+        "n": 8,
+        "ids": [
+          160966,
+          150838
+        ],
+        "names": [
+          "Quentin Pasley",
+          "Junior Tafa"
+        ],
+        "alias": "2b9718094cda9645"
+      },
+      {
+        "n": 9,
+        "ids": [
+          151428,
+          154635
+        ],
+        "names": [
+          "Damian Pinas",
+          "Chris Ewert"
+        ],
+        "alias": "117c4334392795ef"
+      },
+      {
+        "n": 10,
+        "ids": [
+          33952,
+          55075
+        ],
+        "names": [
+          "King Green",
+          "Jared Gordon"
+        ],
+        "alias": "25bb8c9f2ed3db5a"
+      },
+      {
+        "n": 11,
+        "ids": [
+          56931,
+          103174
+        ],
+        "names": [
+          "Brandon Moreno",
+          "Charles Johnson"
+        ],
+        "alias": "01751a4065e30e97"
+      },
+      {
+        "n": 12,
+        "ids": [
+          97511,
+          90303
+        ],
+        "names": [
+          "Alex Pereira",
+          "Sergei Pavlovich"
+        ],
+        "alias": "5a4802117b3f5fc3"
+      },
+      {
+        "n": 13,
+        "ids": [
+          34805,
+          68463
+        ],
+        "names": [
+          "Charles Oliveira",
+          "Diego Lopes"
+        ],
+        "alias": "fc11508eb5ae83b0"
+      }
+    ],
+    "prior_reference_feature_rows_unchanged": true,
+    "prior_historical_feature_rows_unchanged": true,
+    "physical_profiles_unchanged": true,
+    "source_odds_used": false,
+    "research_only": true,
+    "production_migrated": false,
+    "model_refit_performed": false,
+    "files": {
+      "ufc_event_details.csv": "2a1c950018f56141a487f2c27aab3108f64994a52bbb8d8e79a75bc1f5f10c1a",
+      "ufc_fight_results.csv": "1f8c19f32221186142d38096a98062f5428edc5d1940f9d88a1d2942b2c203a8",
+      "ufc_fight_stats.csv": "d3d3158949823d1b4776ab1a565c63d41f88a13daa79d1950f49159a7184ebc9",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    }
+  },
+  "decision": "Accept versioned December 12 dataset for isolated research refits. No production migration. No contest remains excluded.",
+  "remaining_missing_paired_fights": 21
+}
