@@ -1,0 +1,70 @@
+{
+  "schema": "WSHLX_2027_COMPREHENSIVE_MODEL_DIRECTION_V1",
+  "registered_date": "2026-12-15",
+  "user_direction": "Build a comprehensive model combining relevant existing and new research areas; investigate learned coefficients, interactions and ensemble weights. Reconsider mandatory 10000 simulations.",
+  "preserve": [
+    "Reference",
+    "Historical",
+    "Unified",
+    "Coherent Challenger",
+    "Hybrid AI and registered challengers",
+    "All frozen Stage A/B predictions",
+    "All historical grades",
+    "Existing prospective gates"
+  ],
+  "feature_library": {
+    "policy": "Keep validated research feature blocks even if standalone ablation fails; standalone failure does not establish interaction value. Retain evidence and missingness. Do not automatically deploy all features.",
+    "groups": [
+      "physical",
+      "career and recent form",
+      "historical conditional rates",
+      "regional experience where verified",
+      "striking offense/defense/style",
+      "opponent-adjusted grappling",
+      "submission creation/resistance",
+      "knockdown exposure/durability",
+      "round progression",
+      "strength of schedule",
+      "division and scheduled rounds",
+      "spatial pressure measured only where available, proxies separately"
+    ],
+    "comparison": [
+      "Existing native operational comparators",
+      "Canonical linear baseline",
+      "Combined all-feasible-feature challenger",
+      "Leave-one-block-out and matched interactions",
+      "Regularized hierarchical and coherent joint heads",
+      "Nonlinear challengers with train-only tuning",
+      "Stacked ensemble using chronological out-of-fold model probabilities only"
+    ],
+    "guards": "Identical fight keys, date-exclusive histories, train-only preprocessing, nested earlier-date validation for coefficients/weights and architecture selection; no retuning on previously inspected evaluation outcomes. Correlated model predictions and redundant features explicitly checked. No claim of independent historical holdout."
+  },
+  "simulation_policy": {
+    "default_new_research": "Direct analytic probabilities for already specified six-state distributions and computable survival markets; no mandatory Monte Carlo resampling for scoring or pick selection.",
+    "existing": "Preserve original model behavior, simulation code and all frozen historical outputs. Do not change official Stage A/B or remove legacy simulation artifacts without registered compatibility and prospective validation.",
+    "evidence": {
+      "source": "reports/model_health/2026-12-15_OFFSEASON_INVENTORY_VERIFIED_V1.json",
+      "reference_direct_and_simulated_timing": "48–16 each",
+      "unified_direct_and_simulated_timing": "45–19 each",
+      "scope": "UFC335 64 correlated timing rows per model, one event; not proof of universal equivalence. Joint simulation implementation samples fixed six-state categorical probabilities."
+    },
+    "retain_for": [
+      "Regression/reproducibility checks",
+      "Truly stochastic path-dependent fight models where marginalization is not tractable",
+      "Parameter uncertainty only when uncertainty is explicitly modeled"
+    ],
+    "tests": "Check simplex, probability identities, settlement boundaries and direct versus sampled selection stability; use analytic probabilities when exact, distinguish model uncertainty from sampling error. Bootstrap evaluation intervals remain required.",
+    "no_production_migration": true
+  },
+  "next": [
+    "Verify canonical baseline reproducibility audit",
+    "Register comprehensive feature matrix schema and identity/missingness tests",
+    "Complete round progression, strength of schedule and other genuinely distinct feature investigations",
+    "Build combined challenger and matched leave-one-block-out comparisons",
+    "Compare qualified architecture and out-of-fold ensemble combinations",
+    "Register fixed prospective contenders"
+  ],
+  "promotion": "Existing 300 fixed-version prospective observation gate remains. Research targets aspirational; no promises.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
