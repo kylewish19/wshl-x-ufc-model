@@ -1,0 +1,40 @@
+{
+  "schema": "WSHLX_UFC335_REFERENCE_HEADS_VERIFIED_V1",
+  "run_id": 49652977350,
+  "job_id": 152930538291,
+  "artifact": {
+    "id": 16933840826,
+    "digest": "sha256:105518594c04bbb94188616d4f88f72c73c4fe1c3cbd87dbdd093a4cd3096e94"
+  },
+  "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+  "report": {
+    "schema": "WSHLX_UFC335_ISOLATED_HEAD_REFIT_V1",
+    "family": "reference",
+    "history_through": "2026-12-12",
+    "input_hashes": {
+      "ufc_event_details.csv": "2a1c950018f56141a487f2c27aab3108f64994a52bbb8d8e79a75bc1f5f10c1a",
+      "ufc_fight_results.csv": "1f8c19f32221186142d38096a98062f5428edc5d1940f9d88a1d2942b2c203a8",
+      "ufc_fight_stats.csv": "d3d3158949823d1b4776ab1a565c63d41f88a13daa79d1950f49159a7184ebc9",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "detail": {
+      "training_fights": 8857,
+      "coverage": {
+        "paired": 8836,
+        "missing": 21
+      },
+      "method_offsets_compatible": false
+    },
+    "model_sha256": {
+      "winner": "2986e978e2dbab3094bdd0b748983788e8e44761759d13b98066c5aaeb03af8c",
+      "method_baseline": "18282e208e79158b990b64e9e6e82f140ca50d43236728a4b8457f7c8e5ccfbe",
+      "timing_30s": "43568befc7413ae7ab52b2ffff3af81611876a92b6653f5aee080b8fffa96120"
+    },
+    "research_only": true,
+    "production_migrated": false,
+    "real_predictions": 0,
+    "post_refit_prospective_validation": false
+  },
+  "verification": "Successful job logs and artifact metadata verified; archive to be verified at offset refit",
+  "promotion": false
+}
