@@ -1,0 +1,270 @@
+{
+  "schema": "WSHLX_OFFSEASON_KD_HEAD_ABLATION_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49671602159,
+  "job_id": 152996917748,
+  "artifacts": [
+    {
+      "id": 16942570568,
+      "name": "offseason-kd-head-ablation",
+      "size_in_bytes": 4126,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16942570568",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16942570568/zip",
+      "expired": false,
+      "created_at": "2026-12-15T23:15:05Z",
+      "expires_at": "2027-03-15T23:13:59Z",
+      "updated_at": "2026-12-15T23:15:05Z",
+      "digest": "sha256:7713b3301b85a60b2ea34323070c52ec2c6f712ba3118589e310bdf1386d29ba",
+      "workflow_run": {
+        "id": 49671602159,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "47ac97bd29101e741b2825dd96f3057b8695a911"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_KD_HEAD_EXPOSURE_ABLATION_RESULT_V1",
+    "registered_config_sha256": "5f1670c7f7fe33462fc55e857933d6884719e9a907c4a2c62da8e69d6e6bb2bd",
+    "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "source_coverage": {
+      "nonstandard_bouts": 3,
+      "measured_pairs": 8768,
+      "fighter_bouts_with_kd": 3312,
+      "zero_head_with_kd": 0,
+      "zero_sig_with_kd": 0,
+      "missing_pairs": 1
+    },
+    "feature_counts": {
+      "base_linear": 95,
+      "raw_exposure": 119,
+      "head_adjusted": 123
+    },
+    "n": 2570,
+    "summary": {
+      "base_linear": {
+        "n": 2570,
+        "exact_hits": 822,
+        "accuracy": 0.31984435797665367,
+        "logloss": 1.6424422839147845,
+        "brier": 0.7777514397272015,
+        "winner_hits": 1567,
+        "winner_logloss": 0.6574927254059395,
+        "dc_hits": 1302,
+        "method_hits": 1325,
+        "methods": {
+          "KO_TKO": {
+            "actual": 859,
+            "predicted": 641,
+            "recall": 0.359720605355064,
+            "precision": 0.48205928237129486,
+            "exact_hits": 241,
+            "exact_recall": 0.28055878928987193
+          },
+          "SUB": {
+            "actual": 464,
+            "predicted": 46,
+            "recall": 0.03879310344827586,
+            "precision": 0.391304347826087,
+            "exact_hits": 36,
+            "exact_recall": 0.07758620689655173
+          },
+          "DEC": {
+            "actual": 1247,
+            "predicted": 1883,
+            "recall": 0.8003207698476343,
+            "precision": 0.5300053106744557,
+            "exact_hits": 545,
+            "exact_recall": 0.4370489174017642
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 192,
+            "picks": 384,
+            "hits": 164,
+            "perfect_cards": 35
+          },
+          "3": {
+            "cards": 192,
+            "picks": 576,
+            "hits": 239,
+            "perfect_cards": 14
+          },
+          "5": {
+            "cards": 192,
+            "picks": 960,
+            "hits": 383,
+            "perfect_cards": 2
+          }
+        }
+      },
+      "raw_exposure": {
+        "n": 2570,
+        "exact_hits": 835,
+        "accuracy": 0.32490272373540857,
+        "logloss": 1.637672773759628,
+        "brier": 0.7760395422774956,
+        "winner_hits": 1567,
+        "winner_logloss": 0.6574927254059395,
+        "dc_hits": 1306,
+        "method_hits": 1326,
+        "methods": {
+          "KO_TKO": {
+            "actual": 859,
+            "predicted": 635,
+            "recall": 0.3608847497089639,
+            "precision": 0.4881889763779528,
+            "exact_hits": 236,
+            "exact_recall": 0.27473806752037255
+          },
+          "SUB": {
+            "actual": 464,
+            "predicted": 70,
+            "recall": 0.04310344827586207,
+            "precision": 0.2857142857142857,
+            "exact_hits": 38,
+            "exact_recall": 0.08189655172413793
+          },
+          "DEC": {
+            "actual": 1247,
+            "predicted": 1865,
+            "recall": 0.7987169206094628,
+            "precision": 0.5340482573726542,
+            "exact_hits": 561,
+            "exact_recall": 0.4498797113071371
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 192,
+            "picks": 384,
+            "hits": 167,
+            "perfect_cards": 36
+          },
+          "3": {
+            "cards": 192,
+            "picks": 576,
+            "hits": 243,
+            "perfect_cards": 12
+          },
+          "5": {
+            "cards": 192,
+            "picks": 960,
+            "hits": 372,
+            "perfect_cards": 3
+          }
+        }
+      },
+      "head_adjusted": {
+        "n": 2570,
+        "exact_hits": 838,
+        "accuracy": 0.32607003891050584,
+        "logloss": 1.638919246487437,
+        "brier": 0.7763781051417176,
+        "winner_hits": 1567,
+        "winner_logloss": 0.6574927254059395,
+        "dc_hits": 1306,
+        "method_hits": 1333,
+        "methods": {
+          "KO_TKO": {
+            "actual": 859,
+            "predicted": 630,
+            "recall": 0.36321303841676367,
+            "precision": 0.49523809523809526,
+            "exact_hits": 236,
+            "exact_recall": 0.27473806752037255
+          },
+          "SUB": {
+            "actual": 464,
+            "predicted": 70,
+            "recall": 0.040948275862068964,
+            "precision": 0.2714285714285714,
+            "exact_hits": 40,
+            "exact_recall": 0.08620689655172414
+          },
+          "DEC": {
+            "actual": 1247,
+            "predicted": 1870,
+            "recall": 0.8035284683239775,
+            "precision": 0.5358288770053476,
+            "exact_hits": 562,
+            "exact_recall": 0.45068163592622296
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 192,
+            "picks": 384,
+            "hits": 167,
+            "perfect_cards": 35
+          },
+          "3": {
+            "cards": 192,
+            "picks": 576,
+            "hits": 243,
+            "perfect_cards": 14
+          },
+          "5": {
+            "cards": 192,
+            "picks": 960,
+            "hits": 370,
+            "perfect_cards": 2
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "base_linear": {
+        "exact_gain": 0.0062256809338521735,
+        "paired_ci95": [
+          -0.003052975309608701,
+          0.015594998425024306
+        ],
+        "logloss_delta": -0.0035230374273476084,
+        "brier_delta": -0.001373334585483943,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": true,
+          "brier": true,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": true,
+          "double_chance": true
+        },
+        "passed": false
+      },
+      "raw_exposure": {
+        "exact_gain": 0.0011673151750972721,
+        "paired_ci95": [
+          -0.0023438646648727985,
+          0.004669260700389105
+        ],
+        "logloss_delta": 0.0012464727278089782,
+        "brier_delta": 0.00033856286422195847,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": false,
+          "brier": false,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": true,
+          "double_chance": true
+        },
+        "passed": false
+      }
+    },
+    "screen_passed": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limitations": "Retrospective matched linear feature screen, not native-model superiority; no odds, no tuning, same winner across all arms. Historical profile snapshots not independently time-authenticated."
+  },
+  "decision": "REJECT_FOR_ADVANCEMENT: exact gain and paired interval fail both comparators; head rates also regress both proper scores against raw exposure. KO exact recognition falls from 241 to 236. Preserve results, no tuning on examined cohort.",
+  "cross_experiment_note": "The shared baseline differs by one winner and one exact hit from the grappling benchmark despite intended common cohort and settings. Cause unverified; use within-run paired comparisons only. Require stable sorted input and repeatability receipt in next benchmark infrastructure before comparing arms across experiments.",
+  "verification": "Successful workflow logs and artifact metadata verified; archive bytes not independently retrieved.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
