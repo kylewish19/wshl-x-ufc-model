@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 24062b6d4ed839a472fda12b1a1b81e9796760d7
+          ref: 8cc25d468a3859fa1635c78b230718b51ecfb3a9
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
