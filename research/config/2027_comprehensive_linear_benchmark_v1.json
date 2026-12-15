@@ -1,0 +1,19 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_LINEAR_BENCHMARK_V1",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_MATRIX_BASELINE_VERIFIED.json",
+  "purpose": "Test joint value of previously feasible grappling and knockdown feature blocks, including effects on winner, method and their interactions; do not optimize from observed comparison outcomes.",
+  "evaluation": "2022–2026 annual rolling origin, 2570 identical fights, all sparse history retained. Fit each year using dates earlier than January 1. Exact frozen canonical comparator from artifact 16942757952. Input matrix artifact 16942986140. Train-only median imputation/missing indicators and scaling. Logistic C=.2, max_iter=3000, same as canonical baseline; fixed no tuning. Use contiguous float64 and one thread. Binary winner via mirror average, conditional three-method head trained on observed winners in training only; predict both sides at inference. Six direct probabilities without Monte Carlo.",
+  "arms": {
+    "canonical": "Frozen 95-input winner and conditional method baseline",
+    "combined_method": "Frozen baseline winner plus combined 158-input conditional method",
+    "combined_both": "Combined 158-input winner and conditional method",
+    "without_grappling": "Core 95 + all 28 KD inputs, both heads",
+    "without_knockdown": "Core 95 + 39 grappling inputs, both heads"
+  },
+  "duplicates": "Exclude kdexp_measured_bouts, kdexp_minutes, kdexp_opp_measured_bouts, kdexp_opp_minutes only from combined arms, based on exact duplicate checks in pre-2022 development. Assert equivalence on each training fold; report any drift on evaluation rows without reselecting.",
+  "primary_comparison": "combined_both vs frozen canonical. Apply registered 8 checks: exact gain >=1pp; positive paired lower 95% bound; no worse six-class logloss or Brier; winner accuracy loss <=1pp, winner logloss delta <=.005, exact SUB recall loss <=1pp, double-chance loss <=1pp. No promotion even if passes. Other comparisons diagnostic; report all arms, event-cluster intervals and per-year, class and selective performance. Archive all matched per-fight forecasts for later research.",
+  "limitations": "This is initial combined linear research, not the complete architecture or operational incumbent; historical test years previously examined. Candidate training is direct probabilities, no simulations. Native model comparison and fixed prospective gate remain required.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
