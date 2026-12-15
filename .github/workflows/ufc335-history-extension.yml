@@ -1,0 +1,52 @@
+name: UFC 335 identity-safe history extension
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-history-extension.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9a9bf79e39cd954df1467cbdc10ff6bb70c8bff1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/base
+      - name: Recover pinned canonical audit and authenticated pre-event research publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/audit /tmp/research
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/16930954725/zip" -o /tmp/audit.zip
+          echo '6bc69d009b38e122ff68f9363283da35898e1968bdd187e6cc4021bf6e204996  /tmp/audit.zip' | sha256sum -c -
+          unzip -q /tmp/audit.zip -d /tmp/audit
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/16351711680/zip" -o /tmp/research.zip
+          echo '5977787aee194710676c77d26bd48dffb6dccf930ed79d695612d64993ceb641  /tmp/research.zip' | sha256sum -c -
+          unzip -q /tmp/research.zip -d /tmp/research
+      - run: python tools/extend_identity_safe_history_ufc335.py --base /tmp/base --audit /tmp/audit/audit.json --research /tmp/research/recovered-core.json --output /tmp/history-ufc335
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identity-safe-history-through-ufc335
+          path: /tmp/history-ufc335/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
