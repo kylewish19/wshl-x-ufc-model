@@ -1,0 +1,46 @@
+name: UFC 2027 comprehensive linear benchmark
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-comprehensive-linear.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7f4f72111e042d7f173be1d474e139840595f208
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify both immutable input archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get baseline 16942757952 9e935d50271c0297352d7f41e78e1c941b9bf8bb2d64992ce787eb6327f110ce
+          get matrix 16942986140 1bd0ac4458d1bd42abbf4e8705e2dc8083521dd5d3e14db5910bd62b6e925cca
+      - run: python tools/benchmark_offseason_comprehensive_linear.py --matrix /tmp/matrix --baseline /tmp/baseline --output /tmp/comprehensive-linear
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-linear-v1
+          path: /tmp/comprehensive-linear/
+          if-no-files-found: error
+          retention-days: 90
