@@ -1,0 +1,78 @@
+{
+  "schema": "WSHLX_OFFSEASON_MATCHED_EVALUATION_PROTOCOL_V1",
+  "registered_date": "2026-12-15",
+  "status": "registered_research_only",
+  "baseline": {
+    "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "integration_run": 49661135214,
+    "history_through": "2026-12-12",
+    "previously_examined_oof": {
+      "n": 7935,
+      "development_through": 2021,
+      "comparison_years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "comparison_n": 2479
+    },
+    "production_models_unchanged": true
+  },
+  "population": {
+    "primary": "Normal decisive KO/TKO, SUB, DEC; exact paired fight identity, same cohort for challenger and comparator; include sparse-history fights and report separately.",
+    "secondary": "Native model validation splits separate; do not pool with prospective frozen grades. Report technical decisions separately for timing, NC/draw excluded from decisive scoring.",
+    "missing_features": "No outcome-based exclusions. Fit missing-value treatment on training only. Record coverage and missingness.",
+    "time": "Every prediction uses state strictly before event date. Fit, scale, encode, calibrate and select hyperparameters on earlier dates only. Date-group folds; no same-day result updates."
+  },
+  "design": {
+    "rolling_origin": "For each comparison year fit through previous December 31; calibration and model selection on earlier chronological development folds only. Do not use full December 12 refit for earlier tests. Existing OOF must be compared only after verifying its lineage and matching fight keys.",
+    "historical_status": "All examined years exploratory, not untouched holdout. No independent prospective credit. Any change after inspecting results is a new registered version.",
+    "primary_metrics": [
+      "own-winner exact joint accuracy",
+      "six-class log loss",
+      "six-class multiclass Brier"
+    ],
+    "guardrails": [
+      "winner accuracy and binary log loss",
+      "method-specific recall and precision",
+      "exact SUB recall",
+      "own-winner double chance",
+      "GTD, totals and round-start Brier/log loss",
+      "coverage by division, year, experience",
+      "top 2/3/5 selections and perfect-card counts"
+    ],
+    "uncertainty": {
+      "unit": "event (cluster); all rows for a fight and event retained together",
+      "replicates": 2000,
+      "seed": 20271215,
+      "interval": "paired percentile 95% bootstrap interval of challenger minus incumbent; stratified by comparison year; descriptive, not independent test evidence",
+      "multiple_comparisons": "Report all registered arms, no selecting solely by maximum observed gain; new hypotheses separately preregistered."
+    },
+    "screening_gate": {
+      "exact_accuracy_gain_min_pp": 1,
+      "exact_gain_ci_lower_min_pp": 0,
+      "logloss_delta_max": 0,
+      "brier_delta_max": 0,
+      "winner_accuracy_loss_max_pp": 1,
+      "winner_logloss_delta_max": 0.005,
+      "exact_sub_recall_loss_max_pp": 1,
+      "double_chance_accuracy_loss_max_pp": 1,
+      "notes": "Proposed conservative research screening defaults chosen by assistant, not user-mandated targets. Require positive exact gain interval and proper-score nonregression; relevant timing arms additionally require timing proper scores not worse. No historical gate establishes production superiority. Report inconclusive if uncertainty or coverage insufficient."
+    },
+    "prospective": {
+      "minimum_fixed_version_observations": 300,
+      "only_pre_event_immutable_predictions": true,
+      "price_free_stage_a": true,
+      "production_promotion": "Existing fixed-version gate plus matched accuracy/proper-score/uncertainty and operational checks. No relaxation for calendar deadline."
+    }
+  },
+  "prior_rejected": [
+    "blanket winner+timing alignment",
+    "learned conditional method timing",
+    "submission-preserving timing projection"
+  ],
+  "next_hypothesis": "New opponent-specific information rather than retuning already rejected probability transformations; inventory and chronology gate first.",
+  "limits": "No claim that 60–70% exact or perfect cards are attainable. Historical tests may share training histories and examined cohorts. No real-money recommendations."
+}
