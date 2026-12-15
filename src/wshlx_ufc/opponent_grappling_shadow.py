@@ -88,8 +88,8 @@ def build(events,results,stats):
                     for k in FIELDS:
                         row["gr_"+k]=own[k];row["gr_opp_"+k]=opp[k]
                     # Interaction of adjusted offense and opponent adjusted defense.
-                    row["gr_td_matchup_residual"]=own["td_offense_residual"]-opp["td_defense_residual"]
-                    row["gr_sub_matchup_residual15"]=own["sub_offense_residual15"]-opp["sub_defense_residual15"]
+                    row["gr_td_matchup_residual"]=own["td_offense_residual"]+opp["td_defense_residual"]
+                    row["gr_sub_matchup_residual15"]=own["sub_offense_residual15"]+opp["sub_defense_residual15"]
                     row["gr_sub_attempt_vulnerability"]=own["sub_attempt_rate15"]*opp["sub_attempts_faced_rate15"]
                     rows.append(row)
             # Restrict performance exposure to ordinary 3/5-round timing and paired complete records.
