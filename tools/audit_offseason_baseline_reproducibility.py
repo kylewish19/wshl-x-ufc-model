@@ -33,6 +33,8 @@ def main():
     assert not f.duplicated(KEY).any() and (f.groupby("fight_id").win.sum()==1).all()
     gr,_=grappling(t["events"],t["results"],t["stats"])
     k,_=kd(t)
+    k=k.rename(columns={c:'kdexp_'+c for c in k if c not in KEY})
+    assert not (set(f)&set(k)-set(KEY)), 'Non-key column collision'
     # Different joins, and input permutations, must preserve identical baseline arrays.
     variants={"direct":f,"grappling_join":order(f.merge(gr,on=KEY,how="outer",validate="one_to_one")),
         "kd_join":order(f.merge(k,on=KEY,how="outer",validate="one_to_one")),
