@@ -1,0 +1,15 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_CAREER_PROGRESSION_BLOCK_V1",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_OPPONENT_QUALITY_MATRIX_V4_VERIFIED.json",
+  "hypothesis": "Changes in observed UFC performance over nonoverlapping recent 365-day and preceding 365-day windows may distinguish form and career progression from lifetime averages. No causal aging or injury attribution.",
+  "prior_overlap": "winner_recent_form_v3 uses recent-three and career pooled efficiency and result windows. Existing core includes age, layoff, career/recent win fractions; opponent-quality block includes recent5 result residual. This block adds disjoint calendar-window comparisons, sample counts and measured minutes with strict raw count checks.",
+  "features": "Per fighter: days since first observed modern UFC bout; rated bouts, paired complete measured bouts and measured minutes for each of two windows; 16 metrics per window (result score, KO/SUB wins and losses per decisive bout, significant strike landed/absorbed rates, accuracy, defense, TD landed/allowed rates, submission attempts, KD produced/absorbed rates, control/against shares); 16 recent-minus-earlier deltas. 55 per fighter, 110 total. Missing denominator remains missing.",
+  "windows": "Days 1–365 and 366–730 before event date, no same-day records. Decisive KO/SUB/DEC and draws count for score, method frequencies use decisive denominator. NC/other outcomes excluded from all measurements in this block. Result-only history permitted even when stats missing. Strict explicit 3 or 5 five-minute rounds; exact paired round keys and all counts, control bounds; no partial or missing bout extrapolation. Modern 2001+ source; ambiguous Bruno Silva name withheld from history.",
+  "validation": "Synthetic chronology, source-order invariance, window boundaries, missing-data and denominator checks, paired round completeness, immutable V4 row identity and hashes, report coverage by window and year. No fit.",
+  "proposed_static_inputs": 585,
+  "proposed_total_with_rates_and_restricted_regional": 1073,
+  "production_changes": false,
+  "prospective_credit": 0,
+  "limits": "Later-vintage UFC archive, no direct biological aging, injury or causal decline measure. Sparse histories and selection effects. Fixed calendar windows and complete-case measurement choices chosen before testing; not optimized. Regional feature block remains restricted coverage, separate artifact."
+}
