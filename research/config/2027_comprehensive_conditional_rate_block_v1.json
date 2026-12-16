@@ -1,0 +1,25 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_V1",
+  "registered_date": "2026-12-15",
+  "protocol": "research/config/2027_comprehensive_conditional_rate_integration_protocol_v1.json",
+  "matrix_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_OPPONENT_QUALITY_MATRIX_V4_VERIFIED.json",
+  "specs": "36 DEFAULT_SPLITS + 10 DEFAULT_CATEGORICAL_SPLITS + 11 DEFAULT_INTERACTIONS, fixed as existing historical_rates.py; 57 buckets.",
+  "features_per_split": [
+    "win_ko",
+    "win_sub",
+    "win_dec",
+    "loss_ko",
+    "loss_sub",
+    "loss_dec",
+    "log_prior_bucket_n",
+    "missing_bucket"
+  ],
+  "feature_count": 456,
+  "global_prior": "(strictly earlier counts per perspective state + 1)/(strictly earlier total + 6). Neutral initial prior 1/6.",
+  "bucket_prior": "(earlier bucket count per state + 20 * global prior)/(earlier bucket total + 20); missing or unseen bucket falls back to global prior. Count zero; missing indicator distinguishes unknown from unseen. No full-cohort frequencies.",
+  "folds": "Annual 2022–26. Train encoded as of each row's date; evaluation encoded with frozen end-of-previous-year state. Store training-as-of array separately from held-out frozen array, never feed as-of evaluation rows into frozen evaluation. Preserve exact V4 identity, feature hash and labels. No fit in this build.",
+  "tests": "Synthetic same-day and future outcome mutation, reverse-order invariance after stable sorting, exact counts and simplex, missing/unseen fallback, frozen evaluation independent of labels, exact V4 identity and baseline match.",
+  "limits": "456 derived features, not independent inputs. Fixed shrinkage settings chosen prior to benchmark; not optimized. Historical cohort inspected; existing profile/identity limitations. No native model modifications.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
