@@ -1,0 +1,48 @@
+name: UFC 2027 comprehensive conditional rate V5
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-comprehensive-conditional-rate-v5.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9d92bb16e408f5a2f5b27eee886330cbad6bc8ac
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable input archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get baseline 16943121295 4de7a6e0d6a0fb5ac51192b4525d803a90b66e43aec4c20dbfae37e97b21b5b3
+          get v4 16948002129 868dd247033e16c39f0ce4503fc5249fcdb5515b1e91ae44cfc46d8c794a1a5b
+          get matrix 16947946528 312db1a31df90ec652a6f52641eb7f65091eae356e43776ba1606385c8b37a3e
+          get rates 16948960968 7f9c57d65f7edfe4fef48045c41e1b067afa038af3bdc99dc1fb9dd65e0c6782
+      - run: python tools/benchmark_offseason_comprehensive_conditional_rate_v5.py --matrix /tmp/matrix --baseline /tmp/baseline --v4 /tmp/v4 --rates /tmp/rates --output /tmp/comprehensive-conditional-rate-v5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-conditional-rate-linear-v5
+          path: /tmp/comprehensive-conditional-rate-v5/
+          if-no-files-found: error
+          retention-days: 90
