@@ -1,0 +1,24 @@
+{
+  "schema": "WSHLX_SPATIAL_PRESSURE_SOURCE_GATE_V1",
+  "registered_date": "2026-12-15",
+  "source": "Verified Dec12 UFCStats-compatible round archive, existing striking_style, grappling and career blocks",
+  "available": [
+    "control seconds and opponent control seconds",
+    "distance/clinch/ground significant strikes and attempts",
+    "takedown and submission attempts",
+    "round-level volume and efficiency"
+  ],
+  "not_established": [
+    "cage position coordinates or tracking",
+    "time advancing or retreating",
+    "center occupancy",
+    "opponent fence time",
+    "direction of movement",
+    "pressure success per entry",
+    "judging perception of aggression"
+  ],
+  "decision": "Do not relabel volume/control as measured spatial pressure. Existing proxies retained for comprehensive nonlinear model and coefficient tests. No invented tracking labels. Direct spatial-pressure expansion is deferred until a time-stamped, consistently annotated and legally accessible pre-fight historical source is validated; no synthetic input count credited.",
+  "future_gate": "Verify fight/round identity and sample coverage; blinded manual annotation reliability or source tracking definition; prior-date only aggregation; measure missingness and opponent context; matched chronological benchmark before inclusion.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
