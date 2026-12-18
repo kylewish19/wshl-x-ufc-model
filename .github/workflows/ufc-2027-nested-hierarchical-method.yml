@@ -1,0 +1,49 @@
+name: UFC 2027 nested hierarchical method V1
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-nested-hierarchical-method.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ed7a827301782bb97bf7a20cfe56a1568e7baa9
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable input archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get baseline 16943121295 4de7a6e0d6a0fb5ac51192b4525d803a90b66e43aec4c20dbfae37e97b21b5b3
+          get nested 17180576234 6ba6f7801b54bd469547aa68f3022a78a2035b0d9b27f9680abd8c03d3008ecd
+          get architecture 17181086369 6356d9d1b6c396fd3be642fa4961cfd7e67bd6e19ebca9c16e3c00c585b3c748
+          get matrix 17180650448 a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db
+          get rates 16948960968 7f9c57d65f7edfe4fef48045c41e1b067afa038af3bdc99dc1fb9dd65e0c6782
+      - run: python tools/benchmark_offseason_nested_hierarchical_method.py --matrix /tmp/matrix --baseline /tmp/baseline --nested /tmp/nested --architecture /tmp/architecture --rates /tmp/rates --output /tmp/nested-hierarchical-method
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-nested-hierarchical-method-v1
+          path: /tmp/nested-hierarchical-method/
+          if-no-files-found: error
+          retention-days: 90
