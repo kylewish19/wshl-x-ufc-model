@@ -19,10 +19,17 @@ assert len(FIELDS)==23
 assert len(set(["dv_"+k for k in FIELDS]+["dv_opp_"+k for k in FIELDS]))==46
 def division(s):
     s=txt(s).casefold().replace("’","'")
-    s=re.sub(r"^ufc\s+","",s)
+    raw=s
+    s=re.sub(r"^ufc\s+(?:interim\s+)?","",s)
     s=re.sub(r"\s+(?:(?:interim\s+)?title\s+)?bout$","",s)
-    if s.startswith("women's "):return WOMEN.get(s[len("women's "):])
-    return MEN.get(s)
+    if s.startswith("women's ") and s[len("women's "):] in WOMEN:
+        return WOMEN[s[len("women's "):]]
+    if s in MEN:return MEN[s]
+    # Only explicitly written divisions at the end of known tournament label families.
+    m=re.fullmatch(r"(?:ultimate fighter|road to ufc|tuf nations)\s+.+?\s+((?:women's )?(?:light heavyweight|strawweight|flyweight|bantamweight|featherweight|lightweight|welterweight|middleweight|heavyweight))\s+tournament\s+title\s*bout",raw)
+    if not m:return None
+    k=m[1]
+    return WOMEN.get(k[len("women's "):]) if k.startswith("women's ") else MEN.get(k)
 def snapshot(h,c,d):
     known=len(h)
     if c is None:
@@ -80,6 +87,11 @@ def synthetic():
     assert division("Flyweight Bout")=="men_fly"
     assert division("Light Heavyweight Bout")=="men_lightheavy"
     assert division("Catch Weight Bout") is None and division("Openweight Bout") is None
+    assert division("UFC Interim Heavyweight Title Bout")=="men_heavy"
+    assert division("Ultimate Fighter 33 Welterweight Tournament Title Bout")=="men_welter"
+    assert division("Road to UFC 3 Women\'s Strawweight Tournament TitleBout")=="women_straw"
+    assert division("TUF Nations Canada vs. Australia Middleweight Tournament Title Bout")=="men_middle"
+    assert division("UFC BMF Title Bout") is None
     d=lambda n:pd.Timestamp("2020-01-01")+pd.Timedelta(days=n)
     rows=[(d(0),"one","A","B",("W","L"),"SUB","men_light",None),
           (d(1),"two","A","C",("W","L"),"KO_TKO","men_welter",None),
