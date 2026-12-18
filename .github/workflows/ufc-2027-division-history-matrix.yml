@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 5fe6dddde8b853dbedb4ee62c74ad9203ea2b359
+          ref: 2b43c306239050005844c67c709ecb658aebac31
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
@@ -40,7 +40,7 @@ jobs:
       - run: python tools/extend_offseason_division_matrix.py --dataset /tmp/dataset --matrix /tmp/matrix --output /tmp/division-matrix
       - uses: actions/upload-artifact@v4
         with:
-          name: offseason-comprehensive-division-history-matrix
+          name: offseason-comprehensive-division-history-matrix-label-revision
           path: /tmp/division-matrix/
           if-no-files-found: error
           retention-days: 90
