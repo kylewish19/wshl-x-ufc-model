@@ -1,0 +1,34 @@
+{
+  "schema": "WSHLX_NESTED_ARCHITECTURE_COMPARISON_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "career_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "nested_receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "grid": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01
+  ],
+  "arms": {
+    "v1": "Frozen V1",
+    "expanded_tuned": "Frozen 1037-input first nested challenger",
+    "narrow_1037": "Same 1037 inputs with smaller C grid",
+    "factorized_1144": "All validated static and conditional features minus four duplicates, separate winner and conditional method",
+    "direct_1144": "Same 1144 inputs, directly predict six fighter-perspective outcome states; average paired mirror probabilities, derive winner by marginalization"
+  },
+  "selection": "Fit before previous calendar year; select separate winner and method C by prior-year proper losses, direct six C by mirrored joint logloss. Refit before outer year, evaluate with frozen conditional-rate encoding. Ties choose smaller C. No fitting preprocessing or selecting hyperparameters on outer-year labels. Preserve all losses and selected settings. Same winner-first exact selection and matched 2065 bouts.",
+  "primary": "factorized_1144 vs frozen V1; direct_1144 vs factorized_1144 and narrow_1037 vs expanded_tuned prespecified diagnostics. Eight registered screens, proper scores, yearly, method and top-k metrics. No model promotion.",
+  "limits": "Smaller grid motivated by all prior inner-fold selections at lower boundary; outer historical cohort repeatedly examined. Regional restricted-era block excluded from full-history fit; test separately. 1144 inputs are not independent; no spatial tracking. This experiment is L2 and architecture only, not elastic net or nonlinear. No prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
