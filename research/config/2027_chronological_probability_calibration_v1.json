@@ -1,0 +1,51 @@
+{
+  "schema": "WSHLX_CHRONOLOGICAL_PROBABILITY_CALIBRATION_V1",
+  "registered_date": "2026-12-17",
+  "sources": {
+    "nested": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+      "arms": [
+        "expanded_tuned"
+      ]
+    },
+    "architecture": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_ARCHITECTURE_VERIFIED.json",
+      "arms": [
+        "v1",
+        "narrow_1037",
+        "factorized_1144",
+        "direct_1144"
+      ]
+    },
+    "elastic": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_ELASTIC_NET_VERIFIED.json",
+      "arms": [
+        "elastic_1144"
+      ]
+    },
+    "boost": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_GRADIENT_BOOSTING_VERIFIED.json",
+      "arms": [
+        "boost_1144",
+        "boost_158"
+      ]
+    }
+  },
+  "outer_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "calibration_history": "For outer Y use only archived out-of-fold predictions from 2023 through Y-1. No model retraining. 2023 reserved as initial calibration history. 1562 matched outer bouts.",
+  "variants": [
+    "raw",
+    "temperature",
+    "temperature_bias"
+  ],
+  "winner": "Symmetric binary logit / T, no intercept; fit temperature by earlier winner logloss; T in [1/3,3]. Same temperature winner mapping for both calibrated variants.",
+  "method": "Extract conditional KO/SUB/DEC probabilities for each fighter; fit on actual winners only. Softmax(log(p)/T + b), T in [1/3,3], b=0 in temperature variant; bounded [-1,1] class offsets with .01 mean squared parameter penalty for temperature_bias. Center offsets before application (softmax invariant). Temperature penalty .01*log(T)^2 for method and winner. Optimize earlier logloss plus fixed penalty only.",
+  "primary": "expanded_tuned temperature_bias vs same raw forecasts; compare temperature-only, other arms separately. No winner selection or picking changes to archived forecasts; output independent shadow variants. Report exact accuracy, winner, double chance, method conditional logloss, joint logloss and Brier, actual vs predicted marginal method rates, top-k and event clustered intervals. Apply eight prior screens on matched raw comparisons; no promotion.",
+  "limits": "Calibration learns historical probability reliability, not underlying predictive signal; does not guarantee improved SUB recall. Fixed bounds and penalty research choices, repeated outer cohort not independent. Hierarchical source intentionally excluded until successful artifact verification. No regional inputs or timing forecasts. No prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
