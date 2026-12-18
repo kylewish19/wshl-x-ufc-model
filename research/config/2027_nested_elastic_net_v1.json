@@ -1,0 +1,52 @@
+{
+  "schema": "WSHLX_NESTED_ELASTIC_NET_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "career_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "nested_receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "grid": [
+    {
+      "C": 0.003,
+      "l1_ratio": 0.1
+    },
+    {
+      "C": 0.003,
+      "l1_ratio": 0.5
+    },
+    {
+      "C": 0.01,
+      "l1_ratio": 0.1
+    },
+    {
+      "C": 0.01,
+      "l1_ratio": 0.5
+    },
+    {
+      "C": 0.03,
+      "l1_ratio": 0.1
+    },
+    {
+      "C": 0.03,
+      "l1_ratio": 0.5
+    }
+  ],
+  "solver": "SAGA elastic net, fixed random seed 23, max_iter 3000, tol .001, single thread. Explicit reject nonconvergent inner candidates, report all failures; if no converged candidate or final refit fails, stop experiment; no silent fallback.",
+  "arms": {
+    "v1": "Frozen V1 158",
+    "expanded_tuned": "Frozen nested L2 1037",
+    "elastic_1144": "Full static + frozen historical conditional rate library, excluding four known duplicates, independently selected winner and conditional-method elastic net settings"
+  },
+  "selection": "Fit before prior calendar year; choose winner and method separately using mirrored winner binary logloss and conditional method logloss on actual winners in inner year. Tie by smaller C then larger l1_ratio. Refit before outer year. Record all trial losses, convergence, nonzero coefficient counts and retained input names (including missing-indicator names) for outer refits. No outer labels for fitting or selection.",
+  "primary": "elastic_1144 vs frozen V1; paired diagnostic vs frozen expanded_tuned. Eight established gates; same winner-first picks, exact submission recall, proper scores, yearly and confidence ranking. Compare with same-input L2 architecture experiment after it completes, never use outer scores to choose parameters.",
+  "limits": "Repeatedly examined historical cohort. Grid and solver tolerance chosen for feasibility; not exhaustive. Sparsity does not imply causal importance. Regional block excluded due to restricted coverage; direct spatial tracking unavailable. No promotion, no prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
