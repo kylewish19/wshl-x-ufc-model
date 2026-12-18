@@ -215,8 +215,8 @@ def main():
     conditional={}
     for name,z in rows.groupby("arm"):
         y0=z.actual_joint_class.to_numpy(int);q=z[JOINT].to_numpy(float).reshape(-1,2,3)
-        m=q[np.arange(len(y0)),y0//3,:];m=m/m.sum(1,keepdims=True)
-        conditional[name]=dict(actual_winner_conditional_logloss=logloss(y0%3,m),actual_winner_conditional_brier=float(((m-np.eye(3)[y0%3])**2).sum(1).mean()),actual_winner_conditional_accuracy=float((m.argmax(1)==y0%3).mean()),actual_winner_conditional_sub_recall=float((m[y0%3==1].argmax(1)==1).mean()))
+        conditional_p=q[np.arange(len(y0)),y0//3,:];conditional_p=conditional_p/conditional_p.sum(1,keepdims=True)
+        conditional[name]=dict(actual_winner_conditional_logloss=logloss(y0%3,conditional_p),actual_winner_conditional_brier=float(((conditional_p-np.eye(3)[y0%3])**2).sum(1).mean()),actual_winner_conditional_accuracy=float((conditional_p.argmax(1)==y0%3).mean()),actual_winner_conditional_sub_recall=float((conditional_p[y0%3==1].argmax(1)==1).mean()))
     assert summary["hier_finish_first"]["winner_hits"]==summary["hier_submission_first"]["winner_hits"]==summary["factorized_1144"]["winner_hits"]
     format_scores={}
     for name,z in rows.groupby("arm"):
