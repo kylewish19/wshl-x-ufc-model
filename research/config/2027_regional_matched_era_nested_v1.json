@@ -1,0 +1,33 @@
+{
+  "schema": "WSHLX_REGIONAL_MATCHED_ERA_NESTED_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "career_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "regional_receipt": "reports/model_health/2026-12-15_RECOVERED_REGIONAL_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "nested_receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "cohort": "Both fighter identity flags equal one in validated 32-column regional block; 2518 fights 2021–Nov7 2026, 1675 outer fights. All arms train and validate only on same eligible bouts; frozen conditional-rate encoder still uses prior UFC history as previously registered. 2021 initial training, 2022 initial inner validation. No unverified records or earlier regional imputation.",
+  "arms": {
+    "compact_control": "158 UFC inputs",
+    "compact_regional": "158+32 inputs",
+    "full_control": "1144 UFC and conditional-rate inputs",
+    "full_regional": "1144+32 inputs"
+  },
+  "selection": "Separate winner and conditional method L2 heads, select C independently on preceding year's matched validation subset by mirrored winner logloss and conditional method logloss; refit on all earlier matched bouts. Same grid per arm; no outer selection. Exact winner-first scoring, paired event bootstrap, proper scores, method, confidence, division/experience strata. Primary full_regional vs full_control; compact regional vs compact control secondary. Eight existing gates within matched pairs. No claim of full-history superiority.",
+  "limits": "Restricted selected cohort, later-vintage reconstructed regional data not contemporary snapshots. Count mismatches and missing records remain withheld; no inference of promotion quality. Small first inner training cohort, incomplete 2026, no independent prospective validation. Grid chosen before run; regional effects cannot be generalized to unverified fights.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
