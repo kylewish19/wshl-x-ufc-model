@@ -13,9 +13,10 @@ CLASSES=("men_fly","men_bantam","men_feather","men_light","men_welter","men_midd
          "women_straw","women_fly","women_bantam","women_feather")
 MEN=dict(zip(("flyweight","bantamweight","featherweight","lightweight","welterweight","middleweight","light heavyweight","heavyweight"),CLASSES[:8]))
 WOMEN=dict(zip(("strawweight","flyweight","bantamweight","featherweight"),CLASSES[8:]))
-FIELDS=("rated_bouts","measured_bouts","measured_minutes",*METRICS,"other_division_bouts","known_divisions","last_division_same","days_since_same")
+FIELDS=("rated_bouts","measured_bouts","measured_minutes",*(("control_against_share" if m=="opp_control_share" else m) for m in METRICS),"other_division_bouts","known_divisions","last_division_same","days_since_same")
 GAPS=("age_diff","reach_diff","td_per15_diff","kd_per15_diff")
 assert len(FIELDS)==23
+assert len(set(["dv_"+k for k in FIELDS]+["dv_opp_"+k for k in FIELDS]))==46
 def division(s):
     s=txt(s).casefold().replace("’","'")
     s=re.sub(r"^ufc\s+","",s)
@@ -86,6 +87,8 @@ def synthetic():
           (d(2),"four","A","E",("L","W"),"DEC","men_welter",None),
           (d(3),"five","A","F",("W","L"),"DEC",None,None)]
     f,_,_=build_rows(rows);g,_,_=build_rows(rows[::-1]);pd.testing.assert_frame_equal(f,g)
+    assert len(f.columns)==3+46+13 and f.columns.is_unique
+    assert "dv_control_against_share" in f and "dv_opp_control_share" in f and "dv_opp_control_against_share" in f
     a=f[(f.fighter=="A")&(f.date==d(2))].iloc[0]
     assert a.dv_rated_bouts==1 and a.dv_other_division_bouts==2 and a.dv_known_divisions==2
     assert pd.isna(a.dv_last_division_same) and a.dv_days_since_same==1
