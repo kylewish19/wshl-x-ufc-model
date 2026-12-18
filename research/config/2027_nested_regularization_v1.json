@@ -1,0 +1,34 @@
+{
+  "schema": "WSHLX_NESTED_REGULARIZATION_RESEARCH_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "v5_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_LINEAR_V5_VERIFIED_DECISION.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "inner_validation": "Immediately preceding calendar year; fit before inner year, freeze rate encoder at its start. Outer refit all dates before outer year, evaluate with outer frozen rates. 2022 reserved as first inner validation because no frozen 2021 rate array.",
+  "grid": [
+    0.001,
+    0.005,
+    0.02,
+    0.1,
+    0.2
+  ],
+  "selection": "For each feature set, choose winner C by mirrored binary logloss and conditional method C by multiclass logloss on actual historical winners, ties prefer smaller C. No outer-year labels enter selection or fitting. Preserve all trial losses and selected C. Fit median imputation, missing indicators and scaling inside every fit.",
+  "arms": {
+    "v1_frozen": "Archived V1 matched 2065 bouts",
+    "v5_frozen": "Archived V5 all matched 2065 bouts",
+    "v1_tuned": "158 features nested C",
+    "expanded_fixed": "1037 features fixed C=.2",
+    "expanded_tuned": "1037 features nested C"
+  },
+  "primary": "expanded_tuned vs v1_frozen, secondary vs v1_tuned and expanded_fixed. Existing eight gates plus proper scores, top-2/3/5, yearly and method results.",
+  "limits": "Research on repeatedly examined historical period; no independent prospective evidence. 585 validated static +456 rate columns minus 4 known duplicates; division audit pending; regional block excluded due to time-dependent coverage, separate matched modern-era test required. C grid and inner period chosen before this experiment; not guaranteed optimal. This stage tests L2 regularization, not feature selection or nonlinear architectures.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
