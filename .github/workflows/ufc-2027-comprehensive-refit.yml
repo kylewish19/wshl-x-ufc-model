@@ -1,0 +1,50 @@
+name: UFC 2027 comprehensive isolated refit V1
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-comprehensive-refit.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 48ae31e50c72d45338d0daf428ad7dc7b737af33
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable input archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          get matrix 17180650448 a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db
+          get rates 16948960968 7f9c57d65f7edfe4fef48045c41e1b067afa038af3bdc99dc1fb9dd65e0c6782
+          get regional 16949923268 6ca9787c3ada014fc40bcf90b82e066149661226c352fa33c2222178a7f3e7b8
+          get timing 17183638300 8bccc2eacf248483830156726018410b39c57e505f597963878fd5c83060d1b2
+          get plan 17282672237 57f50b30bb6a1e70d4a213078fc13257f0436c10dc8c65230d2b73ea012e92a6
+      - run: python tools/refit_2027_comprehensive_shadow.py --dataset /tmp/dataset --matrix /tmp/matrix --rates /tmp/rates --regional /tmp/regional --timing /tmp/timing --plan /tmp/plan --output /tmp/comprehensive-refit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-refit-v1
+          path: /tmp/comprehensive-refit/
+          if-no-files-found: error
+          retention-days: 90
