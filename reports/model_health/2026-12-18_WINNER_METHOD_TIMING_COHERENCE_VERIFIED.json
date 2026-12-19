@@ -1,0 +1,857 @@
+{
+  "schema": "WSHLX_WINNER_METHOD_TIMING_COHERENCE_VERIFIED_V1",
+  "date": "2026-12-18",
+  "run_id": 50423538880,
+  "job_id": 155579429075,
+  "artifacts": [
+    {
+      "id": 17282558021,
+      "name": "offseason-winner-method-timing-coherence-v1",
+      "size_in_bytes": 1262259,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282558021",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282558021/zip",
+      "expired": false,
+      "created_at": "2026-12-19T01:12:26Z",
+      "expires_at": "2027-03-19T01:11:50Z",
+      "updated_at": "2026-12-19T01:12:26Z",
+      "digest": "sha256:240576c280858af5ddbaadd31b2b309caf268f0791f9ae89cbc0a0e719334e07",
+      "workflow_run": {
+        "id": 50423538880,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "49505e6b10f6912b31d60690d12dcdaf3a8f0859"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_WINNER_METHOD_TIMING_COHERENCE_RESULT_V1",
+    "config_sha256": "6f165740b98f7abff83f7f590bba59f5bcbb2d9c4406d46ceb9025030ae3883d",
+    "n": 1525,
+    "ensemble_fights": 1562,
+    "timing_fights": 1525,
+    "early_decision_rates": {
+      "2024": {
+        "3": {
+          "decisions": 3062,
+          "early": 8,
+          "rate": 0.00277505713352922
+        },
+        "5": {
+          "decisions": 233,
+          "early": 0,
+          "rate": 0.002136752136752137
+        }
+      },
+      "2025": {
+        "3": {
+          "decisions": 3314,
+          "early": 9,
+          "rate": 0.002865761689291101
+        },
+        "5": {
+          "decisions": 260,
+          "early": 0,
+          "rate": 0.0019157088122605363
+        }
+      },
+      "2026": {
+        "3": {
+          "decisions": 3543,
+          "early": 9,
+          "rate": 0.00268058690744921
+        },
+        "5": {
+          "decisions": 284,
+          "early": 1,
+          "rate": 0.005263157894736842
+        }
+      }
+    },
+    "observed_early_decisions": 2,
+    "raw_infeasible": 790,
+    "summary": {
+      "raw": {
+        "method": {
+          "n": 1525,
+          "exact_hits": 569,
+          "accuracy": 0.37311475409836065,
+          "logloss": 1.5476133908834586,
+          "brier": 0.7500430908141431,
+          "winner_hits": 999,
+          "winner_logloss": 0.6321385361320526,
+          "dc_hits": 869,
+          "method_hits": 815,
+          "methods": {
+            "KO_TKO": {
+              "actual": 515,
+              "predicted": 358,
+              "recall": 0.3553398058252427,
+              "precision": 0.5111731843575419,
+              "exact_hits": 158,
+              "exact_recall": 0.3067961165048544
+            },
+            "SUB": {
+              "actual": 260,
+              "predicted": 17,
+              "recall": 0.03076923076923077,
+              "precision": 0.47058823529411764,
+              "exact_hits": 27,
+              "exact_recall": 0.10384615384615385
+            },
+            "DEC": {
+              "actual": 750,
+              "predicted": 1150,
+              "recall": 0.832,
+              "precision": 0.542608695652174,
+              "exact_hits": 384,
+              "exact_recall": 0.512
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 114,
+              "picks": 228,
+              "hits": 116,
+              "perfect_cards": 34
+            },
+            "3": {
+              "cards": 114,
+              "picks": 342,
+              "hits": 170,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 114,
+              "picks": 570,
+              "hits": 259,
+              "perfect_cards": 2
+            }
+          }
+        },
+        "timing": {
+          "n": 1525,
+          "state_hits": 750,
+          "state_logloss": 1.5587012887105842,
+          "state_brier": 0.6900549738109905,
+          "end_round_or_gtd_hits": 775,
+          "end_round_or_gtd_accuracy": 0.5081967213114754,
+          "families": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 928,
+              "accuracy": 0.6085245901639345,
+              "brier": 0.23399837511932678,
+              "logloss": 0.6601922577562224
+            },
+            "round_start": {
+              "n": 3358,
+              "pushes": 0,
+              "hits": 2282,
+              "accuracy": 0.6795711733174509,
+              "brier": 0.20645276636265147,
+              "logloss": 0.5996759837900858
+            },
+            "totals": {
+              "n": 4879,
+              "pushes": 4,
+              "hits": 3523,
+              "accuracy": 0.7220741955318712,
+              "brier": 0.18019607303864998,
+              "logloss": 0.5346069364734385
+            }
+          },
+          "markets": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 928,
+              "accuracy": 0.6085245901639345,
+              "brier": 0.23399837511932678,
+              "logloss": 0.6601922577562224
+            },
+            "OVER_0.5": {
+              "n": 1521,
+              "pushes": 4,
+              "hits": 1359,
+              "accuracy": 0.893491124260355,
+              "brier": 0.09215939021778119,
+              "logloss": 0.3235426321923231
+            },
+            "OVER_1.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1027,
+              "accuracy": 0.6734426229508197,
+              "brier": 0.20684453503574465,
+              "logloss": 0.6014213520695523
+            },
+            "OVER_2.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 932,
+              "accuracy": 0.6111475409836066,
+              "brier": 0.23264673435007263,
+              "logloss": 0.6573945408178833
+            },
+            "OVER_3.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 104,
+              "accuracy": 0.6753246753246753,
+              "brier": 0.22807644369350097,
+              "logloss": 0.6481874304851835
+            },
+            "OVER_4.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 101,
+              "accuracy": 0.6558441558441559,
+              "brier": 0.21853408891011422,
+              "logloss": 0.6280766139047105
+            },
+            "ROUND_2_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1121,
+              "accuracy": 0.7350819672131148,
+              "brier": 0.18273672364599933,
+              "logloss": 0.5466119376292717
+            },
+            "ROUND_3_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 954,
+              "accuracy": 0.6255737704918033,
+              "brier": 0.22679660274634564,
+              "logloss": 0.6450043549242317
+            },
+            "ROUND_4_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 104,
+              "accuracy": 0.6753246753246753,
+              "brier": 0.2259577408939783,
+              "logloss": 0.6439397021353396
+            },
+            "ROUND_5_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 103,
+              "accuracy": 0.6688311688311688,
+              "brier": 0.22034139350509685,
+              "logloss": 0.6320155408712546
+            }
+          }
+        },
+        "infeasible_gtd_gt_dec": 790,
+        "mean_abs_gtd_dec_residual": 0.040807845808445355
+      },
+      "method_anchor": {
+        "method": {
+          "n": 1525,
+          "exact_hits": 569,
+          "accuracy": 0.37311475409836065,
+          "logloss": 1.5476133908834586,
+          "brier": 0.7500430908141431,
+          "winner_hits": 999,
+          "winner_logloss": 0.6321385361320526,
+          "dc_hits": 869,
+          "method_hits": 815,
+          "methods": {
+            "KO_TKO": {
+              "actual": 515,
+              "predicted": 358,
+              "recall": 0.3553398058252427,
+              "precision": 0.5111731843575419,
+              "exact_hits": 158,
+              "exact_recall": 0.3067961165048544
+            },
+            "SUB": {
+              "actual": 260,
+              "predicted": 17,
+              "recall": 0.03076923076923077,
+              "precision": 0.47058823529411764,
+              "exact_hits": 27,
+              "exact_recall": 0.10384615384615385
+            },
+            "DEC": {
+              "actual": 750,
+              "predicted": 1150,
+              "recall": 0.832,
+              "precision": 0.542608695652174,
+              "exact_hits": 384,
+              "exact_recall": 0.512
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 114,
+              "picks": 228,
+              "hits": 116,
+              "perfect_cards": 34
+            },
+            "3": {
+              "cards": 114,
+              "picks": 342,
+              "hits": 170,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 114,
+              "picks": 570,
+              "hits": 259,
+              "perfect_cards": 2
+            }
+          }
+        },
+        "timing": {
+          "n": 1525,
+          "state_hits": 745,
+          "state_logloss": 1.5526005090199035,
+          "state_brier": 0.6864811650168151,
+          "end_round_or_gtd_hits": 781,
+          "end_round_or_gtd_accuracy": 0.5121311475409837,
+          "families": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 941,
+              "accuracy": 0.6170491803278688,
+              "brier": 0.2310995405535823,
+              "logloss": 0.6540914780655416
+            },
+            "round_start": {
+              "n": 3358,
+              "pushes": 0,
+              "hits": 2286,
+              "accuracy": 0.680762358546754,
+              "brier": 0.20443651534736315,
+              "logloss": 0.5945377791357095
+            },
+            "totals": {
+              "n": 4879,
+              "pushes": 4,
+              "hits": 3525,
+              "accuracy": 0.7224841155974585,
+              "brier": 0.17866108198003294,
+              "logloss": 0.5304629583899412
+            }
+          },
+          "markets": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 941,
+              "accuracy": 0.6170491803278688,
+              "brier": 0.2310995405535823,
+              "logloss": 0.6540914780655416
+            },
+            "OVER_0.5": {
+              "n": 1521,
+              "pushes": 4,
+              "hits": 1359,
+              "accuracy": 0.893491124260355,
+              "brier": 0.09192135500787145,
+              "logloss": 0.3216737741951398
+            },
+            "OVER_1.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1028,
+              "accuracy": 0.6740983606557377,
+              "brier": 0.20454968908350238,
+              "logloss": 0.5953924598848804
+            },
+            "OVER_2.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 936,
+              "accuracy": 0.6137704918032787,
+              "brier": 0.22996936533104834,
+              "logloss": 0.6514826211783213
+            },
+            "OVER_3.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 100,
+              "accuracy": 0.6493506493506493,
+              "brier": 0.22949577215207204,
+              "logloss": 0.6508575180242571
+            },
+            "OVER_4.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 102,
+              "accuracy": 0.6623376623376623,
+              "brier": 0.2200722799999962,
+              "logloss": 0.6308208249129669
+            },
+            "ROUND_2_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1121,
+              "accuracy": 0.7350819672131148,
+              "brier": 0.1809837407576365,
+              "logloss": 0.5414136065334236
+            },
+            "ROUND_3_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 963,
+              "accuracy": 0.6314754098360655,
+              "brier": 0.2237800561120862,
+              "logloss": 0.6382669644701456
+            },
+            "ROUND_4_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 99,
+              "accuracy": 0.6428571428571429,
+              "brier": 0.2270056081089933,
+              "logloss": 0.6458788698117817
+            },
+            "ROUND_5_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 103,
+              "accuracy": 0.6688311688311688,
+              "brier": 0.22255951078787933,
+              "logloss": 0.63623146497568
+            }
+          }
+        },
+        "infeasible_gtd_gt_dec": 0,
+        "mean_abs_gtd_dec_residual": 0
+      },
+      "timing_anchor": {
+        "method": {
+          "n": 1525,
+          "exact_hits": 556,
+          "accuracy": 0.3645901639344262,
+          "logloss": 1.5533440045683993,
+          "brier": 0.752628254264782,
+          "winner_hits": 999,
+          "winner_logloss": 0.6321385361320527,
+          "dc_hits": 873,
+          "method_hits": 824,
+          "methods": {
+            "KO_TKO": {
+              "actual": 515,
+              "predicted": 316,
+              "recall": 0.3320388349514563,
+              "precision": 0.5411392405063291,
+              "exact_hits": 142,
+              "exact_recall": 0.2757281553398058
+            },
+            "SUB": {
+              "actual": 260,
+              "predicted": 8,
+              "recall": 0.011538461538461539,
+              "precision": 0.375,
+              "exact_hits": 16,
+              "exact_recall": 0.06153846153846154
+            },
+            "DEC": {
+              "actual": 750,
+              "predicted": 1201,
+              "recall": 0.8666666666666667,
+              "precision": 0.5412156536219817,
+              "exact_hits": 398,
+              "exact_recall": 0.5306666666666666
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 114,
+              "picks": 228,
+              "hits": 115,
+              "perfect_cards": 32
+            },
+            "3": {
+              "cards": 114,
+              "picks": 342,
+              "hits": 168,
+              "perfect_cards": 16
+            },
+            "5": {
+              "cards": 114,
+              "picks": 570,
+              "hits": 258,
+              "perfect_cards": 2
+            }
+          }
+        },
+        "timing": {
+          "n": 1525,
+          "state_hits": 750,
+          "state_logloss": 1.5587012887105842,
+          "state_brier": 0.6900549738109905,
+          "end_round_or_gtd_hits": 775,
+          "end_round_or_gtd_accuracy": 0.5081967213114754,
+          "families": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 928,
+              "accuracy": 0.6085245901639345,
+              "brier": 0.23399837511932678,
+              "logloss": 0.6601922577562224
+            },
+            "round_start": {
+              "n": 3358,
+              "pushes": 0,
+              "hits": 2282,
+              "accuracy": 0.6795711733174509,
+              "brier": 0.20645276636265147,
+              "logloss": 0.5996759837900859
+            },
+            "totals": {
+              "n": 4879,
+              "pushes": 4,
+              "hits": 3523,
+              "accuracy": 0.7220741955318712,
+              "brier": 0.18019607303864998,
+              "logloss": 0.5346069364734385
+            }
+          },
+          "markets": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 928,
+              "accuracy": 0.6085245901639345,
+              "brier": 0.23399837511932678,
+              "logloss": 0.6601922577562224
+            },
+            "OVER_0.5": {
+              "n": 1521,
+              "pushes": 4,
+              "hits": 1359,
+              "accuracy": 0.893491124260355,
+              "brier": 0.09215939021778119,
+              "logloss": 0.3235426321923231
+            },
+            "OVER_1.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1027,
+              "accuracy": 0.6734426229508197,
+              "brier": 0.20684453503574465,
+              "logloss": 0.6014213520695523
+            },
+            "OVER_2.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 932,
+              "accuracy": 0.6111475409836066,
+              "brier": 0.23264673435007263,
+              "logloss": 0.6573945408178832
+            },
+            "OVER_3.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 104,
+              "accuracy": 0.6753246753246753,
+              "brier": 0.22807644369350097,
+              "logloss": 0.6481874304851835
+            },
+            "OVER_4.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 101,
+              "accuracy": 0.6558441558441559,
+              "brier": 0.21853408891011422,
+              "logloss": 0.6280766139047106
+            },
+            "ROUND_2_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1121,
+              "accuracy": 0.7350819672131148,
+              "brier": 0.18273672364599933,
+              "logloss": 0.5466119376292717
+            },
+            "ROUND_3_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 954,
+              "accuracy": 0.6255737704918033,
+              "brier": 0.22679660274634564,
+              "logloss": 0.6450043549242317
+            },
+            "ROUND_4_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 104,
+              "accuracy": 0.6753246753246753,
+              "brier": 0.2259577408939783,
+              "logloss": 0.6439397021353396
+            },
+            "ROUND_5_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 103,
+              "accuracy": 0.6688311688311688,
+              "brier": 0.2203413935050968,
+              "logloss": 0.6320155408712546
+            }
+          }
+        },
+        "infeasible_gtd_gt_dec": 0,
+        "mean_abs_gtd_dec_residual": 4.914101912275283e-17
+      },
+      "balanced": {
+        "method": {
+          "n": 1525,
+          "exact_hits": 568,
+          "accuracy": 0.37245901639344264,
+          "logloss": 1.5489356614290812,
+          "brier": 0.7506732564579836,
+          "winner_hits": 999,
+          "winner_logloss": 0.6321385361320526,
+          "dc_hits": 872,
+          "method_hits": 822,
+          "methods": {
+            "KO_TKO": {
+              "actual": 515,
+              "predicted": 337,
+              "recall": 0.34368932038834954,
+              "precision": 0.5252225519287834,
+              "exact_hits": 152,
+              "exact_recall": 0.29514563106796116
+            },
+            "SUB": {
+              "actual": 260,
+              "predicted": 11,
+              "recall": 0.023076923076923078,
+              "precision": 0.5454545454545454,
+              "exact_hits": 23,
+              "exact_recall": 0.08846153846153847
+            },
+            "DEC": {
+              "actual": 750,
+              "predicted": 1177,
+              "recall": 0.852,
+              "precision": 0.5429056924384027,
+              "exact_hits": 393,
+              "exact_recall": 0.524
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 114,
+              "picks": 228,
+              "hits": 116,
+              "perfect_cards": 34
+            },
+            "3": {
+              "cards": 114,
+              "picks": 342,
+              "hits": 171,
+              "perfect_cards": 16
+            },
+            "5": {
+              "cards": 114,
+              "picks": 570,
+              "hits": 256,
+              "perfect_cards": 1
+            }
+          }
+        },
+        "timing": {
+          "n": 1525,
+          "state_hits": 749,
+          "state_logloss": 1.5541585410437098,
+          "state_brier": 0.6873986539881544,
+          "end_round_or_gtd_hits": 775,
+          "end_round_or_gtd_accuracy": 0.5081967213114754,
+          "families": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 932,
+              "accuracy": 0.6111475409836066,
+              "brier": 0.23181842367980257,
+              "logloss": 0.6556495100893479
+            },
+            "round_start": {
+              "n": 3358,
+              "pushes": 0,
+              "hits": 2286,
+              "accuracy": 0.680762358546754,
+              "brier": 0.20504254944362035,
+              "logloss": 0.5962238919037075
+            },
+            "totals": {
+              "n": 4879,
+              "pushes": 4,
+              "hits": 3523,
+              "accuracy": 0.7220741955318712,
+              "brier": 0.17907468566578746,
+              "logloss": 0.5317560430390365
+            }
+          },
+          "markets": {
+            "GTD": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 932,
+              "accuracy": 0.6111475409836066,
+              "brier": 0.23181842367980257,
+              "logloss": 0.6556495100893479
+            },
+            "OVER_0.5": {
+              "n": 1521,
+              "pushes": 4,
+              "hits": 1359,
+              "accuracy": 0.893491124260355,
+              "brier": 0.09200073280552863,
+              "logloss": 0.32245787608029247
+            },
+            "OVER_1.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1020,
+              "accuracy": 0.6688524590163935,
+              "brier": 0.20541082604737762,
+              "logloss": 0.5977419239497616
+            },
+            "OVER_2.5": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 939,
+              "accuracy": 0.6157377049180328,
+              "brier": 0.2307576958303342,
+              "logloss": 0.653284236219683
+            },
+            "OVER_3.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 103,
+              "accuracy": 0.6688311688311688,
+              "brier": 0.22768887510192842,
+              "logloss": 0.6472562441205195
+            },
+            "OVER_4.5": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 102,
+              "accuracy": 0.6623376623376623,
+              "brier": 0.2178648969932502,
+              "logloss": 0.6265386273790308
+            },
+            "ROUND_2_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 1120,
+              "accuracy": 0.7344262295081967,
+              "brier": 0.1816777723399328,
+              "logloss": 0.5435449010973926
+            },
+            "ROUND_3_STARTS": {
+              "n": 1525,
+              "pushes": 0,
+              "hits": 962,
+              "accuracy": 0.6308196721311475,
+              "brier": 0.2248235726756379,
+              "logloss": 0.6406458520480608
+            },
+            "ROUND_4_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 100,
+              "accuracy": 0.6493506493506493,
+              "brier": 0.22546991990177212,
+              "logloss": 0.6428008106771349
+            },
+            "ROUND_5_STARTS": {
+              "n": 154,
+              "pushes": 0,
+              "hits": 104,
+              "accuracy": 0.6753246753246753,
+              "brier": 0.22010365076661645,
+              "logloss": 0.6314130235165869
+            }
+          }
+        },
+        "infeasible_gtd_gt_dec": 0,
+        "mean_abs_gtd_dec_residual": 4.7175378357842715e-17
+      }
+    },
+    "comparisons": {
+      "method_anchor": {
+        "exact_delta": 0,
+        "exact_ci95": [
+          0,
+          0
+        ],
+        "method_logloss_delta": 0,
+        "method_brier_delta": 0,
+        "timing_state_logloss_delta": -0.00610077969068068,
+        "timing_state_brier_delta": -0.0035738087941753482,
+        "end_round_accuracy_delta": 0.003934426229508237,
+        "end_round_ci95": [
+          -0.006464124111182934,
+          0.013780207022938697
+        ],
+        "market_accuracy_delta": 0.001946322474902684,
+        "market_ci95": [
+          -0.004315748442462013,
+          0.00807905328007317
+        ]
+      },
+      "timing_anchor": {
+        "exact_delta": -0.00852459016393442,
+        "exact_ci95": [
+          -0.019595035924232528,
+          0.0013456057037594944
+        ],
+        "method_logloss_delta": 0.005730613684940655,
+        "method_brier_delta": 0.002585163450638861,
+        "timing_state_logloss_delta": 0,
+        "timing_state_brier_delta": 0,
+        "end_round_accuracy_delta": 0,
+        "end_round_ci95": [
+          0,
+          0
+        ],
+        "market_accuracy_delta": 0,
+        "market_ci95": [
+          0,
+          0
+        ]
+      },
+      "balanced": {
+        "exact_delta": -0.0006557377049180024,
+        "exact_ci95": [
+          -0.00849673202614379,
+          0.006717344220764948
+        ],
+        "method_logloss_delta": 0.001322270545622617,
+        "method_brier_delta": 0.0006301656438404413,
+        "timing_state_logloss_delta": -0.004542747666874458,
+        "timing_state_brier_delta": -0.002656319822836095,
+        "end_round_accuracy_delta": 0,
+        "end_round_ci95": [
+          -0.00777756301172749,
+          0.007134056559380262
+        ],
+        "market_accuracy_delta": 0.0008195041999590248,
+        "market_ci95": [
+          -0.003326120026288754,
+          0.004891757791018916
+        ]
+      }
+    },
+    "forecast_sha256": "c0657d15084c7029b3e3f3e05a579086d84740f9ff639838b223518c4156aaac",
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "Fixed early-decision rate and equal-logit blend chosen before run. Historical data repeatedly examined; model-based coherence may harm predictive accuracy. GTD is not identical to DEC; timing target is elapsed-time research definition not verified sportsbook settlement. No regional coverage expansion, no odds or prospective credit."
+  },
+  "decision": "Retain method_anchor as leading coherent research challenger: eliminates 790 infeasible GTD>DEC rows; preserves all winner and method probabilities; 19 additional correct binary timing markets; improves timing proper scores, accuracy interval includes zero. Timing anchor harms exact and SUB; balanced trades method quality for timing quality. No promotion, no prospective credit.",
+  "verification": "Successful job logs and artifact metadata verified; downstream must verify archive bytes and forecast hash.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
