@@ -1,0 +1,495 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_TIMING_VERIFIED_V1",
+  "date": "2026-12-18",
+  "run_id": 50200158947,
+  "job_id": 154819212721,
+  "artifacts": [
+    {
+      "id": 17183638300,
+      "name": "offseason-comprehensive-timing-v1",
+      "size_in_bytes": 2597068,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17183638300",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17183638300/zip",
+      "expired": false,
+      "created_at": "2026-12-18T01:28:00Z",
+      "expires_at": "2027-03-18T01:19:39Z",
+      "updated_at": "2026-12-18T01:28:00Z",
+      "digest": "sha256:8bccc2eacf248483830156726018410b39c57e505f597963878fd5c83060d1b2",
+      "workflow_run": {
+        "id": 50200158947,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "dcd3cbff6cbfd1892b8a3b0aee0fef04027d39e9"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_COMPREHENSIVE_TIMING_DISTRIBUTION_RESULT_V1",
+    "config_sha256": "810c7eab7f180ebc32b4fe4e1d2daf693e1cdf1c0173fe8c7eb1ab2bc537d27f",
+    "matrix_sha256": "341d8fc4cedd5967f40b38115f46e1430214a5e5f71908b82b9e317f0f037893",
+    "n": 2022,
+    "label_audit": {
+      "valid": 8528,
+      "full_decision": 4035,
+      "nonstandard_format": 70,
+      "half_round_tie": 20,
+      "early_decision": 10,
+      "full_time_nondecision": 1
+    },
+    "folds": {
+      "2023": {
+        "3": {
+          "train": 5926,
+          "inner_train": 5473,
+          "inner_validation": 453,
+          "test": 449
+        },
+        "5": {
+          "train": 580,
+          "inner_train": 530,
+          "inner_validation": 50,
+          "test": 48
+        }
+      },
+      "2024": {
+        "3": {
+          "train": 6375,
+          "inner_train": 5926,
+          "inner_validation": 449,
+          "test": 450
+        },
+        "5": {
+          "train": 628,
+          "inner_train": 580,
+          "inner_validation": 48,
+          "test": 55
+        }
+      },
+      "2025": {
+        "3": {
+          "train": 6825,
+          "inner_train": 6375,
+          "inner_validation": 450,
+          "test": 460
+        },
+        "5": {
+          "train": 683,
+          "inner_train": 628,
+          "inner_validation": 55,
+          "test": 51
+        }
+      },
+      "2026": {
+        "3": {
+          "train": 7285,
+          "inner_train": 6825,
+          "inner_validation": 460,
+          "test": 461
+        },
+        "5": {
+          "train": 734,
+          "inner_train": 683,
+          "inner_validation": 51,
+          "test": 48
+        }
+      }
+    },
+    "feature_counts": {
+      "compact_timing": 158,
+      "full_timing": 1144
+    },
+    "summary": {
+      "compact_timing": {
+        "n": 2022,
+        "state_hits": 990,
+        "state_logloss": 1.5600215886942257,
+        "state_brier": 0.6937893322404574,
+        "end_round_or_gtd_hits": 1015,
+        "end_round_or_gtd_accuracy": 0.5019782393669634,
+        "families": {
+          "GTD": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1216,
+            "accuracy": 0.6013847675568744,
+            "brier": 0.2357795974528684,
+            "logloss": 0.663869284173792
+          },
+          "round_start": {
+            "n": 4448,
+            "pushes": 0,
+            "hits": 3007,
+            "accuracy": 0.6760341726618705,
+            "brier": 0.2072946841848289,
+            "logloss": 0.6014794070154716
+          },
+          "totals": {
+            "n": 6466,
+            "pushes": 4,
+            "hits": 4649,
+            "accuracy": 0.7189916486235695,
+            "brier": 0.1820578596295922,
+            "logloss": 0.5393828728831827
+          }
+        },
+        "markets": {
+          "GTD": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1216,
+            "accuracy": 0.6013847675568744,
+            "brier": 0.2357795974528684,
+            "logloss": 0.663869284173792
+          },
+          "OVER_0.5": {
+            "n": 2018,
+            "pushes": 4,
+            "hits": 1793,
+            "accuracy": 0.8885034687809713,
+            "brier": 0.09608577424786974,
+            "logloss": 0.33465494709590415
+          },
+          "OVER_1.5": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1363,
+            "accuracy": 0.6740850642927795,
+            "brier": 0.20765668139786786,
+            "logloss": 0.6032049651753746
+          },
+          "OVER_2.5": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1229,
+            "accuracy": 0.6078140454995055,
+            "brier": 0.23384188050737717,
+            "logloss": 0.6598732735705873
+          },
+          "OVER_3.5": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 135,
+            "accuracy": 0.6683168316831684,
+            "brier": 0.22644856552141576,
+            "logloss": 0.6444424665715327
+          },
+          "OVER_4.5": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 129,
+            "accuracy": 0.6386138613861386,
+            "brier": 0.22194220556936076,
+            "logloss": 0.6346257219373266
+          },
+          "ROUND_2_STARTS": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1491,
+            "accuracy": 0.7373887240356083,
+            "brier": 0.18242255824977943,
+            "logloss": 0.5462007635188889
+          },
+          "ROUND_3_STARTS": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1249,
+            "accuracy": 0.6177052423343224,
+            "brier": 0.22885389619220942,
+            "logloss": 0.6492504275898711
+          },
+          "ROUND_4_STARTS": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 134,
+            "accuracy": 0.6633663366336634,
+            "brier": 0.22457914517037578,
+            "logloss": 0.6407510999837049
+          },
+          "ROUND_5_STARTS": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 133,
+            "accuracy": 0.6584158415841584,
+            "brier": 0.2231721636039689,
+            "logloss": 0.6373582761692926
+          }
+        }
+      },
+      "full_timing": {
+        "n": 2022,
+        "state_hits": 978,
+        "state_logloss": 1.5596705613283035,
+        "state_brier": 0.6940297679918511,
+        "end_round_or_gtd_hits": 1008,
+        "end_round_or_gtd_accuracy": 0.49851632047477745,
+        "families": {
+          "GTD": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1217,
+            "accuracy": 0.6018793273986153,
+            "brier": 0.2360057191212008,
+            "logloss": 0.6645778329583351
+          },
+          "round_start": {
+            "n": 4448,
+            "pushes": 0,
+            "hits": 2982,
+            "accuracy": 0.6704136690647482,
+            "brier": 0.2080483742427626,
+            "logloss": 0.6029267125389347
+          },
+          "totals": {
+            "n": 6466,
+            "pushes": 4,
+            "hits": 4621,
+            "accuracy": 0.714661305289205,
+            "brier": 0.182399106471366,
+            "logloss": 0.539363893780234
+          }
+        },
+        "markets": {
+          "GTD": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1217,
+            "accuracy": 0.6018793273986153,
+            "brier": 0.2360057191212008,
+            "logloss": 0.6645778329583351
+          },
+          "OVER_0.5": {
+            "n": 2018,
+            "pushes": 4,
+            "hits": 1793,
+            "accuracy": 0.8885034687809713,
+            "brier": 0.09591354361462485,
+            "logloss": 0.3323252884064001
+          },
+          "OVER_1.5": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1357,
+            "accuracy": 0.6711177052423343,
+            "brier": 0.20726168047825336,
+            "logloss": 0.6018222199088525
+          },
+          "OVER_2.5": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1216,
+            "accuracy": 0.6013847675568744,
+            "brier": 0.2340888669573849,
+            "logloss": 0.6604750167154378
+          },
+          "OVER_3.5": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 129,
+            "accuracy": 0.6386138613861386,
+            "brier": 0.23304983608926727,
+            "logloss": 0.6586544904407563
+          },
+          "OVER_4.5": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 126,
+            "accuracy": 0.6237623762376238,
+            "brier": 0.22946642388439129,
+            "logloss": 0.650897453740244
+          },
+          "ROUND_2_STARTS": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1492,
+            "accuracy": 0.7378832838773491,
+            "brier": 0.18229252515462419,
+            "logloss": 0.5454639253631127
+          },
+          "ROUND_3_STARTS": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1243,
+            "accuracy": 0.6147378832838774,
+            "brier": 0.22916913617919082,
+            "logloss": 0.6500109209889082
+          },
+          "ROUND_4_STARTS": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 126,
+            "accuracy": 0.6237623762376238,
+            "brier": 0.23074381672386457,
+            "logloss": 0.6539990911153911
+          },
+          "ROUND_5_STARTS": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 121,
+            "accuracy": 0.599009900990099,
+            "brier": 0.2317496952307594,
+            "logloss": 0.6557428794261689
+          }
+        }
+      },
+      "prevalence": {
+        "n": 2022,
+        "state_hits": 986,
+        "state_logloss": 1.5921212771371909,
+        "state_brier": 0.7123576936372994,
+        "end_round_or_gtd_hits": 986,
+        "end_round_or_gtd_accuracy": 0.4876360039564787,
+        "families": {
+          "GTD": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1036,
+            "accuracy": 0.5123639960435212,
+            "brier": 0.2507435736419997,
+            "logloss": 0.6947196827691029
+          },
+          "round_start": {
+            "n": 4448,
+            "pushes": 0,
+            "hits": 2861,
+            "accuracy": 0.6432104316546763,
+            "brier": 0.2212002102089383,
+            "logloss": 0.633195503825877
+          },
+          "totals": {
+            "n": 6466,
+            "pushes": 4,
+            "hits": 4446,
+            "accuracy": 0.6875966594494278,
+            "brier": 0.19338087282866143,
+            "logloss": 0.5665922866496453
+          }
+        },
+        "markets": {
+          "GTD": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1036,
+            "accuracy": 0.5123639960435212,
+            "brier": 0.2507435736419997,
+            "logloss": 0.6947196827691029
+          },
+          "OVER_0.5": {
+            "n": 2018,
+            "pushes": 4,
+            "hits": 1793,
+            "accuracy": 0.8885034687809713,
+            "brier": 0.09918189339057261,
+            "logloss": 0.3501078746928157
+          },
+          "OVER_1.5": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1361,
+            "accuracy": 0.6730959446092978,
+            "brier": 0.21995404789549075,
+            "logloss": 0.6317571172498276
+          },
+          "OVER_2.5": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1090,
+            "accuracy": 0.5390702274975272,
+            "brier": 0.24856703655937534,
+            "logloss": 0.6902779331120823
+          },
+          "OVER_3.5": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 95,
+            "accuracy": 0.47029702970297027,
+            "brier": 0.25419160829830384,
+            "logloss": 0.7015551199404579
+          },
+          "OVER_4.5": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 107,
+            "accuracy": 0.5297029702970297,
+            "brier": 0.2552243821977858,
+            "logloss": 0.7039555855779746
+          },
+          "ROUND_2_STARTS": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1496,
+            "accuracy": 0.7398615232443125,
+            "brier": 0.19210222815434969,
+            "logloss": 0.5722197047255422
+          },
+          "ROUND_3_STARTS": {
+            "n": 2022,
+            "pushes": 0,
+            "hits": 1170,
+            "accuracy": 0.5786350148367952,
+            "brier": 0.24376777249660275,
+            "logloss": 0.6806203338212149
+          },
+          "ROUND_4_STARTS": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 92,
+            "accuracy": 0.45544554455445546,
+            "brier": 0.2519764298838002,
+            "logloss": 0.6971022780590646
+          },
+          "ROUND_5_STARTS": {
+            "n": 202,
+            "pushes": 0,
+            "hits": 103,
+            "accuracy": 0.5099009900990099,
+            "brier": 0.25579284582477185,
+            "logloss": 0.704932588653597
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "compact_timing_vs_prevalence": {
+        "end_round_or_gtd_accuracy_gain": 0.014342235410484683,
+        "paired_ci95": [
+          0.0019791692909081437,
+          0.02652324530138915
+        ],
+        "state_logloss_delta": -0.03209968844296518,
+        "state_brier_delta": -0.018568361396842037
+      },
+      "full_timing_vs_compact_timing": {
+        "end_round_or_gtd_accuracy_gain": -0.0034619188921859445,
+        "paired_ci95": [
+          -0.013486091363200416,
+          0.005949429846306396
+        ],
+        "state_logloss_delta": -0.0003510273659221852,
+        "state_brier_delta": 0.00024043575139376383
+      },
+      "full_timing_vs_prevalence": {
+        "end_round_or_gtd_accuracy_gain": 0.010880316518298738,
+        "paired_ci95": [
+          0.0004957735425210623,
+          0.02103552654915772
+        ],
+        "state_logloss_delta": -0.032450715808887365,
+        "state_brier_delta": -0.018327925645448273
+      }
+    },
+    "files": {
+      "forecasts.csv": "52442d115d633cef7ad84142dc0b11b5613941eca7b8f233dd09a27677dbace5",
+      "market_forecasts.csv": "383cc17e1b3f12fb16b9e394948b1d4682a020b0c1b6099cfcc13cbfe06c4fbd",
+      "timing_labels.csv": "67daee9ce7d21e7b233d0c1f5d7110bcef99d24667f1afdf7d2a93f50afd1f24"
+    },
+    "monte_carlo_used": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "Later-vintage source, sparse exact midpoint states and five-round cohorts; small regularization grid, repeatedly examined outer years. Not comparable to original operational timing grades without exact matched source join. Binary market aggregation is correlated; no odds/units or prospective credit. Early technical decisions and boundary conventions differ from sportsbook rules. No production change."
+  },
+  "decision": "Retain compact and full duration-distribution challengers. Compact 1015/2022 exact elapsed-ending-round or GTD vs prevalence 986; positive paired interval. Full 1008, no reliable improvement versus compact, marginally lower state logloss and worse Brier. Compact binary 8872/12936 graded markets, correlated, four half-round ties excluded. Neither compared against matched native timing forecasts yet. Do not promote; no odds or settlement claim. 8528 valid historical fights, 70 excluded nonstandard; early technical decisions and full-time nonDEC treated separately.",
+  "verification": "Successful job logs and artifact metadata verified; downstream must verify archive bytes and files.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
