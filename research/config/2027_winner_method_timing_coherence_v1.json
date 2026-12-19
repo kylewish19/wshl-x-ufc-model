@@ -1,0 +1,23 @@
+{
+  "schema": "WSHLX_WINNER_METHOD_TIMING_COHERENCE_V1",
+  "registered_date": "2026-12-18",
+  "ensemble_receipt": "reports/model_health/2026-12-17_CHRONOLOGICAL_ENSEMBLE_VERIFIED.json",
+  "timing_receipt": "reports/model_health/2026-12-18_COMPREHENSIVE_TIMING_VERIFIED.json",
+  "outer_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "cohort": "Exact canonical fight_id, date, event, oriented fighter/opponent and scheduled format intersection; all valid timing fights, check joint method vs duration-state labels. No outcome-based exclusions.",
+  "early_decision": "Estimate P(non-GTD | DEC, format) from timing label archive strictly before outer calendar year, using (early+0.5)/(decisions+1). Explicit early decision allowance; full-time nonDEC remains non-GTD. No outcome data from current year for parameter.",
+  "arms": {
+    "raw": "Learned separate ensemble and compact timing kept independent",
+    "method_anchor": "Keep six-state probabilities, set timing GTD to P(DEC)*(1-e), preserve relative non-GTD timing probabilities",
+    "timing_anchor": "Target P(DEC)=min(GTD/(1-e),1-1e-9), preserve winner and KO/SUB odds within each side via common decision logit shift; adjust GTD if necessary to respect e",
+    "balanced": "Equal logit average of original P(DEC) and timing-implied decision probability; same projection and GTD relation"
+  },
+  "validation": "All variants preserve winner marginal; calibrated decision target via deterministic bisection; timing simplex and monotonicity; fighter reversal equivariance; GTD equals DEC*(1-e) in coherent variants; feasible joint exists with GTD only DEC. Report raw incompatibility and mismatch; no claim to estimate side-specific ending round. Compare joint winner/method exact, DC, SUB recall, logloss/Brier and timing state/market scores on matched cohort; paired event-cluster intervals. Primary balanced vs raw; no post-hoc alpha selection; no promotion.",
+  "limits": "Fixed early-decision rate and equal-logit blend chosen before run. Historical data repeatedly examined; model-based coherence may harm predictive accuracy. GTD is not identical to DEC; timing target is elapsed-time research definition not verified sportsbook settlement. No regional coverage expansion, no odds or prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
