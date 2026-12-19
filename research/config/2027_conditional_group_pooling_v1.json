@@ -1,0 +1,20 @@
+{
+  "schema": "WSHLX_CONDITIONAL_GROUP_POOLING_V1",
+  "date": "2026-12-19",
+  "protocol": "research/config/2027_offseason_matched_evaluation_protocol_v1.json",
+  "previous": "reports/model_health/2026-12-19_SEASON_LEDGER_AND_RESEARCH_VERIFIED.json",
+  "hypothesis": "The relative frequency of finish types may differ by weight class and scheduled length after conditioning on existing forecasts. Partially pooled adjustments may improve specific method predictions while preserving each side's win probability.",
+  "source": "Reuse only the exact hash-checked learned_separate OOF and static label joins in 2027_conditional_matchup_residual_v1. Use explicit dv_class indicators and scheduled format. No interaction products as predictors. Base 384/1051, 696 winners, 606 DC, 16 exact SUB on already examined data.",
+  "population": "Paired 2025 and 2026. Fit on 2024 OOF for 2025, then 2024–25 OOF for 2026. One observed winner per fight in training. Include sparse and unknown division rows. No future-year parameter fitting or model changes.",
+  "arms": [
+    "unchanged",
+    "pooled",
+    "format",
+    "division",
+    "additive"
+  ],
+  "model": "Apply conditional softmax with archived log probabilities as offsets. Fit a common three-class intercept (SD 0.25) in every nonbaseline arm plus independent 3R/5R and/or known division intercepts (SD 0.20). Zero group effect for unknown or unseen groups. Fix penalties to one half sum of squared coefficients divided by prior variances, no tuning. Same correction for either fighter, fixed winner and timing. Apply winner-first selection and native DC.",
+  "checks": "Verify side reversal, identical marginal winners and matching source counts. Compare each arm against unchanged on all 8 screens and report paired year-stratified event bootstrap (2000, seed 20271215) against unchanged and pooled. Include scores, KO/SUB/DEC precision and recall, top 2 through 5 and perfect cards for 11 to 14 matched fights, format, division, sparse, year. All results exploratory. No promotion.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
