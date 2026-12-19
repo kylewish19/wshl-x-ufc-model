@@ -1,0 +1,85 @@
+{
+  "schema": "WSHLX_2027_LEDGER_POLICY_V1",
+  "registered_date": "2026-12-18",
+  "status": "isolated implementation and rehearsal, pending live provenance",
+  "directive": "research/config/2027_pick_tracking_fanduel_timing_rules_v1.json",
+  "directive_sha256": "29a0614db747c302230f49944781ff6fd321f8c31e22dd6a2cfffea0c59a638f",
+  "season": 2027,
+  "season_by": "event_date",
+  "book": "FanDuel",
+  "jurisdiction": "VA",
+  "rules_url": "https://policies.fanduel.com/SB/VA/2026-10-15T12-42-58.html",
+  "rules_checked": "2026-12-18",
+  "journal": {
+    "schema": "WSHLX_SEASON_JOURNAL_V1",
+    "layers": [
+      "STAGE_A",
+      "CARD",
+      "SNAPSHOT",
+      "ISSUE",
+      "TAG",
+      "OFFICIAL",
+      "TICKET",
+      "RESULT",
+      "SETTLE"
+    ],
+    "integrity": "SQLite inserts only, unique natural keys, SHA-256 of canonical payload, key, sequence and previous digest. Pin each exported head independently. Append corrections with source, time, reason and prior digest. Never delete locks or tickets.",
+    "partitions": [
+      "FIXTURE",
+      "LIVE"
+    ],
+    "selection_id": "SHA256 of event, freeze, canonical bout, category and exact normalized spec. Separate ticket ID for actual stakes.",
+    "required_slots": [
+      "winner",
+      "winner_method",
+      "timing"
+    ],
+    "scope": "Final full card, all issued including additional and superseded, official subset, reported actual tickets. Diagnostic forecasts and parlay legs have no automatic stake.",
+    "lock": "Event ID, date, first fight UTC, publication UTC, inputs, model and config hashes, fighter IDs, names, scheduled rounds and native forecasts. Replace only with explicit pre-start superseding version, never rewrite.",
+    "quote_fields": [
+      "candidate_id",
+      "event_id",
+      "bout_id",
+      "fighter_a",
+      "fighter_b",
+      "scheduled_rounds",
+      "stage_a_sha256",
+      "sportsbook",
+      "market_spec",
+      "american_odds",
+      "quoted_at_utc",
+      "source_reference",
+      "source_sha256",
+      "status",
+      "verified",
+      "scope"
+    ],
+    "quote_window": "Use the complete current board. Preserve its raw inputs. Only open, verified, exact quotes at or after publication through Stage B lock, before first fight. 72h maximum Stage A lead from existing publication receipt. Latest update per exact outcome wins, conflicting quotes at same timestamp rejected, no fallback to withdrawn prices. No cross-board carryover."
+  },
+  "proposed_defaults_not_user_confirmed": {
+    "hypothetical_units": "1",
+    "ranking": "probability_then_ev",
+    "research_alternative": "ev_then_probability",
+    "tie_break": "canonical market spec then candidate ID",
+    "formula": "Expected net per unit = success probability * profit multiplier minus failure probability. No minimum EV. Rank eligible quoted sides only. Unpriced winner and exact method still count toward accuracy. UNAVAILABLE timing is a slot only."
+  },
+  "settlement": {
+    "rule": "Check applicable FanDuel rules and ticket evidence before live use. Listed ordinary KO/TKO, SUB, DEC only. Technical decision counts as DEC. Total under includes exact 2:30. GTD requires all scheduled rounds completed. Round starts require a referee signal. Frozen legacy timing probabilities remain estimates. Use separate midpoint mass only when available.",
+    "exceptions": "Substitutions and confirmed void cancellations void. Draw voids two-way ML, method depends on offered draw. DQ and NC void standard method. NC timing needs confirmation of already determined outcomes. Format changes preserve ML only. Other ambiguity stays pending for supported manual settlement. Parlays require ticket settlement, preserve revised verified payout.",
+    "arithmetic": "Exact rational from decimal strings. No money for unpriced or pending picks. Risk for ROI = priced wins plus losses. Show returned units and total staked including refunded pushes/voids separately. Win rate = W/(W+L). Never add official to full card or actual to hypothetical."
+  },
+  "official": "Keep existing two_tier_card decisions only. No automatic approval, no new price gates. Explicit actual tickets require independently reported odds and units.",
+  "fixture_cases": [
+    "archived Stage A, O1.5 unavailable, only O/U2.5 offered",
+    "GTD only",
+    "round start only",
+    "unsupported line",
+    "empty board",
+    "withdrawn, duplicate, stale, wrong side, wrong format, cross-book and after-start quotes",
+    "13 fights, 39 slots",
+    "missing prices, both odds signs, canceled fight, draw, NC, correction, push, void, parlay and changed price",
+    "debuts, aliases, fresh history, regional controls, replacement and weigh-in revision"
+  ],
+  "production_changes": false,
+  "prospective_credit": 0
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "WSHLX_EXACT_DECISION_STUDY_V1",
+  "registered_date": "2026-12-18",
+  "protocol": "research/config/2027_offseason_matched_evaluation_protocol_v1.json",
+  "hypothesis": "Maximum of six joint probabilities may improve exact accuracy when the largest cell belongs to the ML underdog. Check whether the trade in winner and submission performance is acceptable.",
+  "archive_id": 17181833688,
+  "archive_sha256": "66ea68d4a3c2e47ebe2a3a261c49fcec37f2d7e61176960d4b247d224a43d557",
+  "receipt": "reports/model_health/2026-12-17_CHRONOLOGICAL_ENSEMBLE_VERIFIED.json",
+  "arm": "learned_separate",
+  "population": "All 1562 paired 2024-26 rolling historical predictions. No refit, tuning or new odds. Reproduce baseline first.",
+  "rules": [
+    "Winner-first per archived scorer. Preserve ML, conditional method choice and DC.",
+    "Largest of six cells in archived order, first index on ties. Use that side to assess winner and DC tradeoffs. Same forecasts and proper scores. No production selection changes."
+  ],
+  "report": "All 8 screens and paired event bootstrap by year, 2000 draws seed 20271215. Year, format, disagreements and missed SUB/KO breakdown by wrong winner vs correct winner wrong method, per-method precision and recall, raw chosen joint top 2 through 5 and perfect cards among 11-14 decisive fights.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
