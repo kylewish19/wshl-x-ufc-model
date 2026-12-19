@@ -1,0 +1,21 @@
+{
+  "schema": "WSHLX_MATCHED_NATIVE_TIMING_V1",
+  "registered_date": "2026-12-18",
+  "receipt": "reports/model_health/2026-12-18_COMPREHENSIVE_TIMING_VERIFIED.json",
+  "native_path": "data/unified/historical_oof/timing_oof.csv",
+  "native_git_blob": "8b8f5185c73f17655a97d89a60f29c6c372ebf55",
+  "cohort": "Exact calendar date, event, both fighter names unordered, scheduled format and normalized binary market key. Only 2023–26 intersection. No fuzzy match. Exclude canonical research pushes; retain and report historical target disagreement, grade all against canonical timing label; separate agreement-only sensitivity, not primary. No substitution of missing native market rows.",
+  "arms": [
+    "prevalence",
+    "compact_timing",
+    "full_timing",
+    "current_style",
+    "historical",
+    "unified_fixed"
+  ],
+  "unified": "Archived current/historical timing market logit pool at historical weight .75, not live hazard-based Unified or frozen Stage A. Current_style reconstruction not operational Reference freeze.",
+  "metrics": "Matched W-L, accuracy, binary Brier and logloss; family, market, format, year; paired event-cluster CI across all market rows preserving correlations; match coverage and disagreement audit. No prices or units.",
+  "limits": "Historical reconstructed predictions only, overlapping examined cohort. Strict research settlement definitions, not verified FanDuel rules. No exact-round native comparison where absent. No promotion or prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
