@@ -9,7 +9,7 @@ import json
 import re
 import zipfile
 
-from .season_markets import (check, digest, evidence, fingerprint, odds_blind, reference_rows,
+from .season_markets import (ROOT, check, digest, evidence, fingerprint, odds_blind, reference_rows,
                              text, utc, validate_stage)
 
 REPO = "kylewish19/wshl-x-ufc-model"
@@ -96,14 +96,28 @@ def lineup(data):
 
 
 def published_panel(raw_bytes, stage_bytes, inputs, published_at_utc):
+    return normalize_panel(raw_bytes,stage_bytes,inputs,published_at_utc,fixture=False)
+
+
+def normalize_panel(raw_bytes, stage_bytes, inputs, published_at_utc, *, fixture):
     """Normalize the frozen Reference choice without promoting an attached shadow."""
     profiles, matches = lineup(inputs)
     final, raw = json.loads(stage_bytes), json.loads(raw_bytes)
     check(all(inputs[k] == final[k] for k in ("event", "event_date", "first_fight_utc")),
           "card / schedule mismatch")
-    check(final["run_kind"] == "OFFICIAL_STAGE_A" and final["bet_authorized"] is False
-          and inputs["scope"] == "LIVE" and not inputs["event"].upper().startswith("SYNTHETIC"),
-          "live operational source required")
+    scope = "FIXTURE" if fixture else "LIVE"
+    check(final["run_kind"] == ("FIXTURE_STAGE_A" if fixture else "OFFICIAL_STAGE_A")
+          and final["bet_authorized"] is False and inputs["scope"] == scope
+          and (fixture or not inputs["event"].upper().startswith("SYNTHETIC")), "publication scope")
+    if "schema" in raw or "schema" in final:
+        reg = (ROOT/"research/config/2027_manual_stage_a_v1.json").read_bytes()
+        check(raw["schema"] == "WSHLX_MANUAL_NATIVE_2027_V1"
+              and final["schema"] == "WSHLX_MANUAL_STAGE_A_2027_V1"
+              and raw["mode"] == "legacy" and raw["scope"] == final["scope"] == scope
+              and raw["registration_sha256"] == digest(reg)
+              and raw["bet_authorized"] is False and raw["model_hashes"] == json.loads(reg)["model_hashes"]
+              and final["review"]["input_manifest_sha256"] == digest(inputs), "unregistered publication")
+        odds_blind([raw, final])
     check(utc(inputs["as_of_utc"]) <= utc(final["frozen_at_utc"]), "input postdates freeze")
     check(final["history_through"] == raw["history_through"] == inputs["history"]["history_through"]
           and raw["dataset_hashes"] == inputs["history"]["files"], "wrong inference history")
@@ -113,11 +127,13 @@ def published_panel(raw_bytes, stage_bytes, inputs, published_at_utc):
         check([f["id_a"], f["id_b"], f["scheduled_rounds"], f["native"]["final"]["weight_class"]]
               == [x, y, n, wc], "identity or format mismatch")
         for side, fid in (("a", x), ("b", y)):
-            check(f[side] == profiles[fid]["name"] and
-                  f["native"]["final"]["evidence_density"][side+"_prior_ufc_bouts"]
-                  == profiles[fid]["prior_ufc_bouts"], "profile or prior count mismatch")
-        check(f["posture"] in ("PASS", "LEAN", "PLAY"), "unknown posture")
-    return validate_stage(dict(schema="WSHLX_2027_FROZEN_INPUT_V1", scope="LIVE",
+            performance = f["native"]["final"]["evidence_density"][side+"_prior_ufc_bouts"]
+            total = f["native"]["raw"].get("verified_ufc_counts", {}).get(side, performance)
+            check(f[side] == profiles[fid]["name"] and type(performance) is int
+                  and 0 <= performance <= total == profiles[fid]["prior_ufc_bouts"],
+                  "profile or prior count mismatch")
+        check(f["posture"] in ("PASS", "LEAN", "SIDE"), "unknown posture")
+    return validate_stage(dict(schema="WSHLX_2027_FROZEN_INPUT_V1", scope=scope,
         event_id=inputs["event_id"], event=final["event"], event_date=final["event_date"],
         frozen_at_utc=final["frozen_at_utc"], published_at_utc=published_at_utc,
         first_fight_utc=final["first_fight_utc"], history_through=raw["history_through"],
@@ -157,3 +173,11 @@ def authenticate_panel(a, proof):
     observed = verified_publication(proof["archive"], proof["run"], proof["artifact"],
                                     datetime.now(timezone.utc))
     check(digest(observed) == digest(a), "not the published forecast")
+    reg = (ROOT/"research/config/2027_manual_stage_a_v1.json").read_bytes()
+    check(a["config_sha256"] == digest(reg) and a["model_sha256"] == digest(json.loads(reg)["model_hashes"]),
+          "wrong operational panel")
+    with zipfile.ZipFile(BytesIO(proof["archive"])) as z:
+        raw = json.loads(z.read("stage_a_model_raw_three_view.json"))
+        lock = json.loads(z.read("stage_a_final_selection.json"))
+    check(raw.get("schema") == "WSHLX_MANUAL_NATIVE_2027_V1"
+          and lock.get("schema") == "WSHLX_MANUAL_STAGE_A_2027_V1", "unregistered live archive")

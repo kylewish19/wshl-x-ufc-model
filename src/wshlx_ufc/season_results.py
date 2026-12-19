@@ -151,3 +151,22 @@ def diagnostics(rows):
                            perfect_cards=sum(all(c) for c in scored))
     return dict(decisive=len(judged), methods=by_method, top=top,
                 method_only_correct=sum(r["result"]["method"] == r["method_only"] for r in judged))
+
+def forecast_accuracy(rows):
+    """Results of frozen forecasts, independent of prices, refunds or settlement overrides."""
+    scored = [r for r in rows if r["result"] and r["result"]["status"] == "DECISIVE"
+              and r["scheduled_rounds"] == r["result"]["scheduled_rounds"] and r["market_spec"]]
+    def measure(group):
+        stats = Counter(grade(r["market_spec"], r["scheduled_rounds"], r["result"]) for r in group)
+        n = stats["W"] + stats["L"]
+        return dict(graded=n, correct=stats["W"], incorrect=stats["L"],
+                    pending_evidence=stats["PENDING"], accuracy=ratio(stats["W"], n))
+    result = {}
+    for category in ("winner", "winner_method", "timing"):
+        group = [r for r in scored if r["category"] == category]
+        result[category] = measure(group)
+    exact = [r for r in scored if r["category"] == "winner_method"]
+    n = len(exact)
+    hits = sum(r["result"]["method"] == r["method_only"] for r in exact)
+    result["method_only"] = dict(graded=n, correct=hits, incorrect=n-hits, accuracy=ratio(hits, n))
+    return result

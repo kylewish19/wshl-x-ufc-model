@@ -116,12 +116,14 @@ def validate_stage(a):
         check(f["winner"] in ("a", "b") and f["method"] in METHODS and f["method_only"] in METHODS,
               "invalid frozen picks")
         for k in ("winner_p", "exact_p"):
+            check(type(f[k]) in (float, int), "numeric probability required")
             probability(f[k])
         text(f["model"])
         text(f["version"])
         check(f["components"] and f["exact_p"] <= f["winner_p"] + 1e-8, "inconsistent Stage A")
         for entry in f["timing"].values():
             check(set(entry) == {"yes", "no", "push"} and
+                  all(type(z) in (float, int) for z in entry.values()) and
                   abs(sum(probability(p) for p in entry.values()) - 1) < 1e-7, "timing mass")
     return a
 
@@ -339,7 +341,7 @@ def gate(a, card, issued, reviews, at):
         p = by_id[pid]
         f = fights[p["bout_id"]]
         q = p["quote"]
-        check(q and p["probability"] is not None and f["posture"] in ("LEAN","PLAY"), "unapproved source")
+        check(q and p["probability"] is not None and f["posture"] in ("SIDE", "LEAN"), "unapproved source")
         if a["scope"] == "LIVE":
             native = f["native"]["final"]
             check(min(native["evidence_density"][s+"_prior_ufc_bouts"] for s in ("a","b")) >= 2,

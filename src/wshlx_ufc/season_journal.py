@@ -4,11 +4,14 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import sqlite3
+import os
+from tempfile import TemporaryDirectory
 
 from .season_markets import (POLICY, TIMING, board, check, digest, encode, evidence, full_card,
                              gate, market, policy_hash, probability, profit, selection, text,
                              utc, validate_stage)
-from .season_results import (OUTCOMES, breakdown, cash, diagnostics, grade, units, validate_result)
+from .season_results import (OUTCOMES, breakdown, cash, diagnostics, grade, units, validate_result,
+                             forecast_accuracy)
 
 SCHEMA = POLICY["journal"]["schema"]
 ZERO = "0"*64
@@ -69,12 +72,13 @@ def _correction(entries, kind, field, data, prior, reason):
 
 class Season:
     """Every operation verifies history and commits one atomic transaction."""
-    def __init__(self, path, scope):
+    def __init__(self, path, scope, *, expected_head=None):
         self.path = Path(path).resolve()
         check(scope in ("FIXTURE", "LIVE"), "specify FIXTURE or LIVE")
         self.scope = scope
+        self.expected_head = expected_head
         # No implicit creation on a typo when reopening a season.
-        self.entries()
+        self.entries(expected_head)
 
     @classmethod
     def create(cls, path, scope, *, hypothetical_units=None):
@@ -102,6 +106,35 @@ class Season:
                          jurisdiction="VA", actual_stakes_assumed=False))
         return cls(path, scope)
 
+    @classmethod
+    def restore(cls, path, scope, archive, *, pinned_head):
+        """Rebuild a private export into a NEW file only, against a separately retained head."""
+        target = Path(path)
+        check(not target.exists(), "destination exists")
+        data = Path(archive).read_bytes()
+        lines = data.splitlines(keepends=True)
+        check(len(lines) >= 2, "incomplete journal")
+        rows = [json.loads(line) for line in lines]
+        check(rows[-1]["sha256"] == pinned_head, "unexpected export head")
+        for line, row in zip(lines, rows, strict=True):
+            check(line == (encode(row)+"\n").encode(), "noncanonical export")
+        # A hard link publishes atomically and cannot replace an existing journal.
+        with TemporaryDirectory(dir=target.parent) as tmp:
+            rebuilt = cls.create(Path(tmp)/"recovered.sqlite", scope,
+                                 hypothetical_units=rows[1]["data"]["hypothetical_units"])
+            with closing(rebuilt._connect()) as db, db:
+                verified = _read(db, scope)
+                check(verified == rows[:2], "wrong scope, season or terms")
+                for row in rows[2:]:
+                    check(row["kind"] in POLICY["journal"]["layers"], "unknown action")
+                    computed = _append(db, verified, row["key"], row["kind"], row["data"])
+                    check(computed == row["sha256"], "changed record")
+                    verified.append(row)
+                check(_read(db, scope) == rows, "invalid chain")
+            rebuilt.report(pinned_head)
+            os.link(rebuilt.path, target)
+        return cls(target, scope)
+
     def _connect(self):
         return sqlite3.connect(self.path.as_uri()+"?mode=rw", uri=True, timeout=30)
 
@@ -113,9 +146,9 @@ class Season:
             check(rows[-1]["sha256"] == pinned_head, "journal head mismatch")
         return rows
 
-    def export(self, path):
-        rows = self.entries()
-        with Path(path).open("xb") as out:
+    def export(self, path, pinned_head=None):
+        rows = self.entries(pinned_head)
+        with os.fdopen(os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), "wb") as out:
             for row in rows:
                 out.write((encode(row)+"\n").encode())
         return rows[-1]["sha256"]
@@ -128,6 +161,8 @@ class Season:
         with closing(self._connect()) as db, db:
             db.execute("BEGIN IMMEDIATE")
             rows = _read(db, self.scope)
+            if self.expected_head is not None:
+                check(rows[-1]["sha256"] == self.expected_head, "journal changed since verification")
             prior = next((e for e in rows if e["key"] == key), None)
             if prior:
                 check(prior["data"]["request_sha256"] == request_hash, "immutable command conflict")
@@ -183,15 +218,19 @@ class Season:
                   if e["data"].get("freeze") == freeze and "at" in e["data"]), "out of order")
         return a
 
-    def card(self, freeze, quotes, at, *, ranking="probability_then_ev"):
+    def card(self, freeze, quotes, at, *, ranking="probability_then_ev", transcription=None):
         def add(rows, req):
             a = self._pre(rows, freeze, at, require_card=False)
             priced = full_card(a, req["quotes"], at, ranking)
+            if "transcription" in req:
+                priced["transcription"] = req["transcription"]
             return dict(freeze=freeze, at=at, **priced)
-        return self._write("CARD", freeze, dict(quotes=sorted(quotes, key=encode),
-                                                at=at, ranking=ranking), add)
+        request = dict(quotes=sorted(quotes, key=encode), at=at, ranking=ranking)
+        if transcription is not None:
+            request["transcription"] = transcription
+        return self._write("CARD", freeze, request, add)
 
-    def snapshot(self, freeze, quotes, at):
+    def snapshot(self, freeze, quotes, at, *, transcription=None):
         def add(rows, req):
             a = self._pre(rows, freeze, at)
             board(a, req["quotes"], at)
@@ -200,7 +239,11 @@ class Season:
                   utc(q["quoted_at_utc"]) >= utc(prev["data"]["at"]) for q in req["quotes"]),
                   "stale snapshot")
             return dict(**req, board_sha256=digest(req["quotes"]))
-        return self._write("SNAPSHOT", [freeze, at], dict(freeze=freeze, quotes=quotes, at=at), add)
+        quotes = sorted(quotes, key=encode)
+        request = dict(freeze=freeze, quotes=quotes, at=at)
+        if transcription is not None:
+            request["transcription"] = transcription
+        return self._write("SNAPSHOT", [freeze, at], request, add)
 
     def issue(self, freeze, bout_id, spec, at, *, model, version, p=None, quote=None, legs=None):
         """Additional selection only. Parlay legs are pick IDs, never extra unit rows."""
@@ -216,6 +259,8 @@ class Season:
             issued = _issued(rows, freeze)
             check(not any(x["bout_id"] == bout_id and x["market_spec"] == spec and
                           x.get("legs", []) == legs for x in issued), "duplicate pick, use a tag")
+            if quote is not None:
+                check(isinstance(quote, dict) and quote, "invalid supplemental quote")
             if p is not None:
                 probability(p)
             if legs:
@@ -230,6 +275,15 @@ class Season:
                 market(spec, f["scheduled_rounds"])
                 if quote:
                     offers, _ = board(a, [quote], at)
+                    prev = _latest(rows, "SNAPSHOT", "freeze", freeze) or _latest(rows, "CARD", "freeze", freeze)
+                    if utc(quote["quoted_at_utc"]) <= utc(prev["data"]["at"]):
+                        offered, _ = board(a, prev["data"]["quotes"], prev["data"]["at"])
+                        check(offered.get((bout_id, encode(spec))) == offers.get((bout_id, encode(spec)))
+                              or (not _latest(rows, "SNAPSHOT", "freeze", freeze)
+                                  and (bout_id, encode(spec)) not in offered
+                                  and not any(q["bout_id"] == bout_id and q["market_spec"] == spec
+                                              for q in prev["data"]["quotes"])),
+                              "stale or withdrawn supplemental price")
                     check((bout_id, encode(spec)) in offers, "price mismatch")
                 check(spec["kind"] not in TIMING or quote, "unquoted timing")
                 category = "extra_" + spec["kind"]
@@ -349,6 +403,7 @@ def project(entries):
     active = {a["event_id"]: key for key, a in stages.items()}
     results, decisions, approvals, tags = {}, {}, {}, {}
     tickets, picks, primary = [], {}, []
+    recommended = {}
     for e in entries:
         k, d = e["kind"], e["data"]
         if k == "RESULT":
@@ -359,6 +414,7 @@ def project(entries):
             for group in d["gate"]["selected"].values():
                 for p in group:
                     approvals[p["candidate_id"]] = p["tier"]
+                    recommended[p["candidate_id"]] = str(p["stake_units"])
         if k == "TAG":
             tags.setdefault(d["pick_id"], []).append(d["label"])
         if k == "TICKET":
@@ -408,10 +464,17 @@ def project(entries):
     issued = [r for r in all_rows.values() if r["market_spec"]]
     actual = [display(t["pick_id"], t) for t in tickets]
     approved = [all_rows[p] for p in approvals]
+    suggested = []
+    for row in approved:
+        stake = recommended[row["pick_id"]]
+        money = cash(row["outcome"], row["american_odds"], stake)
+        suggested.append(dict(row, stake=stake, units={k:str(v) for k,v in money.items()} if money else None))
     return dict(schema="WSHLX_2027_SEASON_REPORT_V1", season=2027, scope=entries[0]["data"]["scope"],
                 head=entries[-1]["sha256"], entries=len(entries), terms=entries[1]["data"],
                 unique_issued=len(issued), full_card=breakdown(current), all_issued=breakdown(issued),
-                official=breakdown(approved), actual=breakdown(actual), diagnostic=diagnostics(current),
+                official=breakdown(approved), official_recommended_stakes=breakdown(suggested),
+                recommendation_audit=suggested, actual=breakdown(actual), diagnostic=diagnostics(current),
+                forecast_accuracy=forecast_accuracy(current),
                 audit=list(all_rows.values()), ticket_audit=actual,
                 freezes={k:{n:a[n] for n in ("event_id","frozen_at_utc","published_at_utc","first_fight_utc",
                        "history_through","source_sha256","config_sha256","model_sha256","forecast_sha256")}
