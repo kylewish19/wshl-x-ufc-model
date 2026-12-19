@@ -1,0 +1,48 @@
+name: UFC strike style end-to-end contract
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-strike-style-contract.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: edfdf81146143477cd05adfd0f29df86cb6bed5c
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "scikit-learn==1.9.1"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - uses: actions/download-artifact@v4
+        with:
+          name: strike-style-dec05-research-heads
+          run-id: '48423462703'
+          github-token: ${{ github.token }}
+          path: /tmp/heads
+      - run: pytest -q tests/test_strike_style_grade.py tests/test_strike_position_style.py
+      - run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-12-06-1926/canon.db
+          echo '3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff  /tmp/canon.db' | sha256sum -c -
+      - run: python tools/smoke_strike_style_contract.py --dataset /tmp/history --heads /tmp/heads --db /tmp/canon.db --output /tmp/query/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strike-style-contract-smoke
+          path: /tmp/query/report.json
+          if-no-files-found: error
+          overwrite: false

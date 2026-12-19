@@ -1,0 +1,265 @@
+{
+  "schema": "WSHLX_OFFSEASON_GRAPPLING_ABLATION_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49670131299,
+  "job_id": 152991710862,
+  "artifacts": [
+    {
+      "id": 16940833899,
+      "name": "offseason-grappling-count-ablation",
+      "size_in_bytes": 4218,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16940833899",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16940833899/zip",
+      "expired": false,
+      "created_at": "2026-12-15T23:06:59Z",
+      "expires_at": "2027-03-15T23:05:34Z",
+      "updated_at": "2026-12-15T23:06:59Z",
+      "digest": "sha256:6f5b9f9b3ffd0d202fdd19dd7c72264d223938fd52ab4aae04b71427b8631d8f",
+      "workflow_run": {
+        "id": 49670131299,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "2a73d0478af7f257d21985b2948a707722e0e651"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_OPPONENT_GRAPPLING_COUNT_ABLATION_RESULT_V1",
+    "registered_config_sha256": "a571f80dd65527f7554f97dd441e6b3395ab41d16127348a0444c68b101bfff0",
+    "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "source_coverage": {
+      "unmeasured_bouts": 4,
+      "measured_bouts": 8768
+    },
+    "feature_counts": {
+      "base_linear": 95,
+      "raw_exposure": 124,
+      "adjusted_counts": 134
+    },
+    "n": 2570,
+    "summary": {
+      "base_linear": {
+        "n": 2570,
+        "exact_hits": 823,
+        "accuracy": 0.32023346303501943,
+        "logloss": 1.6424555759303865,
+        "brier": 0.7777328677390926,
+        "winner_hits": 1568,
+        "winner_logloss": 0.6574546207988107,
+        "dc_hits": 1303,
+        "method_hits": 1324,
+        "methods": {
+          "KO_TKO": {
+            "actual": 859,
+            "predicted": 641,
+            "recall": 0.359720605355064,
+            "precision": 0.48205928237129486,
+            "exact_hits": 241,
+            "exact_recall": 0.28055878928987193
+          },
+          "SUB": {
+            "actual": 464,
+            "predicted": 46,
+            "recall": 0.03879310344827586,
+            "precision": 0.391304347826087,
+            "exact_hits": 36,
+            "exact_recall": 0.07758620689655173
+          },
+          "DEC": {
+            "actual": 1247,
+            "predicted": 1883,
+            "recall": 0.7995188452285485,
+            "precision": 0.52947424322889,
+            "exact_hits": 546,
+            "exact_recall": 0.43785084202085006
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 192,
+            "picks": 384,
+            "hits": 165,
+            "perfect_cards": 36
+          },
+          "3": {
+            "cards": 192,
+            "picks": 576,
+            "hits": 238,
+            "perfect_cards": 14
+          },
+          "5": {
+            "cards": 192,
+            "picks": 960,
+            "hits": 383,
+            "perfect_cards": 2
+          }
+        }
+      },
+      "raw_exposure": {
+        "n": 2570,
+        "exact_hits": 829,
+        "accuracy": 0.322568093385214,
+        "logloss": 1.6388330695034212,
+        "brier": 0.7767027900912943,
+        "winner_hits": 1568,
+        "winner_logloss": 0.6574546207988107,
+        "dc_hits": 1306,
+        "method_hits": 1318,
+        "methods": {
+          "KO_TKO": {
+            "actual": 859,
+            "predicted": 620,
+            "recall": 0.3480791618160652,
+            "precision": 0.482258064516129,
+            "exact_hits": 233,
+            "exact_recall": 0.2712456344586729
+          },
+          "SUB": {
+            "actual": 464,
+            "predicted": 50,
+            "recall": 0.02586206896551724,
+            "precision": 0.24,
+            "exact_hits": 35,
+            "exact_recall": 0.07543103448275862
+          },
+          "DEC": {
+            "actual": 1247,
+            "predicted": 1900,
+            "recall": 0.8075380914194066,
+            "precision": 0.53,
+            "exact_hits": 561,
+            "exact_recall": 0.4498797113071371
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 192,
+            "picks": 384,
+            "hits": 167,
+            "perfect_cards": 38
+          },
+          "3": {
+            "cards": 192,
+            "picks": 576,
+            "hits": 243,
+            "perfect_cards": 12
+          },
+          "5": {
+            "cards": 192,
+            "picks": 960,
+            "hits": 359,
+            "perfect_cards": 2
+          }
+        }
+      },
+      "adjusted_counts": {
+        "n": 2570,
+        "exact_hits": 835,
+        "accuracy": 0.32490272373540857,
+        "logloss": 1.6382777554482773,
+        "brier": 0.7766042220266894,
+        "winner_hits": 1568,
+        "winner_logloss": 0.6574546207988107,
+        "dc_hits": 1313,
+        "method_hits": 1325,
+        "methods": {
+          "KO_TKO": {
+            "actual": 859,
+            "predicted": 634,
+            "recall": 0.3573923166472643,
+            "precision": 0.4842271293375394,
+            "exact_hits": 234,
+            "exact_recall": 0.2724097788125728
+          },
+          "SUB": {
+            "actual": 464,
+            "predicted": 47,
+            "recall": 0.02586206896551724,
+            "precision": 0.2553191489361702,
+            "exact_hits": 37,
+            "exact_recall": 0.07974137931034483
+          },
+          "DEC": {
+            "actual": 1247,
+            "predicted": 1889,
+            "recall": 0.8067361668003208,
+            "precision": 0.532556908417152,
+            "exact_hits": 564,
+            "exact_recall": 0.45228548516439454
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 192,
+            "picks": 384,
+            "hits": 164,
+            "perfect_cards": 37
+          },
+          "3": {
+            "cards": 192,
+            "picks": 576,
+            "hits": 239,
+            "perfect_cards": 13
+          },
+          "5": {
+            "cards": 192,
+            "picks": 960,
+            "hits": 358,
+            "perfect_cards": 1
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "base_linear": {
+        "exact_gain": 0.004669260700389144,
+        "paired_ci95": [
+          -0.0027051327260995484,
+          0.012471136555983295
+        ],
+        "logloss_delta": -0.00417782048210924,
+        "brier_delta": -0.0011286457124031202,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": true,
+          "brier": true,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": true,
+          "double_chance": true
+        },
+        "passed": false
+      },
+      "raw_exposure": {
+        "exact_gain": 0.0023346303501945442,
+        "paired_ci95": [
+          -0.0015373530091629998,
+          0.0062501221657544955
+        ],
+        "logloss_delta": -0.0005553140551439739,
+        "brier_delta": -0.00009856806460484258,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": true,
+          "brier": true,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": true,
+          "double_chance": true
+        },
+        "passed": false
+      }
+    },
+    "screen_passed": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limitations": "Retrospective matched linear feature screen, not native-model superiority; no odds, no tuning, same winner across all arms. Historical profile snapshots not independently time-authenticated."
+  },
+  "decision": "REJECT_FOR_ADVANCEMENT: both preregistered comparisons fail minimum exact gain and positive paired interval. Proper scores marginally improved; submission gains negligible and selective performance mixed/worse. Preserve all arms, no tuning on examined cohort, no native model replacement.",
+  "verification": "Successful workflow logs and artifact metadata verified; archive bytes not independently retrieved.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

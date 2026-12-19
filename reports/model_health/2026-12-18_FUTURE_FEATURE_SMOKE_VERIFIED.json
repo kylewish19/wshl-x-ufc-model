@@ -1,0 +1,51 @@
+{
+  "schema": "WSHLX_FUTURE_FEATURE_SMOKE_VERIFIED_V1",
+  "date": "2026-12-18",
+  "run_id": 50425297971,
+  "job_id": 155585262971,
+  "artifacts": [
+    {
+      "id": 17283042848,
+      "name": "offseason-future-feature-smoke-v1",
+      "size_in_bytes": 611,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17283042848",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17283042848/zip",
+      "expired": false,
+      "created_at": "2026-12-19T01:28:56Z",
+      "expires_at": "2027-03-19T01:27:12Z",
+      "updated_at": "2026-12-19T01:28:56Z",
+      "digest": "sha256:f4f48b4f24f9c3812860430dbceef5a56eb5bd9e62e0c1c06aeaebabb46a5bd7",
+      "workflow_run": {
+        "id": 50425297971,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "fc5c8b7b7f07b73ffa27397144875938060fd5fd"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_FUTURE_FEATURE_SMOKE_RESULT_V1",
+    "historical_rows_replayed": 17196,
+    "static_columns": 692,
+    "conditional_columns": 456,
+    "hypothetical_fights": 3,
+    "zero_history_profiles": 2,
+    "placeholder_outcome_invariance": true,
+    "historical_replay": true,
+    "identity_rejection": true,
+    "cutoff_rejection": true,
+    "mirror_invariance": true,
+    "coherence_passed": true,
+    "real_card_predictions": 0,
+    "regional_future_verified": false,
+    "stage_a_ready": false,
+    "stage_b_ready": false,
+    "prospective_credit": 0,
+    "production_migrated": false,
+    "limits": "Hypothetical terminal queries using frozen existing profile names and explicit synthetic divisions, no real card or published picks. New profile ingestion and regional source verification not implemented. Source only through December 12; no post-cutoff history update or live Stage A/B integration."
+  },
+  "decision": "Accept isolated future feature assembly on frozen source for known exact profile names; all historical features reproduced within tolerance, synthetic outcome mutation and invariance tests passed. Not live Stage A certification. No regional future verification, prospective credit or production promotion.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

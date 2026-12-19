@@ -1,0 +1,421 @@
+{
+  "schema": "WSHLX_COHERENCE_TWO_EVENT_MATCHED_AUDIT_V1",
+  "audit_date": "2026-12-08",
+  "source_commit": "6f6bf75366895674ae5a14c4ce06edab1a5989a5",
+  "registered_protocol": "reports/model_health/2026-11-17_PROSPECTIVE_COHERENCE_EVALUATION_PLAN.md",
+  "sources": {
+    "qatar": {
+      "report": "reports/model_health/2026-11-24_COHERENCE_FIRST_PROSPECTIVE_MATCHED_COMPARISON.json",
+      "source_lock_blob": "c7d36c160593b6e8f94e822f336c78a582eaf1f8",
+      "source_results_blob": "21cce01e16cd23c06d7f115c9c5cea26d9d75150",
+      "n": 12
+    },
+    "riyadh": {
+      "run_id": 47937181915,
+      "job_id": 147040840687,
+      "n": 13,
+      "cohort": "Refreshed pre-event frozen research arms only"
+    }
+  },
+  "unique_bouts": 25,
+  "independent_events": 2,
+  "gate": 300,
+  "remaining_family_observations_if_eligible": 275,
+  "gate_status": "NOT_MET; version changes prevent treating pooled data as fixed-version validation",
+  "conditional_replacement_excluded": true,
+  "retrospective_original_riyadh_excluded": true,
+  "prior_three_card_reconstruction_excluded": true,
+  "no_new_training": true,
+  "no_model_promoted": true,
+  "no_frozen_predictions_changed": true,
+  "no_stage_b_rules_changed": true,
+  "summary": {
+    "reference": {
+      "events": {
+        "qatar": {
+          "raw": {
+            "n": 12,
+            "winner_hits": 11,
+            "exact_hits": 4,
+            "logloss": 1.4851609386805116,
+            "brier": 0.7441283301067388,
+            "method_counts": {
+              "KO": 10,
+              "SUB": 0,
+              "DEC": 2
+            }
+          },
+          "winner_aligned": {
+            "n": 12,
+            "winner_hits": 11,
+            "exact_hits": 4,
+            "logloss": 1.4851609386805116,
+            "brier": 0.7441283301067388,
+            "method_counts": {
+              "KO": 10,
+              "SUB": 0,
+              "DEC": 2
+            }
+          },
+          "winner_and_timing_aligned": {
+            "n": 12,
+            "winner_hits": 11,
+            "exact_hits": 7,
+            "logloss": 1.2490232445312506,
+            "brier": 0.631398188449369,
+            "method_counts": {
+              "KO": 6,
+              "SUB": 0,
+              "DEC": 6
+            }
+          }
+        },
+        "riyadh": {
+          "raw": {
+            "n": 13,
+            "winner_hits": 6,
+            "exact_hits": 1,
+            "method_only_hits": 3,
+            "joint_argmax_hits": 2,
+            "logloss": 1.6958600340385634,
+            "brier": 0.8351236711600921,
+            "mean_finish_p": 0.6853976898732027,
+            "method_counts": {
+              "KO": 8,
+              "SUB": 2,
+              "DEC": 3
+            }
+          },
+          "winner_aligned": {
+            "n": 13,
+            "winner_hits": 6,
+            "exact_hits": 1,
+            "method_only_hits": 3,
+            "joint_argmax_hits": 2,
+            "logloss": 1.6958600340385634,
+            "brier": 0.8351236711600921,
+            "mean_finish_p": 0.6853976898732026,
+            "method_counts": {
+              "KO": 8,
+              "SUB": 2,
+              "DEC": 3
+            }
+          },
+          "winner_and_timing_aligned": {
+            "n": 13,
+            "winner_hits": 6,
+            "exact_hits": 1,
+            "method_only_hits": 3,
+            "joint_argmax_hits": 1,
+            "logloss": 1.6738010735553384,
+            "brier": 0.8337666966202529,
+            "mean_finish_p": 0.6055201767356898,
+            "method_counts": {
+              "KO": 6,
+              "SUB": 2,
+              "DEC": 5
+            }
+          }
+        }
+      },
+      "pooled_family_diagnostic": {
+        "raw": {
+          "n": 25,
+          "winner_hits": 17,
+          "exact_hits": 5,
+          "logloss": 1.5947244682666986,
+          "brier": 0.7914459074544825,
+          "method_counts": {
+            "KO": 18,
+            "SUB": 2,
+            "DEC": 5
+          }
+        },
+        "winner_aligned": {
+          "n": 25,
+          "winner_hits": 17,
+          "exact_hits": 5,
+          "logloss": 1.5947244682666986,
+          "brier": 0.7914459074544825,
+          "method_counts": {
+            "KO": 18,
+            "SUB": 2,
+            "DEC": 5
+          }
+        },
+        "winner_and_timing_aligned": {
+          "n": 25,
+          "winner_hits": 17,
+          "exact_hits": 8,
+          "logloss": 1.4699077156237763,
+          "brier": 0.7366298126982287,
+          "method_counts": {
+            "KO": 12,
+            "SUB": 2,
+            "DEC": 11
+          }
+        }
+      }
+    },
+    "historical": {
+      "events": {
+        "qatar": {
+          "raw": {
+            "n": 12,
+            "winner_hits": 10,
+            "exact_hits": 5,
+            "logloss": 1.4264066620780478,
+            "brier": 0.7132560691510895,
+            "method_counts": {
+              "KO": 8,
+              "SUB": 0,
+              "DEC": 4
+            }
+          },
+          "winner_aligned": {
+            "n": 12,
+            "winner_hits": 10,
+            "exact_hits": 5,
+            "logloss": 1.3594812445404598,
+            "brier": 0.6888720431947646,
+            "method_counts": {
+              "KO": 8,
+              "SUB": 0,
+              "DEC": 4
+            }
+          },
+          "winner_and_timing_aligned": {
+            "n": 12,
+            "winner_hits": 10,
+            "exact_hits": 5,
+            "logloss": 1.3286280410288043,
+            "brier": 0.6692979811802804,
+            "method_counts": {
+              "KO": 8,
+              "SUB": 0,
+              "DEC": 4
+            }
+          }
+        },
+        "riyadh": {
+          "raw": {
+            "n": 13,
+            "winner_hits": 11,
+            "exact_hits": 4,
+            "method_only_hits": 4,
+            "joint_argmax_hits": 3,
+            "logloss": 1.5707682461920334,
+            "brier": 0.7667510238144768,
+            "mean_finish_p": 0.6551507098704843,
+            "method_counts": {
+              "KO": 7,
+              "SUB": 4,
+              "DEC": 2
+            }
+          },
+          "winner_aligned": {
+            "n": 13,
+            "winner_hits": 11,
+            "exact_hits": 4,
+            "method_only_hits": 4,
+            "joint_argmax_hits": 3,
+            "logloss": 1.5539202307633448,
+            "brier": 0.7625393963496385,
+            "mean_finish_p": 0.6537684737227915,
+            "method_counts": {
+              "KO": 7,
+              "SUB": 4,
+              "DEC": 2
+            }
+          },
+          "winner_and_timing_aligned": {
+            "n": 13,
+            "winner_hits": 11,
+            "exact_hits": 5,
+            "method_only_hits": 5,
+            "joint_argmax_hits": 3,
+            "logloss": 1.582764691154321,
+            "brier": 0.7597246226251599,
+            "mean_finish_p": 0.6774719157923765,
+            "method_counts": {
+              "KO": 7,
+              "SUB": 3,
+              "DEC": 3
+            }
+          }
+        }
+      },
+      "pooled_family_diagnostic": {
+        "raw": {
+          "n": 25,
+          "winner_hits": 21,
+          "exact_hits": 9,
+          "logloss": 1.5014746858173202,
+          "brier": 0.7410734455760509,
+          "method_counts": {
+            "KO": 15,
+            "SUB": 4,
+            "DEC": 6
+          }
+        },
+        "winner_aligned": {
+          "n": 25,
+          "winner_hits": 21,
+          "exact_hits": 9,
+          "logloss": 1.46058951737636,
+          "brier": 0.7271790668352991,
+          "method_counts": {
+            "KO": 15,
+            "SUB": 4,
+            "DEC": 6
+          }
+        },
+        "winner_and_timing_aligned": {
+          "n": 25,
+          "winner_hits": 21,
+          "exact_hits": 10,
+          "logloss": 1.460779099094073,
+          "brier": 0.7163198347316176,
+          "method_counts": {
+            "KO": 15,
+            "SUB": 3,
+            "DEC": 7
+          }
+        }
+      }
+    },
+    "unified": {
+      "events": {
+        "qatar": {
+          "raw": {
+            "n": 12,
+            "winner_hits": 11,
+            "exact_hits": 3,
+            "logloss": 1.4027269402374751,
+            "brier": 0.7021888465100915,
+            "method_counts": {
+              "KO": 10,
+              "SUB": 0,
+              "DEC": 2
+            }
+          },
+          "winner_aligned": {
+            "n": 12,
+            "winner_hits": 11,
+            "exact_hits": 3,
+            "logloss": 1.3652916823768209,
+            "brier": 0.693348689422598,
+            "method_counts": {
+              "KO": 10,
+              "SUB": 0,
+              "DEC": 2
+            }
+          },
+          "winner_and_timing_aligned": {
+            "n": 12,
+            "winner_hits": 11,
+            "exact_hits": 7,
+            "logloss": 1.2420242851335017,
+            "brier": 0.6283732476027687,
+            "method_counts": {
+              "KO": 6,
+              "SUB": 0,
+              "DEC": 6
+            }
+          }
+        },
+        "riyadh": {
+          "raw": {
+            "n": 13,
+            "winner_hits": 11,
+            "exact_hits": 6,
+            "method_only_hits": 6,
+            "joint_argmax_hits": 6,
+            "logloss": 1.584005400757558,
+            "brier": 0.7767431513507734,
+            "mean_finish_p": 0.6605553475734715,
+            "method_counts": {
+              "KO": 10,
+              "SUB": 2,
+              "DEC": 1
+            }
+          },
+          "winner_aligned": {
+            "n": 13,
+            "winner_hits": 11,
+            "exact_hits": 6,
+            "method_only_hits": 6,
+            "joint_argmax_hits": 5,
+            "logloss": 1.5612668399673448,
+            "brier": 0.7662747161454383,
+            "mean_finish_p": 0.6596390848937805,
+            "method_counts": {
+              "KO": 10,
+              "SUB": 2,
+              "DEC": 1
+            }
+          },
+          "winner_and_timing_aligned": {
+            "n": 13,
+            "winner_hits": 11,
+            "exact_hits": 6,
+            "method_only_hits": 6,
+            "joint_argmax_hits": 5,
+            "logloss": 1.5655868387799434,
+            "brier": 0.7727167333571135,
+            "mean_finish_p": 0.6237394659296448,
+            "method_counts": {
+              "KO": 8,
+              "SUB": 2,
+              "DEC": 3
+            }
+          }
+        }
+      },
+      "pooled_family_diagnostic": {
+        "raw": {
+          "n": 25,
+          "winner_hits": 22,
+          "exact_hits": 9,
+          "logloss": 1.4969917397079184,
+          "brier": 0.7409570850272462,
+          "method_counts": {
+            "KO": 20,
+            "SUB": 2,
+            "DEC": 3
+          }
+        },
+        "winner_aligned": {
+          "n": 25,
+          "winner_hits": 22,
+          "exact_hits": 9,
+          "logloss": 1.4671987643238933,
+          "brier": 0.7312702233184748,
+          "method_counts": {
+            "KO": 20,
+            "SUB": 2,
+            "DEC": 3
+          }
+        },
+        "winner_and_timing_aligned": {
+          "n": 25,
+          "winner_hits": 22,
+          "exact_hits": 13,
+          "logloss": 1.4102768130296517,
+          "brier": 0.7034318601950281,
+          "method_counts": {
+            "KO": 14,
+            "SUB": 2,
+            "DEC": 9
+          }
+        }
+      }
+    }
+  },
+  "decision": {
+    "reference": "Timing alignment improves proper scores but exact accuracy remains weak; retain research only.",
+    "historical": "Timing alignment worsens primary logloss on Riyadh despite one more exact hit; winner-only alignment competitive. No promotion.",
+    "unified": "Timing alignment improves raw logloss on both cards; Riyadh winner-only alignment has slightly lower logloss than timing alignment. No promotion.",
+    "next": "Independent chronological holdout with frozen candidate definitions; compare raw, winner-only and timing-aligned against simple as-of baselines; report KO/SUB/DEC recall and selective coverage. Register next live candidate before outcomes; preserve >=300 prospective gate. Two observed cards are insufficient for event-cluster inference."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "WSHLX_OFFSEASON_ROUND_PROGRESSION_FEASIBILITY_V1",
+  "registered_date": "2026-12-15",
+  "hypothesis": "Prior within-bout changes in strike attempt pace, accuracy, and defensive exposure from round one to each fully elapsed later round may add information beyond existing first-to-second landed strike and control changes. Distinguish 3- and 5-round schedules; do not interpret conditional survivor statistics as causal fatigue.",
+  "prior_overlap": [
+    {
+      "file": "src/wshlx_ufc/round_method_v10.py",
+      "existing": "First two full rounds: landed/absorbed strike change, control, TD and SUB changes, early/late SUB access; ground share."
+    },
+    {
+      "file": "src/wshlx_ufc/winner_recent_form_v3.py",
+      "existing": "Recent bout-level rates, accuracy and form."
+    },
+    {
+      "file": "src/wshlx_ufc/submission_round_exposure.py",
+      "existing": "Terminal/nonterminal exposure, including partial rounds."
+    }
+  ],
+  "new_scope": "Separate round 2, 3, 4, 5 comparisons against round 1 within the same completed bout. Full-round paired attempts and landed counts for significant strikes and takedowns, offensive accuracy and opponent allowed accuracy; explicitly track exposure and number of matched rounds. Report five-round sample size separately, no fabricated later-round observations. Compare pooled count-based efficiency changes against unadjusted pace. No model fit in feasibility.",
+  "guardrails": "Strictly prior calendar dates; paired raw records; identity and source verification; fixed missingness and zero-attempt policy; no outcome-based selection of target bouts; no partial-round extrapolation; no claiming measured cardiovascular fitness; no fitting until canonical baseline reproducibility audit verified.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

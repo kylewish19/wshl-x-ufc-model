@@ -1,0 +1,94 @@
+name: UFC 2027 full card and archived regional regression
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-archive-regression.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    if: github.event.before == '724e4287ad3188a95853d9e3bd90c6e1034615eb' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 724e4287ad3188a95853d9e3bd90c6e1034615eb
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11.18"
+      - name: Verify source revision and install pinned numerical environment
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "724e4287ad3188a95853d9e3bd90c6e1034615eb"
+          python -m pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "joblib==1.6.0" "threadpoolctl==3.8.0"
+          mkdir /tmp/check
+          python -m pip freeze > /tmp/check/packages.txt
+          git rev-parse HEAD > /tmp/check/revision.txt
+      - name: Verify and retrieve archived inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          verify_archive() {
+            curl --fail --silent --show-error --location --retry 3 -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            mkdir "/tmp/$1"
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          verify_archive legacy 16575482907 1d1fbcf36e5d0b651e838f109accf24386105f2728a335b1274e706c7559312e
+          verify_archive dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          verify_archive matrix 17180650448 a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db
+          verify_archive v1 17287580199 8e0bc403b79cc353c95c922586816b03e4102438eb5a701381a2a9cef79a2a3c
+          verify_archive v2 17314146671 74c6af673b0924de0bddd94618e35be5308a387736f21ac5ea1d7fadcd9540aa
+          verify_archive source 14579276578 a3305f7911c19358fd5693a525c88688a8ad4a05df72fd0e7bf702fbcf09ace2
+          verify_archive matched 16949923268 6ca9787c3ada014fc40bcf90b82e066149661226c352fa33c2222178a7f3e7b8
+          verify_archive refit 17282987287 3bbacfac2f4516837ff7a7667a2810a5d9c50d5200441bc13267cd1884f86a2d
+          (cd /tmp/v1 && sha256sum -c SHA256SUMS)
+          (cd /tmp/v2 && sha256sum -c SHA256SUMS)
+      - name: Replay verified historical regional summaries and matched model pair
+        run: |
+          python tools/verify_2027_regional_archive.py /tmp/source /tmp/matched /tmp/matrix /tmp/refit /tmp/check/regional.json
+      - name: Verify private evidence guards and unchanged original pregame and graded entries
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          python tools/smoke_2027_card_recovery.py /tmp/dataset /tmp/legacy /tmp/v1 /tmp/check/rehearsal
+          for file in pregame.jsonl graded.jsonl report.json; do
+            cmp "/tmp/v2/rehearsal/$file" "/tmp/check/rehearsal/$file"
+            echo "Original $file identical"
+          done
+      - name: Run all tests and identify the legacy raw DB skip separately
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          python -m pytest -q -ra --junitxml=/tmp/check/tests.xml | tee /tmp/check/tests.log
+          python - <<'PY'
+          import xml.etree.ElementTree as et
+          tests = et.parse('/tmp/check/tests.xml').findall('.//testcase')
+          skipped = [x.attrib['name'] for x in tests if x.find('skipped') is not None]
+          assert skipped in ([], ['test_round_and_regional_panel_with_actual_archive_hypothetical_fixture']), skipped
+          print('RAW_DATABASE_TEST_SKIPPED', bool(skipped))
+          PY
+          git diff --exit-code HEAD --
+      - name: Hash verification outputs
+        if: ${{ !cancelled() }}
+        run: |
+          cd /tmp/check
+          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: offseason-2027-archive-verification-v3
+          path: /tmp/check/
+          if-no-files-found: error
+          retention-days: 90

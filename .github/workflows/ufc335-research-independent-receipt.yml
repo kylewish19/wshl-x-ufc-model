@@ -1,0 +1,38 @@
+name: UFC 335 registered research independent receipt
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-research-independent-receipt.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ddc95443716d656d4b8c222d2a4280d376b4a4c
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve authenticated GitHub records and original archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir /tmp/evidence
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$base/runs/48441062163" -o /tmp/evidence/run.json
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$base/artifacts/16351711680" -o /tmp/evidence/artifact.json
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/16351711680/zip" -o /tmp/evidence/archive.zip
+      - run: python tools/verify_ufc335_research_publication.py --run /tmp/evidence/run.json --artifact /tmp/evidence/artifact.json --archive /tmp/evidence/archive.zip --output /tmp/receipt/verified.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-registered-research-verified-receipt
+          path: /tmp/receipt/verified.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

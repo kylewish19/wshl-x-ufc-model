@@ -1,0 +1,34 @@
+{
+  "schema": "WSHLX_OFFSEASON_KD_HEAD_EXPOSURE_FEASIBILITY_V1",
+  "registered_date": "2026-12-15",
+  "hypothesis": "Historical knockdowns relative to head-strike exposure may differentiate power/durability from pace, beyond KD per minute and binary KD incidence. Association only: KD can result from body/leg strikes and aggregated head strikes cannot identify causal knockdown sequence.",
+  "prior_overlap": [
+    {
+      "file": "src/wshlx_ufc/prefight_finish_resistance.py",
+      "existing": "KD absorbed, KD per15, survival after KD"
+    },
+    {
+      "file": "src/wshlx_ufc/finish_conversion_v9.py",
+      "existing": "binary KD opportunity and finishing association"
+    },
+    {
+      "file": "src/wshlx_ufc/opponent_adjusted_method_v11.py",
+      "existing": "opponent-adjusted binary KD incidence"
+    },
+    {
+      "file": "src/wshlx_ufc/strike_position_style.py",
+      "existing": "head strike counts/accuracy by time"
+    },
+    {
+      "file": "src/wshlx_ufc/strike_opponent_residuals.py",
+      "existing": "strike count/accuracy opponent residuals, rejected"
+    }
+  ],
+  "proposed": "Feasibility only: prior-day paired measured KD counts, significant head strikes landed/absorbed, total significant strikes, exact elapsed minutes. Compare rate per100 head strikes (smoothed exposure, explicitly proxy) against per15 minute and per100 all significant strikes; retain observed numerator/denominator and missing flags; no feature imputation from absence of rows. Count zero-head-with-KD as evidence that head-only exposure is imperfect, not exclude target fights. Check name ambiguity and format, same-day invariance, exact match coverage.",
+  "fixed_priors": "Use descriptive (KD+0.5)/(head+50)*100 as fixed 1 per100 smoothing; no optimization. Report zero exposure and raw counts separately. No claim of conditional causal KO probability.",
+  "model_fit": false,
+  "prices": false,
+  "promotion": false,
+  "prospective_credit": 0,
+  "limits": "New hypothesis registered before data feasibility; full earlier research inventory not manually exhausted. Prior physical snapshots and historical fighter identity ambiguities require separate validation before any model candidate."
+}

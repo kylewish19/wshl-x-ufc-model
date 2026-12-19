@@ -1,0 +1,40 @@
+name: UFC Riyadh Stage B screenshot research audit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-stage-b-snapshot.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f448c4a7965471d31945ceb4bec8ec2b436c274a
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-legacy-stage-a-46980347906-1
+          run-id: '46980347906'
+          github-token: ${{ github.token }}
+          path: /tmp/original
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-replacement-conditional-46996382037-1
+          run-id: '46996382037'
+          github-token: ${{ github.token }}
+          path: /tmp/replacement
+      - run: python tools/audit_riyadh_fanduel_snapshot.py --official /tmp/original --replacement /tmp/replacement --quotes data/quotes/ufcriyadh_2026-12-05_fanduel_user_screenshots.json --output /tmp/stage-b/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-stage-b-screenshot-research
+          path: /tmp/stage-b/report.json
+          if-no-files-found: error
+          overwrite: false

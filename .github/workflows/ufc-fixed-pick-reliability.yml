@@ -1,0 +1,31 @@
+name: UFC fixed pick reliability research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/benchmark_fixed_pick_reliability.py", ".github/workflows/ufc-fixed-pick-reliability.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_fixed_pick_reliability.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fixed-pick-reliability-report
+          path: fixed_pick_ranking_report.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

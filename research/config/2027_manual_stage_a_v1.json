@@ -1,0 +1,29 @@
+{
+  "schema": "WSHLX_MANUAL_STAGE_A_POLICY_V1",
+  "date": "2026-12-19",
+  "baseline_through": "2026-12-12",
+  "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+  "dataset_receipt_sha256": "6289d101ad541f59b3f9a6628e601ca6b900590109d39ebc2589dadd18dce346",
+  "model_hashes": {
+    "reference": "98fd76a0f26a92926d9f37c522560a31b2ef6aa3",
+    "shadow_winner": "9aab53e3769ae763d78fb6125685a99576fdd851",
+    "method": "e1613db2e681d13e01f4b6ef79e2a5f0b3f22224",
+    "calibrator": "405ff31ea7acc7a9ca067a4dd59036a75402b290",
+    "residual": "b2df608bd1fb06574ca4855bf12b2f9286d248d9",
+    "timing": "e1af1ec41a2f89522619fca9e6d999a1cc4754ab",
+    "historical_winner": "c7592c0e7802a9eab54c43eb654c5fd9521300b2",
+    "historical_method": "ca10ed36d5075075ec36b769a8e5f8dee75dda4e",
+    "historical_timing": "04503a54d665c069c6069dec99a4443e0e2d0f22"
+  },
+  "weight_blob": "c22c068ace74d0ad9b5e09ecbe232556b76ba89f",
+  "roles": "Reference first. Preserve the three native views, legacy inference and 10000 draw diagnostics. Updated histories only. December refits and comprehensive forecasts stay research only.",
+  "forecasts": "Freeze the existing conditional method for the reference side. Raw diagnostic timing stays in the archive. The only full-card timing choice is selected from exact verified FanDuel quotes in Stage B.",
+  "lineage": "Use the raw schedule, review and exact identities. Track prior UFC rows separately from the potentially smaller Reference performance sample. Clock, hashes and signed-in GitHub metadata must be checked independently before live use.",
+  "posture": [
+    "PASS",
+    "LEAN",
+    "SIDE"
+  ],
+  "production_changes": false,
+  "prospective_credit": 0
+}

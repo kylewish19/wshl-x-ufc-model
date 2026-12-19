@@ -1,0 +1,209 @@
+{
+  "schema": "WSHLX_FACTORIZED_JOINT_VERIFIED_DECISION_V1",
+  "date": "2026-12-08",
+  "run_id": 48169598629,
+  "job_id": 147843670796,
+  "source_commit": "f993b9b8f02b5f38a6686820aa7e51175ebd2160",
+  "artifact": {
+    "id": 16223130294,
+    "name": "factorized-joint-timing-research",
+    "size_in_bytes": 1358063,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16223130294",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16223130294/zip",
+    "expired": false,
+    "created_at": "2026-12-08T21:50:34Z",
+    "expires_at": "2027-03-08T21:49:56Z",
+    "updated_at": "2026-12-08T21:50:34Z",
+    "digest": "sha256:9325c1d3f23ff059d578b8a015700222644def5e5de812cf7da8b338ac7efb29",
+    "workflow_run": {
+      "id": 48169598629,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "f993b9b8f02b5f38a6686820aa7e51175ebd2160"
+    }
+  },
+  "verification": "Execution log summary verified; full artifact bytes not independently downloaded.",
+  "report": {
+    "folds": {
+      "2024": {
+        "train": 1488,
+        "validation": 495,
+        "test": 504,
+        "models": {
+          "static_risk": {
+            "C": 0.005,
+            "fixed_coefficient": true
+          },
+          "factorized_joint": {
+            "C": 0.005,
+            "fixed_coefficient": true
+          }
+        }
+      },
+      "2025": {
+        "train": 1992,
+        "validation": 504,
+        "test": 510,
+        "models": {
+          "static_risk": {
+            "C": 0.005,
+            "fixed_coefficient": true
+          },
+          "factorized_joint": {
+            "C": 0.005,
+            "fixed_coefficient": true
+          }
+        }
+      },
+      "2026": {
+        "train": 2502,
+        "validation": 510,
+        "test": 483,
+        "models": {
+          "static_risk": {
+            "C": 0.005,
+            "fixed_coefficient": true
+          },
+          "factorized_joint": {
+            "C": 0.005,
+            "fixed_coefficient": true
+          }
+        }
+      }
+    },
+    "summary": {
+      "factorized_joint": {
+        "n": 1497,
+        "scores": {
+          "joint_logloss": 2.1458433943295496,
+          "joint_hit": 0.29792919171676685,
+          "round_logloss": 1.1982818162187845,
+          "round_hit": 0.5003340013360054,
+          "six_logloss": 1.611032449958513,
+          "winner_hit": 0.6045424181696727,
+          "winner_method_hit": 0.3246492985971944
+        },
+        "round_confusion": {
+          "1": {
+            "1": 65,
+            "2": 30,
+            "3": 9,
+            "4": 0,
+            "5": 1,
+            "GTD": 53
+          },
+          "2": {
+            "1": 2,
+            "2": 4,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "GTD": 0
+          },
+          "GTD": {
+            "1": 329,
+            "2": 192,
+            "3": 117,
+            "4": 9,
+            "5": 6,
+            "GTD": 680
+          }
+        },
+        "binary_markets": {
+          "n": 9574,
+          "hits": 6525,
+          "log_loss": 0.5817194908219685,
+          "brier": 0.19993619365822873
+        },
+        "by_year": {
+          "2024": {
+            "joint_logloss": 2.11111522609557,
+            "round_logloss": 1.165218016112776,
+            "round_hit": 0.5297619047619048,
+            "winner_method_hit": 0.3273809523809524
+          },
+          "2025": {
+            "joint_logloss": 2.1138414467250892,
+            "round_logloss": 1.173214248054359,
+            "round_hit": 0.5274509803921569,
+            "winner_method_hit": 0.3431372549019608
+          },
+          "2026": {
+            "joint_logloss": 2.215872359274063,
+            "round_logloss": 1.259252033645876,
+            "round_hit": 0.4409937888198758,
+            "winner_method_hit": 0.3022774327122153
+          }
+        }
+      },
+      "static_risk": {
+        "n": 1497,
+        "scores": {
+          "joint_logloss": 2.1486177009606533,
+          "joint_hit": 0.28724114896459585,
+          "round_logloss": 1.1967998295953295,
+          "round_hit": 0.5050100200400801,
+          "six_logloss": 1.618317854846367,
+          "winner_hit": 0.5978623914495658,
+          "winner_method_hit": 0.32197728790915164
+        },
+        "round_confusion": {
+          "1": {
+            "1": 98,
+            "2": 49,
+            "3": 18,
+            "4": 2,
+            "5": 1,
+            "GTD": 74
+          },
+          "2": {
+            "1": 1,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "GTD": 1
+          },
+          "GTD": {
+            "1": 297,
+            "2": 177,
+            "3": 108,
+            "4": 7,
+            "5": 6,
+            "GTD": 658
+          }
+        },
+        "binary_markets": {
+          "n": 9574,
+          "hits": 6547,
+          "log_loss": 0.5819332809527916,
+          "brier": 0.19957737583076327
+        },
+        "by_year": {
+          "2024": {
+            "joint_logloss": 2.125489765260758,
+            "round_logloss": 1.1737656624634787,
+            "round_hit": 0.5297619047619048,
+            "winner_method_hit": 0.3253968253968254
+          },
+          "2025": {
+            "joint_logloss": 2.1105762116912934,
+            "round_logloss": 1.1650493918291038,
+            "round_hit": 0.5254901960784314,
+            "winner_method_hit": 0.33725490196078434
+          },
+          "2026": {
+            "joint_logloss": 2.212919231230055,
+            "round_logloss": 1.2543607892127782,
+            "round_hit": 0.4575569358178054,
+            "winner_method_hit": 0.3022774327122153
+          }
+        }
+      }
+    }
+  },
+  "decision": "Retain both static risk and factorized joint as research code only. Factorized joint improves joint and six-class logloss slightly, but round and binary hit accuracy worsen. No promotion or automatic prospective registration. Evaluation cohort previously examined, zero new prospective fights.",
+  "limitations": "Static comparator rerun has slight discrete hit drift relative to Nov30 archived results; compare only same-run values. Reason not independently established. Joint hit is global argmax, different from winner-first exact method rule. No paired uncertainty checked. Factorized timing prior is pooled by schedule/method, not fighter-specific; no odds.",
+  "next": "Audit 45 missing paired-stat fights and distinguish missing data from true zero; prepare independent future-event validation without changing official frozen records."
+}

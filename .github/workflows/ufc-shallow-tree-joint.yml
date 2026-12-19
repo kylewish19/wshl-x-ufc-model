@@ -1,0 +1,30 @@
+name: UFC shallow tree joint research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-shallow-tree-joint.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5870b6db37b0d313e5df43c46a11ec5d94ba1f8b
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_shallow_tree_joint.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shallow-tree-joint-research
+          path: shallow_tree_joint_research/
+          if-no-files-found: error

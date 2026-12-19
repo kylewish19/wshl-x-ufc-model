@@ -1,0 +1,608 @@
+{
+  "schema": "WSHLX_2027_OFFSEASON_INVENTORY_VERIFIED_V1",
+  "date": "2026-12-15",
+  "inventory": {
+    "run_id": 49663266612,
+    "job_id": 152967370739,
+    "artifact_id": 16937467645,
+    "archive_sha256": "09ac20707e6bccac2a05d0eeae081ed582202ad09a356a3f1eb79570d9636de7",
+    "summary": {
+      "source_files": 310,
+      "research_reports": 65,
+      "models": {
+        "winner": {
+          "class_name": "WinnerModel",
+          "field_counts": {
+            "feature_names_": 107
+          }
+        },
+        "method_baseline": {
+          "class_name": "ConditionalMethodModel",
+          "field_counts": {
+            "feature_names_": 107
+          }
+        },
+        "timing_30s": {
+          "class_name": "DiscreteTimeHazardModel",
+          "field_counts": {
+            "base_feature_names_": 107
+          }
+        },
+        "historical_winner": {
+          "class_name": "HistoricalModelBundle",
+          "field_counts": {
+            "feature_columns": 183
+          }
+        },
+        "historical_method": {
+          "class_name": "HistoricalMethodBundle",
+          "field_counts": {
+            "feature_columns": 399
+          }
+        },
+        "historical_timing": {
+          "class_name": "HistoricalTimingBundle",
+          "field_counts": {
+            "feature_columns": 220
+          }
+        },
+        "method_calibrator": {
+          "class_name": "MethodInterceptCalibrator",
+          "field_counts": {}
+        },
+        "method_residual": {
+          "class_name": "V027MethodResidualChallenger",
+          "field_counts": {}
+        }
+      },
+      "reference_feature_counts": {
+        "winner": 107,
+        "method": 107,
+        "timing": 107,
+        "residual": 10
+      },
+      "historical_base_metrics": 30,
+      "missing_paired_fights": 21,
+      "missing_status": {
+        "INCOMPLETE_OR_DATE_MISMATCH": 21
+      },
+      "same_date_repeated_fighter_groups": 65
+    },
+    "missing": [
+      {
+        "fight_key": "1994-12-16|Joe Charles vs. Kevin Rosier",
+        "date": "1994-12-16",
+        "event": "UFC 4: Revenge of the Warriors",
+        "bout": "Joe Charles vs. Kevin Rosier",
+        "existing_sides": [],
+        "winner": "Joe Charles",
+        "method": "SUB",
+        "duration_seconds": 14,
+        "source_url": "http://ufcstats.com/fight-details/a1db4c917777aa79",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1994-12-16|Marcus Bossett vs. Eldo Xavier Dias",
+        "date": "1994-12-16",
+        "event": "UFC 4: Revenge of the Warriors",
+        "bout": "Marcus Bossett vs. Eldo Xavier Dias",
+        "existing_sides": [],
+        "winner": "Marcus Bossett",
+        "method": "KO",
+        "duration_seconds": 295,
+        "source_url": "http://ufcstats.com/fight-details/b80e6a799c95d499",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1995-07-14|Anthony Macias vs. He-Man Gipson",
+        "date": "1995-07-14",
+        "event": "UFC 6: Clash of the Titans",
+        "bout": "Anthony Macias vs. He-Man Gipson",
+        "existing_sides": [],
+        "winner": "Anthony Macias",
+        "method": "KO",
+        "duration_seconds": 186,
+        "source_url": "http://ufcstats.com/fight-details/8e03db41687d9132",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1995-07-14|Joel Sutton vs. Jack McGlaughlin",
+        "date": "1995-07-14",
+        "event": "UFC 6: Clash of the Titans",
+        "bout": "Joel Sutton vs. Jack McGlaughlin",
+        "existing_sides": [],
+        "winner": "Joel Sutton",
+        "method": "KO",
+        "duration_seconds": 121,
+        "source_url": "http://ufcstats.com/fight-details/b297c3e938e1005e",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1995-09-08|Joel Sutton vs. Geza Kalman",
+        "date": "1995-09-08",
+        "event": "UFC 7: The Brawl in Buffalo",
+        "bout": "Joel Sutton vs. Geza Kalman",
+        "existing_sides": [],
+        "winner": "Joel Sutton",
+        "method": "KO",
+        "duration_seconds": 48,
+        "source_url": "http://ufcstats.com/fight-details/4b334c9727eee450",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1995-09-08|Onassis Parungao vs. Francesco Maturi",
+        "date": "1995-09-08",
+        "event": "UFC 7: The Brawl in Buffalo",
+        "bout": "Onassis Parungao vs. Francesco Maturi",
+        "existing_sides": [],
+        "winner": "Onassis Parungao",
+        "method": "KO",
+        "duration_seconds": 326,
+        "source_url": "http://ufcstats.com/fight-details/e4fe950846b51bdf",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1995-12-16|Joe Charles vs. Scott Bessac",
+        "date": "1995-12-16",
+        "event": "UFC - Ultimate Ultimate '95",
+        "bout": "Joe Charles vs. Scott Bessac",
+        "existing_sides": [],
+        "winner": "Joe Charles",
+        "method": "SUB",
+        "duration_seconds": 278,
+        "source_url": "http://ufcstats.com/fight-details/6449a1a9a69a830c",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1995-12-16|Mark Hall vs. Trent Jenkins",
+        "date": "1995-12-16",
+        "event": "UFC - Ultimate Ultimate '95",
+        "bout": "Mark Hall vs. Trent Jenkins",
+        "existing_sides": [],
+        "winner": "Mark Hall",
+        "method": "SUB",
+        "duration_seconds": 329,
+        "source_url": "http://ufcstats.com/fight-details/7ffcc3a72e082ace",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-02-16|Sam Adkins vs. Keith Mielke",
+        "date": "1996-02-16",
+        "event": "UFC 8: David vs Goliath",
+        "bout": "Sam Adkins vs. Keith Mielke",
+        "existing_sides": [],
+        "winner": "Sam Adkins",
+        "method": "KO",
+        "duration_seconds": 50,
+        "source_url": "http://ufcstats.com/fight-details/5701dbbbfa4f8313",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-07-12|Sam Adkins vs. Felix Lee Mitchell",
+        "date": "1996-07-12",
+        "event": "UFC 10: The Tournament",
+        "bout": "Sam Adkins vs. Felix Lee Mitchell",
+        "existing_sides": [],
+        "winner": "Sam Adkins",
+        "method": "DEC",
+        "duration_seconds": 480,
+        "source_url": "http://ufcstats.com/fight-details/f59b1215176636f6",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-09-20|Roberto Traven vs. Dave Berry",
+        "date": "1996-09-20",
+        "event": "UFC 11: The Proving Ground",
+        "bout": "Roberto Traven vs. Dave Berry",
+        "existing_sides": [],
+        "winner": "Roberto Traven",
+        "method": "KO",
+        "duration_seconds": 93,
+        "source_url": "http://ufcstats.com/fight-details/3badedeb2c5533f4",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-09-20|Scott Ferrozzo vs. Sam Fulton",
+        "date": "1996-09-20",
+        "event": "UFC 11: The Proving Ground",
+        "bout": "Scott Ferrozzo vs. Sam Fulton",
+        "existing_sides": [],
+        "winner": "Scott Ferrozzo",
+        "method": "SUB",
+        "duration_seconds": 105,
+        "source_url": "http://ufcstats.com/fight-details/c413b0abc04358c3",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-12-07|Mark Hall vs. Felix Lee Mitchell",
+        "date": "1996-12-07",
+        "event": "UFC - Ultimate Ultimate '96",
+        "bout": "Mark Hall vs. Felix Lee Mitchell",
+        "existing_sides": [],
+        "winner": "Mark Hall",
+        "method": "KO",
+        "duration_seconds": 105,
+        "source_url": "http://ufcstats.com/fight-details/a5c90086fb65f58e",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-12-07|Steve Nelmark vs. Marcus Bossett",
+        "date": "1996-12-07",
+        "event": "UFC - Ultimate Ultimate '96",
+        "bout": "Steve Nelmark vs. Marcus Bossett",
+        "existing_sides": [],
+        "winner": "Steve Nelmark",
+        "method": "SUB",
+        "duration_seconds": 97,
+        "source_url": "http://ufcstats.com/fight-details/d93c8c77e1091a16",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1996-12-07|Tai Bowden vs. Jack Nilson",
+        "date": "1996-12-07",
+        "event": "UFC - Ultimate Ultimate '96",
+        "bout": "Tai Bowden vs. Jack Nilson",
+        "existing_sides": [],
+        "winner": "Tai Bowden",
+        "method": "KO",
+        "duration_seconds": 286,
+        "source_url": "http://ufcstats.com/fight-details/2f449bd58b3d9a99",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1997-02-07|Justin Martin vs. Eric Martin",
+        "date": "1997-02-07",
+        "event": "UFC 12: Judgement Day",
+        "bout": "Justin Martin vs. Eric Martin",
+        "existing_sides": [],
+        "winner": "Justin Martin",
+        "method": "SUB",
+        "duration_seconds": 14,
+        "source_url": "http://ufcstats.com/fight-details/77bf1e37929b0d59",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1997-02-07|Nick Sanzo vs. Jackie Lee",
+        "date": "1997-02-07",
+        "event": "UFC 12: Judgement Day",
+        "bout": "Nick Sanzo vs. Jackie Lee",
+        "existing_sides": [],
+        "winner": "Nick Sanzo",
+        "method": "KO",
+        "duration_seconds": 48,
+        "source_url": "http://ufcstats.com/fight-details/565ecefd8a37ad7e",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1998-03-13|Chris Brennan vs. Courtney Turner",
+        "date": "1998-03-13",
+        "event": "UFC 16: Battle in the Bayou",
+        "bout": "Chris Brennan vs. Courtney Turner",
+        "existing_sides": [],
+        "winner": "Chris Brennan",
+        "method": "SUB",
+        "duration_seconds": 80,
+        "source_url": "http://ufcstats.com/fight-details/4bce0ce561a65288",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1998-03-13|Laverne Clark vs. Josh Stuart",
+        "date": "1998-03-13",
+        "event": "UFC 16: Battle in the Bayou",
+        "bout": "Laverne Clark vs. Josh Stuart",
+        "existing_sides": [],
+        "winner": "Laverne Clark",
+        "method": "KO",
+        "duration_seconds": 75,
+        "source_url": "http://ufcstats.com/fight-details/b80872821bc4f6ba",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1998-05-15|Andre Roberts vs. Harry Moskowitz",
+        "date": "1998-05-15",
+        "event": "UFC 17: Redemption",
+        "bout": "Andre Roberts vs. Harry Moskowitz",
+        "existing_sides": [],
+        "winner": "Andre Roberts",
+        "method": "DEC",
+        "duration_seconds": 480,
+        "source_url": "http://ufcstats.com/fight-details/8b258bbb37f74a66",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      },
+      {
+        "fight_key": "1998-10-16|Cesar Marscucci vs. Paulo Santos",
+        "date": "1998-10-16",
+        "event": "UFC - Ultimate Brazil",
+        "bout": "Cesar Marscucci vs. Paulo Santos",
+        "existing_sides": [],
+        "winner": "Cesar Marscucci",
+        "method": "KO",
+        "duration_seconds": 627,
+        "source_url": "http://ufcstats.com/fight-details/635fbf57001897c7",
+        "status": "INCOMPLETE_OR_DATE_MISMATCH"
+      }
+    ]
+  },
+  "timing": {
+    "run_id": 49663401270,
+    "job_id": 152967863080,
+    "artifact_id": 16938285820,
+    "archive_sha256": "d2a4aa6995b5a207d1a0dabf7fd58f0b3a2b6a386565f01e1b813dd0b71aa6e1",
+    "summary": {
+      "reference_direct": {
+        "GTD": {
+          "n": 12,
+          "w": 8,
+          "l": 4,
+          "accuracy": 0.6666666666666666,
+          "priced": 12,
+          "priced_w": 8,
+          "priced_l": 4,
+          "units": -0.8407501964785584,
+          "roi": -0.0700625163732132,
+          "unresolved": 0,
+          "brier": 0.18114687147442088
+        },
+        "totals": {
+          "n": 24,
+          "w": 17,
+          "l": 7,
+          "accuracy": 0.7083333333333334,
+          "priced": 11,
+          "priced_w": 7,
+          "priced_l": 4,
+          "units": 0.27136435360601574,
+          "roi": 0.024669486691455977,
+          "unresolved": 0,
+          "brier": 0.21152978470007885
+        },
+        "round_start": {
+          "n": 28,
+          "w": 23,
+          "l": 5,
+          "accuracy": 0.8214285714285714,
+          "priced": 28,
+          "priced_w": 23,
+          "priced_l": 5,
+          "units": 3.354710710213106,
+          "roi": 0.11981109679332522,
+          "unresolved": 0,
+          "brier": 0.16525842686820788
+        },
+        "all": {
+          "n": 64,
+          "w": 48,
+          "l": 16,
+          "accuracy": 0.75,
+          "priced": 51,
+          "priced_w": 38,
+          "priced_l": 13,
+          "units": 2.785324867340563,
+          "roi": 0.05461421308510908,
+          "unresolved": 0,
+          "brier": 0.18558926941882445
+        }
+      },
+      "historical_direct": {
+        "GTD": {
+          "n": 12,
+          "w": 8,
+          "l": 4,
+          "accuracy": 0.6666666666666666,
+          "priced": 12,
+          "priced_w": 8,
+          "priced_l": 4,
+          "units": -0.8407501964785584,
+          "roi": -0.0700625163732132,
+          "unresolved": 0,
+          "brier": 0.193213387128398
+        },
+        "totals": {
+          "n": 24,
+          "w": 13,
+          "l": 11,
+          "accuracy": 0.5416666666666666,
+          "priced": 11,
+          "priced_w": 4,
+          "priced_l": 7,
+          "units": -4.9664636438829985,
+          "roi": -0.4514966948984544,
+          "unresolved": 0,
+          "brier": 0.22793496173187489
+        },
+        "round_start": {
+          "n": 28,
+          "w": 21,
+          "l": 7,
+          "accuracy": 0.75,
+          "priced": 28,
+          "priced_w": 21,
+          "priced_l": 7,
+          "units": 0.23475053101947785,
+          "roi": 0.008383947536409923,
+          "unresolved": 0,
+          "brier": 0.18151548940416481
+        },
+        "all": {
+          "n": 64,
+          "w": 42,
+          "l": 22,
+          "accuracy": 0.65625,
+          "priced": 51,
+          "priced_w": 33,
+          "priced_l": 18,
+          "units": -5.572463309342081,
+          "roi": -0.10926398645768785,
+          "unresolved": 0,
+          "brier": 0.20111614735034974
+        }
+      },
+      "unified_direct": {
+        "GTD": {
+          "n": 12,
+          "w": 8,
+          "l": 4,
+          "accuracy": 0.6666666666666666,
+          "priced": 12,
+          "priced_w": 8,
+          "priced_l": 4,
+          "units": -0.8407501964785584,
+          "roi": -0.0700625163732132,
+          "unresolved": 0,
+          "brier": 0.18221191347218177
+        },
+        "totals": {
+          "n": 24,
+          "w": 15,
+          "l": 9,
+          "accuracy": 0.625,
+          "priced": 11,
+          "priced_w": 5,
+          "priced_l": 6,
+          "units": -3.5960932735126288,
+          "roi": -0.3269175703193299,
+          "unresolved": 0,
+          "brier": 0.21425056755134853
+        },
+        "round_start": {
+          "n": 28,
+          "w": 22,
+          "l": 6,
+          "accuracy": 0.7857142857142857,
+          "priced": 28,
+          "priced_w": 22,
+          "priced_l": 6,
+          "units": 1.7449546126521307,
+          "roi": 0.06231980759471895,
+          "unresolved": 0,
+          "brier": 0.1678431964716805
+        },
+        "all": {
+          "n": 64,
+          "w": 45,
+          "l": 19,
+          "accuracy": 0.703125,
+          "priced": 51,
+          "priced_w": 35,
+          "priced_l": 16,
+          "units": -2.6918888573390563,
+          "roi": -0.052782134457628554,
+          "unresolved": 0,
+          "brier": 0.18794009506414996
+        }
+      },
+      "reference_simulated": {
+        "GTD": {
+          "n": 12,
+          "w": 8,
+          "l": 4,
+          "accuracy": 0.6666666666666666,
+          "priced": 12,
+          "priced_w": 8,
+          "priced_l": 4,
+          "units": -0.8407501964785584,
+          "roi": -0.0700625163732132,
+          "unresolved": 0,
+          "brier": 0.18029384583333333
+        },
+        "totals": {
+          "n": 24,
+          "w": 17,
+          "l": 7,
+          "accuracy": 0.7083333333333334,
+          "priced": 11,
+          "priced_w": 7,
+          "priced_l": 4,
+          "units": 0.27136435360601574,
+          "roi": 0.024669486691455977,
+          "unresolved": 0,
+          "brier": 0.2095909608333333
+        },
+        "round_start": {
+          "n": 28,
+          "w": 23,
+          "l": 5,
+          "accuracy": 0.8214285714285714,
+          "priced": 28,
+          "priced_w": 23,
+          "priced_l": 5,
+          "units": 3.354710710213106,
+          "roi": 0.11981109679332522,
+          "unresolved": 0,
+          "brier": 0.16389693071428574
+        },
+        "all": {
+          "n": 64,
+          "w": 48,
+          "l": 16,
+          "accuracy": 0.75,
+          "priced": 51,
+          "priced_w": 38,
+          "priced_l": 13,
+          "units": 2.785324867340563,
+          "roi": 0.05461421308510908,
+          "unresolved": 0,
+          "brier": 0.18410661359375
+        }
+      },
+      "unified_simulated": {
+        "GTD": {
+          "n": 12,
+          "w": 8,
+          "l": 4,
+          "accuracy": 0.6666666666666666,
+          "priced": 12,
+          "priced_w": 8,
+          "priced_l": 4,
+          "units": -0.8407501964785584,
+          "roi": -0.0700625163732132,
+          "unresolved": 0,
+          "brier": 0.18148510916666663
+        },
+        "totals": {
+          "n": 24,
+          "w": 15,
+          "l": 9,
+          "accuracy": 0.625,
+          "priced": 11,
+          "priced_w": 5,
+          "priced_l": 6,
+          "units": -3.5960932735126288,
+          "roi": -0.3269175703193299,
+          "unresolved": 0,
+          "brier": 0.21311861708333335
+        },
+        "round_start": {
+          "n": 28,
+          "w": 22,
+          "l": 6,
+          "accuracy": 0.7857142857142857,
+          "priced": 28,
+          "priced_w": 22,
+          "priced_l": 6,
+          "units": 1.7449546126521307,
+          "roi": 0.06231980759471895,
+          "unresolved": 0,
+          "brier": 0.16707015107142856
+        },
+        "all": {
+          "n": 64,
+          "w": 45,
+          "l": 19,
+          "accuracy": 0.703125,
+          "priced": 51,
+          "priced_w": 35,
+          "priced_l": 16,
+          "units": -2.6918888573390563,
+          "roi": -0.052782134457628554,
+          "unresolved": 0,
+          "brier": 0.18704113046875
+        }
+      }
+    }
+  },
+  "decision": "Keep all 21 early-era missing pairs unresolved; inspect raw canonical field missingness rather than impute. Audit date-group invariance. Timing all-bout fixed-market diagnostic separate until historical selection policy compatibility verified.",
+  "verification": "Successful job logs and artifact metadata verified; full archives to be checked in subsequent workflow.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

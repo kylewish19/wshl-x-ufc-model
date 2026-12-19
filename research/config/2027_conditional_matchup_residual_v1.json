@@ -1,0 +1,58 @@
+{
+  "schema": "WSHLX_MATCHUP_RESIDUAL_PROTOCOL_V1",
+  "registered_date": "2026-12-18",
+  "status": "retrospective only",
+  "motivation": "In 1,562 previous OOF rows, 153 of 264 SUBs and 183 of 529 KOs had the winner right and method wrong. Test a small opponent-conditioned method adjustment without changing the predicted winner or tuning class frequencies.",
+  "base": "learned_separate",
+  "ensemble_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e",
+  "feature_sha256": "4a95260040fda74e1793c4e0ae171fa5d63a270f0069eda42540166740f4079d",
+  "mapped_labels_sha256": "bf33a26f4bb2950c57092ddd786037b1ee9fc368fdde2d44c588ce0985429ca1",
+  "protocol": "research/config/2027_offseason_matched_evaluation_protocol_v1.json",
+  "arms": [
+    "unchanged",
+    "sub",
+    "ko",
+    "both"
+  ],
+  "design": "2025, 2026 chronological tests. For each outer year use all previous archived OOF rows from 2024 onward. Train only the realized winner's conditional method. Use identical coefficients for both orientations, retain both archived side marginals. No outcome or same-day inputs, no recency tuning, no price. No intercept. No probability mass floor other than numerical safety.",
+  "features": "Per fighter, elementwise product of the four named pairs per method, attenuated by sqrt(min own/opponent measured minutes / (minimum + 30)). Missing product means no evidence, encode as 0. Fit RMS scales on past winners only using floor 1e-6. Clip normalized magnitudes at 4.",
+  "sub": [
+    [
+      "gr_sub_attempt_rate15",
+      "gr_opp_sub_attempts_faced_rate15"
+    ],
+    [
+      "gr_sub_win_rate_per_bout",
+      "gr_opp_sub_loss_rate_per_bout"
+    ],
+    [
+      "gr_control_share",
+      "gr_opp_opponent_control_share"
+    ],
+    [
+      "gr_sub_offense_residual15",
+      "gr_opp_sub_defense_residual15"
+    ]
+  ],
+  "ko": [
+    [
+      "kdexp_kd_per100_head",
+      "kdexp_opp_kd_absorbed_per100_head"
+    ],
+    [
+      "kdexp_kd_per15",
+      "kdexp_opp_kd_absorbed_per15"
+    ],
+    [
+      "ss_head_own_log_attempt_rate",
+      "ss_opp_head_faced_log_attempt_rate"
+    ],
+    [
+      "ko_win_rate",
+      "opp_ko_loss_rate"
+    ]
+  ],
+  "fit": "Add trained linear offsets only to corresponding log conditional odds vs DEC. Minimize sum conditional log loss plus 50 times sum of squared coefficients, L-BFGS-B. One fixed penalty. Report every arm with the registered 8 checks, paired event bootstrap, method precision and recall, yearly, 3/5, division, sparse (<2 prior fights for either athlete), confidence and perfect top 2–5 on 11–14 matched bouts. Retain all prior cohorts, rejected and null results. No timing change.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

@@ -1,0 +1,38 @@
+name: UFC matchup arm selector research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/benchmark_matchup_arm_selector.py", ".github/workflows/ufc-matchup-arm-selector.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: wshlx-nov24-opponent-method-v11
+          run-id: 45494717295
+          github-token: ${{ github.token }}
+          path: .research_cache/v11
+      - run: python tools/benchmark_matchup_arm_selector.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matchup-arm-selector-report
+          path: matchup_arm_selector_report.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

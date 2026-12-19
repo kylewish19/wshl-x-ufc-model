@@ -1,0 +1,1252 @@
+{
+  "schema": "WSHLX_SEASON_LEDGER_AND_RESEARCH_VERIFIED_V1",
+  "date": "2026-12-19",
+  "run_id": 50432816059,
+  "job_id": 155610216859,
+  "source_commit": "8ef6b43b04266ff68a981dd145bf0bbeac561561",
+  "artifacts": [
+    {
+      "id": 17287580199,
+      "name": "offseason-season-ledger-verified-v1",
+      "size_in_bytes": 506942,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17287580199",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17287580199/zip",
+      "expired": false,
+      "created_at": "2026-12-19T02:41:44Z",
+      "expires_at": "2027-03-19T02:38:23Z",
+      "updated_at": "2026-12-19T02:41:44Z",
+      "digest": "sha256:8e0bc403b79cc353c95c922586816b03e4102438eb5a701381a2a9cef79a2a3c",
+      "workflow_run": {
+        "id": 50432816059,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "a59263ec93ffd4fbb65389f04bf441712c867435"
+      }
+    }
+  ],
+  "sha256sums": "4352fece35865d04dcf412bff46442fce1169a1404b198c5ed1d44e8b4ad477f",
+  "verified_files": 12,
+  "tests": {
+    "passed": 572,
+    "skipped": 1,
+    "failed": 0,
+    "warnings": 3,
+    "subtests": 16,
+    "skip": "test_ufc_updated_method_panel.py requires the external pinned regional database",
+    "warnings_reviewed": [
+      "two invalid escape warnings in rebuild_v027.py",
+      "pandas fillna warning in benchmark_audit.py"
+    ]
+  },
+  "report": {
+    "journal": {
+      "schema": "WSHLX_2027_LEDGER_REHEARSAL_V1",
+      "shadow_manifest_sha256": "54f5f14cf8774beae31d306fc7487424e47da0b8bcd5f13ee3a29ef6da53190c",
+      "policy_sha256": "6edc2dd1122359045a1188280e6f8fd456fb59e800a77b81f88ab1c1e3ba46a6",
+      "fixture_only": true,
+      "primary_slots": 9,
+      "priced_fixture_slots": 9,
+      "unavailable_without_board": 3,
+      "selected_fixture_specs": [
+        {
+          "kind": "total_rounds",
+          "direction": "OVER",
+          "threshold": 2.5
+        },
+        {
+          "kind": "goes_distance",
+          "outcome": "NO"
+        },
+        {
+          "kind": "round_to_start",
+          "round": 2,
+          "outcome": "NO"
+        }
+      ],
+      "p_over15": 0.6601457934092642,
+      "selected_over25_p": 0.5354239257090015,
+      "ledger_head": "fbdcfd9ad4c5932a2aec8a19009848a40461b675dc08996433b705b855e1c078",
+      "exact_midpoint_under": true,
+      "repeat_deduplicated": true,
+      "legacy_three_view_read_only": 13,
+      "legacy_stage_sha256": "d7dd314a56c43fda3654a0f79bfd4d9d33c0afda30bbe2653501684b9cf2e583",
+      "official_plays": 0,
+      "actual_tickets": 0,
+      "real_card_predictions": 0,
+      "production_changes": false,
+      "prospective_credit": 0,
+      "files": {
+        "fixture.sqlite": "40bd3618e456a02f4e0bbc788edaf7a65bbe5009d5e8205fe5bf002fbb641a32",
+        "fixture-report.json": "930083a2cc2e4901fe04cff9b8bfe9097144aa42a82069a1bdb73348d5141dde",
+        "fixture.jsonl": "dd7307f07df7f4e22585084db60fed4a007668aa1f80cca3c9694c6adbb23fac"
+      }
+    },
+    "inference": {
+      "schema": "WSHLX_SEASON_INPUT_REHEARSAL_V1",
+      "fixture": true,
+      "synthetic_fights": 13,
+      "shadow_components": 130,
+      "paired_regional": 1,
+      "unavailable_regional": 12,
+      "rejected_regional": 4,
+      "new_profiles": 2,
+      "missing_reach_preserved": true,
+      "history_extension_fights": 1,
+      "training_through": "2026-12-12",
+      "inference_through": "2026-12-20",
+      "model_files": {
+        "heads.joblib": "c6f0957658df1d63b5c6ee1ec8dcc3fe2c484fe2b3aafaaa0d2037d514fbab5b",
+        "feature_schema.json": "84b1388b4105c9c988cabdd6eaae2075d5ef6b088e014f3cea0cd2d50d8b943c",
+        "rate_tables.json": "0dec7d7b42093348e75aa8641b34e5b8ee3a49758b8004f37fdc670d2565fbfa",
+        "fit_plan.json": "aaeb314c3bfd9fd460acc8d61fce33946bcec76063919c43fc44031e2c2c1b2d"
+      },
+      "original_files_unchanged": true,
+      "output_sha256": "de46f304c87ca3df760635287a7a3fc09a39b177ac2c9203222a48f0024549c0",
+      "real_card_predictions": 0,
+      "live_certified": false,
+      "production_changes": false,
+      "prospective_credit": 0
+    },
+    "exact_decision": {
+      "schema": "WSHLX_EXACT_DECISION_RESULTS_V1",
+      "policy_sha256": "b302870b906897dfa71162755f3aace904c7e397a2d8cfc9e77c1d08337f68e3",
+      "source_forecast_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e",
+      "n": 1562,
+      "winner_first": {
+        "n": 1562,
+        "winner": 1022,
+        "exact": 578,
+        "dc": 891,
+        "exact_accuracy": 0.3700384122919334,
+        "top": {
+          "2": {
+            "cards": 121,
+            "picks": 242,
+            "hits": 124,
+            "accuracy": 0.512396694214876,
+            "perfect": 36
+          },
+          "3": {
+            "cards": 121,
+            "picks": 363,
+            "hits": 180,
+            "accuracy": 0.49586776859504134,
+            "perfect": 18
+          },
+          "4": {
+            "cards": 121,
+            "picks": 484,
+            "hits": 227,
+            "accuracy": 0.4690082644628099,
+            "perfect": 10
+          },
+          "5": {
+            "cards": 121,
+            "picks": 605,
+            "hits": 273,
+            "accuracy": 0.4512396694214876,
+            "perfect": 2
+          }
+        },
+        "methods": {
+          "KO": {
+            "actual": 529,
+            "predicted": 429,
+            "exact": 160,
+            "exact_precision": 0.372960372960373,
+            "exact_recall": 0.30245746691871456,
+            "method_precision": 0.5314685314685315,
+            "method_recall": 0.43100189035916825,
+            "wrong_winner": 186,
+            "right_winner_wrong_method": 183
+          },
+          "SUB": {
+            "actual": 264,
+            "predicted": 64,
+            "exact": 27,
+            "exact_precision": 0.421875,
+            "exact_recall": 0.10227272727272728,
+            "method_precision": 0.46875,
+            "method_recall": 0.11363636363636363,
+            "wrong_winner": 84,
+            "right_winner_wrong_method": 153
+          },
+          "DEC": {
+            "actual": 769,
+            "predicted": 1069,
+            "exact": 391,
+            "exact_precision": 0.36576239476145933,
+            "exact_recall": 0.5084525357607282,
+            "method_precision": 0.568755846585594,
+            "method_recall": 0.7906371911573472,
+            "wrong_winner": 270,
+            "right_winner_wrong_method": 108
+          }
+        },
+        "by_year": {
+          "2024": {
+            "n": 511,
+            "exact": 194,
+            "winners": 326,
+            "dc": 285
+          },
+          "2025": {
+            "n": 513,
+            "exact": 202,
+            "winners": 343,
+            "dc": 293
+          },
+          "2026": {
+            "n": 538,
+            "exact": 182,
+            "winners": 353,
+            "dc": 313
+          }
+        },
+        "by_rounds": {
+          "3": {
+            "n": 1405,
+            "exact": 518,
+            "winners": 921,
+            "dc": 802
+          },
+          "5": {
+            "n": 157,
+            "exact": 60,
+            "winners": 101,
+            "dc": 89
+          }
+        },
+        "mean_chosen_probability": 0.3372376825047759,
+        "calibration_gap": -0.03280072978715748
+      },
+      "max_six": {
+        "n": 1562,
+        "winner": 986,
+        "exact": 555,
+        "dc": 864,
+        "exact_accuracy": 0.3553137003841229,
+        "top": {
+          "2": {
+            "cards": 121,
+            "picks": 242,
+            "hits": 123,
+            "accuracy": 0.5082644628099173,
+            "perfect": 35
+          },
+          "3": {
+            "cards": 121,
+            "picks": 363,
+            "hits": 178,
+            "accuracy": 0.4903581267217631,
+            "perfect": 17
+          },
+          "4": {
+            "cards": 121,
+            "picks": 484,
+            "hits": 225,
+            "accuracy": 0.46487603305785125,
+            "perfect": 9
+          },
+          "5": {
+            "cards": 121,
+            "picks": 605,
+            "hits": 270,
+            "accuracy": 0.4462809917355372,
+            "perfect": 4
+          }
+        },
+        "methods": {
+          "KO": {
+            "actual": 529,
+            "predicted": 419,
+            "exact": 155,
+            "exact_precision": 0.36992840095465396,
+            "exact_recall": 0.29300567107750475,
+            "method_precision": 0.5250596658711217,
+            "method_recall": 0.4158790170132325,
+            "wrong_winner": 186,
+            "right_winner_wrong_method": 188
+          },
+          "SUB": {
+            "actual": 264,
+            "predicted": 52,
+            "exact": 21,
+            "exact_precision": 0.40384615384615385,
+            "exact_recall": 0.07954545454545454,
+            "method_precision": 0.46153846153846156,
+            "method_recall": 0.09090909090909091,
+            "wrong_winner": 103,
+            "right_winner_wrong_method": 140
+          },
+          "DEC": {
+            "actual": 769,
+            "predicted": 1091,
+            "exact": 379,
+            "exact_precision": 0.3473877176901925,
+            "exact_recall": 0.4928478543563069,
+            "method_precision": 0.5609532538955087,
+            "method_recall": 0.7958387516254877,
+            "wrong_winner": 287,
+            "right_winner_wrong_method": 103
+          }
+        },
+        "by_year": {
+          "2024": {
+            "n": 511,
+            "exact": 183,
+            "winners": 316,
+            "dc": 272
+          },
+          "2025": {
+            "n": 513,
+            "exact": 195,
+            "winners": 334,
+            "dc": 287
+          },
+          "2026": {
+            "n": 538,
+            "exact": 177,
+            "winners": 336,
+            "dc": 305
+          }
+        },
+        "by_rounds": {
+          "3": {
+            "n": 1405,
+            "exact": 497,
+            "winners": 891,
+            "dc": 780
+          },
+          "5": {
+            "n": 157,
+            "exact": 58,
+            "winners": 95,
+            "dc": 84
+          }
+        },
+        "mean_chosen_probability": 0.34076765803605896,
+        "calibration_gap": -0.014546042348063948
+      },
+      "changed": 156,
+      "gained": 29,
+      "lost": 52,
+      "paired_ci95": [
+        -0.02569120594328926,
+        -0.0043903001883100765
+      ],
+      "exact_gain": -0.0147247119078105,
+      "shared_scores": {
+        "logloss": 1.5484713683619922,
+        "brier": 0.7504194116787953,
+        "winner_logloss": 0.6322401322600947
+      },
+      "checks": {
+        "exact_gain": false,
+        "paired_lower": false,
+        "joint_logloss": true,
+        "brier": true,
+        "winner_accuracy": false,
+        "winner_logloss": true,
+        "exact_sub_recall": false,
+        "double_chance": false
+      },
+      "passed": false,
+      "production_changes": false,
+      "prospective_credit": 0,
+      "limits": "Previously examined, overlapping historical folds. Same probabilities, changed decisions only."
+    },
+    "conditional_matchup": {
+      "schema": "WSHLX_MATCHUP_RESIDUAL_RESULT_V1",
+      "n": 1051,
+      "config_sha256": "bbe51f5d4a758b4a8c8cb6fbf4846295e57274759f39325aae314ac35e7ea234",
+      "source_forecast_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e",
+      "forecast_sha256": "c92415d8c5944e4361cb74f5d67640446d416176af72da31d6ffbcf50e5e40e1",
+      "arms": {
+        "unchanged": {
+          "n": 1051,
+          "exact_hits": 384,
+          "accuracy": 0.3653663177925785,
+          "logloss": 1.5585246931461347,
+          "brier": 0.7546419079300684,
+          "winner_hits": 696,
+          "winner_logloss": 0.6302606480855996,
+          "dc_hits": 606,
+          "method_hits": 547,
+          "methods": {
+            "KO_TKO": {
+              "actual": 382,
+              "predicted": 248,
+              "recall": 0.35340314136125656,
+              "precision": 0.5443548387096774,
+              "exact_hits": 114,
+              "exact_recall": 0.29842931937172773,
+              "exact_predictions": 296,
+              "exact_precision": 0.38513513513513514
+            },
+            "SUB": {
+              "actual": 181,
+              "predicted": 10,
+              "recall": 0.027624309392265192,
+              "precision": 0.5,
+              "exact_hits": 16,
+              "exact_recall": 0.08839779005524862,
+              "exact_predictions": 37,
+              "exact_precision": 0.43243243243243246
+            },
+            "DEC": {
+              "actual": 488,
+              "predicted": 793,
+              "recall": 0.8340163934426229,
+              "precision": 0.5132408575031526,
+              "exact_hits": 254,
+              "exact_recall": 0.5204918032786885,
+              "exact_predictions": 718,
+              "exact_precision": 0.35376044568245124
+            }
+          },
+          "year": {
+            "2025": {
+              "n": 513,
+              "exact": 202
+            },
+            "2026": {
+              "n": 538,
+              "exact": 182
+            }
+          },
+          "division": {
+            "dv_class_men_bantam": {
+              "n": 117,
+              "exact": 48
+            },
+            "dv_class_men_feather": {
+              "n": 128,
+              "exact": 38
+            },
+            "dv_class_men_fly": {
+              "n": 81,
+              "exact": 32
+            },
+            "dv_class_men_heavy": {
+              "n": 79,
+              "exact": 26
+            },
+            "dv_class_men_light": {
+              "n": 144,
+              "exact": 55
+            },
+            "dv_class_men_lightheavy": {
+              "n": 79,
+              "exact": 25
+            },
+            "dv_class_men_middle": {
+              "n": 142,
+              "exact": 51
+            },
+            "dv_class_men_welter": {
+              "n": 114,
+              "exact": 38
+            },
+            "dv_class_unknown": {
+              "n": 18,
+              "exact": 7
+            },
+            "dv_class_women_bantam": {
+              "n": 42,
+              "exact": 15
+            },
+            "dv_class_women_feather": {
+              "n": 1,
+              "exact": 0
+            },
+            "dv_class_women_fly": {
+              "n": 44,
+              "exact": 20
+            },
+            "dv_class_women_straw": {
+              "n": 62,
+              "exact": 29
+            }
+          },
+          "scheduled_rounds": {
+            "3": {
+              "n": 949,
+              "exact": 350
+            },
+            "5": {
+              "n": 102,
+              "exact": 34
+            }
+          },
+          "sparse": {
+            "False": {
+              "n": 693,
+              "exact": 264
+            },
+            "True": {
+              "n": 358,
+              "exact": 120
+            }
+          },
+          "top": {
+            "2": {
+              "picks": 162,
+              "hits": 80,
+              "perfect": 21,
+              "cards": 81
+            },
+            "3": {
+              "picks": 243,
+              "hits": 118,
+              "perfect": 10,
+              "cards": 81
+            },
+            "4": {
+              "picks": 324,
+              "hits": 148,
+              "perfect": 6,
+              "cards": 81
+            },
+            "5": {
+              "picks": 405,
+              "hits": 182,
+              "perfect": 2,
+              "cards": 81
+            }
+          }
+        },
+        "sub": {
+          "n": 1051,
+          "exact_hits": 382,
+          "accuracy": 0.36346336822074216,
+          "logloss": 1.5587549124436795,
+          "brier": 0.754870365882175,
+          "winner_hits": 696,
+          "winner_logloss": 0.6302606480855996,
+          "dc_hits": 605,
+          "method_hits": 542,
+          "methods": {
+            "KO_TKO": {
+              "actual": 382,
+              "predicted": 246,
+              "recall": 0.3481675392670157,
+              "precision": 0.540650406504065,
+              "exact_hits": 115,
+              "exact_recall": 0.3010471204188482,
+              "exact_predictions": 297,
+              "exact_precision": 0.3872053872053872
+            },
+            "SUB": {
+              "actual": 181,
+              "predicted": 16,
+              "recall": 0.027624309392265192,
+              "precision": 0.3125,
+              "exact_hits": 14,
+              "exact_recall": 0.07734806629834254,
+              "exact_predictions": 38,
+              "exact_precision": 0.3684210526315789
+            },
+            "DEC": {
+              "actual": 488,
+              "predicted": 789,
+              "recall": 0.8278688524590164,
+              "precision": 0.5120405576679341,
+              "exact_hits": 253,
+              "exact_recall": 0.5184426229508197,
+              "exact_predictions": 716,
+              "exact_precision": 0.35335195530726254
+            }
+          },
+          "year": {
+            "2025": {
+              "n": 513,
+              "exact": 198
+            },
+            "2026": {
+              "n": 538,
+              "exact": 184
+            }
+          },
+          "division": {
+            "dv_class_men_bantam": {
+              "n": 117,
+              "exact": 48
+            },
+            "dv_class_men_feather": {
+              "n": 128,
+              "exact": 38
+            },
+            "dv_class_men_fly": {
+              "n": 81,
+              "exact": 32
+            },
+            "dv_class_men_heavy": {
+              "n": 79,
+              "exact": 25
+            },
+            "dv_class_men_light": {
+              "n": 144,
+              "exact": 55
+            },
+            "dv_class_men_lightheavy": {
+              "n": 79,
+              "exact": 26
+            },
+            "dv_class_men_middle": {
+              "n": 142,
+              "exact": 48
+            },
+            "dv_class_men_welter": {
+              "n": 114,
+              "exact": 38
+            },
+            "dv_class_unknown": {
+              "n": 18,
+              "exact": 7
+            },
+            "dv_class_women_bantam": {
+              "n": 42,
+              "exact": 16
+            },
+            "dv_class_women_feather": {
+              "n": 1,
+              "exact": 0
+            },
+            "dv_class_women_fly": {
+              "n": 44,
+              "exact": 20
+            },
+            "dv_class_women_straw": {
+              "n": 62,
+              "exact": 29
+            }
+          },
+          "scheduled_rounds": {
+            "3": {
+              "n": 949,
+              "exact": 349
+            },
+            "5": {
+              "n": 102,
+              "exact": 33
+            }
+          },
+          "sparse": {
+            "False": {
+              "n": 693,
+              "exact": 263
+            },
+            "True": {
+              "n": 358,
+              "exact": 119
+            }
+          },
+          "top": {
+            "2": {
+              "picks": 162,
+              "hits": 81,
+              "perfect": 21,
+              "cards": 81
+            },
+            "3": {
+              "picks": 243,
+              "hits": 117,
+              "perfect": 10,
+              "cards": 81
+            },
+            "4": {
+              "picks": 324,
+              "hits": 150,
+              "perfect": 6,
+              "cards": 81
+            },
+            "5": {
+              "picks": 405,
+              "hits": 183,
+              "perfect": 2,
+              "cards": 81
+            }
+          }
+        },
+        "ko": {
+          "n": 1051,
+          "exact_hits": 377,
+          "accuracy": 0.3587059942911513,
+          "logloss": 1.5605327515549414,
+          "brier": 0.7553472745849128,
+          "winner_hits": 696,
+          "winner_logloss": 0.6302606480855996,
+          "dc_hits": 603,
+          "method_hits": 542,
+          "methods": {
+            "KO_TKO": {
+              "actual": 382,
+              "predicted": 212,
+              "recall": 0.306282722513089,
+              "precision": 0.5518867924528302,
+              "exact_hits": 100,
+              "exact_recall": 0.2617801047120419,
+              "exact_predictions": 259,
+              "exact_precision": 0.3861003861003861
+            },
+            "SUB": {
+              "actual": 181,
+              "predicted": 12,
+              "recall": 0.027624309392265192,
+              "precision": 0.4166666666666667,
+              "exact_hits": 16,
+              "exact_recall": 0.08839779005524862,
+              "exact_predictions": 37,
+              "exact_precision": 0.43243243243243246
+            },
+            "DEC": {
+              "actual": 488,
+              "predicted": 827,
+              "recall": 0.860655737704918,
+              "precision": 0.5078597339782346,
+              "exact_hits": 261,
+              "exact_recall": 0.5348360655737705,
+              "exact_predictions": 755,
+              "exact_precision": 0.3456953642384106
+            }
+          },
+          "year": {
+            "2025": {
+              "n": 513,
+              "exact": 197
+            },
+            "2026": {
+              "n": 538,
+              "exact": 180
+            }
+          },
+          "division": {
+            "dv_class_men_bantam": {
+              "n": 117,
+              "exact": 49
+            },
+            "dv_class_men_feather": {
+              "n": 128,
+              "exact": 36
+            },
+            "dv_class_men_fly": {
+              "n": 81,
+              "exact": 32
+            },
+            "dv_class_men_heavy": {
+              "n": 79,
+              "exact": 23
+            },
+            "dv_class_men_light": {
+              "n": 144,
+              "exact": 53
+            },
+            "dv_class_men_lightheavy": {
+              "n": 79,
+              "exact": 27
+            },
+            "dv_class_men_middle": {
+              "n": 142,
+              "exact": 51
+            },
+            "dv_class_men_welter": {
+              "n": 114,
+              "exact": 36
+            },
+            "dv_class_unknown": {
+              "n": 18,
+              "exact": 6
+            },
+            "dv_class_women_bantam": {
+              "n": 42,
+              "exact": 15
+            },
+            "dv_class_women_feather": {
+              "n": 1,
+              "exact": 0
+            },
+            "dv_class_women_fly": {
+              "n": 44,
+              "exact": 20
+            },
+            "dv_class_women_straw": {
+              "n": 62,
+              "exact": 29
+            }
+          },
+          "scheduled_rounds": {
+            "3": {
+              "n": 949,
+              "exact": 344
+            },
+            "5": {
+              "n": 102,
+              "exact": 33
+            }
+          },
+          "sparse": {
+            "False": {
+              "n": 693,
+              "exact": 258
+            },
+            "True": {
+              "n": 358,
+              "exact": 119
+            }
+          },
+          "top": {
+            "2": {
+              "picks": 162,
+              "hits": 79,
+              "perfect": 21,
+              "cards": 81
+            },
+            "3": {
+              "picks": 243,
+              "hits": 116,
+              "perfect": 9,
+              "cards": 81
+            },
+            "4": {
+              "picks": 324,
+              "hits": 150,
+              "perfect": 6,
+              "cards": 81
+            },
+            "5": {
+              "picks": 405,
+              "hits": 183,
+              "perfect": 2,
+              "cards": 81
+            }
+          }
+        },
+        "both": {
+          "n": 1051,
+          "exact_hits": 374,
+          "accuracy": 0.3558515699333968,
+          "logloss": 1.5607877297416344,
+          "brier": 0.7555081861789867,
+          "winner_hits": 696,
+          "winner_logloss": 0.6302606480855996,
+          "dc_hits": 600,
+          "method_hits": 538,
+          "methods": {
+            "KO_TKO": {
+              "actual": 382,
+              "predicted": 211,
+              "recall": 0.3036649214659686,
+              "precision": 0.5497630331753555,
+              "exact_hits": 100,
+              "exact_recall": 0.2617801047120419,
+              "exact_predictions": 259,
+              "exact_precision": 0.3861003861003861
+            },
+            "SUB": {
+              "actual": 181,
+              "predicted": 16,
+              "recall": 0.027624309392265192,
+              "precision": 0.3125,
+              "exact_hits": 13,
+              "exact_recall": 0.0718232044198895,
+              "exact_predictions": 37,
+              "exact_precision": 0.35135135135135137
+            },
+            "DEC": {
+              "actual": 488,
+              "predicted": 824,
+              "recall": 0.8545081967213115,
+              "precision": 0.5060679611650486,
+              "exact_hits": 261,
+              "exact_recall": 0.5348360655737705,
+              "exact_predictions": 755,
+              "exact_precision": 0.3456953642384106
+            }
+          },
+          "year": {
+            "2025": {
+              "n": 513,
+              "exact": 194
+            },
+            "2026": {
+              "n": 538,
+              "exact": 180
+            }
+          },
+          "division": {
+            "dv_class_men_bantam": {
+              "n": 117,
+              "exact": 49
+            },
+            "dv_class_men_feather": {
+              "n": 128,
+              "exact": 36
+            },
+            "dv_class_men_fly": {
+              "n": 81,
+              "exact": 32
+            },
+            "dv_class_men_heavy": {
+              "n": 79,
+              "exact": 22
+            },
+            "dv_class_men_light": {
+              "n": 144,
+              "exact": 53
+            },
+            "dv_class_men_lightheavy": {
+              "n": 79,
+              "exact": 27
+            },
+            "dv_class_men_middle": {
+              "n": 142,
+              "exact": 49
+            },
+            "dv_class_men_welter": {
+              "n": 114,
+              "exact": 36
+            },
+            "dv_class_unknown": {
+              "n": 18,
+              "exact": 6
+            },
+            "dv_class_women_bantam": {
+              "n": 42,
+              "exact": 15
+            },
+            "dv_class_women_feather": {
+              "n": 1,
+              "exact": 0
+            },
+            "dv_class_women_fly": {
+              "n": 44,
+              "exact": 20
+            },
+            "dv_class_women_straw": {
+              "n": 62,
+              "exact": 29
+            }
+          },
+          "scheduled_rounds": {
+            "3": {
+              "n": 949,
+              "exact": 342
+            },
+            "5": {
+              "n": 102,
+              "exact": 32
+            }
+          },
+          "sparse": {
+            "False": {
+              "n": 693,
+              "exact": 256
+            },
+            "True": {
+              "n": 358,
+              "exact": 118
+            }
+          },
+          "top": {
+            "2": {
+              "picks": 162,
+              "hits": 78,
+              "perfect": 18,
+              "cards": 81
+            },
+            "3": {
+              "picks": 243,
+              "hits": 119,
+              "perfect": 11,
+              "cards": 81
+            },
+            "4": {
+              "picks": 324,
+              "hits": 149,
+              "perfect": 6,
+              "cards": 81
+            },
+            "5": {
+              "picks": 405,
+              "hits": 182,
+              "perfect": 2,
+              "cards": 81
+            }
+          }
+        }
+      },
+      "comparisons": {
+        "sub": {
+          "gain": -0.0019029495718363432,
+          "ci": [
+            -0.007744433688286544,
+            0.00367083216205395
+          ],
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner": true,
+            "winner_logloss": true,
+            "sub_recall": false,
+            "dc": true
+          },
+          "passed": false
+        },
+        "ko": {
+          "gain": -0.006660323501427201,
+          "ci": [
+            -0.015519290348704718,
+            0.0018921923826725148
+          ],
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "dc": true
+          },
+          "passed": false
+        },
+        "both": {
+          "gain": -0.009514747859181716,
+          "ci": [
+            -0.019628935071323166,
+            0.0
+          ],
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner": true,
+            "winner_logloss": true,
+            "sub_recall": false,
+            "dc": true
+          },
+          "passed": false
+        }
+      },
+      "parameters": {
+        "unchanged": {},
+        "sub": {
+          "2025": {
+            "train": 511,
+            "eval": 513,
+            "scales": [
+              [
+                0.9208906925804845,
+                0.19800531386308579,
+                12.96833171948541,
+                0.12495389203070409
+              ],
+              [
+                0.4568795241790936,
+                0.020676904993303394,
+                0.043628752904167976,
+                0.289299451204551
+              ]
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.061342332182893776,
+                -0.0777019450761362,
+                0.03214079173972445,
+                0.045199657274538195
+              ]
+            ]
+          },
+          "2026": {
+            "train": 1024,
+            "eval": 538,
+            "scales": [
+              [
+                0.8765469672028566,
+                0.21825045426974085,
+                12.812089068590794,
+                0.1239649993056509
+              ],
+              [
+                0.404409974162994,
+                0.017375377196516252,
+                0.0420655971209157,
+                0.2623271643539362
+              ]
+            ],
+            "coefficients": [
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.04419198331316679,
+                -0.007531128932245519,
+                0.01965444032476069,
+                0.023046783944059086
+              ]
+            ]
+          }
+        },
+        "ko": {
+          "2025": {
+            "train": 511,
+            "eval": 513,
+            "scales": [
+              [
+                0.9208906925804845,
+                0.19800531386308579,
+                12.96833171948541,
+                0.12495389203070409
+              ],
+              [
+                0.4568795241790936,
+                0.020676904993303394,
+                0.043628752904167976,
+                0.289299451204551
+              ]
+            ],
+            "coefficients": [
+              [
+                0.015231163222927734,
+                0.039812034220391576,
+                -0.11863129493733057,
+                -0.05791189556969896
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          },
+          "2026": {
+            "train": 1024,
+            "eval": 538,
+            "scales": [
+              [
+                0.8765469672028566,
+                0.21825045426974085,
+                12.812089068590794,
+                0.1239649993056509
+              ],
+              [
+                0.404409974162994,
+                0.017375377196516252,
+                0.0420655971209157,
+                0.2623271643539362
+              ]
+            ],
+            "coefficients": [
+              [
+                0.006813525401037088,
+                0.02880923427751053,
+                -0.09379232547532569,
+                -0.029288508786534048
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "both": {
+          "2025": {
+            "train": 511,
+            "eval": 513,
+            "scales": [
+              [
+                0.9208906925804845,
+                0.19800531386308579,
+                12.96833171948541,
+                0.12495389203070409
+              ],
+              [
+                0.4568795241790936,
+                0.020676904993303394,
+                0.043628752904167976,
+                0.289299451204551
+              ]
+            ],
+            "coefficients": [
+              [
+                0.015451651300388823,
+                0.04105265355595568,
+                -0.11811746714449789,
+                -0.05777401716177244
+              ],
+              [
+                0.05589457904648462,
+                -0.08032494397068178,
+                0.023595040209146687,
+                0.04935784003703965
+              ]
+            ]
+          },
+          "2026": {
+            "train": 1024,
+            "eval": 538,
+            "scales": [
+              [
+                0.8765469672028566,
+                0.21825045426974085,
+                12.812089068590794,
+                0.1239649993056509
+              ],
+              [
+                0.404409974162994,
+                0.017375377196516252,
+                0.0420655971209157,
+                0.2623271643539362
+              ]
+            ],
+            "coefficients": [
+              [
+                0.008426972955035913,
+                0.029492788001784617,
+                -0.09121428777065739,
+                -0.029652424987748328
+              ],
+              [
+                0.03870360779313354,
+                -0.009744228524832222,
+                0.01173941158066438,
+                0.02694264098191728
+              ]
+            ]
+          }
+        }
+      },
+      "production_changes": false,
+      "timing_changed": false,
+      "prospective_credit": 0
+    }
+  },
+  "verification": "Checked completed job and logs, downloaded the 506942-byte ZIP, verified its SHA-256 and all twelve file checksums. Reopened the SQLite fixture against its head, reproduced the exact JSONL entries and JSON report, reran 19 season unit tests locally and independently recounted 4204 historical forecast rows across four matched arms.",
+  "decision": "Accept the isolated journal and source rehearsals only. Keep winner-first (578 vs 555 exact on 1562). Reject SUB, KO and joint residuals (382, 377, 374 vs 384 exact on 1051). No changes to operational views, choices, weights or grade history.",
+  "limits": [
+    "Three-fight ledger and thirteen-fight synthetic input runs were separate.",
+    "No live publication, current board or ticket evidence.",
+    "Grouped historical studies share examined prior years."
+  ],
+  "live_certified": false,
+  "production_changes": false,
+  "prospective_credit": 0
+}

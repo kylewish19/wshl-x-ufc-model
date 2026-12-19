@@ -1,0 +1,1680 @@
+{
+  "schema": "WSHLX_UFC335_PRELIMINARY_PROPS_VERIFIED_V1",
+  "run_id": 48439076948,
+  "job_id": 148785614093,
+  "artifact": {
+    "id": 16351041700,
+    "name": "ufc335-preliminary-prop-comparison",
+    "size_in_bytes": 27984,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16351041700",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16351041700/zip",
+    "expired": false,
+    "created_at": "2026-12-10T00:22:29Z",
+    "expires_at": "2027-03-10T00:22:03Z",
+    "updated_at": "2026-12-10T00:22:29Z",
+    "digest": "sha256:4342b05a7c1eeda26a94a0366dc1bb14f24fe497fb8ff6973cce06ec941625e2",
+    "workflow_run": {
+      "id": 48439076948,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "b4aa3b9ad13c9a26044b744b4030b60a41673f56"
+    }
+  },
+  "runner_commit": "cd9d96126fde86b9a7bd115581a81ab3dce166a0",
+  "workflow_commit": "b4aa3b9ad13c9a26044b744b4030b60a41673f56",
+  "verification": "Workflow success; source file SHA256 checked by runner and artifact metadata inspected; output bytes not independently inspected.",
+  "rows": [
+    {
+      "fight_no": 1,
+      "winner_counts": {
+        "Roque Conceição": 12
+      },
+      "exact_counts": {
+        "Roque Conceição KO": 10,
+        "Roque Conceição SUB": 2
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5113327502808913
+        },
+        "legacy_historical": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.501847537558585
+        },
+        "legacy_unified": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.48508878960978763
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4547579199123487
+        },
+        "historical:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4691863970732332
+        },
+        "unified:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4257707516961805
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5144790600317922
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5144790600317922
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.503328263406601
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5275784265632073
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5337167132175562
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4692870900912257
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.8345597176454541,
+          "UNDER_0.5": 0.1654402823545459,
+          "OVER_1.5": 0.60305033701251,
+          "UNDER_1.5": 0.39694966298749,
+          "OVER_2.5": 0.45519443850596125,
+          "UNDER_2.5": 0.5448055614940388,
+          "GTD_YES": 0.40125941836248874,
+          "GTD_NO": 0.5987405816375113,
+          "ROUND_2_STARTS_YES": 0.7052873389056729,
+          "ROUND_2_STARTS_NO": 0.29471266109432714,
+          "ROUND_3_STARTS_YES": 0.5212812061005361,
+          "ROUND_3_STARTS_NO": 0.4787187938994639
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.702061549663898,
+          "UNDER_0.5": 0.297938450336102,
+          "OVER_1.5": 0.3724343722359712,
+          "UNDER_1.5": 0.6275656277640288,
+          "OVER_2.5": 0.21554470839392298,
+          "UNDER_2.5": 0.784455291606077,
+          "GTD_YES": 0.16879129323608733,
+          "GTD_NO": 0.8312087067639127,
+          "FINISH_ROUND_1": 0.49459289160442943,
+          "FINISH_ROUND_2": 0.22492832185786937,
+          "FINISH_ROUND_3": 0.11168749330161387,
+          "ROUND_2_STARTS_YES": 0.5054071083955706,
+          "ROUND_2_STARTS_NO": 0.49459289160442943,
+          "ROUND_3_STARTS_YES": 0.2804787865377012,
+          "ROUND_3_STARTS_NO": 0.7195212134622988
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.8072739964407999,
+          "UNDER_0.5": 0.1927260035592001,
+          "OVER_1.5": 0.5496682612096679,
+          "UNDER_1.5": 0.45033173879033206,
+          "OVER_2.5": 0.394222092925912,
+          "UNDER_2.5": 0.6057779070740881,
+          "GTD_YES": 0.3396771408373439,
+          "GTD_NO": 0.6603228591626561,
+          "FINISH_ROUND_1": 0.3384902227457267,
+          "FINISH_ROUND_2": 0.19881105472215937,
+          "FINISH_ROUND_3": 0.12302158169477001,
+          "ROUND_2_STARTS_YES": 0.6615097772542733,
+          "ROUND_2_STARTS_NO": 0.3384902227457267,
+          "ROUND_3_STARTS_YES": 0.4626987225321139,
+          "ROUND_3_STARTS_NO": 0.537301277467886
+        }
+      }
+    },
+    {
+      "fight_no": 2,
+      "winner_counts": {
+        "Shanelle Dyer": 12
+      },
+      "exact_counts": {
+        "Shanelle Dyer KO": 1,
+        "Shanelle Dyer DEC": 11
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.842181636208394
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.7119676423780033
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.7676007104155886
+        },
+        "reference:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.8492945068990077
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.7243606756225814
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.7797449841506916
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6183942357935908
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6183942357935908
+        },
+        "round86_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6370207245992477
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6219926393463943
+        },
+        "linear_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.683561838558415
+        },
+        "strike_style_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.7235847823521744
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.9259803276136814,
+          "UNDER_0.5": 0.07401967238631857,
+          "OVER_1.5": 0.8066102232504231,
+          "UNDER_1.5": 0.1933897767495769,
+          "OVER_2.5": 0.7158785335449925,
+          "UNDER_2.5": 0.28412146645500747,
+          "GTD_YES": 0.6786133305738853,
+          "GTD_NO": 0.3213866694261147,
+          "ROUND_2_STARTS_YES": 0.8620728652863429,
+          "ROUND_2_STARTS_NO": 0.13792713471365714,
+          "ROUND_3_STARTS_YES": 0.7582445046578078,
+          "ROUND_3_STARTS_NO": 0.2417554953421922
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.895384776364354,
+          "UNDER_0.5": 0.10461522363564602,
+          "OVER_1.5": 0.7348816910220864,
+          "UNDER_1.5": 0.26511830897791355,
+          "OVER_2.5": 0.620055579507048,
+          "UNDER_2.5": 0.37994442049295196,
+          "GTD_YES": 0.5747894664458414,
+          "GTD_NO": 0.4252105335541586,
+          "FINISH_ROUND_1": 0.1918372939126346,
+          "FINISH_ROUND_2": 0.1352893789012316,
+          "FINISH_ROUND_3": 0.0980838607402924,
+          "ROUND_2_STARTS_YES": 0.8081627060873654,
+          "ROUND_2_STARTS_NO": 0.1918372939126346,
+          "ROUND_3_STARTS_YES": 0.6728733271861338,
+          "ROUND_3_STARTS_NO": 0.3271266728138662
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.919241593009082,
+          "UNDER_0.5": 0.08075840699091796,
+          "OVER_1.5": 0.7904298422610508,
+          "UNDER_1.5": 0.20957015773894916,
+          "OVER_2.5": 0.6938226434108573,
+          "UNDER_2.5": 0.3061773565891427,
+          "GTD_YES": 0.654502703553368,
+          "GTD_NO": 0.34549729644663196,
+          "FINISH_ROUND_1": 0.1499497749464016,
+          "FINISH_ROUND_2": 0.11126702184598036,
+          "FINISH_ROUND_3": 0.08428049965425,
+          "ROUND_2_STARTS_YES": 0.8500502250535984,
+          "ROUND_2_STARTS_NO": 0.1499497749464016,
+          "ROUND_3_STARTS_YES": 0.738783203207618,
+          "ROUND_3_STARTS_NO": 0.26121679679238197
+        }
+      }
+    },
+    {
+      "fight_no": 3,
+      "winner_counts": {
+        "John Yannis": 10,
+        "Malcolm Wellmaker": 2
+      },
+      "exact_counts": {
+        "John Yannis KO": 10,
+        "Malcolm Wellmaker KO": 2
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.49772451509479676
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4952115220418424
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.49864960740580294
+        },
+        "reference:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5032986516875464
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4764176361336615
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4902730221626074
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5728486527759313
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5728486527759313
+        },
+        "round86_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5512045142459582
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5776033701068373
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.46677916613052584
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.47248429872735154
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.858838936321574,
+          "UNDER_0.5": 0.14116106367842596,
+          "OVER_1.5": 0.6534562470228168,
+          "UNDER_1.5": 0.3465437529771832,
+          "OVER_2.5": 0.5158163404297235,
+          "UNDER_2.5": 0.48418365957027654,
+          "GTD_YES": 0.4639256172720404,
+          "GTD_NO": 0.5360743827279596,
+          "ROUND_2_STARTS_YES": 0.7454568535261112,
+          "ROUND_2_STARTS_NO": 0.25454314647388876,
+          "ROUND_3_STARTS_YES": 0.5780947387864553,
+          "ROUND_3_STARTS_NO": 0.42190526121354466
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8288442267094442,
+          "UNDER_0.5": 0.17115577329055576,
+          "OVER_1.5": 0.5923925737152336,
+          "UNDER_1.5": 0.4076074262847664,
+          "OVER_2.5": 0.44364639821688284,
+          "UNDER_2.5": 0.5563536017831172,
+          "GTD_YES": 0.389918060879971,
+          "GTD_NO": 0.610081939120029,
+          "FINISH_ROUND_1": 0.30367068815668485,
+          "FINISH_ROUND_2": 0.18644631374154375,
+          "FINISH_ROUND_3": 0.1199649372218004,
+          "ROUND_2_STARTS_YES": 0.6963293118433151,
+          "ROUND_2_STARTS_NO": 0.30367068815668485,
+          "ROUND_3_STARTS_YES": 0.5098829981017714,
+          "ROUND_3_STARTS_NO": 0.4901170018982286
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.8518156477177665,
+          "UNDER_0.5": 0.14818435228223348,
+          "OVER_1.5": 0.6388025068700315,
+          "UNDER_1.5": 0.3611974931299685,
+          "OVER_2.5": 0.49813837983961007,
+          "UNDER_2.5": 0.5018616201603899,
+          "GTD_YES": 0.44563442147315674,
+          "GTD_NO": 0.5543655785268433,
+          "FINISH_ROUND_1": 0.26619504211087497,
+          "FINISH_ROUND_2": 0.17225571699219566,
+          "FINISH_ROUND_3": 0.11591481942377263,
+          "ROUND_2_STARTS_YES": 0.733804957889125,
+          "ROUND_2_STARTS_NO": 0.26619504211087497,
+          "ROUND_3_STARTS_YES": 0.5615492408969294,
+          "ROUND_3_STARTS_NO": 0.43845075910307063
+        }
+      }
+    },
+    {
+      "fight_no": 4,
+      "winner_counts": {
+        "Jacqueline Cavalcanti": 10,
+        "Michelle Montague": 2
+      },
+      "exact_counts": {
+        "Jacqueline Cavalcanti DEC": 10,
+        "Michelle Montague DEC": 2
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.523575069526506
+        },
+        "legacy_historical": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4831816415997806
+        },
+        "legacy_unified": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5003853209052183
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5238622190466073
+        },
+        "historical:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4873493604840673
+        },
+        "unified:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5054520407463201
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5175121526108115
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5175121526108115
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4926845793126463
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5202356101395252
+        },
+        "linear_joint": {
+          "selected_side": "B",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.5675299329459302
+        },
+        "strike_style_joint": {
+          "selected_side": "B",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.5032169595741891
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.9181214417048353,
+          "UNDER_0.5": 0.08187855829516466,
+          "OVER_1.5": 0.7876136344974111,
+          "UNDER_1.5": 0.21238636550258894,
+          "OVER_2.5": 0.6898172543677858,
+          "UNDER_2.5": 0.31018274563221415,
+          "GTD_YES": 0.6500356833433246,
+          "GTD_NO": 0.3499643166566754,
+          "ROUND_2_STARTS_YES": 0.8480043085261679,
+          "ROUND_2_STARTS_NO": 0.15199569147383207,
+          "ROUND_3_STARTS_YES": 0.7353217953822945,
+          "ROUND_3_STARTS_NO": 0.2646782046177055
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.9000566012495049,
+          "UNDER_0.5": 0.09994339875049507,
+          "OVER_1.5": 0.7456283379285653,
+          "UNDER_1.5": 0.2543716620714347,
+          "OVER_2.5": 0.634189454597211,
+          "UNDER_2.5": 0.365810545402789,
+          "GTD_YES": 0.590001044928803,
+          "GTD_NO": 0.409998955071197,
+          "FINISH_ROUND_1": 0.18368689306033947,
+          "FINISH_ROUND_2": 0.130753651569104,
+          "FINISH_ROUND_3": 0.0955584104417535,
+          "ROUND_2_STARTS_YES": 0.8163131069396605,
+          "ROUND_2_STARTS_NO": 0.18368689306033947,
+          "ROUND_3_STARTS_YES": 0.6855594553705565,
+          "ROUND_3_STARTS_NO": 0.3144405446294435
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.9139179738754651,
+          "UNDER_0.5": 0.08608202612453486,
+          "OVER_1.5": 0.7777038830109978,
+          "UNDER_1.5": 0.2222961169890022,
+          "OVER_2.5": 0.6765291105461,
+          "UNDER_2.5": 0.3234708894539,
+          "GTD_YES": 0.6356192014546788,
+          "GTD_NO": 0.36438079854532124,
+          "FINISH_ROUND_1": 0.15942490017750977,
+          "FINISH_ROUND_2": 0.11707234613081685,
+          "FINISH_ROUND_3": 0.08788355223699462,
+          "ROUND_2_STARTS_YES": 0.8405750998224902,
+          "ROUND_2_STARTS_NO": 0.15942490017750977,
+          "ROUND_3_STARTS_YES": 0.7235027536916734,
+          "ROUND_3_STARTS_NO": 0.2764972463083266
+        }
+      }
+    },
+    {
+      "fight_no": 5,
+      "winner_counts": {
+        "Cody Haddon": 12
+      },
+      "exact_counts": {
+        "Cody Haddon KO": 1,
+        "Cody Haddon DEC": 11
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5704472834865542
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6841354872253501
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6484688983152105
+        },
+        "reference:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5748455783751447
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6663240737644835
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6375256819469025
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6388500559739244
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6388500559739244
+        },
+        "round86_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6127091151655464
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6270714144872328
+        },
+        "linear_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4811149205334934
+        },
+        "strike_style_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.46242488967664364
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.9009291634549766,
+          "UNDER_0.5": 0.09907083654502336,
+          "OVER_1.5": 0.7470571023234646,
+          "UNDER_1.5": 0.25294289767653544,
+          "OVER_2.5": 0.6353366130282783,
+          "UNDER_2.5": 0.36466338697172174,
+          "GTD_YES": 0.5908545168682906,
+          "GTD_NO": 0.4091454831317094,
+          "ROUND_2_STARTS_YES": 0.8176141003259131,
+          "ROUND_2_STARTS_NO": 0.18238589967408692,
+          "ROUND_3_STARTS_YES": 0.6869141630862668,
+          "ROUND_3_STARTS_NO": 0.31308583691373315
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8776293843991686,
+          "UNDER_0.5": 0.1223706156008314,
+          "OVER_1.5": 0.6949399147104786,
+          "UNDER_1.5": 0.30506008528952144,
+          "OVER_2.5": 0.5685203664448035,
+          "UNDER_2.5": 0.4314796335551965,
+          "GTD_YES": 0.5197954745288009,
+          "GTD_NO": 0.4802045254711991,
+          "FINISH_ROUND_1": 0.2224563817634293,
+          "FINISH_ROUND_2": 0.15135434074852372,
+          "FINISH_ROUND_3": 0.10639380295924605,
+          "ROUND_2_STARTS_YES": 0.7775436182365707,
+          "ROUND_2_STARTS_NO": 0.2224563817634293,
+          "ROUND_3_STARTS_YES": 0.626189277488047,
+          "ROUND_3_STARTS_NO": 0.373810722511953
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.8955247417405314,
+          "UNDER_0.5": 0.10447525825946857,
+          "OVER_1.5": 0.7347428786577492,
+          "UNDER_1.5": 0.26525712134225077,
+          "OVER_2.5": 0.619302380730429,
+          "UNDER_2.5": 0.380697619269571,
+          "GTD_YES": 0.5736857236900353,
+          "GTD_NO": 0.42631427630996466,
+          "FINISH_ROUND_1": 0.19177042308948755,
+          "FINISH_ROUND_2": 0.13578012342867174,
+          "FINISH_ROUND_3": 0.09876372979180537,
+          "ROUND_2_STARTS_YES": 0.8082295769105124,
+          "ROUND_2_STARTS_NO": 0.19177042308948755,
+          "ROUND_3_STARTS_YES": 0.6724494534818407,
+          "ROUND_3_STARTS_NO": 0.3275505465181593
+        }
+      }
+    },
+    {
+      "fight_no": 6,
+      "winner_counts": {
+        "Chase Hooper": 6,
+        "Chris Padilla": 6
+      },
+      "exact_counts": {
+        "Chase Hooper KO": 2,
+        "Chase Hooper SUB": 4,
+        "Chris Padilla DEC": 5,
+        "Chris Padilla KO": 1
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.42151732205589826
+        },
+        "legacy_historical": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.4229735777966004
+        },
+        "legacy_unified": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.396112031729814
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.39299914031557476
+        },
+        "historical:raw": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.42690499917509317
+        },
+        "unified:raw": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.3886142166647081
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.596537984335964
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.596537984335964
+        },
+        "round86_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6255972996715138
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5921441554986622
+        },
+        "linear_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6106147564732722
+        },
+        "strike_style_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5866974743030062
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.856160612586527,
+          "UNDER_0.5": 0.14383938741347302,
+          "OVER_1.5": 0.6477687295560416,
+          "UNDER_1.5": 0.3522312704439584,
+          "OVER_2.5": 0.5088419740687918,
+          "UNDER_2.5": 0.49115802593120816,
+          "GTD_YES": 0.45665332158214805,
+          "GTD_NO": 0.543346678417852,
+          "ROUND_2_STARTS_YES": 0.7409733505240652,
+          "ROUND_2_STARTS_NO": 0.2590266494759348,
+          "ROUND_3_STARTS_YES": 0.5716192989272713,
+          "ROUND_3_STARTS_NO": 0.42838070107272874
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8465536323397618,
+          "UNDER_0.5": 0.15344636766023823,
+          "OVER_1.5": 0.6284151855511602,
+          "UNDER_1.5": 0.37158481444883984,
+          "OVER_2.5": 0.4862613676557526,
+          "UNDER_2.5": 0.5137386323442474,
+          "GTD_YES": 0.4336634626939558,
+          "GTD_NO": 0.5663365373060443,
+          "FINISH_ROUND_1": 0.27468438025847597,
+          "FINISH_ROUND_2": 0.17518217688170634,
+          "FINISH_ROUND_3": 0.11646998016586191,
+          "ROUND_2_STARTS_YES": 0.725315619741524,
+          "ROUND_2_STARTS_NO": 0.27468438025847597,
+          "ROUND_3_STARTS_YES": 0.5501334428598177,
+          "ROUND_3_STARTS_NO": 0.4498665571401823
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.8538106924283146,
+          "UNDER_0.5": 0.14618930757168536,
+          "OVER_1.5": 0.6429962552668808,
+          "UNDER_1.5": 0.35700374473311924,
+          "OVER_2.5": 0.5032374056637098,
+          "UNDER_2.5": 0.4967625943362902,
+          "GTD_YES": 0.4509315087002434,
+          "GTD_NO": 0.5490684912997565,
+          "FINISH_ROUND_1": 0.26287299898365657,
+          "FINISH_ROUND_2": 0.17082420409148402,
+          "FINISH_ROUND_3": 0.11537128822461601,
+          "ROUND_2_STARTS_YES": 0.7371270010163434,
+          "ROUND_2_STARTS_NO": 0.26287299898365657,
+          "ROUND_3_STARTS_YES": 0.5663027969248594,
+          "ROUND_3_STARTS_NO": 0.4336972030751406
+        }
+      }
+    },
+    {
+      "fight_no": 7,
+      "winner_counts": {
+        "Ethyn Ewing": 12
+      },
+      "exact_counts": {
+        "Ethyn Ewing KO": 6,
+        "Ethyn Ewing DEC": 6
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6923478702377911
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5299927313597608
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.598829921033486
+        },
+        "reference:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6501770058824584
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5743793523294345
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.613664886044409
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.65454756593085
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.65454756593085
+        },
+        "round86_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6526595636548774
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6561827330622335
+        },
+        "linear_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6501361982247351
+        },
+        "strike_style_joint": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6974026406794773
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.9205357887371528,
+          "UNDER_0.5": 0.0794642112628472,
+          "OVER_1.5": 0.7934189088588228,
+          "UNDER_1.5": 0.20658109114117718,
+          "OVER_2.5": 0.6977450657612294,
+          "UNDER_2.5": 0.3022549342387706,
+          "GTD_YES": 0.6587110988657293,
+          "GTD_NO": 0.3412889011342707,
+          "ROUND_2_STARTS_YES": 0.8523145549889387,
+          "ROUND_2_STARTS_NO": 0.1476854450110613,
+          "ROUND_3_STARTS_YES": 0.7423102809885381,
+          "ROUND_3_STARTS_NO": 0.25768971901146187
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8653690659485008,
+          "UNDER_0.5": 0.13463093405149917,
+          "OVER_1.5": 0.66818423948434,
+          "UNDER_1.5": 0.33181576051566,
+          "OVER_2.5": 0.5348912623564309,
+          "UNDER_2.5": 0.4651087376435691,
+          "GTD_YES": 0.4843273293678781,
+          "GTD_NO": 0.515672670632122,
+          "FINISH_ROUND_1": 0.24326916848790037,
+          "FINISH_ROUND_2": 0.16139179037418572,
+          "FINISH_ROUND_3": 0.11101171177003583,
+          "ROUND_2_STARTS_YES": 0.7567308315120996,
+          "ROUND_2_STARTS_NO": 0.24326916848790037,
+          "ROUND_3_STARTS_YES": 0.5953390411379139,
+          "ROUND_3_STARTS_NO": 0.4046609588620861
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.9091795612832486,
+          "UNDER_0.5": 0.09082043871675138,
+          "OVER_1.5": 0.7664873766427505,
+          "UNDER_1.5": 0.23351262335724954,
+          "OVER_2.5": 0.661415488760331,
+          "UNDER_2.5": 0.33858451123966904,
+          "GTD_YES": 0.6191785897790142,
+          "GTD_NO": 0.3808214102209858,
+          "FINISH_ROUND_1": 0.16781571491228842,
+          "FINISH_ROUND_2": 0.12209049086193124,
+          "FINISH_ROUND_3": 0.09091520444676615,
+          "ROUND_2_STARTS_YES": 0.8321842850877116,
+          "ROUND_2_STARTS_NO": 0.16781571491228842,
+          "ROUND_3_STARTS_YES": 0.7100937942257803,
+          "ROUND_3_STARTS_NO": 0.28990620577421966
+        }
+      }
+    },
+    {
+      "fight_no": 8,
+      "winner_counts": {
+        "Quentin Pasley": 8,
+        "Junior Tafa": 4
+      },
+      "exact_counts": {
+        "Quentin Pasley KO": 8,
+        "Junior Tafa KO": 4
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.49424408889947236
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.46016417658612385
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.42449689359193193
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.517342338441223
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4858679017992663
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4191046521861117
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4813487368223327
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4813487368223327
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.46588038587659797
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.49644293241808124
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4871883114557921
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4676164084029592
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.6607243503121814,
+          "UNDER_0.5": 0.33927564968781865,
+          "OVER_1.5": 0.31328156449647193,
+          "UNDER_1.5": 0.6867184355035281,
+          "OVER_2.5": 0.1639017208846382,
+          "UNDER_2.5": 0.8360982791153618,
+          "GTD_YES": 0.12251653634926367,
+          "GTD_NO": 0.8774834636507364,
+          "ROUND_2_STARTS_YES": 0.44901982221993086,
+          "ROUND_2_STARTS_NO": 0.5509801777800691,
+          "ROUND_3_STARTS_YES": 0.22401451473567657,
+          "ROUND_3_STARTS_NO": 0.7759854852643234
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.7437967111242934,
+          "UNDER_0.5": 0.25620328887570665,
+          "OVER_1.5": 0.4377349083125083,
+          "UNDER_1.5": 0.5622650916874917,
+          "OVER_2.5": 0.27716005828013596,
+          "UNDER_2.5": 0.7228399417198641,
+          "GTD_YES": 0.22596245210045524,
+          "GTD_NO": 0.7740375478995447,
+          "FINISH_ROUND_1": 0.4349718104779624,
+          "FINISH_ROUND_2": 0.21965946418059978,
+          "FINISH_ROUND_3": 0.11940627324098257,
+          "ROUND_2_STARTS_YES": 0.5650281895220376,
+          "ROUND_2_STARTS_NO": 0.4349718104779624,
+          "ROUND_3_STARTS_YES": 0.3453687253414378,
+          "ROUND_3_STARTS_NO": 0.6546312746585622
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.6830957753904037,
+          "UNDER_0.5": 0.31690422460959633,
+          "OVER_1.5": 0.3442230062728115,
+          "UNDER_1.5": 0.6557769937271885,
+          "OVER_2.5": 0.19006785428953593,
+          "UNDER_2.5": 0.809932145710464,
+          "GTD_YES": 0.1456114408727379,
+          "GTD_NO": 0.8543885591272621,
+          "FINISH_ROUND_1": 0.5209869492161496,
+          "FINISH_ROUND_2": 0.22593823750320907,
+          "FINISH_ROUND_3": 0.10746337240790346,
+          "ROUND_2_STARTS_YES": 0.4790130507838504,
+          "ROUND_2_STARTS_NO": 0.5209869492161496,
+          "ROUND_3_STARTS_YES": 0.25307481328064135,
+          "ROUND_3_STARTS_NO": 0.7469251867193587
+        }
+      }
+    },
+    {
+      "fight_no": 9,
+      "winner_counts": {
+        "Damian Pinas": 12
+      },
+      "exact_counts": {
+        "Damian Pinas KO": 12
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.7514687814962743
+        },
+        "legacy_historical": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6241278157647636
+        },
+        "legacy_unified": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6707495027529986
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.7509815113868464
+        },
+        "historical:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6246206952811193
+        },
+        "unified:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6750879991270374
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6914528873232182
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6914528873232182
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6751170151627266
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6684470534485188
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6583563785208455
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6856026713764465
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.7633187426015908,
+          "UNDER_0.5": 0.23668125739840917,
+          "OVER_1.5": 0.4696740471933171,
+          "UNDER_1.5": 0.5303259528066828,
+          "OVER_2.5": 0.3083273336637969,
+          "UNDER_2.5": 0.6916726663362032,
+          "GTD_YES": 0.25526838389087714,
+          "GTD_NO": 0.7447316161091229,
+          "ROUND_2_STARTS_YES": 0.5935888346673243,
+          "ROUND_2_STARTS_NO": 0.40641116533267574,
+          "ROUND_3_STARTS_YES": 0.37768558762604365,
+          "ROUND_3_STARTS_NO": 0.6223144123739563
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.7065077351188502,
+          "UNDER_0.5": 0.29349226488114977,
+          "OVER_1.5": 0.3790727677429745,
+          "UNDER_1.5": 0.6209272322570255,
+          "OVER_2.5": 0.2215552986460726,
+          "UNDER_2.5": 0.7784447013539274,
+          "GTD_YES": 0.17426500512770304,
+          "GTD_NO": 0.825734994872297,
+          "FINISH_ROUND_1": 0.48839279057726237,
+          "FINISH_ROUND_2": 0.22467074371105894,
+          "FINISH_ROUND_3": 0.11267146058397565,
+          "ROUND_2_STARTS_YES": 0.5116072094227376,
+          "ROUND_2_STARTS_NO": 0.48839279057726237,
+          "ROUND_3_STARTS_YES": 0.2869364657116787,
+          "ROUND_3_STARTS_NO": 0.7130635342883214
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.7500014988505384,
+          "UNDER_0.5": 0.24999850114946165,
+          "OVER_1.5": 0.4473035132110384,
+          "UNDER_1.5": 0.5526964867889617,
+          "OVER_2.5": 0.2859613240959648,
+          "UNDER_2.5": 0.7140386759040351,
+          "GTD_YES": 0.23399620491300488,
+          "GTD_NO": 0.7660037950869951,
+          "FINISH_ROUND_1": 0.4261588260775371,
+          "FINISH_ROUND_2": 0.2190725283013022,
+          "FINISH_ROUND_3": 0.12077244070815585,
+          "ROUND_2_STARTS_YES": 0.5738411739224629,
+          "ROUND_2_STARTS_NO": 0.4261588260775371,
+          "ROUND_3_STARTS_YES": 0.3547686456211607,
+          "ROUND_3_STARTS_NO": 0.6452313543788393
+        }
+      }
+    },
+    {
+      "fight_no": 10,
+      "winner_counts": {
+        "King Green": 12
+      },
+      "exact_counts": {
+        "King Green KO": 9,
+        "King Green SUB": 2,
+        "King Green DEC": 1
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.47357835381493496
+        },
+        "legacy_historical": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4584927532227631
+        },
+        "legacy_unified": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.4263550422894714
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4819601290293619
+        },
+        "historical:raw": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.46422700333342126
+        },
+        "unified:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.43627150198395737
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6019785925009677
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6019785925009677
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6182382372397706
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5719362120170064
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5205603285417261
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5539879721945024
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.883323044575073,
+          "UNDER_0.5": 0.11667695542492695,
+          "OVER_1.5": 0.7069311422033916,
+          "UNDER_1.5": 0.2930688577966084,
+          "OVER_2.5": 0.5830188007320123,
+          "UNDER_2.5": 0.4169811992679877,
+          "GTD_YES": 0.5347780237580627,
+          "GTD_NO": 0.4652219762419373,
+          "ROUND_2_STARTS_YES": 0.7870429378157021,
+          "ROUND_2_STARTS_NO": 0.21295706218429789,
+          "ROUND_3_STARTS_YES": 0.6397549792633254,
+          "ROUND_3_STARTS_NO": 0.36024502073667464
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8848553098930351,
+          "UNDER_0.5": 0.11514469010696493,
+          "OVER_1.5": 0.7110236087014511,
+          "UNDER_1.5": 0.2889763912985489,
+          "OVER_2.5": 0.5890823521233528,
+          "UNDER_2.5": 0.4109176478766472,
+          "GTD_YES": 0.54164699041834,
+          "GTD_NO": 0.45835300958166003,
+          "FINISH_ROUND_1": 0.21006350397038764,
+          "FINISH_ROUND_2": 0.1450379345703542,
+          "FINISH_ROUND_3": 0.1032515710409182,
+          "ROUND_2_STARTS_YES": 0.7899364960296124,
+          "ROUND_2_STARTS_NO": 0.21006350397038764,
+          "ROUND_3_STARTS_YES": 0.6448985614592582,
+          "ROUND_3_STARTS_NO": 0.35510143854074183
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.883707866106786,
+          "UNDER_0.5": 0.11629213389321402,
+          "OVER_1.5": 0.7079585492028143,
+          "UNDER_1.5": 0.2920414507971857,
+          "OVER_2.5": 0.5845401864166516,
+          "UNDER_2.5": 0.4154598135833484,
+          "GTD_YES": 0.5365009245040874,
+          "GTD_NO": 0.4634990754959126,
+          "FINISH_ROUND_1": 0.21223047973692755,
+          "FINISH_ROUND_2": 0.14672359373181554,
+          "FINISH_ROUND_3": 0.10454500202716954,
+          "ROUND_2_STARTS_YES": 0.7877695202630725,
+          "ROUND_2_STARTS_NO": 0.21223047973692755,
+          "ROUND_3_STARTS_YES": 0.6410459265312569,
+          "ROUND_3_STARTS_NO": 0.3589540734687431
+        }
+      }
+    },
+    {
+      "fight_no": 11,
+      "winner_counts": {
+        "Brandon Moreno": 12
+      },
+      "exact_counts": {
+        "Brandon Moreno DEC": 12
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5047611511259733
+        },
+        "legacy_historical": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5401110295503382
+        },
+        "legacy_unified": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5241493975359562
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5262672618410559
+        },
+        "historical:raw": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.5019703299798899
+        },
+        "unified:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5014960183965401
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.5116194127790349
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.5116194127790349
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5365312492001735
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.520613021384891
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4681052046334325
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4757957367503003
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.9196394476050525,
+          "UNDER_0.5": 0.08036055239494755,
+          "OVER_1.5": 0.7912604916153033,
+          "UNDER_1.5": 0.20873950838469668,
+          "OVER_2.5": 0.694793730593478,
+          "UNDER_2.5": 0.30520626940652196,
+          "GTD_YES": 0.6554796069614706,
+          "GTD_NO": 0.34452039303852944,
+          "ROUND_2_STARTS_YES": 0.8507131290984765,
+          "ROUND_2_STARTS_NO": 0.14928687090152348,
+          "ROUND_3_STARTS_YES": 0.739710228870768,
+          "ROUND_3_STARTS_NO": 0.260289771129232
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.9355184022924367,
+          "UNDER_0.5": 0.06448159770756334,
+          "OVER_1.5": 0.8304746317891146,
+          "UNDER_1.5": 0.16952536821088537,
+          "OVER_2.5": 0.7496580450539996,
+          "UNDER_2.5": 0.2503419549460004,
+          "GTD_YES": 0.716196450313423,
+          "GTD_NO": 0.28380354968657695,
+          "FINISH_ROUND_1": 0.12054835169151423,
+          "FINISH_ROUND_2": 0.09194553125080374,
+          "FINISH_ROUND_3": 0.07130966674425898,
+          "ROUND_2_STARTS_YES": 0.8794516483084858,
+          "ROUND_2_STARTS_NO": 0.12054835169151423,
+          "ROUND_3_STARTS_YES": 0.787506117057682,
+          "ROUND_3_STARTS_NO": 0.21249388294231797
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.9239260956233208,
+          "UNDER_0.5": 0.07607390437667916,
+          "OVER_1.5": 0.8017371458856536,
+          "UNDER_1.5": 0.1982628541143464,
+          "OVER_2.5": 0.7093176661877139,
+          "UNDER_2.5": 0.29068233381228614,
+          "GTD_YES": 0.6714859591254064,
+          "GTD_NO": 0.32851404087459357,
+          "FINISH_ROUND_1": 0.14157015692507846,
+          "FINISH_ROUND_2": 0.10601051130223504,
+          "FINISH_ROUND_3": 0.08093337264728007,
+          "ROUND_2_STARTS_YES": 0.8584298430749215,
+          "ROUND_2_STARTS_NO": 0.14157015692507846,
+          "ROUND_3_STARTS_YES": 0.7524193317726865,
+          "ROUND_3_STARTS_NO": 0.2475806682273135
+        }
+      }
+    },
+    {
+      "fight_no": 12,
+      "winner_counts": {
+        "Sergei Pavlovich": 6,
+        "Alex Pereira": 6
+      },
+      "exact_counts": {
+        "Sergei Pavlovich KO": 6,
+        "Alex Pereira KO": 6
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5332620645363835
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.49586555917915276
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5162281511084498
+        },
+        "reference:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5424318193219493
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.501668232742339
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5220914246786829
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6312153920135344
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6312153920135344
+        },
+        "round86_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6318891730258395
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.6424048354529752
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5643641139853299
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "KO_OR_DEC",
+          "probability": 0.5685579178604088
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.7800936294492514,
+          "UNDER_0.5": 0.21990637055074858,
+          "OVER_1.5": 0.49391812334529234,
+          "UNDER_1.5": 0.5060818766547077,
+          "OVER_2.5": 0.3281944304563521,
+          "UNDER_2.5": 0.6718055695436479,
+          "OVER_3.5": 0.2277198072532257,
+          "UNDER_3.5": 0.7722801927467743,
+          "OVER_4.5": 0.16425047291213501,
+          "UNDER_4.5": 0.835749527087865,
+          "GTD_YES": 0.14135657075234906,
+          "GTD_NO": 0.8586434292476509,
+          "ROUND_2_STARTS_YES": 0.6167864837971425,
+          "ROUND_2_STARTS_NO": 0.3832135162028575,
+          "ROUND_3_STARTS_YES": 0.40032558225924575,
+          "ROUND_3_STARTS_NO": 0.5996744177407543,
+          "ROUND_4_STARTS_YES": 0.2719844109664894,
+          "ROUND_4_STARTS_NO": 0.7280155890335106,
+          "ROUND_5_STARTS_YES": 0.19251455808224022,
+          "ROUND_5_STARTS_NO": 0.8074854419177597
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8575415962599742,
+          "UNDER_0.5": 0.14245840374002583,
+          "OVER_1.5": 0.6456230671356218,
+          "UNDER_1.5": 0.3543769328643782,
+          "OVER_2.5": 0.5002450316355702,
+          "UNDER_2.5": 0.4997549683644298,
+          "OVER_3.5": 0.3977566762382333,
+          "UNDER_3.5": 0.6022433237617667,
+          "OVER_4.5": 0.3237102061325792,
+          "UNDER_4.5": 0.6762897938674208,
+          "GTD_YES": 0.2943699113971916,
+          "GTD_NO": 0.7056300886028084,
+          "FINISH_ROUND_1": 0.2587342027160632,
+          "FINISH_ROUND_2": 0.17489351835374933,
+          "FINISH_ROUND_3": 0.12166994509013218,
+          "FINISH_ROUND_4": 0.08686151991132118,
+          "FINISH_ROUND_5": 0.06347090253154253,
+          "ROUND_2_STARTS_YES": 0.7412657972839368,
+          "ROUND_2_STARTS_NO": 0.2587342027160632,
+          "ROUND_3_STARTS_YES": 0.5663722789301875,
+          "ROUND_3_STARTS_NO": 0.4336277210698125,
+          "ROUND_4_STARTS_YES": 0.4447023338400553,
+          "ROUND_4_STARTS_NO": 0.5552976661599447,
+          "ROUND_5_STARTS_YES": 0.3578408139287341,
+          "ROUND_5_STARTS_NO": 0.6421591860712659
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.8022289794512678,
+          "UNDER_0.5": 0.1977710205487322,
+          "OVER_1.5": 0.5345887496488865,
+          "UNDER_1.5": 0.4654112503511135,
+          "OVER_2.5": 0.37168650465510167,
+          "UNDER_2.5": 0.6283134953448983,
+          "OVER_3.5": 0.2684556395576956,
+          "UNDER_3.5": 0.7315443604423044,
+          "OVER_4.5": 0.20063156899299442,
+          "UNDER_4.5": 0.7993684310070056,
+          "GTD_YES": 0.17548415086525415,
+          "GTD_NO": 0.8245158491347458,
+          "FINISH_ROUND_1": 0.3487792929157568,
+          "FINISH_ROUND_2": 0.20769677631891104,
+          "FINISH_ROUND_3": 0.12906186122946378,
+          "FINISH_ROUND_4": 0.08331847108695811,
+          "FINISH_ROUND_5": 0.055659447583656096,
+          "ROUND_2_STARTS_YES": 0.6512207070842432,
+          "ROUND_2_STARTS_NO": 0.3487792929157568,
+          "ROUND_3_STARTS_YES": 0.44352393076533214,
+          "ROUND_3_STARTS_NO": 0.5564760692346679,
+          "ROUND_4_STARTS_YES": 0.31446206953586836,
+          "ROUND_4_STARTS_NO": 0.6855379304641316,
+          "ROUND_5_STARTS_YES": 0.23114359844891025,
+          "ROUND_5_STARTS_NO": 0.7688564015510897
+        }
+      }
+    },
+    {
+      "fight_no": 13,
+      "winner_counts": {
+        "Diego Lopes": 9,
+        "Charles Oliveira": 3
+      },
+      "exact_counts": {
+        "Diego Lopes KO": 9,
+        "Charles Oliveira KO": 1,
+        "Charles Oliveira SUB": 2
+      },
+      "dc": {
+        "legacy_reference": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4418747998460344
+        },
+        "legacy_historical": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4872871668712422
+        },
+        "legacy_unified": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.47725286456185595
+        },
+        "reference:raw": {
+          "selected_side": "A",
+          "pair": "KO_OR_SUB",
+          "probability": 0.3769714006768853
+        },
+        "historical:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4598354159434759
+        },
+        "unified:raw": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.45814538199719884
+        },
+        "legacy_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.458986027678273
+        },
+        "strict_updated_v3_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.458986027678273
+        },
+        "round86_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.4878619753175939
+        },
+        "regional_v5_refreshed_identity_corrected": {
+          "selected_side": "B",
+          "pair": "KO_OR_DEC",
+          "probability": 0.42641047616634065
+        },
+        "linear_joint": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.4402253101718374
+        },
+        "strike_style_joint": {
+          "selected_side": "A",
+          "pair": "SUB_OR_DEC",
+          "probability": 0.4541086731773201
+        }
+      },
+      "timing": {
+        "legacy_reference": {
+          "OVER_0.5": 0.8734169054086398,
+          "UNDER_0.5": 0.1265830945913602,
+          "OVER_1.5": 0.6809938791768483,
+          "UNDER_1.5": 0.3190061208231517,
+          "OVER_2.5": 0.5452406142502395,
+          "UNDER_2.5": 0.4547593857497605,
+          "OVER_3.5": 0.44703354918507265,
+          "UNDER_3.5": 0.5529664508149273,
+          "OVER_4.5": 0.3743764150324728,
+          "UNDER_4.5": 0.6256235849675271,
+          "GTD_YES": 0.34509556933428087,
+          "GTD_NO": 0.6549044306657191,
+          "ROUND_2_STARTS_YES": 0.7685297127363737,
+          "ROUND_2_STARTS_NO": 0.23147028726362628,
+          "ROUND_3_STARTS_YES": 0.6074414407515254,
+          "ROUND_3_STARTS_NO": 0.3925585592484746,
+          "ROUND_4_STARTS_YES": 0.4923191696187889,
+          "ROUND_4_STARTS_NO": 0.507680830381211,
+          "ROUND_5_STARTS_YES": 0.40807109178799783,
+          "ROUND_5_STARTS_NO": 0.5919289082120022
+        },
+        "legacy_historical": {
+          "OVER_0.5": 0.8676826894357957,
+          "UNDER_0.5": 0.13231731056420426,
+          "OVER_1.5": 0.6676134506393855,
+          "UNDER_1.5": 0.3323865493606145,
+          "OVER_2.5": 0.5275026719851023,
+          "UNDER_2.5": 0.47249732801489774,
+          "OVER_3.5": 0.4268773457401666,
+          "UNDER_3.5": 0.5731226542598333,
+          "OVER_4.5": 0.3529534426017463,
+          "UNDER_4.5": 0.6470465573982537,
+          "GTD_YES": 0.3233166021424937,
+          "GTD_NO": 0.6766833978575063,
+          "FINISH_ROUND_1": 0.24155509352550353,
+          "FINISH_ROUND_2": 0.16687234575009569,
+          "FINISH_ROUND_3": 0.11838398868271083,
+          "FINISH_ROUND_4": 0.08601622653901186,
+          "FINISH_ROUND_5": 0.0638557433601844,
+          "ROUND_2_STARTS_YES": 0.7584449064744965,
+          "ROUND_2_STARTS_NO": 0.24155509352550353,
+          "ROUND_3_STARTS_YES": 0.5915725607244008,
+          "ROUND_3_STARTS_NO": 0.4084274392755992,
+          "ROUND_4_STARTS_YES": 0.47318857204168996,
+          "ROUND_4_STARTS_NO": 0.52681142795831,
+          "ROUND_5_STARTS_YES": 0.3871723455026781,
+          "ROUND_5_STARTS_NO": 0.6128276544973219
+        },
+        "legacy_unified": {
+          "OVER_0.5": 0.872004955565257,
+          "UNDER_0.5": 0.12799504443474297,
+          "OVER_1.5": 0.6776864018794174,
+          "UNDER_1.5": 0.3223135981205826,
+          "OVER_2.5": 0.5408390862092415,
+          "UNDER_2.5": 0.4591609137907585,
+          "OVER_3.5": 0.4420129655923092,
+          "UNDER_3.5": 0.5579870344076908,
+          "OVER_4.5": 0.3690205865066036,
+          "UNDER_4.5": 0.6309794134933964,
+          "GTD_YES": 0.3396409470913193,
+          "GTD_NO": 0.6603590529086807,
+          "FINISH_ROUND_1": 0.23395830341203472,
+          "FINISH_ROUND_2": 0.162530433673011,
+          "FINISH_ROUND_3": 0.1159482480509959,
+          "FINISH_ROUND_4": 0.08470714425687886,
+          "FINISH_ROUND_5": 0.06321492351576019,
+          "ROUND_2_STARTS_YES": 0.7660416965879653,
+          "ROUND_2_STARTS_NO": 0.23395830341203472,
+          "ROUND_3_STARTS_YES": 0.6035112629149543,
+          "ROUND_3_STARTS_NO": 0.39648873708504573,
+          "ROUND_4_STARTS_YES": 0.48756301486395837,
+          "ROUND_4_STARTS_NO": 0.5124369851360416,
+          "ROUND_5_STARTS_YES": 0.4028558706070795,
+          "ROUND_5_STARTS_NO": 0.5971441293929205
+        }
+      }
+    }
+  ],
+  "decision": "All 12 preliminary selected winner and double chance configurations reproduced; eight timing views available, four method-only. No official freeze, no odds or bet authorization."
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "WSHLX_NESTED_GRADIENT_BOOSTING_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "career_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "nested_receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "grid": [
+    {
+      "max_leaf_nodes": 7,
+      "l2_regularization": 10,
+      "min_samples_leaf": 80,
+      "max_iter": 100
+    },
+    {
+      "max_leaf_nodes": 15,
+      "l2_regularization": 20,
+      "min_samples_leaf": 60,
+      "max_iter": 100
+    },
+    {
+      "max_leaf_nodes": 15,
+      "l2_regularization": 40,
+      "min_samples_leaf": 100,
+      "max_iter": 180
+    }
+  ],
+  "fixed": {
+    "learning_rate": 0.05,
+    "max_bins": 64,
+    "max_features": 0.5,
+    "early_stopping": false,
+    "random_state": 23
+  },
+  "arms": {
+    "v1": "Frozen 158-input linear",
+    "expanded_tuned": "Frozen 1037-input L2",
+    "boost_158": "158 static inputs, separate winner and conditional method histogram gradient boosted trees",
+    "boost_1144": "688 static and 456 historical-rate features, same heads and grid"
+  },
+  "selection": "Select each head independently by previous calendar year's mirrored winner logloss or conditional method logloss on actual winners; fit before validation year then refit before outer year. Tie by registered grid order. Native NaN handling, no random validation or early stopping. Keep all trial losses and chosen params, matched 2065 fights.",
+  "primary": "boost_1144 vs V1; diagnostics vs boost_158 and expanded_tuned. Eight established gates, top-k confidence, per-method proper scores and exact recall. Preserve all forecasts.",
+  "limits": "Fixed modest tree grid chosen for feasibility, not exhaustive. No causal feature interpretation. Repeated historical outer cohort is not independent prospective evidence. Regional block excluded due to restricted coverage; no spatial tracking. No promotion.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

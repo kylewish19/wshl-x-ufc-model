@@ -1,0 +1,3995 @@
+{
+  "schema": "WSHLX_LIFETIME_SELECTIVE_DIAGNOSTIC_V3",
+  "source_commit": "48d07cebb8e6b798c00a72ca0f57419f79175b7b",
+  "source_git_blobs": {
+    "reports/lifetime/2026-12-12_UFC_LIFETIME_MODEL_PROP_EXTENSION_V2.json": "e3574f2c522a0d427737a312947a6558677dd396",
+    "reports/model_health/2026-12-08_SELECTIVE_EXACT_UNANIMITY_VERIFIED_DECISION.json": "7f3f7b15f961583dad244eca1e25a026121b5639",
+    "reports/model_health/2026-12-09_STRIKE_STYLE_SELECTIVE_VERIFIED_DECISION.json": "0fab150da040825c56193d567661d7d776b330c5",
+    "data/locks/ufc333_2026-10-24/stage_a_model_raw_three_view.json": "4aa52e2de6ea56a2be140b36dcedc3a23b486cf3",
+    "data/locks/ufcvegas124_2026-11-07/stage_a_model_raw_three_view.json": "df20e66044b6ea1eae939b47b5c651c94445faee",
+    "data/locks/ufc334_2026-11-14/stage_a_model_raw_three_view.json": "d8755d0c7494783c3d61ef20e9c8c519651fca66",
+    "data/locks/ufcqatar_2026-11-21/stage_a_model_raw_three_view.json": "f38095e62e9212b080d88c9e027ac862c3d5077a"
+  },
+  "scope": "52 decisive archived fights Oct24-Nov21. Own-winner method forecasts from preserved probabilities; no refit or odds. Fixed descriptive filters and deterministic score rankings, ties by fight number. Earlier/later split is descriptive only, not independent prospective test.",
+  "split": {
+    "all": {
+      "all": {
+        "n": 52,
+        "hits": 17,
+        "accuracy": 0.3269230769230769
+      },
+      "unanimous": {
+        "n": 25,
+        "hits": 9,
+        "accuracy": 0.36
+      },
+      "winner_only": {
+        "n": 13,
+        "hits": 4,
+        "accuracy": 0.3076923076923077
+      },
+      "winner_disagree": {
+        "n": 14,
+        "hits": 4,
+        "accuracy": 0.2857142857142857
+      },
+      "SIDE": {
+        "n": 9,
+        "hits": 4,
+        "accuracy": 0.4444444444444444
+      },
+      "LEAN": {
+        "n": 15,
+        "hits": 3,
+        "accuracy": 0.2
+      },
+      "PASS": {
+        "n": 28,
+        "hits": 10,
+        "accuracy": 0.35714285714285715
+      },
+      "side_unanimous": {
+        "n": 6,
+        "hits": 4,
+        "accuracy": 0.6666666666666666
+      },
+      "unanimous_min_40": {
+        "n": 7,
+        "hits": 3,
+        "accuracy": 0.42857142857142855
+      },
+      "unanimous_min_50": {
+        "n": 1,
+        "hits": 1,
+        "accuracy": 1
+      }
+    },
+    "earlier_28": {
+      "all": {
+        "n": 28,
+        "hits": 11,
+        "accuracy": 0.39285714285714285
+      },
+      "unanimous": {
+        "n": 14,
+        "hits": 5,
+        "accuracy": 0.35714285714285715
+      },
+      "winner_only": {
+        "n": 7,
+        "hits": 3,
+        "accuracy": 0.42857142857142855
+      },
+      "winner_disagree": {
+        "n": 7,
+        "hits": 3,
+        "accuracy": 0.42857142857142855
+      },
+      "SIDE": {
+        "n": 6,
+        "hits": 3,
+        "accuracy": 0.5
+      },
+      "LEAN": {
+        "n": 8,
+        "hits": 2,
+        "accuracy": 0.25
+      },
+      "PASS": {
+        "n": 14,
+        "hits": 6,
+        "accuracy": 0.42857142857142855
+      },
+      "side_unanimous": {
+        "n": 4,
+        "hits": 3,
+        "accuracy": 0.75
+      },
+      "unanimous_min_40": {
+        "n": 5,
+        "hits": 2,
+        "accuracy": 0.4
+      },
+      "unanimous_min_50": {
+        "n": 1,
+        "hits": 1,
+        "accuracy": 1
+      }
+    },
+    "later_24": {
+      "all": {
+        "n": 24,
+        "hits": 6,
+        "accuracy": 0.25
+      },
+      "unanimous": {
+        "n": 11,
+        "hits": 4,
+        "accuracy": 0.36363636363636365
+      },
+      "winner_only": {
+        "n": 6,
+        "hits": 1,
+        "accuracy": 0.16666666666666666
+      },
+      "winner_disagree": {
+        "n": 7,
+        "hits": 1,
+        "accuracy": 0.14285714285714285
+      },
+      "SIDE": {
+        "n": 3,
+        "hits": 1,
+        "accuracy": 0.3333333333333333
+      },
+      "LEAN": {
+        "n": 7,
+        "hits": 1,
+        "accuracy": 0.14285714285714285
+      },
+      "PASS": {
+        "n": 14,
+        "hits": 4,
+        "accuracy": 0.2857142857142857
+      },
+      "side_unanimous": {
+        "n": 2,
+        "hits": 1,
+        "accuracy": 0.5
+      },
+      "unanimous_min_40": {
+        "n": 2,
+        "hits": 1,
+        "accuracy": 0.5
+      },
+      "unanimous_min_50": {
+        "n": 0,
+        "hits": 0,
+        "accuracy": null
+      }
+    }
+  },
+  "majority": {
+    "n": 49,
+    "hits": 15,
+    "accuracy": 0.30612244897959184
+  },
+  "topk": {
+    "reference_probability": {
+      "2": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 2,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              3
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 2,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              5,
+              13
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              12,
+              5
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 8,
+        "hits": 2,
+        "perfect_cards": 0
+      },
+      "3": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 3,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              9,
+              11
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              10,
+              3,
+              1
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 3,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              5,
+              13,
+              2
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              12,
+              5,
+              2
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 12,
+        "hits": 2,
+        "perfect_cards": 0
+      },
+      "4": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 4,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              9,
+              11,
+              7
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              10,
+              3,
+              1,
+              14
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 4,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              5,
+              13,
+              2,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              12,
+              5,
+              2,
+              7
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 16,
+        "hits": 2,
+        "perfect_cards": 0
+      },
+      "5": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 5,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              9,
+              11,
+              7,
+              10
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              10,
+              3,
+              1,
+              14,
+              8
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              5,
+              13,
+              2,
+              9,
+              6
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              12,
+              5,
+              2,
+              7,
+              11
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 20,
+        "hits": 4,
+        "perfect_cards": 0
+      }
+    },
+    "historical_probability": {
+      "2": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 2,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              14
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 2,
+            "hits": 2,
+            "accuracy": 1,
+            "fight_numbers": [
+              10,
+              13
+            ],
+            "perfect": true
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              3,
+              2
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              11,
+              5
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 8,
+        "hits": 4,
+        "perfect_cards": 1
+      },
+      "3": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              8,
+              14,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 3,
+            "hits": 2,
+            "accuracy": 0.6666666666666666,
+            "fight_numbers": [
+              10,
+              13,
+              8
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              3,
+              2,
+              7
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              11,
+              5,
+              8
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 12,
+        "hits": 5,
+        "perfect_cards": 0
+      },
+      "4": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              8,
+              14,
+              9,
+              4
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 4,
+            "hits": 2,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              13,
+              8,
+              3
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              3,
+              2,
+              7,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              11,
+              5,
+              8,
+              2
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 16,
+        "hits": 5,
+        "perfect_cards": 0
+      },
+      "5": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              8,
+              14,
+              9,
+              4,
+              1
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 5,
+            "hits": 3,
+            "accuracy": 0.6,
+            "fight_numbers": [
+              10,
+              13,
+              8,
+              3,
+              14
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              3,
+              2,
+              7,
+              9,
+              4
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              11,
+              5,
+              8,
+              2,
+              7
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 20,
+        "hits": 7,
+        "perfect_cards": 0
+      }
+    },
+    "unified_probability": {
+      "2": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 2,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              10
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              8
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              2,
+              3
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              12,
+              5
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 8,
+        "hits": 3,
+        "perfect_cards": 0
+      },
+      "3": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              8,
+              10,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              10,
+              8,
+              3
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              2,
+              3,
+              5
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 3,
+            "hits": 2,
+            "accuracy": 0.6666666666666666,
+            "fight_numbers": [
+              12,
+              5,
+              11
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 12,
+        "hits": 5,
+        "perfect_cards": 0
+      },
+      "4": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              8,
+              10,
+              9,
+              14
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 4,
+            "hits": 2,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              8,
+              3,
+              13
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              2,
+              3,
+              5,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 4,
+            "hits": 2,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              12,
+              5,
+              11,
+              2
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 16,
+        "hits": 6,
+        "perfect_cards": 0
+      },
+      "5": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              8,
+              10,
+              9,
+              14,
+              1
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              10,
+              8,
+              3,
+              13,
+              5
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              2,
+              3,
+              5,
+              9,
+              13
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              12,
+              5,
+              11,
+              2,
+              7
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 20,
+        "hits": 7,
+        "perfect_cards": 0
+      }
+    },
+    "unanimous_min_probability": {
+      "2": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 2,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              8,
+              10
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              8
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 2,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              2,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              11,
+              5
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 8,
+        "hits": 2,
+        "perfect_cards": 0
+      },
+      "3": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              8,
+              10,
+              1
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              10,
+              8,
+              3
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 3,
+            "hits": 0,
+            "accuracy": 0,
+            "fight_numbers": [
+              2,
+              9,
+              5
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              11,
+              5,
+              2
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 12,
+        "hits": 3,
+        "perfect_cards": 0
+      },
+      "4": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              8,
+              10,
+              1,
+              2
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 4,
+            "hits": 2,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              8,
+              3,
+              13
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              2,
+              9,
+              5,
+              6
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              11,
+              5,
+              2,
+              7
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 16,
+        "hits": 5,
+        "perfect_cards": 0
+      },
+      "5": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              8,
+              10,
+              1,
+              2,
+              11
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              10,
+              8,
+              3,
+              13,
+              11
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              2,
+              9,
+              5,
+              6
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              11,
+              5,
+              2,
+              7,
+              1
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 19,
+        "hits": 6,
+        "perfect_cards": 0
+      }
+    },
+    "majority_min_probability": {
+      "2": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              8,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              8
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              3,
+              2
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 2,
+            "hits": 1,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              11,
+              5
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 8,
+        "hits": 4,
+        "perfect_cards": 0
+      },
+      "3": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              8,
+              9,
+              14
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              10,
+              8,
+              3
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              3,
+              2,
+              13
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 3,
+            "hits": 1,
+            "accuracy": 0.3333333333333333,
+            "fight_numbers": [
+              11,
+              5,
+              2
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 12,
+        "hits": 4,
+        "perfect_cards": 0
+      },
+      "4": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              8,
+              9,
+              14,
+              10
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 4,
+            "hits": 2,
+            "accuracy": 0.5,
+            "fight_numbers": [
+              10,
+              8,
+              3,
+              13
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              3,
+              2,
+              13,
+              9
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 4,
+            "hits": 1,
+            "accuracy": 0.25,
+            "fight_numbers": [
+              11,
+              5,
+              2,
+              10
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 16,
+        "hits": 5,
+        "perfect_cards": 0
+      },
+      "5": {
+        "cards": [
+          {
+            "slug": "ufc333_2026-10-24",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              8,
+              9,
+              14,
+              10,
+              4
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcvegas124_2026-11-07",
+            "n": 5,
+            "hits": 3,
+            "accuracy": 0.6,
+            "fight_numbers": [
+              10,
+              8,
+              3,
+              13,
+              14
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufc334_2026-11-14",
+            "n": 5,
+            "hits": 2,
+            "accuracy": 0.4,
+            "fight_numbers": [
+              3,
+              2,
+              13,
+              9,
+              12
+            ],
+            "perfect": false
+          },
+          {
+            "slug": "ufcqatar_2026-11-21",
+            "n": 5,
+            "hits": 1,
+            "accuracy": 0.2,
+            "fight_numbers": [
+              11,
+              5,
+              2,
+              10,
+              8
+            ],
+            "perfect": false
+          }
+        ],
+        "n": 20,
+        "hits": 7,
+        "perfect_cards": 0
+      }
+    }
+  },
+  "errors": {
+    "reference": {
+      "wrong_winner": 16,
+      "right_winner_wrong_method": 23,
+      "exact": 13
+    },
+    "historical": {
+      "wrong_winner": 16,
+      "right_winner_wrong_method": 18,
+      "exact": 18
+    },
+    "unified": {
+      "wrong_winner": 15,
+      "right_winner_wrong_method": 20,
+      "exact": 17
+    }
+  },
+  "large_sample_existing": {
+    "unanimity": {
+      "n": 1613,
+      "hits": 592,
+      "top5": {
+        "cards": 185,
+        "picks": 917,
+        "hits": 370,
+        "accuracy": 0.4034896401308615,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 6,
+          "5": 178
+        },
+        "cards_with_two_to_five": 185,
+        "perfect_two_to_five_cards": 0,
+        "perfect_nonempty_cards": 0
+      },
+      "strict": {
+        "cards": 185,
+        "picks": 0,
+        "hits": 0,
+        "accuracy": null,
+        "selection_sizes": {
+          "0": 185,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "cards_with_two_to_five": 0,
+        "perfect_two_to_five_cards": 0,
+        "perfect_nonempty_cards": 0
+      }
+    },
+    "strike_style": {
+      "2": {
+        "cards": 75,
+        "picks": 150,
+        "hits": 68,
+        "accuracy": 0.4533333333333333,
+        "nonempty_cards": 75,
+        "cards_two_to_five": 75,
+        "perfect_two_to_five_cards": 16,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 75,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        }
+      },
+      "3": {
+        "cards": 75,
+        "picks": 225,
+        "hits": 97,
+        "accuracy": 0.4311111111111111,
+        "nonempty_cards": 75,
+        "cards_two_to_five": 75,
+        "perfect_two_to_five_cards": 9,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 75,
+          "4": 0,
+          "5": 0
+        }
+      },
+      "4": {
+        "cards": 75,
+        "picks": 300,
+        "hits": 120,
+        "accuracy": 0.4,
+        "nonempty_cards": 75,
+        "cards_two_to_five": 75,
+        "perfect_two_to_five_cards": 3,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 75,
+          "5": 0
+        }
+      },
+      "5": {
+        "cards": 75,
+        "picks": 375,
+        "hits": 148,
+        "accuracy": 0.39466666666666667,
+        "nonempty_cards": 75,
+        "cards_two_to_five": 75,
+        "perfect_two_to_five_cards": 2,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 75
+        }
+      }
+    },
+    "strict_qualified": false
+  },
+  "decision": "Do not promote selection gates. Four cards are too few for calibration. Existing chronological tests fail 60% reliability gate. Record these diagnostics; investigate distinct mechanisms, not tune on this sample.",
+  "limits": [
+    "All four cards previously examined; no independent prospective credit.",
+    "Related views not independent votes. Top-k forced on eligible rows only, no wager authorization.",
+    "Source git blobs retrieved; original raw SHA256 not independently recomputed here.",
+    "No UFC335 results inspected."
+  ],
+  "rows": [
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 1,
+      "posture": "SIDE",
+      "actual_winner": "Iasmin Lucindo",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Iasmin Lucindo",
+          "method": "DEC",
+          "p": 0.6544877227742528,
+          "q": 0.28812446486742377,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Iasmin Lucindo",
+          "method": "DEC",
+          "p": 0.6908801592778198,
+          "q": 0.3068518733072973,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Iasmin Lucindo",
+          "method": "DEC",
+          "p": 0.6801831331314847,
+          "q": 0.3034431756354879,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.3034431756354879,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.28812446486742377,
+      "majority": {
+        "pick": "Iasmin Lucindo",
+        "method": "DEC",
+        "hit": true,
+        "count": 3,
+        "min": 0.28812446486742377
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 2,
+      "posture": "LEAN",
+      "actual_winner": "Kody Steele",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Noah Gugnon",
+          "method": "SUB",
+          "p": 0.6099196345979903,
+          "q": 0.29527967197746696,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Noah Gugnon",
+          "method": "SUB",
+          "p": 0.5111837381048656,
+          "q": 0.23329883426242828,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Noah Gugnon",
+          "method": "SUB",
+          "p": 0.5412589725571704,
+          "q": 0.2710069185143138,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.2710069185143138,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.23329883426242828,
+      "majority": {
+        "pick": "Noah Gugnon",
+        "method": "SUB",
+        "hit": false,
+        "count": 3,
+        "min": 0.23329883426242828
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 3,
+      "posture": "PASS",
+      "actual_winner": "Daniel Santos",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Bolaji Oki",
+          "method": "KO",
+          "p": 0.559240216441642,
+          "q": 0.2958826447955411,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Daniel Santos",
+          "method": "DEC",
+          "p": 0.5253076015436708,
+          "q": 0.2757615357715917,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Bolaji Oki",
+          "method": "KO",
+          "p": 0.5001254589028339,
+          "q": 0.23447550136712006,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.23447550136712006,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Bolaji Oki",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.23447550136712006
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 4,
+      "posture": "SIDE",
+      "actual_winner": "Abubakar Vagaev",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Jacob Malkoun",
+          "method": "KO",
+          "p": 0.6578128330338444,
+          "q": 0.34016585154692636,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Jacob Malkoun",
+          "method": "DEC",
+          "p": 0.6976739469573201,
+          "q": 0.3366676209849799,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Jacob Malkoun",
+          "method": "DEC",
+          "p": 0.6859905619701567,
+          "q": 0.2935605759110694,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.2935605759110694,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Jacob Malkoun",
+        "method": "DEC",
+        "hit": false,
+        "count": 2,
+        "min": 0.2935605759110694
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 5,
+      "posture": "PASS",
+      "actual_winner": "Colby Thicknesse",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Colby Thicknesse",
+          "method": "KO",
+          "p": 0.5985028782061599,
+          "q": 0.3043352916069923,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Colby Thicknesse",
+          "method": "SUB",
+          "p": 0.6973760492302636,
+          "q": 0.2836347658754232,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Colby Thicknesse",
+          "method": "DEC",
+          "p": 0.6691078974118307,
+          "q": 0.23327499831994705,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 1,
+      "winner_agreement": 3,
+      "unified_q": 0.23327499831994705,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 6,
+      "posture": "PASS",
+      "actual_winner": "Grant Dawson",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Grant Dawson",
+          "method": "DEC",
+          "p": 0.5269843897542962,
+          "q": 0.20762565369467756,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Nurullo Aliev",
+          "method": "DEC",
+          "p": 0.5548536561544137,
+          "q": 0.2867443002751049,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Nurullo Aliev",
+          "method": "DEC",
+          "p": 0.5304119513038071,
+          "q": 0.2460814497470114,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.2460814497470114,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Nurullo Aliev",
+        "method": "DEC",
+        "hit": false,
+        "count": 2,
+        "min": 0.2460814497470114
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 7,
+      "posture": "PASS",
+      "actual_winner": "Abus Magomedov",
+      "actual_method": "SUB",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Abus Magomedov",
+          "method": "KO",
+          "p": 0.5829303942327213,
+          "q": 0.3715340915588654,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Cam Rowston",
+          "method": "DEC",
+          "p": 0.6316139997666915,
+          "q": 0.28039234707982563,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Cam Rowston",
+          "method": "KO",
+          "p": 0.5688004280910672,
+          "q": 0.2618053279835007,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 1,
+      "winner_agreement": 2,
+      "unified_q": 0.2618053279835007,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": null
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 8,
+      "posture": "SIDE",
+      "actual_winner": "Abdul Rakhman Yakhyaev",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Abdul Rakhman Yakhyaev",
+          "method": "SUB",
+          "p": 0.6180357160269291,
+          "q": 0.4697798058753786,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Abdul Rakhman Yakhyaev",
+          "method": "SUB",
+          "p": 0.8247371370479323,
+          "q": 0.4992183654845965,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Abdul Rakhman Yakhyaev",
+          "method": "SUB",
+          "p": 0.7735577176367271,
+          "q": 0.5086219542111154,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.5086219542111154,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.4697798058753786,
+      "majority": {
+        "pick": "Abdul Rakhman Yakhyaev",
+        "method": "SUB",
+        "hit": false,
+        "count": 3,
+        "min": 0.4697798058753786
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 9,
+      "posture": "PASS",
+      "actual_winner": "Dominick Reyes",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Azamat Murzakanov",
+          "method": "KO",
+          "p": 0.6611754042579657,
+          "q": 0.43590225102230723,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Dominick Reyes",
+          "method": "KO",
+          "p": 0.6202393323448596,
+          "q": 0.37085764831095536,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Dominick Reyes",
+          "method": "KO",
+          "p": 0.5356479023058718,
+          "q": 0.3187739155045738,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.3187739155045738,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Dominick Reyes",
+        "method": "KO",
+        "hit": true,
+        "count": 2,
+        "min": 0.3187739155045738
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 10,
+      "posture": "LEAN",
+      "actual_winner": "Aaron Pico",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Aaron Pico",
+          "method": "DEC",
+          "p": 0.5739505531297079,
+          "q": 0.363585634076527,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Aaron Pico",
+          "method": "DEC",
+          "p": 0.5448689881966905,
+          "q": 0.2950938803030785,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Aaron Pico",
+          "method": "DEC",
+          "p": 0.5536349436852782,
+          "q": 0.32175773583110817,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.32175773583110817,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.2950938803030785,
+      "majority": {
+        "pick": "Aaron Pico",
+        "method": "DEC",
+        "hit": false,
+        "count": 3,
+        "min": 0.2950938803030785
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 11,
+      "posture": "LEAN",
+      "actual_winner": "Alexander Volkov",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Alexander Volkov",
+          "method": "KO",
+          "p": 0.5790581975229026,
+          "q": 0.3970564086290093,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Alexander Volkov",
+          "method": "KO",
+          "p": 0.5641740715948428,
+          "q": 0.231903690092596,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Alexander Volkov",
+          "method": "KO",
+          "p": 0.5686527378226099,
+          "q": 0.29359012121996286,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.29359012121996286,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.231903690092596,
+      "majority": {
+        "pick": "Alexander Volkov",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.231903690092596
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 12,
+      "posture": "SIDE",
+      "actual_winner": "Lone'er Kavanagh",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Lone'er Kavanagh",
+          "method": "KO",
+          "p": 0.6499357405282626,
+          "q": 0.28150776765977525,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Lone'er Kavanagh",
+          "method": "DEC",
+          "p": 0.5539163653580989,
+          "q": 0.2913450872022302,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Lone'er Kavanagh",
+          "method": "DEC",
+          "p": 0.5835058608918344,
+          "q": 0.28279156736410976,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.28279156736410976,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Lone'er Kavanagh",
+        "method": "DEC",
+        "hit": false,
+        "count": 2,
+        "min": 0.28279156736410976
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 13,
+      "posture": "PASS",
+      "actual_winner": "Petr Yan",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Merab Dvalishvili",
+          "method": "DEC",
+          "p": 0.5559619175204591,
+          "q": 0.20723463291357844,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Petr Yan",
+          "method": "KO",
+          "p": 0.5531636386367922,
+          "q": 0.24491395033165833,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Petr Yan",
+          "method": "KO",
+          "p": 0.5204850655859079,
+          "q": 0.2800573385425195,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.2800573385425195,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Petr Yan",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.24491395033165833
+      }
+    },
+    {
+      "slug": "ufc333_2026-10-24",
+      "n": 14,
+      "posture": "LEAN",
+      "actual_winner": "Alexander Volkanovski",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Movsar Evloev",
+          "method": "KO",
+          "p": 0.5603873863622348,
+          "q": 0.3046512135672355,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Movsar Evloev",
+          "method": "DEC",
+          "p": 0.6255765902419947,
+          "q": 0.39688686587295413,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Movsar Evloev",
+          "method": "DEC",
+          "p": 0.6063799980531963,
+          "q": 0.3116238410573367,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.3116238410573367,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Movsar Evloev",
+        "method": "DEC",
+        "hit": false,
+        "count": 2,
+        "min": 0.3116238410573367
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 1,
+      "posture": "PASS",
+      "actual_winner": "Jose Souza",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Jonny Parsons",
+          "method": "KO",
+          "p": 0.661525640744948,
+          "q": 0.5334379456729357,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Jonny Parsons",
+          "method": "KO",
+          "p": 0.5979093486392045,
+          "q": 0.2826144062095092,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Jonny Parsons",
+          "method": "KO",
+          "p": 0.6174557875446999,
+          "q": 0.3770954224868017,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.3770954224868017,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.2826144062095092,
+      "majority": {
+        "pick": "Jonny Parsons",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.2826144062095092
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 2,
+      "posture": "SIDE",
+      "actual_winner": "Seokhyeon Ko",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Seokhyeon Ko",
+          "method": "DEC",
+          "p": 0.7096517809478035,
+          "q": 0.32557651237322965,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Seokhyeon Ko",
+          "method": "DEC",
+          "p": 0.6724239600830939,
+          "q": 0.33856835884138986,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Seokhyeon Ko",
+          "method": "DEC",
+          "p": 0.6838509509148233,
+          "q": 0.34353715650705086,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.34353715650705086,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.32557651237322965,
+      "majority": {
+        "pick": "Seokhyeon Ko",
+        "method": "DEC",
+        "hit": true,
+        "count": 3,
+        "min": 0.32557651237322965
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 3,
+      "posture": "LEAN",
+      "actual_winner": "Andre Petroski",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Mantas Kondratavicius",
+          "method": "KO",
+          "p": 0.781144785267791,
+          "q": 0.5370361402038322,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Mantas Kondratavicius",
+          "method": "KO",
+          "p": 0.7884492716221979,
+          "q": 0.42173094256485516,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Mantas Kondratavicius",
+          "method": "KO",
+          "p": 0.7862768232745152,
+          "q": 0.47144432252649987,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.47144432252649987,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.42173094256485516,
+      "majority": {
+        "pick": "Mantas Kondratavicius",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.42173094256485516
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 4,
+      "posture": "PASS",
+      "actual_winner": "Austin Bashi",
+      "actual_method": "SUB",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Austin Bashi",
+          "method": "KO",
+          "p": 0.702226977527582,
+          "q": 0.2556518834241825,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Austin Bashi",
+          "method": "SUB",
+          "p": 0.6038112872064767,
+          "q": 0.30128345385294225,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Austin Bashi",
+          "method": "SUB",
+          "p": 0.6346776904896176,
+          "q": 0.2805607602467816,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.2805607602467816,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Austin Bashi",
+        "method": "SUB",
+        "hit": true,
+        "count": 2,
+        "min": 0.2805607602467816
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 5,
+      "posture": "PASS",
+      "actual_winner": "Murtazali Magomedov",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Murtazali Magomedov",
+          "method": "SUB",
+          "p": 0.7148968052863847,
+          "q": 0.5025730786583059,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Murtazali Magomedov",
+          "method": "SUB",
+          "p": 0.6893403188582432,
+          "q": 0.32259295104976515,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Murtazali Magomedov",
+          "method": "SUB",
+          "p": 0.6971392462888888,
+          "q": 0.3936974709565979,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.3936974709565979,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.32259295104976515,
+      "majority": {
+        "pick": "Murtazali Magomedov",
+        "method": "SUB",
+        "hit": false,
+        "count": 3,
+        "min": 0.32259295104976515
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 6,
+      "posture": "LEAN",
+      "actual_winner": "Karine Silva",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Karine Silva",
+          "method": "DEC",
+          "p": 0.5748577866300034,
+          "q": 0.30118979561179404,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Karine Silva",
+          "method": "DEC",
+          "p": 0.571377171957904,
+          "q": 0.33201871175619385,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Karine Silva",
+          "method": "DEC",
+          "p": 0.572422114387603,
+          "q": 0.32345047582958386,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.32345047582958386,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.30118979561179404,
+      "majority": {
+        "pick": "Karine Silva",
+        "method": "DEC",
+        "hit": true,
+        "count": 3,
+        "min": 0.30118979561179404
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 7,
+      "posture": "PASS",
+      "actual_winner": "Thomas Petersen",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Gabriel Lorenco",
+          "method": "KO",
+          "p": 0.5582930504220359,
+          "q": 0.4013540970662994,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Thomas Petersen",
+          "method": "DEC",
+          "p": 0.6242724065168509,
+          "q": 0.21727209530522823,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Thomas Petersen",
+          "method": "KO",
+          "p": 0.5708045611902512,
+          "q": 0.22389143699083772,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 1,
+      "winner_agreement": 2,
+      "unified_q": 0.22389143699083772,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": null
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 8,
+      "posture": "PASS",
+      "actual_winner": "Ollie Schmid",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Keiichiro Nakamura",
+          "method": "KO",
+          "p": 0.6243574543582888,
+          "q": 0.5062795289486155,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Keiichiro Nakamura",
+          "method": "KO",
+          "p": 0.7385393343114893,
+          "q": 0.4358089740485348,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Keiichiro Nakamura",
+          "method": "KO",
+          "p": 0.7066769078615044,
+          "q": 0.47320117375791276,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.47320117375791276,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.4358089740485348,
+      "majority": {
+        "pick": "Keiichiro Nakamura",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.4358089740485348
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 9,
+      "posture": "PASS",
+      "actual_winner": "Mitch Raposo",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Mitch Raposo",
+          "method": "KO",
+          "p": 0.6082111625487285,
+          "q": 0.27431130406851545,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Mitch Raposo",
+          "method": "DEC",
+          "p": 0.661000089820539,
+          "q": 0.28539098422718057,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Mitch Raposo",
+          "method": "DEC",
+          "p": 0.6455116160330533,
+          "q": 0.28524684915577786,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.28524684915577786,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Mitch Raposo",
+        "method": "DEC",
+        "hit": true,
+        "count": 2,
+        "min": 0.28524684915577786
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 10,
+      "posture": "LEAN",
+      "actual_winner": "Nina Milosevic",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Nina Milosevic",
+          "method": "KO",
+          "p": 0.8569729506556345,
+          "q": 0.6919684759213605,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Nina Milosevic",
+          "method": "KO",
+          "p": 0.7921496340480743,
+          "q": 0.6222865297283923,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Nina Milosevic",
+          "method": "KO",
+          "p": 0.8136136711876965,
+          "q": 0.6515051786503568,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.6515051786503568,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.6222865297283923,
+      "majority": {
+        "pick": "Nina Milosevic",
+        "method": "KO",
+        "hit": true,
+        "count": 3,
+        "min": 0.6222865297283923
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 11,
+      "posture": "PASS",
+      "actual_winner": "Lucas Fernando",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Lucas Fernando",
+          "method": "KO",
+          "p": 0.5241024924193298,
+          "q": 0.3791851631810016,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Lucas Fernando",
+          "method": "KO",
+          "p": 0.5900486208822291,
+          "q": 0.3449057165860414,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Lucas Fernando",
+          "method": "KO",
+          "p": 0.5704927620356227,
+          "q": 0.3614339276569191,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.3614339276569191,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.3449057165860414,
+      "majority": {
+        "pick": "Lucas Fernando",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.3449057165860414
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 12,
+      "posture": "LEAN",
+      "actual_winner": "Elijah Smith",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Elijah Smith",
+          "method": "KO",
+          "p": 0.5954563684583618,
+          "q": 0.2933577674597912,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Elijah Smith",
+          "method": "SUB",
+          "p": 0.8317866330338153,
+          "q": 0.3807639695355431,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Elijah Smith",
+          "method": "SUB",
+          "p": 0.7746594108978646,
+          "q": 0.2970819496026858,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.2970819496026858,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Elijah Smith",
+        "method": "SUB",
+        "hit": false,
+        "count": 2,
+        "min": 0.2970819496026858
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 13,
+      "posture": "SIDE",
+      "actual_winner": "Tatiana Suarez",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Tatiana Suarez",
+          "method": "DEC",
+          "p": 0.7579616205620947,
+          "q": 0.40679186590577465,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Tatiana Suarez",
+          "method": "DEC",
+          "p": 0.7253340134781193,
+          "q": 0.4604575445011591,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Tatiana Suarez",
+          "method": "DEC",
+          "p": 0.7354037284416138,
+          "q": 0.4461064920808397,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.4461064920808397,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.40679186590577465,
+      "majority": {
+        "pick": "Tatiana Suarez",
+        "method": "DEC",
+        "hit": true,
+        "count": 3,
+        "min": 0.40679186590577465
+      }
+    },
+    {
+      "slug": "ufcvegas124_2026-11-07",
+      "n": 14,
+      "posture": "PASS",
+      "actual_winner": "Johnny Walker",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Waldo Cortes Acosta",
+          "method": "KO",
+          "p": 0.6378336295410217,
+          "q": 0.5125709880898451,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Johnny Walker",
+          "method": "KO",
+          "p": 0.6650608628383439,
+          "q": 0.4058275887934728,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Johnny Walker",
+          "method": "KO",
+          "p": 0.5769728061899106,
+          "q": 0.3812147276357025,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.3812147276357025,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Johnny Walker",
+        "method": "KO",
+        "hit": true,
+        "count": 2,
+        "min": 0.3812147276357025
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 1,
+      "posture": "PASS",
+      "actual_winner": "Evan Elder",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Evan Elder",
+          "method": "KO",
+          "p": 0.5152262278664443,
+          "q": 0.23012804883083207,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Samuel Sanches",
+          "method": "KO",
+          "p": 0.5371128090745989,
+          "q": 0.23887811431935219,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Samuel Sanches",
+          "method": "KO",
+          "p": 0.5214443902669574,
+          "q": 0.25863472406391735,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.25863472406391735,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Samuel Sanches",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.23887811431935219
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 2,
+      "posture": "PASS",
+      "actual_winner": "Juan Diaz",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Juan Diaz",
+          "method": "SUB",
+          "p": 0.821801721933182,
+          "q": 0.4408137262674068,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Juan Diaz",
+          "method": "SUB",
+          "p": 0.7290520020891571,
+          "q": 0.377501926910721,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Juan Diaz",
+          "method": "SUB",
+          "p": 0.7597762853393328,
+          "q": 0.41220941995235183,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.41220941995235183,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.377501926910721,
+      "majority": {
+        "pick": "Juan Diaz",
+        "method": "SUB",
+        "hit": false,
+        "count": 3,
+        "min": 0.377501926910721
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 3,
+      "posture": "PASS",
+      "actual_winner": "Bia Mesquita",
+      "actual_method": "SUB",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Macy Chiasson",
+          "method": "KO",
+          "p": 0.5675096643887366,
+          "q": 0.29966701461391176,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Bia Mesquita",
+          "method": "SUB",
+          "p": 0.6995140720756962,
+          "q": 0.4633337885226786,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Bia Mesquita",
+          "method": "SUB",
+          "p": 0.6248018215249408,
+          "q": 0.4099514316606579,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.4099514316606579,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Bia Mesquita",
+        "method": "SUB",
+        "hit": true,
+        "count": 2,
+        "min": 0.4099514316606579
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 4,
+      "posture": "SIDE",
+      "actual_winner": "Melquizael Costa",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Melquizael Costa",
+          "method": "KO",
+          "p": 0.6674935512090474,
+          "q": 0.3460706338508751,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Melquizael Costa",
+          "method": "SUB",
+          "p": 0.7740786067161306,
+          "q": 0.3009239988456749,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Melquizael Costa",
+          "method": "KO",
+          "p": 0.7448063449735607,
+          "q": 0.2584690796689906,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.2584690796689906,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Melquizael Costa",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.2584690796689906
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 5,
+      "posture": "LEAN",
+      "actual_winner": "Cesar Almeida",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Donte Johnson",
+          "method": "KO",
+          "p": 0.8522783924209046,
+          "q": 0.5541453896049202,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Donte Johnson",
+          "method": "KO",
+          "p": 0.7645300376454174,
+          "q": 0.2822629643111111,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Donte Johnson",
+          "method": "KO",
+          "p": 0.7941541006746058,
+          "q": 0.37929016008645045,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.37929016008645045,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.2822629643111111,
+      "majority": {
+        "pick": "Donte Johnson",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.2822629643111111
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 6,
+      "posture": "SIDE",
+      "actual_winner": "Terrance McKinney",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Terrance McKinney",
+          "method": "KO",
+          "p": 0.7424764997918065,
+          "q": 0.37546656826814007,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Terrance McKinney",
+          "method": "KO",
+          "p": 0.7910807110162789,
+          "q": 0.27216054581055993,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Terrance McKinney",
+          "method": "KO",
+          "p": 0.7772445443847991,
+          "q": 0.31764020193375636,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.31764020193375636,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.27216054581055993,
+      "majority": {
+        "pick": "Terrance McKinney",
+        "method": "KO",
+        "hit": true,
+        "count": 3,
+        "min": 0.27216054581055993
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 7,
+      "posture": "LEAN",
+      "actual_winner": "Chris Duncan",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Chris Duncan",
+          "method": "KO",
+          "p": 0.6411448026283184,
+          "q": 0.24243808895759325,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Chris Duncan",
+          "method": "SUB",
+          "p": 0.768860161976928,
+          "q": 0.3351353962191146,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Chris Duncan",
+          "method": "SUB",
+          "p": 0.7340797589832824,
+          "q": 0.2795732226535794,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.2795732226535794,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Chris Duncan",
+        "method": "SUB",
+        "hit": false,
+        "count": 2,
+        "min": 0.2795732226535794
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 8,
+      "posture": "LEAN",
+      "actual_winner": "Stephen Thompson",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Charles Radtke",
+          "method": "KO",
+          "p": 0.636224672421754,
+          "q": 0.34534205240080934,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Charles Radtke",
+          "method": "DEC",
+          "p": 0.7845760767996833,
+          "q": 0.27399621393207313,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Charles Radtke",
+          "method": "KO",
+          "p": 0.7450681807608617,
+          "q": 0.2799551286441826,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.2799551286441826,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Charles Radtke",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.2799551286441826
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 9,
+      "posture": "PASS",
+      "actual_winner": "Luis Gurule",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Bilal Hasan",
+          "method": "KO",
+          "p": 0.5407507620836096,
+          "q": 0.3972846058704394,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Bilal Hasan",
+          "method": "KO",
+          "p": 0.6568700529862117,
+          "q": 0.32685567578802016,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Bilal Hasan",
+          "method": "KO",
+          "p": 0.6232987509413758,
+          "q": 0.3707148396942195,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.3707148396942195,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.32685567578802016,
+      "majority": {
+        "pick": "Bilal Hasan",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.32685567578802016
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 11,
+      "posture": "PASS",
+      "actual_winner": "Caio Borralho",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Caio Borralho",
+          "method": "KO",
+          "p": 0.5425134826456827,
+          "q": 0.27040091905212815,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Yousri Belgaroui",
+          "method": "KO",
+          "p": 0.5319534334067857,
+          "q": 0.2472153706501497,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Yousri Belgaroui",
+          "method": "KO",
+          "p": 0.5096118297961174,
+          "q": 0.2740767346254104,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.2740767346254104,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Yousri Belgaroui",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.2472153706501497
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 12,
+      "posture": "PASS",
+      "actual_winner": "Kayla Harrison",
+      "actual_method": "SUB",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Kayla Harrison",
+          "method": "KO",
+          "p": 0.8351898846823993,
+          "q": 0.3336841075548368,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Kayla Harrison",
+          "method": "SUB",
+          "p": 0.7052284720223374,
+          "q": 0.3009001617157555,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Kayla Harrison",
+          "method": "SUB",
+          "p": 0.7497884627009841,
+          "q": 0.3160958900006795,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.3160958900006795,
+      "unified_hit": true,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Kayla Harrison",
+        "method": "SUB",
+        "hit": true,
+        "count": 2,
+        "min": 0.3009001617157555
+      }
+    },
+    {
+      "slug": "ufc334_2026-11-14",
+      "n": 13,
+      "posture": "PASS",
+      "actual_winner": "Ciryl Gane",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Ciryl Gane",
+          "method": "KO",
+          "p": 0.7260989287196635,
+          "q": 0.528576734968782,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Josh Hokit",
+          "method": "KO",
+          "p": 0.5984594387993731,
+          "q": 0.25144448447858436,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Ciryl Gane",
+          "method": "KO",
+          "p": 0.5032851141979564,
+          "q": 0.3282568449677249,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.3282568449677249,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Ciryl Gane",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.3282568449677249
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 1,
+      "posture": "PASS",
+      "actual_winner": "Diyar Nurgozhay",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Diyar Nurgozhay",
+          "method": "KO",
+          "p": 0.6791975538890266,
+          "q": 0.42054026092431596,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Diyar Nurgozhay",
+          "method": "KO",
+          "p": 0.5380820874790498,
+          "q": 0.28470286465435835,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Diyar Nurgozhay",
+          "method": "KO",
+          "p": 0.5822125340404845,
+          "q": 0.33568436953320036,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.33568436953320036,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.28470286465435835,
+      "majority": {
+        "pick": "Diyar Nurgozhay",
+        "method": "KO",
+        "hit": true,
+        "count": 3,
+        "min": 0.28470286465435835
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 2,
+      "posture": "LEAN",
+      "actual_winner": "Dom Mar Fan",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Dom Mar Fan",
+          "method": "KO",
+          "p": 0.7075057278258009,
+          "q": 0.48515885376264106,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Dom Mar Fan",
+          "method": "KO",
+          "p": 0.7810934149616594,
+          "q": 0.3365623214501477,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Dom Mar Fan",
+          "method": "KO",
+          "p": 0.7605004122637288,
+          "q": 0.3965642347271937,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.3965642347271937,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.3365623214501477,
+      "majority": {
+        "pick": "Dom Mar Fan",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.3365623214501477
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 3,
+      "posture": "PASS",
+      "actual_winner": "Tahir Abdullayev",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Jake Matthews",
+          "method": "KO",
+          "p": 0.5140239756011249,
+          "q": 0.23572735492986954,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "historical",
+          "pick": "Tahir Abdullayev",
+          "method": "KO",
+          "p": 0.6042498279162622,
+          "q": 0.23042311407277136,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Tahir Abdullayev",
+          "method": "KO",
+          "p": 0.5694015802394374,
+          "q": 0.2563375544168587,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.2563375544168587,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Tahir Abdullayev",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.23042311407277136
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 4,
+      "posture": "PASS",
+      "actual_winner": "Amir Albazi",
+      "actual_method": "SUB",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Amir Albazi",
+          "method": "DEC",
+          "p": 0.5458443365488512,
+          "q": 0.2683524039214453,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Alessandro Costa",
+          "method": "DEC",
+          "p": 0.5005446724188933,
+          "q": 0.3025936217488102,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Amir Albazi",
+          "method": "DEC",
+          "p": 0.5134075512201541,
+          "q": 0.2699535019226464,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.2699535019226464,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Amir Albazi",
+        "method": "DEC",
+        "hit": false,
+        "count": 2,
+        "min": 0.2683524039214453
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 5,
+      "posture": "LEAN",
+      "actual_winner": "Tallison Teixeira",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Tallison Teixeira",
+          "method": "KO",
+          "p": 0.6714170157182047,
+          "q": 0.5169150276710063,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Tallison Teixeira",
+          "method": "KO",
+          "p": 0.7793042298298094,
+          "q": 0.417154215392666,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Tallison Teixeira",
+          "method": "KO",
+          "p": 0.7497935930789847,
+          "q": 0.46167609554952094,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.46167609554952094,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.417154215392666,
+      "majority": {
+        "pick": "Tallison Teixeira",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.417154215392666
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 6,
+      "posture": "PASS",
+      "actual_winner": "Santiago Luna",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Santiago Luna",
+          "method": "KO",
+          "p": 0.5440038963594731,
+          "q": 0.2945679622648027,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Santiago Luna",
+          "method": "KO",
+          "p": 0.6789326914897351,
+          "q": 0.27193343977174567,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Santiago Luna",
+          "method": "KO",
+          "p": 0.6404117010604593,
+          "q": 0.28756331160824966,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.28756331160824966,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.27193343977174567,
+      "majority": {
+        "pick": "Santiago Luna",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.27193343977174567
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 7,
+      "posture": "SIDE",
+      "actual_winner": "Ikram Aliskerov",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Ikram Aliskerov",
+          "method": "KO",
+          "p": 0.742472377832841,
+          "q": 0.478805327524875,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Ikram Aliskerov",
+          "method": "KO",
+          "p": 0.8099769940770019,
+          "q": 0.30859204060684287,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Ikram Aliskerov",
+          "method": "KO",
+          "p": 0.7912637887897496,
+          "q": 0.37911282927446593,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.37911282927446593,
+      "unified_hit": false,
+      "unanimous": true,
+      "unanimous_min": 0.30859204060684287,
+      "majority": {
+        "pick": "Ikram Aliskerov",
+        "method": "KO",
+        "hit": false,
+        "count": 3,
+        "min": 0.30859204060684287
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 8,
+      "posture": "PASS",
+      "actual_winner": "Kyoji Horiguchi",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Kyoji Horiguchi",
+          "method": "DEC",
+          "p": 0.5828802196407352,
+          "q": 0.3015922350177431,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Asu Almabayev",
+          "method": "DEC",
+          "p": 0.5793457858043902,
+          "q": 0.3869445715124203,
+          "exact_hit": false,
+          "winner_hit": false
+        },
+        {
+          "model": "unified",
+          "pick": "Asu Almabayev",
+          "method": "DEC",
+          "p": 0.5308804875672515,
+          "q": 0.31307109484597817,
+          "exact_hit": false,
+          "winner_hit": false
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 2,
+      "unified_q": 0.31307109484597817,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Asu Almabayev",
+        "method": "DEC",
+        "hit": false,
+        "count": 2,
+        "min": 0.31307109484597817
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 9,
+      "posture": "PASS",
+      "actual_winner": "Dan Hooker",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Dan Hooker",
+          "method": "KO",
+          "p": 0.5519491898048047,
+          "q": 0.309003011142109,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Dan Hooker",
+          "method": "DEC",
+          "p": 0.5967171531630612,
+          "q": 0.21387012031771752,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Dan Hooker",
+          "method": "KO",
+          "p": 0.5834198842046208,
+          "q": 0.24466976007828645,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.24466976007828645,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Dan Hooker",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.24466976007828645
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 10,
+      "posture": "LEAN",
+      "actual_winner": "Kevin Vallejos",
+      "actual_method": "DEC",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Kevin Vallejos",
+          "method": "KO",
+          "p": 0.6699230811160335,
+          "q": 0.4421027410474553,
+          "exact_hit": false,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Kevin Vallejos",
+          "method": "DEC",
+          "p": 0.6559145647181206,
+          "q": 0.3052975267685417,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Kevin Vallejos",
+          "method": "KO",
+          "p": 0.6601470405785752,
+          "q": 0.3245965891250056,
+          "exact_hit": false,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 2,
+      "winner_agreement": 3,
+      "unified_q": 0.3245965891250056,
+      "unified_hit": false,
+      "unanimous": false,
+      "unanimous_min": null,
+      "majority": {
+        "pick": "Kevin Vallejos",
+        "method": "KO",
+        "hit": false,
+        "count": 2,
+        "min": 0.3245965891250056
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 11,
+      "posture": "LEAN",
+      "actual_winner": "Navajo Stirling",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "Navajo Stirling",
+          "method": "KO",
+          "p": 0.563150836710797,
+          "q": 0.4453364577101977,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "Navajo Stirling",
+          "method": "KO",
+          "p": 0.6680521619433745,
+          "q": 0.45266913186948393,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "Navajo Stirling",
+          "method": "KO",
+          "p": 0.6377841853785254,
+          "q": 0.45855315137445435,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.45855315137445435,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.4453364577101977,
+      "majority": {
+        "pick": "Navajo Stirling",
+        "method": "KO",
+        "hit": true,
+        "count": 3,
+        "min": 0.4453364577101977
+      }
+    },
+    {
+      "slug": "ufcqatar_2026-11-21",
+      "n": 12,
+      "posture": "PASS",
+      "actual_winner": "John Mitchell",
+      "actual_method": "KO",
+      "models": [
+        {
+          "model": "reference",
+          "pick": "John Mitchell",
+          "method": "KO",
+          "p": 0.964280965931636,
+          "q": 0.7845994535898554,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "historical",
+          "pick": "John Mitchell",
+          "method": "KO",
+          "p": 0.5,
+          "q": 0.23259180221879774,
+          "exact_hit": true,
+          "winner_hit": true
+        },
+        {
+          "model": "unified",
+          "pick": "John Mitchell",
+          "method": "KO",
+          "p": 0.7288329884230416,
+          "q": 0.4773972198485573,
+          "exact_hit": true,
+          "winner_hit": true
+        }
+      ],
+      "unified_agreement": 3,
+      "winner_agreement": 3,
+      "unified_q": 0.4773972198485573,
+      "unified_hit": true,
+      "unanimous": true,
+      "unanimous_min": 0.23259180221879774,
+      "majority": {
+        "pick": "John Mitchell",
+        "method": "KO",
+        "hit": true,
+        "count": 3,
+        "min": 0.23259180221879774
+      }
+    }
+  ]
+}

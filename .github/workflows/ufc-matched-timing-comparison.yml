@@ -1,0 +1,41 @@
+name: UFC matched timing model comparison
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/compare_timing_challengers_matched.py", ".github/workflows/ufc-matched-timing-comparison.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - name: Verify registered benchmark artifact
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15434555832 > /tmp/timing-artifact.json
+          python -c 'import json; a=json.load(open("/tmp/timing-artifact.json")); assert a["id"]==15434555832 and a["workflow_run"]["id"]==46536096016 and a["workflow_run"]["head_sha"]=="7e8e1f109e8edbc41ca623ea082b875d85238cdf" and not a["expired"] and a["digest"]=="sha256:09e5cc9c87d71ad1443eb45af4db26a0ec7c9ce42349cb10ee02b0a83bcade63"'
+          gh api repos/${{ github.repository }}/actions/artifacts/15434555832/zip > /tmp/timing-benchmark.zip
+          echo '09e5cc9c87d71ad1443eb45af4db26a0ec7c9ce42349cb10ee02b0a83bcade63  /tmp/timing-benchmark.zip' | sha256sum -c -
+          mkdir /tmp/timing-benchmark
+          unzip -q /tmp/timing-benchmark.zip -d /tmp/timing-benchmark
+          test -f /tmp/timing-benchmark/market_forecasts.csv
+          test -f /tmp/timing-benchmark/report.json
+      - run: python tools/compare_timing_challengers_matched.py --benchmark /tmp/timing-benchmark
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matched-timing-research
+          path: matched_timing_research/
+          if-no-files-found: error
+          retention-days: 90

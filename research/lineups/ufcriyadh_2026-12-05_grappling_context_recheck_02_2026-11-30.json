@@ -1,0 +1,151 @@
+{
+  "schema": "WSHLX_OPPONENT_CONTEXT_RECHECK_V1",
+  "event_date": "2026-12-05",
+  "observed_date": "2026-11-30",
+  "research_only": true,
+  "odds_used": false,
+  "actual_forecasts": 0,
+  "visual_tape_reviewed": false,
+  "training_changed": false,
+  "observations": [
+    {
+      "fighter": "JunYong Park",
+      "opponent": "Ikram Aliskerov",
+      "date": "2025-10-25",
+      "result": "L_DEC",
+      "own_sig_landed": 78,
+      "opponent_sig_landed": 91,
+      "own_td": [
+        0,
+        0
+      ],
+      "opponent_td": [
+        5,
+        7
+      ],
+      "own_control_seconds": 19,
+      "opponent_control_seconds": 367,
+      "source": "https://fightingdata.com/events/ufc-321-aspinall-vs-gane/"
+    },
+    {
+      "fighter": "Marco Tulio",
+      "opponent": "Christian Leroy Duncan",
+      "date": "2025-11-08",
+      "result": "L_TKO",
+      "own_td": [
+        2,
+        5
+      ],
+      "own_control_seconds": 153,
+      "own_sig_landed": 27,
+      "opponent_sig_landed": 23,
+      "source": "https://www.ufcalendar.com/es/fighters/marco-tulio/stats"
+    },
+    {
+      "fighter": "Abdul Hussein",
+      "opponent": "Cody Gibson",
+      "date": "2026-07-25",
+      "result": "W_SUB_R3",
+      "own_sig_landed": 65,
+      "opponent_sig_landed": 44,
+      "own_td": [
+        1,
+        2
+      ],
+      "opponent_td": [
+        1,
+        3
+      ],
+      "own_control_seconds": 467,
+      "opponent_control_seconds": 76,
+      "own_sub_attempts": 3,
+      "opponent_sub_attempts": 3,
+      "own_reversals": 2,
+      "opponent_reversals": 0,
+      "round_one_judges_for_opponent": 3,
+      "round_one_opponent_sub_attempts": 3,
+      "source": "https://www.ufcalendar.com/events/ufc-2026-07-25/cody-gibson-vs-abdul-hussein",
+      "note": "Reported reversals are not comprehensive get-up or escape counts. Single UFC bout."
+    },
+    {
+      "fighter": "Hecher Sosa",
+      "opponent": "Luan Lacerda",
+      "date": "2026-03-14",
+      "result": "W_DEC",
+      "own_sig_landed": 104,
+      "opponent_sig_landed": 62,
+      "own_td": [
+        0,
+        0
+      ],
+      "opponent_td": [
+        4,
+        11
+      ],
+      "own_control_seconds": 34,
+      "opponent_control_seconds": 186,
+      "own_sub_attempts": 0,
+      "opponent_sub_attempts": 0,
+      "source": "https://www.ufcalendar.com/es/events/ufc-fight-night-2026-03-14/luan-lacerda-vs-hecher-sosa"
+    },
+    {
+      "fighter": "Mateusz Rębecki",
+      "opponent": "Myktybek Orolbai",
+      "date": "2024-10-26",
+      "result": "W_SD",
+      "own_sig_landed": 71,
+      "opponent_sig_landed": 61,
+      "own_td": [
+        3,
+        4
+      ],
+      "opponent_td": [
+        2,
+        5
+      ],
+      "opponent_control_seconds": 125,
+      "sources": [
+        "https://www.ufcalendar.com/fighters/mateusz-rebecki/stats",
+        "https://www.ufcalendar.com/fighters/myktybek-orolbai/stats"
+      ]
+    },
+    {
+      "fighter": "Elves Brener",
+      "opponent": "Myktybek Orolbai",
+      "date": "2024-05-04",
+      "result": "L_UD",
+      "own_sig_landed": 48,
+      "opponent_sig_landed": 65,
+      "own_td": [
+        3,
+        6
+      ],
+      "opponent_td": [
+        5,
+        17
+      ],
+      "opponent_control_seconds": 432,
+      "sources": [
+        "https://www.ufcalendar.com/es/fighters/elves-brener/stats",
+        "https://www.ufcalendar.com/fighters/myktybek-orolbai/stats"
+      ],
+      "context": "Common opponent comparison not transitive; different fight dates and opponent development."
+    },
+    {
+      "fighter": "Mahammadali Osmanli",
+      "opponent": "Ilimbek Akylbek",
+      "date": "2026-09-26",
+      "result": "L_DQ",
+      "elapsed_seconds": 139,
+      "opponent_takedown_observed_in_written_recap": true,
+      "sources": [
+        "https://www.ufc.com/athlete/mahammadali-osmanli",
+        "https://www.ufc.com/news/ufc-fight-night-rosas-jr-vs-barcelos-results",
+        "https://www.mmafighting.com/ufc/512796/ufc-vegas-121-video-mehemmedeli-osmanli-disqualified-after-brutal-illegal-knee-knocks-out-ilimbek-akylbeck-uulu"
+      ],
+      "note": "Nondecisive for modeled KO/SUB/DEC endpoint. No visual footage inspected."
+    }
+  ],
+  "prior_andrusca_evidence": "research/lineups/ufcriyadh_2026-12-05_andrusca_osmanli_evidence_2026-11-25.json",
+  "limitations": "Secondary UFCStats-derived totals require archive crosscheck; no probability overrides, no inferred position/escape measurements, no new training observations. Search returned some mixed market and statistics pages; only historical fight statistics were recorded."
+}

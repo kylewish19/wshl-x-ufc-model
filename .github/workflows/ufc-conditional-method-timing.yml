@@ -1,0 +1,31 @@
+name: UFC learned conditional method timing benchmark
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-conditional-method-timing.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 411066681c656453778db41b9a6fe132d1127b12
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_conditional_method_timing.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: conditional-method-timing-research
+          path: conditional_method_research/
+          if-no-files-found: error
+          overwrite: false

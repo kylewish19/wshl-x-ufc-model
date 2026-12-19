@@ -1,0 +1,167 @@
+{
+  "schema": "WSHLX_ROSTER_OBSERVATION_NOT_LOCK_V1",
+  "event": "UFC Fight Night: Adesanya vs Magomedov",
+  "event_date": "2026-12-05",
+  "first_fight_utc": "2026-12-05T15:00:00+00:00",
+  "main_card_utc": "2026-12-05T18:00:00+00:00",
+  "lineup_source_url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+  "lineup_observed_date": "2026-11-30",
+  "lineup_verified_by_caller": false,
+  "listed_on_official_event_page": false,
+  "needs_fight_week_reconfirmation": true,
+  "identity_verification_complete": false,
+  "odds_not_copied_or_used": true,
+  "order": "Official editorial preview grouping and listing order only; exact bout order not attested",
+  "fights": [
+    {
+      "a": "Israel Adesanya",
+      "b": "Shara Magomedov",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Ian Machado Garry",
+      "b": "Yaroslav Amosov",
+      "provisional": true,
+      "weight_class": "Welterweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Luke Riley",
+      "b": "Gabriel Santos",
+      "provisional": true,
+      "weight_class": "Featherweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Levan Chokheli",
+      "b": "Islam Dulatov",
+      "provisional": true,
+      "weight_class": "Welterweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Mairon Santos",
+      "b": "Akbar Abdullaev",
+      "provisional": true,
+      "weight_class": "Lightweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Magomed Tuchalov",
+      "b": "Ion Cutelaba",
+      "provisional": true,
+      "weight_class": "Light Heavyweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Uran Satybaldiev",
+      "b": "Ivan Gnizditskiy",
+      "provisional": true,
+      "weight_class": "Light Heavyweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Abdul Hussein",
+      "b": "Hecher Sosa",
+      "provisional": true,
+      "weight_class": "Bantamweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Mateusz Rębecki",
+      "b": "Elves Brener",
+      "provisional": true,
+      "weight_class": "Lightweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Modestino Rodrigues",
+      "b": "Matthieu Duclos",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Bruno Silva",
+      "b": "Jafel Filho",
+      "provisional": true,
+      "weight_class": "Flyweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Pavel Andrusca",
+      "b": "Mahammadali Osmanli",
+      "provisional": true,
+      "weight_class": "Bantamweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Marco Tulio",
+      "b": "JunYong Park",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Anvarbek Daniyalbekov",
+      "b": "Robert Bryczek",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    }
+  ],
+  "prior_draft_match": false,
+  "official_matchup_count": 14,
+  "official_card_sections": {
+    "main": 6,
+    "prelims": 8
+  },
+  "rounds_independently_verified": false,
+  "source_note": "Nov30 official UFC fight-by-fight preview corroborates all 14 pairs and 10am ET prelims/1pm ET main. Paramount+ confirms broadcast times. Official event page direct access returned HTTP403; first actual bout time and exact fight order need reconfirmation, scheduled rounds not independently verified. Some secondary media reports different times. Official preview spells Abdul Hussien and Mathieu Duclos differently from archived source names; preserve identity mapping and verify aliases before lock. No odds or forecasts.",
+  "reported_removed": [
+    {
+      "a": "Serghei Spivac",
+      "b": "Mario Pinto"
+    }
+  ],
+  "provisional_matchup_count": 14,
+  "sources": [
+    "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+    "https://stage.paramountplus.com/sneak-peak/how-to-watch-ufc-fight-night-adesanya-vs-magomedov/",
+    "https://www.ufc.com/athlete/anvarbek-daniyalbekov",
+    "https://www.mmamania.com/ufc-news/489211/injury-leaves-polar-bear-on-ice-shakes-up-ufc-saudi-arabia-fight-card"
+  ],
+  "parent_observation_blob_sha1": "c532b73e276bbdf2b9a6853be975cff4824d75a2",
+  "parent_observation_path": "research/lineups/ufcriyadh_2026-12-05_roster_observed_2026-11-30.json",
+  "official_editorial_preview_corrobates_all_pairs": true,
+  "official_preview_date": "2026-11-30",
+  "identity_spelling_recheck": [
+    {
+      "archive_name": "Abdul Hussein",
+      "preview_name": "Abdul Hussien"
+    },
+    {
+      "archive_name": "Matthieu Duclos",
+      "preview_name": "Mathieu Duclos"
+    }
+  ],
+  "official_event_page_direct_access": "HTTP403",
+  "actual_forecasts": 0,
+  "stage_a_locked": false
+}

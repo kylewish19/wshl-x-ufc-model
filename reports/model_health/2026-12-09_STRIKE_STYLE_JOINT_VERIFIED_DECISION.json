@@ -1,0 +1,287 @@
+{
+  "schema": "WSHLX_STRIKE_STYLE_JOINT_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48422335858,
+  "job_id": 148726670819,
+  "artifact": {
+    "id": 16343642641,
+    "name": "strike-style-joint-research",
+    "size_in_bytes": 1525704,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343642641",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343642641/zip",
+    "expired": false,
+    "created_at": "2026-12-09T22:39:18Z",
+    "expires_at": "2027-03-09T22:38:18Z",
+    "updated_at": "2026-12-09T22:39:18Z",
+    "digest": "sha256:f03ff4fa720f7be4b8b49beaff893f86ebd82e748c8597aed9ea089a13dfc3eb",
+    "workflow_run": {
+      "id": 48422335858,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "87f90f3192f0c9ab6bc648fe012c27703911fdf3"
+    }
+  },
+  "implementation_commit": "57ca3a6c2a64f6526ca776c921997882a60d704b",
+  "feature_commit": "0e82d20fa5a1cf25bd16600cdad1eb909a452440",
+  "workflow_commit": "87f90f3192f0c9ab6bc648fe012c27703911fdf3",
+  "standard_tests_run": 48422345778,
+  "standard_test_summary": [
+    "2026-12-09T22:40:12.3841055Z 548 passed, 1 skipped, 3 warnings in 82.15s (0:01:22)"
+  ],
+  "historical_benchmark_run": 48422335626,
+  "verification": "Successful workflow logs and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "style_audit": {
+      "paired_style_bouts": 8586,
+      "ambiguous_bouts_excluded": 22,
+      "features_per_fighter": 30,
+      "same_day_excluded": true
+    },
+    "folds": {
+      "2024": {
+        "train": 1488,
+        "validation": 495,
+        "test": 504,
+        "models": {
+          "linear_joint": {
+            "fixed_coefficient": 0.005,
+            "input_features": 159
+          },
+          "strike_style_joint": {
+            "fixed_coefficient": 0.005,
+            "input_features": 219
+          }
+        }
+      },
+      "2025": {
+        "train": 1992,
+        "validation": 504,
+        "test": 510,
+        "models": {
+          "linear_joint": {
+            "fixed_coefficient": 0.005,
+            "input_features": 159
+          },
+          "strike_style_joint": {
+            "fixed_coefficient": 0.005,
+            "input_features": 219
+          }
+        }
+      },
+      "2026": {
+        "train": 2502,
+        "validation": 510,
+        "test": 483,
+        "models": {
+          "linear_joint": {
+            "fixed_coefficient": 0.005,
+            "input_features": 159
+          },
+          "strike_style_joint": {
+            "fixed_coefficient": 0.005,
+            "input_features": 219
+          }
+        }
+      }
+    },
+    "summary": {
+      "linear_joint": {
+        "n": 1497,
+        "scores": {
+          "joint_logloss": 2.1458514060399874,
+          "joint_hit": 0.2985971943887776,
+          "round_logloss": 1.1982830505863826,
+          "round_hit": 0.5003340013360054,
+          "six_logloss": 1.6110404616689507,
+          "six_brier": 0.7764017153243481,
+          "winner_hit": 0.603874415497662,
+          "winner_method_hit": 0.32665330661322645
+        },
+        "round_confusion": {
+          "1": {
+            "1": 65,
+            "2": 30,
+            "3": 9,
+            "4": 0,
+            "5": 1,
+            "GTD": 53
+          },
+          "2": {
+            "1": 2,
+            "2": 4,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "GTD": 0
+          },
+          "GTD": {
+            "1": 329,
+            "2": 192,
+            "3": 117,
+            "4": 9,
+            "5": 6,
+            "GTD": 680
+          }
+        },
+        "binary_markets": {
+          "n": 9574,
+          "hits": 6525,
+          "log_loss": 0.5817226894920817,
+          "brier": 0.19993757930780545
+        },
+        "by_year": {
+          "2024": {
+            "joint_logloss": 2.111115226097439,
+            "six_logloss": 1.61117637317896,
+            "round_logloss": 1.1652180161137575,
+            "round_hit": 0.5297619047619048,
+            "winner_method_hit": 0.3273809523809524
+          },
+          "2025": {
+            "joint_logloss": 2.1138527422706677,
+            "six_logloss": 1.599681058087422,
+            "round_logloss": 1.1732009585500085,
+            "round_hit": 0.5274509803921569,
+            "winner_method_hit": 0.34901960784313724
+          },
+          "2026": {
+            "joint_logloss": 2.2158852636246613,
+            "six_logloss": 1.6228930422601207,
+            "round_logloss": 1.2592698918136167,
+            "round_hit": 0.4409937888198758,
+            "winner_method_hit": 0.3022774327122153
+          }
+        },
+        "methods": {
+          "0": {
+            "actual": 507,
+            "predicted": 340,
+            "method_correct": 180,
+            "exact_correct": 111
+          },
+          "1": {
+            "actual": 257,
+            "predicted": 115,
+            "method_correct": 38,
+            "exact_correct": 36
+          },
+          "2": {
+            "actual": 733,
+            "predicted": 1042,
+            "method_correct": 574,
+            "exact_correct": 342
+          }
+        }
+      },
+      "strike_style_joint": {
+        "n": 1497,
+        "scores": {
+          "joint_logloss": 2.1396103370003265,
+          "joint_hit": 0.30995323981295925,
+          "round_logloss": 1.196825237756742,
+          "round_hit": 0.5056780227120908,
+          "six_logloss": 1.6047993926292894,
+          "six_brier": 0.7729507334619666,
+          "winner_hit": 0.612558450233801,
+          "winner_method_hit": 0.3360053440213761
+        },
+        "round_confusion": {
+          "1": {
+            "1": 79,
+            "2": 31,
+            "3": 10,
+            "4": 0,
+            "5": 1,
+            "GTD": 57
+          },
+          "2": {
+            "1": 4,
+            "2": 4,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "GTD": 2
+          },
+          "GTD": {
+            "1": 313,
+            "2": 191,
+            "3": 116,
+            "4": 9,
+            "5": 6,
+            "GTD": 674
+          }
+        },
+        "binary_markets": {
+          "n": 9574,
+          "hits": 6542,
+          "log_loss": 0.580037241752338,
+          "brier": 0.19919474211538793
+        },
+        "by_year": {
+          "2024": {
+            "joint_logloss": 2.1085568425290195,
+            "six_logloss": 1.60861798961054,
+            "round_logloss": 1.1689887943723443,
+            "round_hit": 0.5376984126984127,
+            "winner_method_hit": 0.3333333333333333
+          },
+          "2025": {
+            "joint_logloss": 2.112522710217264,
+            "six_logloss": 1.598351026034018,
+            "round_logloss": 1.1700238655153916,
+            "round_hit": 0.5254901960784314,
+            "winner_method_hit": 0.34705882352941175
+          },
+          "2026": {
+            "joint_logloss": 2.200615825350017,
+            "six_logloss": 1.6076236039854763,
+            "round_logloss": 1.254171546884745,
+            "round_hit": 0.45134575569358176,
+            "winner_method_hit": 0.32712215320910976
+          }
+        },
+        "methods": {
+          "0": {
+            "actual": 507,
+            "predicted": 352,
+            "method_correct": 186,
+            "exact_correct": 115
+          },
+          "1": {
+            "actual": 257,
+            "predicted": 136,
+            "method_correct": 41,
+            "exact_correct": 39
+          },
+          "2": {
+            "actual": 733,
+            "predicted": 1009,
+            "method_correct": 563,
+            "exact_correct": 349
+          }
+        }
+      }
+    },
+    "paired": {
+      "corrected": 69,
+      "regressed": 55
+    },
+    "screen_checks": {
+      "six_logloss": true,
+      "exact_accuracy": true,
+      "exact_submission": true,
+      "yearly_logloss_consistency": true
+    },
+    "research_screen_passed": true
+  },
+  "decision": "Passed registered retrospective screen 4/4. Retain fixed strike-style extension as research candidate for independent prospective evaluation, not production promotion. No parameter search or retrospective winner selection.",
+  "limitations": [
+    "Previously inspected historical cohort, not independent evidence.",
+    "Same-run linear baseline differs slightly from earlier run; use matched comparator only, cause unverified.",
+    "60 new features computed from earlier-only original pinned archive; excludes known ambiguous legacy name from added histories, not baseline.",
+    "Absolute exact winner+method accuracy remains 33.60%; no 60–70% achievement or profitability evidence."
+  ],
+  "prospective_fights": 0,
+  "production_migrated": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "WSHLX_CHRONOLOGICAL_CONFIDENCE_SELECTION_V1",
+  "registered_date": "2026-12-18",
+  "ensemble_receipt": "reports/model_health/2026-12-17_CHRONOLOGICAL_ENSEMBLE_VERIFIED.json",
+  "outer_years": [
+    2025,
+    2026
+  ],
+  "history": "2024 initial confidence training; 2025–26 test. Train only earlier-year archived learned_separate forecasts and component forecasts. Fixed exact selection winner-first; no changes to full-card picks.",
+  "components": [
+    "v1",
+    "expanded_tuned",
+    "narrow_1037",
+    "factorized_1144",
+    "direct_1144",
+    "elastic_1144",
+    "boost_158",
+    "boost_1144",
+    "hier_finish_first",
+    "hier_submission_first"
+  ],
+  "arms": {
+    "raw": "Rank by chosen exact joint probability",
+    "agreement": "Rank by chosen joint probability multiplied by (0.5+0.5*family_balanced_exact_agreement)",
+    "learned": "Regularized logistic probability of ensemble exact pick success, fit earlier OOF only; C=.01 fixed, scale training only; input raw chosen probability, winner confidence, conditional method confidence and margin, joint entropy, weighted exact/winner/method agreement, weighted standard deviation of chosen probability, five-round indicator, method indicators."
+  },
+  "family_weights": "Use archived family equal weights; exact agreement means same winner-first outcome; method agreement same method of winner-first pick independent of winner. Duplicated winner forecasts not independent votes.",
+  "selection": "Evaluate top 2,3,4,5 on cards with 11–14 matched decisive fights; report all-fight calibration as diagnostic, and full card coverage. Fixed top-k ranking; tie by fight_id. Additional selective threshold learned from earlier training predictions? No: fixed confidence thresholds .4,.5,.6,.7; report counts, hit rate, cards represented; no claim of validated 100% or guarantee. Paired card bootstrap by event/year for top-k accuracy difference; same cards, same number per arm. No odds.",
+  "limits": "Only two outer years because learned ensemble begins 2024. Learned ranking meta-model trained on prior-year OOF but evaluated on previously examined historical cohort. Fixed C and agreement formula research choices; no optimization on outer outcomes. No production changes, no prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

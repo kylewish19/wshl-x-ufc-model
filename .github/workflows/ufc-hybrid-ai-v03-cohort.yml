@@ -1,0 +1,87 @@
+name: UFC hybrid AI v0.3 cohort and technical smoke
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-v03-cohort.yml"]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7bf4ae1084c6bd9d519701c1a2f2e146a6728168
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py tests/test_hybrid_shard_recovery.py tests/test_hybrid_ai_v02.py tests/test_hybrid_ai_v02_benchmark.py tests/test_hybrid_ai_v03.py
+      - name: Retrieve and verify pinned identity database
+        run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          echo 'e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db' | sha256sum -c -
+      - run: python tools/prepare_hybrid_ai_v03_cohort.py --output /tmp/hybrid-cohort
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v03-april-inputs
+          path: |
+            /tmp/hybrid-cohort/inputs.json
+            /tmp/hybrid-cohort/manifest.json
+          if-no-files-found: error
+          overwrite: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v03-april-labels
+          path: /tmp/hybrid-cohort/labels.json
+          if-no-files-found: error
+          overwrite: false
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7bf4ae1084c6bd9d519701c1a2f2e146a6728168
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install transformers==4.53.3 accelerate==1.8.1
+      - run: |
+          mkdir -p /tmp/hybrid-v03-smoke
+          python - <<'PY'
+          import json,math,torch
+          from pathlib import Path
+          from wshlx_ufc.hybrid_ai_v01 import MODEL_ID,MODEL_REVISION,OUTCOMES,derive
+          from wshlx_ufc.hybrid_ai_v03 import load_direct_scorer,score_both_winners,direct_method_blend
+          torch.set_num_threads(2)
+          a=dict(prior_bouts=8,win_rate=.75,ko_win_rate=.5,sub_win_rate=0,sig_landed_per_min=4.5,td_defense=.85)
+          b=dict(prior_bouts=8,win_rate=.75,ko_win_rate=0,sub_win_rate=.5,td_landed_per15=4.5,sub_att_per15=3.2)
+          raw=score_both_winners(load_direct_scorer(),a,b,3)
+          p=dict(zip(OUTCOMES,[.3,.1,.2,.1,.2,.1]))
+          r=direct_method_blend(p,raw["A"]["symmetric"],raw["B"]["symmetric"])
+          assert math.isclose(derive(p)["winner_p_a"],derive(r)["winner_p_a"],abs_tol=1e-12)
+          report=dict(schema="WSHLX_HYBRID_V03_SMOKE_V1",model=MODEL_ID,revision=MODEL_REVISION,actual_weight_inference=True,synthetic_matchups=1,real_fight_predictions=0,raw=raw,baseline=p,blended=r,research_only=True,bet_authorized=False)
+          Path("/tmp/hybrid-v03-smoke/report.json").write_text(json.dumps(report,indent=2,allow_nan=False))
+          print(json.dumps(report,allow_nan=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v03-technical-smoke
+          path: /tmp/hybrid-v03-smoke/report.json
+          if-no-files-found: error
+          overwrite: false

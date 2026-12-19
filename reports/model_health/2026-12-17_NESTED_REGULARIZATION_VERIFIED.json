@@ -1,0 +1,1109 @@
+{
+  "schema": "WSHLX_NESTED_REGULARIZATION_VERIFIED_V1",
+  "date": "2026-12-17",
+  "run_id": 50191705954,
+  "job_id": 154790440126,
+  "artifacts": [
+    {
+      "id": 17180576234,
+      "name": "offseason-nested-regularization-v1",
+      "size_in_bytes": 1067408,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17180576234",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17180576234/zip",
+      "expired": false,
+      "created_at": "2026-12-18T00:28:42Z",
+      "expires_at": "2027-03-18T00:22:27Z",
+      "updated_at": "2026-12-18T00:28:42Z",
+      "digest": "sha256:6ba6f7801b54bd469547aa68f3022a78a2035b0d9b27f9680abd8c03d3008ecd",
+      "workflow_run": {
+        "id": 50191705954,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "7ded49fe5d9a7dbeeb91581c8addb42d0a6fba82"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_NESTED_REGULARIZATION_BENCHMARK_RESULT_V1",
+    "config_sha256": "246b6b7da1b3be4dd2a22eb05cacf695f648fe4da2a91d18b92f134537455f98",
+    "matrix_sha256": "12fde9e14487dc737925c95d500aecec8f6b1b096c664371cd0bbb45ca26d39a",
+    "baseline_forecast_sha256": "e5008d16ccf7706ffe61223aaeef2d92e3140ba2fb3ee7fb65290041f461040a",
+    "n": 2065,
+    "feature_counts": {
+      "v1": 158,
+      "v5_all": 927,
+      "v1_tuned": 158,
+      "expanded_fixed": 1037,
+      "expanded_tuned": 1037
+    },
+    "nested_tuning": {
+      "2023": {
+        "v1_tuned": {
+          "winner_C": 0.001,
+          "method_C": 0.001,
+          "validation_year": 2022,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.666350515149145,
+              "method_logloss": 0.9892997309191471
+            },
+            "0.005": {
+              "winner_logloss": 0.6773642394480531,
+              "method_logloss": 0.9930264589214693
+            },
+            "0.02": {
+              "winner_logloss": 0.6854313132617511,
+              "method_logloss": 0.9985261839099453
+            },
+            "0.1": {
+              "winner_logloss": 0.6913381491927287,
+              "method_logloss": 1.0059085550748788
+            },
+            "0.2": {
+              "winner_logloss": 0.6932907844135316,
+              "method_logloss": 1.0089268633207407
+            }
+          }
+        },
+        "expanded_fixed": {
+          "winner_C": 0.2,
+          "method_C": 0.2,
+          "validation_year": null,
+          "trial_losses": {}
+        },
+        "expanded_tuned": {
+          "winner_C": 0.001,
+          "method_C": 0.001,
+          "validation_year": 2022,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.6651685372578067,
+              "method_logloss": 0.9977556634779239
+            },
+            "0.005": {
+              "winner_logloss": 0.6874794916856144,
+              "method_logloss": 1.0378632470452314
+            },
+            "0.02": {
+              "winner_logloss": 0.7070920548197204,
+              "method_logloss": 1.107937221898174
+            },
+            "0.1": {
+              "winner_logloss": 0.7243659869978908,
+              "method_logloss": 1.2179962266857058
+            },
+            "0.2": {
+              "winner_logloss": 0.7304508087101875,
+              "method_logloss": 1.2661776817667145
+            }
+          }
+        }
+      },
+      "2024": {
+        "v1_tuned": {
+          "winner_C": 0.001,
+          "method_C": 0.001,
+          "validation_year": 2023,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.6580336640528941,
+              "method_logloss": 1.0023208103278376
+            },
+            "0.005": {
+              "winner_logloss": 0.6585806126823784,
+              "method_logloss": 1.0121443158476613
+            },
+            "0.02": {
+              "winner_logloss": 0.6604694205094357,
+              "method_logloss": 1.020507502756249
+            },
+            "0.1": {
+              "winner_logloss": 0.6619832941943398,
+              "method_logloss": 1.030649991144054
+            },
+            "0.2": {
+              "winner_logloss": 0.6625587015502682,
+              "method_logloss": 1.034420346114076
+            }
+          }
+        },
+        "expanded_fixed": {
+          "winner_C": 0.2,
+          "method_C": 0.2,
+          "validation_year": null,
+          "trial_losses": {}
+        },
+        "expanded_tuned": {
+          "winner_C": 0.001,
+          "method_C": 0.001,
+          "validation_year": 2023,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.6476460367195183,
+              "method_logloss": 1.0181600639673094
+            },
+            "0.005": {
+              "winner_logloss": 0.6552514786840884,
+              "method_logloss": 1.0594304492571387
+            },
+            "0.02": {
+              "winner_logloss": 0.6620094975965417,
+              "method_logloss": 1.113140090163653
+            },
+            "0.1": {
+              "winner_logloss": 0.6692591101883424,
+              "method_logloss": 1.1913164334559463
+            },
+            "0.2": {
+              "winner_logloss": 0.6717455738106755,
+              "method_logloss": 1.2235059547488945
+            }
+          }
+        }
+      },
+      "2025": {
+        "v1_tuned": {
+          "winner_C": 0.005,
+          "method_C": 0.001,
+          "validation_year": 2024,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.6469999436271495,
+              "method_logloss": 0.9029647585536288
+            },
+            "0.005": {
+              "winner_logloss": 0.6453683544057911,
+              "method_logloss": 0.903122384607108
+            },
+            "0.02": {
+              "winner_logloss": 0.6461667807582236,
+              "method_logloss": 0.9070712019174278
+            },
+            "0.1": {
+              "winner_logloss": 0.6468168818896093,
+              "method_logloss": 0.9113063802542418
+            },
+            "0.2": {
+              "winner_logloss": 0.6469939205448577,
+              "method_logloss": 0.9131219601372423
+            }
+          }
+        },
+        "expanded_fixed": {
+          "winner_C": 0.2,
+          "method_C": 0.2,
+          "validation_year": null,
+          "trial_losses": {}
+        },
+        "expanded_tuned": {
+          "winner_C": 0.001,
+          "method_C": 0.001,
+          "validation_year": 2024,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.636723131013413,
+              "method_logloss": 0.9087091106690631
+            },
+            "0.005": {
+              "winner_logloss": 0.642511952764616,
+              "method_logloss": 0.9473058744835873
+            },
+            "0.02": {
+              "winner_logloss": 0.6483329229543444,
+              "method_logloss": 0.9998554909867583
+            },
+            "0.1": {
+              "winner_logloss": 0.6544649134545489,
+              "method_logloss": 1.0611469826217979
+            },
+            "0.2": {
+              "winner_logloss": 0.6579263882093416,
+              "method_logloss": 1.0843582426056366
+            }
+          }
+        }
+      },
+      "2026": {
+        "v1_tuned": {
+          "winner_C": 0.02,
+          "method_C": 0.001,
+          "validation_year": 2025,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.6428714032490483,
+              "method_logloss": 0.9366520633230347
+            },
+            "0.005": {
+              "winner_logloss": 0.6360834811422394,
+              "method_logloss": 0.9422315866796627
+            },
+            "0.02": {
+              "winner_logloss": 0.6349214883170189,
+              "method_logloss": 0.9490101093163239
+            },
+            "0.1": {
+              "winner_logloss": 0.6367025423162828,
+              "method_logloss": 0.9564320200952638
+            },
+            "0.2": {
+              "winner_logloss": 0.6379770429073952,
+              "method_logloss": 0.9592366078162204
+            }
+          }
+        },
+        "expanded_fixed": {
+          "winner_C": 0.2,
+          "method_C": 0.2,
+          "validation_year": null,
+          "trial_losses": {}
+        },
+        "expanded_tuned": {
+          "winner_C": 0.001,
+          "method_C": 0.001,
+          "validation_year": 2025,
+          "trial_losses": {
+            "0.001": {
+              "winner_logloss": 0.6313920356252449,
+              "method_logloss": 0.951648247193312
+            },
+            "0.005": {
+              "winner_logloss": 0.6402061896348411,
+              "method_logloss": 1.003349973022214
+            },
+            "0.02": {
+              "winner_logloss": 0.6513071181631076,
+              "method_logloss": 1.0687123447647557
+            },
+            "0.1": {
+              "winner_logloss": 0.6647919668068553,
+              "method_logloss": 1.1407286275702901
+            },
+            "0.2": {
+              "winner_logloss": 0.6701574343050412,
+              "method_logloss": 1.1639045101611596
+            }
+          }
+        }
+      }
+    },
+    "rate_training_sha256": "bdbeccc0809d68ecac078aa614042e36464d98e83639b93a6e4851bc8e3d9945",
+    "rate_frozen_evaluation_sha256": "593d67bd08260c811023b53d9639328c66303d44be26d73752644e87c12f0aa2",
+    "summary": {
+      "expanded_fixed": {
+        "n": 2065,
+        "exact_hits": 628,
+        "accuracy": 0.30411622276029054,
+        "logloss": 1.8059345423196191,
+        "brier": 0.8215833068399838,
+        "winner_hits": 1298,
+        "winner_logloss": 0.6560157154574732,
+        "dc_hits": 1055,
+        "method_hits": 1019,
+        "methods": {
+          "KO_TKO": {
+            "actual": 688,
+            "predicted": 561,
+            "recall": 0.3648255813953488,
+            "precision": 0.4474153297682709,
+            "exact_hits": 179,
+            "exact_recall": 0.2601744186046512
+          },
+          "SUB": {
+            "actual": 366,
+            "predicted": 226,
+            "recall": 0.19672131147540983,
+            "precision": 0.3185840707964602,
+            "exact_hits": 65,
+            "exact_recall": 0.17759562841530055
+          },
+          "DEC": {
+            "actual": 1011,
+            "predicted": 1278,
+            "recall": 0.6884272997032641,
+            "precision": 0.5446009389671361,
+            "exact_hits": 384,
+            "exact_recall": 0.3798219584569733
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 153,
+            "picks": 306,
+            "hits": 128,
+            "perfect_cards": 32
+          },
+          "3": {
+            "cards": 153,
+            "picks": 459,
+            "hits": 181,
+            "perfect_cards": 12
+          },
+          "5": {
+            "cards": 153,
+            "picks": 765,
+            "hits": 280,
+            "perfect_cards": 1
+          }
+        }
+      },
+      "expanded_tuned": {
+        "n": 2065,
+        "exact_hits": 716,
+        "accuracy": 0.3467312348668281,
+        "logloss": 1.5942192963574877,
+        "brier": 0.7655481678544155,
+        "winner_hits": 1325,
+        "winner_logloss": 0.636214468049394,
+        "dc_hits": 1128,
+        "method_hits": 1064,
+        "methods": {
+          "KO_TKO": {
+            "actual": 688,
+            "predicted": 469,
+            "recall": 0.32122093023255816,
+            "precision": 0.47121535181236673,
+            "exact_hits": 194,
+            "exact_recall": 0.2819767441860465
+          },
+          "SUB": {
+            "actual": 366,
+            "predicted": 58,
+            "recall": 0.06284153005464481,
+            "precision": 0.39655172413793105,
+            "exact_hits": 41,
+            "exact_recall": 0.11202185792349727
+          },
+          "DEC": {
+            "actual": 1011,
+            "predicted": 1538,
+            "recall": 0.811078140454995,
+            "precision": 0.5331599479843954,
+            "exact_hits": 481,
+            "exact_recall": 0.47576656775469833
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 153,
+            "picks": 306,
+            "hits": 147,
+            "perfect_cards": 40
+          },
+          "3": {
+            "cards": 153,
+            "picks": 459,
+            "hits": 216,
+            "perfect_cards": 18
+          },
+          "5": {
+            "cards": 153,
+            "picks": 765,
+            "hits": 322,
+            "perfect_cards": 0
+          }
+        }
+      },
+      "v1": {
+        "n": 2065,
+        "exact_hits": 710,
+        "accuracy": 0.34382566585956414,
+        "logloss": 1.621355352439684,
+        "brier": 0.7717878923112821,
+        "winner_hits": 1307,
+        "winner_logloss": 0.644790126560412,
+        "dc_hits": 1105,
+        "method_hits": 1070,
+        "methods": {
+          "KO_TKO": {
+            "actual": 688,
+            "predicted": 525,
+            "recall": 0.37209302325581395,
+            "precision": 0.4876190476190476,
+            "exact_hits": 204,
+            "exact_recall": 0.29651162790697677
+          },
+          "SUB": {
+            "actual": 366,
+            "predicted": 47,
+            "recall": 0.0273224043715847,
+            "precision": 0.2127659574468085,
+            "exact_hits": 35,
+            "exact_recall": 0.09562841530054644
+          },
+          "DEC": {
+            "actual": 1011,
+            "predicted": 1493,
+            "recall": 0.7952522255192879,
+            "precision": 0.5385130609511052,
+            "exact_hits": 471,
+            "exact_recall": 0.4658753709198813
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 153,
+            "picks": 306,
+            "hits": 143,
+            "perfect_cards": 33
+          },
+          "3": {
+            "cards": 153,
+            "picks": 459,
+            "hits": 201,
+            "perfect_cards": 16
+          },
+          "5": {
+            "cards": 153,
+            "picks": 765,
+            "hits": 305,
+            "perfect_cards": 2
+          }
+        }
+      },
+      "v1_tuned": {
+        "n": 2065,
+        "exact_hits": 699,
+        "accuracy": 0.338498789346247,
+        "logloss": 1.5889228270323665,
+        "brier": 0.7644783689618104,
+        "winner_hits": 1315,
+        "winner_logloss": 0.6427932731603142,
+        "dc_hits": 1109,
+        "method_hits": 1080,
+        "methods": {
+          "KO_TKO": {
+            "actual": 688,
+            "predicted": 442,
+            "recall": 0.3241279069767442,
+            "precision": 0.504524886877828,
+            "exact_hits": 185,
+            "exact_recall": 0.2688953488372093
+          },
+          "SUB": {
+            "actual": 366,
+            "predicted": 22,
+            "recall": 0.01092896174863388,
+            "precision": 0.18181818181818182,
+            "exact_hits": 17,
+            "exact_recall": 0.04644808743169399
+          },
+          "DEC": {
+            "actual": 1011,
+            "predicted": 1601,
+            "recall": 0.8437190900098912,
+            "precision": 0.532792004996877,
+            "exact_hits": 497,
+            "exact_recall": 0.49159248269040556
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 153,
+            "picks": 306,
+            "hits": 145,
+            "perfect_cards": 32
+          },
+          "3": {
+            "cards": 153,
+            "picks": 459,
+            "hits": 203,
+            "perfect_cards": 15
+          },
+          "5": {
+            "cards": 153,
+            "picks": 765,
+            "hits": 321,
+            "perfect_cards": 2
+          }
+        }
+      },
+      "v5_all": {
+        "n": 2065,
+        "exact_hits": 633,
+        "accuracy": 0.30653753026634384,
+        "logloss": 1.756983152439485,
+        "brier": 0.8107434090367714,
+        "winner_hits": 1310,
+        "winner_logloss": 0.6495025886152943,
+        "dc_hits": 1065,
+        "method_hits": 1028,
+        "methods": {
+          "KO_TKO": {
+            "actual": 688,
+            "predicted": 513,
+            "recall": 0.3430232558139535,
+            "precision": 0.4600389863547758,
+            "exact_hits": 171,
+            "exact_recall": 0.24854651162790697
+          },
+          "SUB": {
+            "actual": 366,
+            "predicted": 206,
+            "recall": 0.17486338797814208,
+            "precision": 0.3106796116504854,
+            "exact_hits": 64,
+            "exact_recall": 0.17486338797814208
+          },
+          "DEC": {
+            "actual": 1011,
+            "predicted": 1346,
+            "recall": 0.7200791295746786,
+            "precision": 0.5408618127786032,
+            "exact_hits": 398,
+            "exact_recall": 0.3936696340257171
+          }
+        },
+        "top": {
+          "2": {
+            "cards": 153,
+            "picks": 306,
+            "hits": 126,
+            "perfect_cards": 29
+          },
+          "3": {
+            "cards": 153,
+            "picks": 459,
+            "hits": 189,
+            "perfect_cards": 11
+          },
+          "5": {
+            "cards": 153,
+            "picks": 765,
+            "hits": 282,
+            "perfect_cards": 2
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "expanded_fixed": {
+        "exact_gain": -0.0397094430992736,
+        "paired_ci95": [
+          -0.05974187788734741,
+          -0.01790878629793496
+        ],
+        "logloss_delta": 0.18457918987993516,
+        "brier_delta": 0.04979541452870173,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": false,
+          "brier": false,
+          "winner_accuracy": true,
+          "winner_logloss": false,
+          "sub_recall": true,
+          "double_chance": false
+        },
+        "passed": false
+      },
+      "expanded_tuned": {
+        "exact_gain": 0.002905569007263964,
+        "paired_ci95": [
+          -0.012658381991158355,
+          0.018583502690926183
+        ],
+        "logloss_delta": -0.02713605608219627,
+        "brier_delta": -0.006239724456866602,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": true,
+          "brier": true,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": true,
+          "double_chance": true
+        },
+        "passed": false
+      },
+      "v1_tuned": {
+        "exact_gain": -0.005326876513317147,
+        "paired_ci95": [
+          -0.017142997130258276,
+          0.006740979298457942
+        ],
+        "logloss_delta": -0.03243252540731745,
+        "brier_delta": -0.007309523349471658,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": true,
+          "brier": true,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": false,
+          "double_chance": true
+        },
+        "passed": false
+      },
+      "v5_all": {
+        "exact_gain": -0.037288135593220306,
+        "paired_ci95": [
+          -0.056841159274527785,
+          -0.01840104763387116
+        ],
+        "logloss_delta": 0.135627799999801,
+        "brier_delta": 0.03895551672548936,
+        "checks": {
+          "exact_gain": false,
+          "paired_lower": false,
+          "logloss": false,
+          "brier": false,
+          "winner_accuracy": true,
+          "winner_logloss": true,
+          "sub_recall": true,
+          "double_chance": false
+        },
+        "passed": false
+      }
+    },
+    "combined_vs_diagnostic": {
+      "expanded_tuned_vs_expanded_fixed": {
+        "exact_delta": 0.042615012106537564,
+        "paired_ci95": [
+          0.025217623816720425,
+          0.05991331630263251
+        ],
+        "logloss_delta": -0.21171524596213143,
+        "brier_delta": -0.056035138985568334
+      },
+      "expanded_tuned_vs_v1_tuned": {
+        "exact_delta": 0.008232445520581111,
+        "paired_ci95": [
+          -0.008269087501186295,
+          0.023603651874850192
+        ],
+        "logloss_delta": 0.005296469325121178,
+        "brier_delta": 0.0010697988926050561
+      },
+      "expanded_tuned_vs_v5_all": {
+        "exact_delta": 0.04019370460048427,
+        "paired_ci95": [
+          0.024160766302043113,
+          0.05678537054860443
+        ],
+        "logloss_delta": -0.16276385608199728,
+        "brier_delta": -0.04519524118235596
+      }
+    },
+    "format_scores": {
+      "expanded_fixed": {
+        "3": {
+          "n": 1860,
+          "exact_hits": 567,
+          "accuracy": 0.30483870967741933,
+          "logloss": 1.798578858538999,
+          "brier": 0.8193690090389154,
+          "winner_hits": 1166,
+          "winner_logloss": 0.6558760313286226,
+          "dc_hits": 948,
+          "method_hits": 922,
+          "methods": {
+            "KO_TKO": {
+              "actual": 608,
+              "predicted": 468,
+              "recall": 0.3404605263157895,
+              "precision": 0.4423076923076923,
+              "exact_hits": 154,
+              "exact_recall": 0.2532894736842105
+            },
+            "SUB": {
+              "actual": 334,
+              "predicted": 200,
+              "recall": 0.19461077844311378,
+              "precision": 0.325,
+              "exact_hits": 59,
+              "exact_recall": 0.17664670658682635
+            },
+            "DEC": {
+              "actual": 918,
+              "predicted": 1192,
+              "recall": 0.7080610021786492,
+              "precision": 0.5453020134228188,
+              "exact_hits": 354,
+              "exact_recall": 0.38562091503267976
+            }
+          }
+        },
+        "5": {
+          "n": 205,
+          "exact_hits": 61,
+          "accuracy": 0.2975609756097561,
+          "logloss": 1.8726739171096372,
+          "brier": 0.8416740088399212,
+          "winner_hits": 132,
+          "winner_logloss": 0.6572830934070428,
+          "dc_hits": 107,
+          "method_hits": 97,
+          "methods": {
+            "KO_TKO": {
+              "actual": 80,
+              "predicted": 93,
+              "recall": 0.55,
+              "precision": 0.4731182795698925,
+              "exact_hits": 25,
+              "exact_recall": 0.3125
+            },
+            "SUB": {
+              "actual": 32,
+              "predicted": 26,
+              "recall": 0.21875,
+              "precision": 0.2692307692307692,
+              "exact_hits": 6,
+              "exact_recall": 0.1875
+            },
+            "DEC": {
+              "actual": 93,
+              "predicted": 86,
+              "recall": 0.4946236559139785,
+              "precision": 0.5348837209302325,
+              "exact_hits": 30,
+              "exact_recall": 0.3225806451612903
+            }
+          }
+        }
+      },
+      "expanded_tuned": {
+        "3": {
+          "n": 1860,
+          "exact_hits": 646,
+          "accuracy": 0.3473118279569892,
+          "logloss": 1.5996366135701934,
+          "brier": 0.7663689659525577,
+          "winner_hits": 1190,
+          "winner_logloss": 0.6343569408499388,
+          "dc_hits": 1007,
+          "method_hits": 947,
+          "methods": {
+            "KO_TKO": {
+              "actual": 608,
+              "predicted": 375,
+              "recall": 0.2779605263157895,
+              "precision": 0.45066666666666666,
+              "exact_hits": 164,
+              "exact_recall": 0.26973684210526316
+            },
+            "SUB": {
+              "actual": 334,
+              "predicted": 50,
+              "recall": 0.05688622754491018,
+              "precision": 0.38,
+              "exact_hits": 36,
+              "exact_recall": 0.10778443113772455
+            },
+            "DEC": {
+              "actual": 918,
+              "predicted": 1435,
+              "recall": 0.826797385620915,
+              "precision": 0.5289198606271777,
+              "exact_hits": 446,
+              "exact_recall": 0.485838779956427
+            }
+          }
+        },
+        "5": {
+          "n": 205,
+          "exact_hits": 70,
+          "accuracy": 0.34146341463414637,
+          "logloss": 1.545067052378796,
+          "brier": 0.7581009265737105,
+          "winner_hits": 135,
+          "winner_logloss": 0.6530681294688407,
+          "dc_hits": 121,
+          "method_hits": 117,
+          "methods": {
+            "KO_TKO": {
+              "actual": 80,
+              "predicted": 94,
+              "recall": 0.65,
+              "precision": 0.5531914893617021,
+              "exact_hits": 30,
+              "exact_recall": 0.375
+            },
+            "SUB": {
+              "actual": 32,
+              "predicted": 8,
+              "recall": 0.125,
+              "precision": 0.5,
+              "exact_hits": 5,
+              "exact_recall": 0.15625
+            },
+            "DEC": {
+              "actual": 93,
+              "predicted": 103,
+              "recall": 0.6559139784946236,
+              "precision": 0.5922330097087378,
+              "exact_hits": 35,
+              "exact_recall": 0.3763440860215054
+            }
+          }
+        }
+      },
+      "v1": {
+        "3": {
+          "n": 1860,
+          "exact_hits": 636,
+          "accuracy": 0.3419354838709677,
+          "logloss": 1.6311061899738752,
+          "brier": 0.7743825859096594,
+          "winner_hits": 1176,
+          "winner_logloss": 0.6449193631874309,
+          "dc_hits": 990,
+          "method_hits": 957,
+          "methods": {
+            "KO_TKO": {
+              "actual": 608,
+              "predicted": 424,
+              "recall": 0.3338815789473684,
+              "precision": 0.47877358490566035,
+              "exact_hits": 169,
+              "exact_recall": 0.2779605263157895
+            },
+            "SUB": {
+              "actual": 334,
+              "predicted": 40,
+              "recall": 0.023952095808383235,
+              "precision": 0.2,
+              "exact_hits": 30,
+              "exact_recall": 0.08982035928143713
+            },
+            "DEC": {
+              "actual": 918,
+              "predicted": 1396,
+              "recall": 0.8126361655773421,
+              "precision": 0.5343839541547278,
+              "exact_hits": 437,
+              "exact_recall": 0.4760348583877996
+            }
+          }
+        },
+        "5": {
+          "n": 205,
+          "exact_hits": 74,
+          "accuracy": 0.36097560975609755,
+          "logloss": 1.532884338714827,
+          "brier": 0.7482457942967363,
+          "winner_hits": 131,
+          "winner_logloss": 0.6436175405786797,
+          "dc_hits": 115,
+          "method_hits": 113,
+          "methods": {
+            "KO_TKO": {
+              "actual": 80,
+              "predicted": 101,
+              "recall": 0.6625,
+              "precision": 0.5247524752475248,
+              "exact_hits": 35,
+              "exact_recall": 0.4375
+            },
+            "SUB": {
+              "actual": 32,
+              "predicted": 7,
+              "recall": 0.0625,
+              "precision": 0.2857142857142857,
+              "exact_hits": 5,
+              "exact_recall": 0.15625
+            },
+            "DEC": {
+              "actual": 93,
+              "predicted": 97,
+              "recall": 0.6236559139784946,
+              "precision": 0.5979381443298969,
+              "exact_hits": 34,
+              "exact_recall": 0.3655913978494624
+            }
+          }
+        }
+      },
+      "v1_tuned": {
+        "3": {
+          "n": 1860,
+          "exact_hits": 625,
+          "accuracy": 0.33602150537634407,
+          "logloss": 1.5946784253892767,
+          "brier": 0.7660686645926293,
+          "winner_hits": 1183,
+          "winner_logloss": 0.6418458627870297,
+          "dc_hits": 997,
+          "method_hits": 959,
+          "methods": {
+            "KO_TKO": {
+              "actual": 608,
+              "predicted": 351,
+              "recall": 0.28125,
+              "precision": 0.48717948717948717,
+              "exact_hits": 155,
+              "exact_recall": 0.25493421052631576
+            },
+            "SUB": {
+              "actual": 334,
+              "predicted": 22,
+              "recall": 0.011976047904191617,
+              "precision": 0.18181818181818182,
+              "exact_hits": 16,
+              "exact_recall": 0.04790419161676647
+            },
+            "DEC": {
+              "actual": 918,
+              "predicted": 1487,
+              "recall": 0.8540305010893247,
+              "precision": 0.527236045729657,
+              "exact_hits": 454,
+              "exact_recall": 0.49455337690631807
+            }
+          }
+        },
+        "5": {
+          "n": 205,
+          "exact_hits": 74,
+          "accuracy": 0.36097560975609755,
+          "logloss": 1.536701300476985,
+          "brier": 0.7500493451895015,
+          "winner_hits": 132,
+          "winner_logloss": 0.6513892892301146,
+          "dc_hits": 112,
+          "method_hits": 121,
+          "methods": {
+            "KO_TKO": {
+              "actual": 80,
+              "predicted": 91,
+              "recall": 0.65,
+              "precision": 0.5714285714285714,
+              "exact_hits": 30,
+              "exact_recall": 0.375
+            },
+            "SUB": {
+              "actual": 32,
+              "predicted": 0,
+              "recall": 0,
+              "precision": null,
+              "exact_hits": 1,
+              "exact_recall": 0.03125
+            },
+            "DEC": {
+              "actual": 93,
+              "predicted": 114,
+              "recall": 0.7419354838709677,
+              "precision": 0.6052631578947368,
+              "exact_hits": 43,
+              "exact_recall": 0.46236559139784944
+            }
+          }
+        }
+      },
+      "v5_all": {
+        "3": {
+          "n": 1860,
+          "exact_hits": 575,
+          "accuracy": 0.30913978494623656,
+          "logloss": 1.7454236502649472,
+          "brier": 0.8071222689575341,
+          "winner_hits": 1175,
+          "winner_logloss": 0.6495239932451417,
+          "dc_hits": 955,
+          "method_hits": 931,
+          "methods": {
+            "KO_TKO": {
+              "actual": 608,
+              "predicted": 429,
+              "recall": 0.3207236842105263,
+              "precision": 0.45454545454545453,
+              "exact_hits": 146,
+              "exact_recall": 0.24013157894736842
+            },
+            "SUB": {
+              "actual": 334,
+              "predicted": 175,
+              "recall": 0.16766467065868262,
+              "precision": 0.32,
+              "exact_hits": 59,
+              "exact_recall": 0.17664670658682635
+            },
+            "DEC": {
+              "actual": 918,
+              "predicted": 1256,
+              "recall": 0.7407407407407407,
+              "precision": 0.5414012738853503,
+              "exact_hits": 370,
+              "exact_recall": 0.40305010893246185
+            }
+          }
+        },
+        "5": {
+          "n": 205,
+          "exact_hits": 58,
+          "accuracy": 0.28292682926829266,
+          "logloss": 1.861864489242608,
+          "brier": 0.8435986312191203,
+          "winner_hits": 135,
+          "winner_logloss": 0.6493083807542419,
+          "dc_hits": 110,
+          "method_hits": 97,
+          "methods": {
+            "KO_TKO": {
+              "actual": 80,
+              "predicted": 84,
+              "recall": 0.5125,
+              "precision": 0.4880952380952381,
+              "exact_hits": 25,
+              "exact_recall": 0.3125
+            },
+            "SUB": {
+              "actual": 32,
+              "predicted": 31,
+              "recall": 0.25,
+              "precision": 0.25806451612903225,
+              "exact_hits": 5,
+              "exact_recall": 0.15625
+            },
+            "DEC": {
+              "actual": 93,
+              "predicted": 90,
+              "recall": 0.5161290322580645,
+              "precision": 0.5333333333333333,
+              "exact_hits": 28,
+              "exact_recall": 0.3010752688172043
+            }
+          }
+        }
+      }
+    },
+    "duplicate_drift": {
+      "2023": {
+        "kdexp_measured_bouts": 0,
+        "kdexp_minutes": 0,
+        "kdexp_opp_measured_bouts": 0,
+        "kdexp_opp_minutes": 0
+      },
+      "2024": {
+        "kdexp_measured_bouts": 0,
+        "kdexp_minutes": 0,
+        "kdexp_opp_measured_bouts": 0,
+        "kdexp_opp_minutes": 0
+      },
+      "2025": {
+        "kdexp_measured_bouts": 0,
+        "kdexp_minutes": 0,
+        "kdexp_opp_measured_bouts": 0,
+        "kdexp_opp_minutes": 0
+      },
+      "2026": {
+        "kdexp_measured_bouts": 0,
+        "kdexp_minutes": 0,
+        "kdexp_opp_measured_bouts": 0,
+        "kdexp_opp_minutes": 0
+      }
+    },
+    "forecast_sha256": "ee19152592b9e9d2eee38b763ebd5293ad67d811dbbee8223890aadc700c7c02",
+    "screen_passed": false,
+    "monte_carlo_used": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "Research on repeatedly examined historical period; no independent prospective evidence. 585 validated static +456 rate columns minus 4 known duplicates; division audit pending; regional block excluded due to time-dependent coverage, separate matched modern-era test required. C grid and inner period chosen before this experiment; not guaranteed optimal. This stage tests L2 regularization, not feature selection or nonlinear architectures."
+  },
+  "decision": "Retain expanded_tuned challenger, no advancement (6/8). Nested tuning improves identical expanded fixed model by 88 exact hits, interval positive; versus frozen V1 only +6 hits, CI includes zero. All expanded folds choose lower C grid boundary .001; register smaller C grid independently of outer labels. SUB exact 41 vs 65 fixed, 35 V1; tradeoff remains.",
+  "verification": "Successful job logs and artifact metadata verified; subsequent consumer must verify bytes.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

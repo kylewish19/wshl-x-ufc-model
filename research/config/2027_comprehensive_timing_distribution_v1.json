@@ -1,0 +1,32 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_TIMING_DISTRIBUTION_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "career_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "nested_receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "targets": "Strict standard 3/5 five-minute rounds, validated positive elapsed seconds, explicit reported round and time. Exclude nonstandard or invalid timing only, retain all winner/method labels in original archive. GTD=DEC and elapsed equals scheduled duration; other ending states per round: elapsed within first 149s, exactly 150s, 151–300s. At exact previous round boundary use elapsed-based round (not official next-round-start claim). Full-time nonDEC distinct from GTD. No NC/draw because canonical decisive cohort. Early decisions are non-GTD duration outcomes, not inferred KO/SUB. Label audit reports exclusions, exact half ties, early decisions, full-time nonDEC.",
+  "models": {
+    "prevalence": "Earlier same-format duration-state prevalence with one pseudocount per possible state",
+    "compact_timing": "158 core/grappling/KD inputs",
+    "full_timing": "1144 static and conditional-rate inputs (32 restricted regional excluded)"
+  },
+  "fit": "Separate format-specific L2 multinomial logistic heads with both mirrored fighter perspectives carrying same timing target. Average paired forecasts. Select C independently per format using prior-year frozen conditional rates and duration-state logloss; refit on all earlier rows. Median imputation, missing indicators, scale train-only. Fill absent class probabilities with fixed epsilon 1e-9, renormalize; report missing classes. No Monte Carlo.",
+  "markets": "Derive GTD, 0.5/1.5/2.5 and 3.5/4.5 if scheduled totals as strict over/under/push probability, exclude observed pushes from binary accuracy and normalize conditional on non-push; report push counts and proper binary scores; round-to-start strict elapsed > boundary; non-GTD exact elapsed-ending-round and GTD combined category; no exact sportsbook settlement claim. Validate probability simplex, monotone survival, mirror consistency. Score state logloss/Brier and timing props, paired comparisons by fight, 3R/5R, years. Primary full vs compact; retain empirical comparator. Do not project method probabilities onto timing or timing onto method.",
+  "limits": "Later-vintage source, sparse exact midpoint states and five-round cohorts; small regularization grid, repeatedly examined outer years. Not comparable to original operational timing grades without exact matched source join. Binary market aggregation is correlated; no odds/units or prospective credit. Early technical decisions and boundary conventions differ from sportsbook rules. No production change.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

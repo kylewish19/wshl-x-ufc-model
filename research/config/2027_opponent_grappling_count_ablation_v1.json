@@ -1,0 +1,49 @@
+{
+  "schema": "WSHLX_OPPONENT_GRAPPLING_COUNT_ABLATION_V1",
+  "registered_date": "2026-12-15",
+  "feature_commit": "11eb48ac66e8d789d9ef4c5c014328615bb5f07f",
+  "source_run": 49668663531,
+  "source_artifact": {
+    "id": 16939692623,
+    "sha256": "f42fb24d7a2d26ea6b8d5d6912dd8d6c68b6efbbd97d9141683aa88eccd0386a"
+  },
+  "protocol": "research/config/2027_offseason_matched_evaluation_protocol_v1.json",
+  "hypothesis": "Past-opponent-adjusted measured TD success/attempt and submission attempt/minute residuals add information beyond conventional matchup features and unadjusted exposure.",
+  "overlap_review": [
+    {
+      "path": "src/wshlx_ufc/opponent_adjusted_method_v11.py",
+      "distinction": "V11 uses binary any-sub-attempt/any-KD/access events, finish indicators, Elo weighting; this arm uses measured count/attempt and time exposure, no Elo weighting."
+    },
+    {
+      "path": "src/wshlx_ufc/submission_round_exposure.py",
+      "distinction": "Terminal/nonterminal round exposure counts tested previously; new arm uses opponent pre-date residuals, no terminal stratification."
+    },
+    {
+      "path": "src/wshlx_ufc/strike_opponent_residuals.py",
+      "distinction": "Analogous count residuals for striking, rejected on previous cohort; different grappling channel. No repeated striking experiment."
+    }
+  ],
+  "arms": [
+    "base_linear",
+    "raw_exposure",
+    "adjusted_counts"
+  ],
+  "fixed_estimator": "Logistic C=0.2, median imputation with missing indicators, scaling fit on training only. No search or calibration. Shared symmetric binary winner model using baseline numeric features; conditional method trained on observed winner in training only and predicted for both fighters at test.",
+  "features": {
+    "baseline": "Explicit historical METRICS own/opponent/difference, prior-history derived numeric matchup features, scheduled rounds/title/rematch; no identifiers or outcome features.",
+    "raw_exposure": "Baseline plus unadjusted measured grappling counts/rates/exposure, including submission-attempt vulnerability product.",
+    "adjusted_counts": "Raw exposure plus eight fighter/opponent residual fields and two residual matchup fields."
+  },
+  "folds": "2001+ modern source; rolling year 2022–2026, fit strictly before Jan 1 of each test year; 2570 expected scored fights; different population than 2479 archived OOF. Match all arms on exact same fights; no exclusion for sparse history.",
+  "primary_comparisons": [
+    "adjusted_counts vs raw_exposure",
+    "adjusted_counts vs base_linear"
+  ],
+  "screen": "Both comparisons must pass protocol accuracy, event-cluster interval, proper score and guardrail checks. Exploratory screen only; native operational comparison still required. No prospective credit or model promotion.",
+  "limitations": [
+    "V11 output report not accessible at expected path; code-level distinction verified, full prior inventory review remains open.",
+    "No direct submission positions or escapes; exposure-conditioned associations, informative stoppage.",
+    "Historical physical snapshots may not be point-in-time verified; identical base for all arms.",
+    "Fixed shrinkage and C selected by assistant before test, no tuning."
+  ]
+}

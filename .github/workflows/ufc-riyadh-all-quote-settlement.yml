@@ -1,0 +1,39 @@
+name: UFC Riyadh all quote settlement research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-all-quote-settlement.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 94859b560485ddc95640c9de290349a9152143eb
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-legacy-stage-a-46980347906-1
+          run-id: '46980347906'
+          github-token: ${{ github.token }}
+          path: /tmp/original
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-replacement-conditional-46996382037-1
+          run-id: '46996382037'
+          github-token: ${{ github.token }}
+          path: /tmp/replacement
+      - run: python tools/grade_riyadh_all_quote_snapshot.py --official /tmp/original --replacement /tmp/replacement --quotes data/quotes/ufcriyadh_2026-12-05_fanduel_user_screenshots.json --results data/results/ufcriyadh_2026-12-05_results_and_secondary_totals.json --output /tmp/settlement/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-all-quote-settlement-research
+          path: /tmp/settlement/report.json
+          if-no-files-found: error

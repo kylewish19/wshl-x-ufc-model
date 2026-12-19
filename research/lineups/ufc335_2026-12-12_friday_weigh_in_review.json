@@ -1,0 +1,258 @@
+{
+  "schema": "WSHLX_UFC335_FRIDAY_REVIEW_V1",
+  "observed_at_utc": "2026-12-11T22:20:00Z",
+  "event_date": "2026-12-12",
+  "first_fight_utc": "2026-12-12T22:00:00Z",
+  "source_urls": [
+    "https://www.ufc.com/news/official-weigh-in-results-ufc-335-oliveira-vs-lopes",
+    "https://www.mmafighting.com/ufc/525702/ufc-335-weigh-in-results-ufc-fighter-accepts-huge-punishment-to-make-catchweight-bout-happen",
+    "https://www.thescore.com/mma/news/3681240/oliveira-lopes-make-weight-for-ufc-335-main-event"
+  ],
+  "source_limit": "Official UFC page indexed but full text inaccessible; all 26 weights crosschecked in two independently opened reports.",
+  "fights": [
+    {
+      "fight_no": 1,
+      "a": "Roque Conceição",
+      "b": "Nilson Rojas",
+      "regional_ids": [
+        129770,
+        121949
+      ],
+      "a_weigh_in_lb": 125,
+      "b_weigh_in_lb": 125.5,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Flyweight Bout",
+      "updated_weight_class": "Flyweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 2,
+      "a": "Angela Hill",
+      "b": "Shanelle Dyer",
+      "regional_ids": [
+        84191,
+        155932
+      ],
+      "a_weigh_in_lb": 116,
+      "b_weigh_in_lb": 115.5,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Women's Strawweight Bout",
+      "updated_weight_class": "Women's Strawweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 3,
+      "a": "Malcolm Wellmaker",
+      "b": "John Yannis",
+      "regional_ids": [
+        150363,
+        139971
+      ],
+      "a_weigh_in_lb": 146,
+      "b_weigh_in_lb": 146,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Featherweight Bout",
+      "updated_weight_class": "Featherweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 4,
+      "a": "Jacqueline Cavalcanti",
+      "b": "Michelle Montague",
+      "regional_ids": [
+        121207,
+        147971
+      ],
+      "a_weigh_in_lb": 136,
+      "b_weigh_in_lb": 135.5,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Women's Bantamweight Bout",
+      "updated_weight_class": "Women's Bantamweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 5,
+      "a": "Chris Gutierrez",
+      "b": "Cody Haddon",
+      "regional_ids": [
+        76224,
+        138292
+      ],
+      "a_weigh_in_lb": 136,
+      "b_weigh_in_lb": 136,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Bantamweight Bout",
+      "updated_weight_class": "Bantamweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 6,
+      "a": "Chase Hooper",
+      "b": "Chris Padilla",
+      "regional_ids": [
+        115405,
+        83238
+      ],
+      "a_weigh_in_lb": 155.5,
+      "b_weigh_in_lb": 154.5,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Lightweight Bout",
+      "updated_weight_class": "Lightweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 7,
+      "a": "Kyler Phillips",
+      "b": "Ethyn Ewing",
+      "regional_ids": [
+        100686,
+        138627
+      ],
+      "a_weigh_in_lb": 134.5,
+      "b_weigh_in_lb": 136,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Bantamweight Bout",
+      "updated_weight_class": "Bantamweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 8,
+      "a": "Quentin Pasley",
+      "b": "Junior Tafa",
+      "regional_ids": [
+        160966,
+        150838
+      ],
+      "a_weigh_in_lb": 214.5,
+      "b_weigh_in_lb": 221.5,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Light Heavyweight Bout",
+      "updated_weight_class": "Catchweight Bout",
+      "contracted_catchweight_lb": 222,
+      "original_limit_excess_lb": 15.5
+    },
+    {
+      "fight_no": 9,
+      "a": "Damian Pinas",
+      "b": "Chris Ewert",
+      "regional_ids": [
+        151428,
+        154635
+      ],
+      "a_weigh_in_lb": 204.5,
+      "b_weigh_in_lb": 206,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Light Heavyweight Bout",
+      "updated_weight_class": "Light Heavyweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 10,
+      "a": "King Green",
+      "b": "Jared Gordon",
+      "regional_ids": [
+        33952,
+        55075
+      ],
+      "a_weigh_in_lb": 164.5,
+      "b_weigh_in_lb": 164.5,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Catchweight Bout",
+      "updated_weight_class": "Catchweight Bout",
+      "contracted_catchweight_lb": 165,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 11,
+      "a": "Brandon Moreno",
+      "b": "Charles Johnson",
+      "regional_ids": [
+        56931,
+        103174
+      ],
+      "a_weigh_in_lb": 126,
+      "b_weigh_in_lb": 126,
+      "scheduled_rounds": 3,
+      "original_weight_class": "Flyweight Bout",
+      "updated_weight_class": "Flyweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 12,
+      "a": "Alex Pereira",
+      "b": "Sergei Pavlovich",
+      "regional_ids": [
+        97511,
+        90303
+      ],
+      "a_weigh_in_lb": 242.5,
+      "b_weigh_in_lb": 248.5,
+      "scheduled_rounds": 5,
+      "original_weight_class": "Heavyweight Bout",
+      "updated_weight_class": "Heavyweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    },
+    {
+      "fight_no": 13,
+      "a": "Charles Oliveira",
+      "b": "Diego Lopes",
+      "regional_ids": [
+        34805,
+        68463
+      ],
+      "a_weigh_in_lb": 155.5,
+      "b_weigh_in_lb": 156,
+      "scheduled_rounds": 5,
+      "original_weight_class": "Lightweight Bout",
+      "updated_weight_class": "Lightweight Bout",
+      "contracted_catchweight_lb": null,
+      "original_limit_excess_lb": null
+    }
+  ],
+  "notes": [
+    {
+      "fight_no": 8,
+      "evidence": "Tafa could not make original 206 lb allowance; bout renegotiated before weigh-in to 222 lb, 40% purse forfeiture. Both made revised contracted weight. No inferred hydration or cardio, no subjective probability adjustment. Original PASS remains.",
+      "source_urls": [
+        "https://www.mmafighting.com/ufc/525702/ufc-335-weigh-in-results-ufc-fighter-accepts-huge-punishment-to-make-catchweight-bout-happen"
+      ]
+    },
+    {
+      "fight_no": 7,
+      "evidence": "Ewing reported returning after hand injury; no independent evidence of current impairment. Do not alter probabilities.",
+      "source_urls": [
+        "https://www.mmamania.com/ufc-335-fight-card-start-time-date-location-oliveira-lopes-pereira/491132/ethyn-ewing-rejects-brainless-brawls-ahead-of-ufc-335-where-is-the-skill-set"
+      ]
+    },
+    {
+      "fight_no": 12,
+      "evidence": "Pereira 242.5 vs Pavlovich 248.5; Plazibat describes training participation. Camp opinion is not validated predictive data. Both made weight; retain split and PASS.",
+      "source_urls": [
+        "https://www.mmafighting.com/ufc/524987/glorys-antonio-plazibat-likes-alex-pereiras-chances-against-sergei-pavlovich-eyes-boxing-match-with-rico-verhoeven"
+      ]
+    },
+    {
+      "fight_no": 13,
+      "evidence": "Both made BMF weight under one-pound allowance. Reports of prior cut/health concerns not independently established as active impairment; no numerical injury adjustment.",
+      "source_urls": [
+        "https://talksport.com/mma/4752712/ufc-335-time-card-charles-oliveira-diego-lopes-vegas/",
+        "https://www.thescore.com/mma/news/3681240/oliveira-lopes-make-weight-for-ufc-335-main-event"
+      ]
+    }
+  ],
+  "odds_used": false,
+  "initial_snapshot_preserved": true,
+  "registered_research_preserved": true,
+  "final_stage_a_frozen": false,
+  "bet_authorized": false
+}

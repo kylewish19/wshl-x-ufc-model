@@ -1,0 +1,50 @@
+{
+  "schema": "WSHLX_HYBRID_V03_REGISTRATION_V1",
+  "status": "RESEARCH_ONLY",
+  "decision_basis": "Completed January diagnostic and February/March benchmark 47486304121; zero standalone submission picks across 115 bouts.",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+  "prompt": "src/wshlx_ufc/hybrid_ai_v03.py",
+  "weight": 0.15,
+  "cohort": {
+    "start": "2026-04-01",
+    "end_exclusive": "2026-05-01",
+    "training_start": "2021-01-01",
+    "training_end_exclusive": "2026-04-01",
+    "rule": "All eligible decisive three/five-round fights in existing corrected pinned source, no selection by outcome."
+  },
+  "arms": [
+    "statistical baseline",
+    "v0.1 fixed joint blend",
+    "v0.2 fixed conditional blend from joint prompt",
+    "v0.3 fixed conditional blend from direct prompt"
+  ],
+  "controls": [
+    "Same baseline and cohort for all arms",
+    "Original v0.1/v0.2 scoring and prompt unchanged",
+    "Four direct prompt calls per fight, both profile orders for both designated winners",
+    "No fine-tuning, no calibration, no weight fitting",
+    "No labels in inference jobs, merge exact IDs before grading",
+    "Do not revisit January through March to choose weights"
+  ],
+  "primary": "paired six-outcome log loss",
+  "secondary": [
+    "winner and winner+method accuracy",
+    "method accuracy ignoring winner",
+    "exact argmax accuracy",
+    "submission predicted and actual counts",
+    "submission recall and precision with denominators",
+    "paired corrected/regressed counts",
+    "raw orientation sensitivity and label mass by direct scorer"
+  ],
+  "research_screen": "Advance for additional study only if v0.3 improves winner+method correct count and lowers six-outcome log loss versus baseline AND v0.2, with identical baseline winner selection and no reduction in submission correct count versus either comparator. Report ties as not passing.",
+  "abstention": "No outcome-dependent exclusions; all eligible rows scored. No method probability threshold tuning.",
+  "limitations": [
+    "Historical diagnostic, pretrained memorization cannot be excluded",
+    "Only one new month; weak uncertainty evidence",
+    "Raw token scores are not calibrated probabilities",
+    "Reference-style chronological refit, not production Reference",
+    "No betting or production promotion"
+  ],
+  "promotion": "Requires separately registered prospective evaluation with >=300 decisive bouts and >=10 events and event-cluster uncertainty; no historical promotion."
+}

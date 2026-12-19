@@ -1,0 +1,81 @@
+{
+  "schema": "WSHLX_RECOVERED_INTEGRATION_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48412678890,
+  "job_id": 148692236045,
+  "artifact": {
+    "id": 16337823229,
+    "name": "recovered-dec05-three-view-integration-smoke",
+    "size_in_bytes": 1215,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16337823229",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16337823229/zip",
+    "expired": false,
+    "created_at": "2026-12-09T21:47:27Z",
+    "expires_at": "2027-03-09T21:45:18Z",
+    "updated_at": "2026-12-09T21:47:27Z",
+    "digest": "sha256:0cb16b5e231a23f64d6c4bd97ad2439140375bd337211b8efbfa177130f044a9",
+    "workflow_run": {
+      "id": 48412678890,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "7a18ef704afe34fe7a57a452113549e62d5e17fc"
+    }
+  },
+  "verification": "Successful execution log and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_RECOVERED_DEC05_INTEGRATION_SMOKE_V1",
+    "history_through": "2026-12-05",
+    "dataset_hashes": {
+      "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+      "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+      "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "training_dataset_hashes": {
+      "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+      "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+      "ufc_fight_stats.csv": "6ae972b2515dfc83b48e0dbec6f2f3ec6d9cb0c5576741c55589380dce45334a",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "training_parity_run": 48404849137,
+    "recovered_fighter_fixtures": 28,
+    "reference_hashes": {
+      "winner": "884d580503aaa75b4669754a660dd80d7722fc5f20dd57549906920533c5bd68",
+      "method_baseline": "48b30db33d9a50f786540cc3056ddd56a322396005039f540d563eca4f4b03ae",
+      "timing_30s": "3e684d79aeb40ab6ce16b126680a5ffcd9b5ed3df6907ef24cfe7cd1f55863bd"
+    },
+    "offset_hashes": {
+      "method_calibrator": "1d40aebf37b90f36c1bd0bad2ddd1f65fe388700376427b53cf9d49274ed7511",
+      "method_residual": "c180ea7040d794defccf606ab064cd4e973e3e36c8fe6172639c0f20ea74d392"
+    },
+    "historical_hashes": {
+      "historical_winner": "a777da379421772cdceb1b7f4ba99b5f3ea6f9878ea38bbbbc491c4b7e430d42",
+      "historical_method": "07b6f0212bfa4cb3b968458d996953b2d3c74daac01706eaa687a35fc7b1f5a5",
+      "historical_timing": "7f4b1dc3f53caa57516ac35431106c2a7c59f5437d52af0272acc4f81905d340"
+    },
+    "fixture_bouts": 14,
+    "model_views": 42,
+    "coherence_variants": 126,
+    "simulation_trials_per_variant": 10000,
+    "three_round_fixtures": 12,
+    "five_round_fixtures": 2,
+    "reversed_outcome_and_method_invariance": true,
+    "nonhistorical_fixtures": true,
+    "unified_weights_current": {
+      "winner": 0.3,
+      "method": 0.375,
+      "timing": 0.75
+    },
+    "unified_weights_refitted": false,
+    "coverage": {
+      "paired": 8824,
+      "missing": 21
+    },
+    "real_card_predictions": 0,
+    "production_migrated": false,
+    "bet_authorized": false,
+    "prospective_accuracy_validated": false
+  },
+  "decision": "Research integration passed with unchanged trained Reference, Historical, method offsets and pinned Unified weights. Recovered data can be used in a future properly registered research runner. No production migration, frozen pick changes, real forecasts or independent accuracy claims. 21 early fights remain missing."
+}

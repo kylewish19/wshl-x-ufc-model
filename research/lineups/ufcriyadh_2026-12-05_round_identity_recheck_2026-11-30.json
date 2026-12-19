@@ -1,0 +1,132 @@
+{
+  "schema": "WSHLX_ROUND_AND_NAME_RECHECK_NOT_LOCK_V1",
+  "event_date": "2026-12-05",
+  "parent_path": "research/lineups/ufcriyadh_2026-12-05_official_preview_observation_2026-11-30.json",
+  "parent_git_blob_sha1": "b5ff7316a7a81a16db428baa9934400ecac20107",
+  "observed_date": "2026-11-30",
+  "identity_display_name_findings": [
+    {
+      "name": "Abdul Hussein",
+      "preview_variant": "Abdul Hussien",
+      "official_profile": "https://www.ufc.com/athlete/abdul-hussein",
+      "status": "DISPLAY_SPELLING_CORROBORATED_NO_ID_MERGE"
+    },
+    {
+      "name": "Matthieu Duclos",
+      "preview_variant": "Mathieu Duclos",
+      "official_profile": "https://www.ufc.com/athlete/matthieu-letho-duclos",
+      "status": "DISPLAY_SPELLING_CORROBORATED_NO_ID_MERGE"
+    }
+  ],
+  "official_announcement": "https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov",
+  "round_candidates": [
+    {
+      "a": "Israel Adesanya",
+      "b": "Shara Magomedov",
+      "proposed_rounds": 5,
+      "verified": false,
+      "basis": "Standard UFC main-event format; actual bout contract not verified"
+    },
+    {
+      "a": "Ian Machado Garry",
+      "b": "Yaroslav Amosov",
+      "proposed_rounds": 5,
+      "verified": false,
+      "basis": "MMA Fighting Nov8 reports five-round co-main following UFC announcement; secondary corroboration; not verified by official bout contract"
+    },
+    {
+      "a": "Luke Riley",
+      "b": "Gabriel Santos",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Levan Chokheli",
+      "b": "Islam Dulatov",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Mairon Santos",
+      "b": "Akbar Abdullaev",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Magomed Tuchalov",
+      "b": "Ion Cutelaba",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Uran Satybaldiev",
+      "b": "Ivan Gnizditskiy",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Abdul Hussein",
+      "b": "Hecher Sosa",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Mateusz Rębecki",
+      "b": "Elves Brener",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Modestino Rodrigues",
+      "b": "Matthieu Duclos",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Bruno Silva",
+      "b": "Jafel Filho",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Pavel Andrusca",
+      "b": "Mahammadali Osmanli",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Marco Tulio",
+      "b": "JunYong Park",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    },
+    {
+      "a": "Anvarbek Daniyalbekov",
+      "b": "Robert Bryczek",
+      "proposed_rounds": 3,
+      "verified": false,
+      "basis": "Ordinary non-title format inference only, not independently verified"
+    }
+  ],
+  "co_main_sources": [
+    "https://www.mmafighting.com/ufc/519978/israel-adesanya-vs-shara-magomedov-ian-machado-garry-vs-yaroslav-amosov-set-for-ufc-saudi-arabia",
+    "https://rcmma.com/ufc-fight-night-adesanya-vs-magomedov/"
+  ],
+  "conflicting_listing_observed": true,
+  "official_rounds_confirmed": false,
+  "odds_used_in_model": false,
+  "actual_forecasts": 0,
+  "stage_a_locked": false,
+  "notes": "Search results included unrelated market listings; no prices extracted into data or used in inference. Retain explicit provisional 5-round co-main candidate, do not default all non-headliners to three. Reconfirm schedule, order and individual round lengths before authorized lock."
+}

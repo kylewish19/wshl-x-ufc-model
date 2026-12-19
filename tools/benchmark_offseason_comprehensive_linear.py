@@ -1,0 +1,104 @@
+"""First combined-feature model: frozen matched baseline, no simulation or test tuning."""
+import argparse,json,hashlib
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from threadpoolctl import threadpool_limits
+from audit_offseason_baseline_reproducibility import matrix,digest,order
+from benchmark_offseason_grappling_count_ablation import fit,predict,scores,paired_ci,METHODS,KEY
+ROOT=Path(__file__).resolve().parents[1]
+JOINT=["A_KO","A_SUB","A_DEC","B_KO","B_SUB","B_DEC"]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def read(p):return json.loads(p.read_text())
+def csv(p):return pd.read_csv(p,parse_dates=["date"],float_precision="round_trip")
+def metrics(f,y,p,q):
+    s,h,c=scores(y,p,q)
+    cards=[g for _,g in f.assign(hit=h,confidence=c).sort_values(["date","event","confidence","fight_id"],ascending=[True,True,False,True]).groupby(["date","event"]) if 11<=len(g)<=14]
+    s["top"]={str(k):dict(cards=len(cards),picks=k*len(cards),hits=int(sum(g.head(k).hit.sum() for g in cards)),perfect_cards=int(sum(g.head(k).hit.all() for g in cards))) for k in (2,3,5)}
+    return s,h
+def main():
+    a=argparse.ArgumentParser()
+    for k in ("matrix","baseline","output"):a.add_argument("--"+k,type=Path,required=True)
+    a=a.parse_args();a.output.mkdir(parents=True,exist_ok=False)
+    cfg=ROOT/"research/config/2027_comprehensive_linear_benchmark_v1.json";reg=read(cfg)
+    rec=read(ROOT/reg["source_receipt"])
+    m=read(a.matrix/"manifest.json");b=read(a.baseline/"manifest.json")
+    # Verify complete archived manifests against the logged subset and byte hashes.
+    for k,v in rec["matrix"]["report"].items():assert m[k]==v,k
+    for k,v in rec["baseline"]["report"].items():assert b[k]==v,k
+    for k,v in m["files"].items():assert sha(a.matrix/k)==v
+    assert sha(a.baseline/"baseline_forecasts.csv")==b["forecast_sha256"]
+    x=csv(a.matrix/"features.csv");labels=csv(a.matrix/"labels.csv")
+    pd.testing.assert_frame_equal(x[KEY],labels[KEY]);assert not x.duplicated(KEY).any()
+    f=order(x.merge(labels,on=KEY,validate="one_to_one"))
+    blocks=m["blocks"];base=blocks["core_numeric"];gr=blocks["grappling"];kd=blocks["knockdown"]
+    assert digest(matrix(f,base))==m["base_matrix_sha256"]==b["input_hashes"]["direct"]
+    assert digest(matrix(f,base+gr+kd))==m["feature_matrix_sha256"]
+    assert (f.groupby("fight_id").size()==2).all() and (f.groupby("fight_id").win.sum()==1).all()
+    assert len(f)==17196 and len(base)==95
+    pairs=m["development_exact_duplicate_pairs"]
+    drop=["kdexp_measured_bouts","kdexp_minutes","kdexp_opp_measured_bouts","kdexp_opp_minutes"]
+    assert set(y for _,y in pairs)==set(drop)
+    both=base+gr+[k for k in kd if k not in drop]
+    arms={"combined_both":both,"without_grappling":base+kd,"without_knockdown":base+gr}
+    assert len(both)==158
+    frozen=csv(a.baseline/"baseline_forecasts.csv")
+    assert len(frozen)==2570 and not frozen.fight_id.duplicated().any()
+    records=[];yearly={};drift={}
+    with threadpool_limits(limits=1):
+        for year in range(2022,2027):
+            train=f[f.date.dt.year<year];test=f[f.date.dt.year==year]
+            assert train.date.max()<test.date.min()
+            assert np.array_equal(test.fight_id.to_numpy()[::2],test.fight_id.to_numpy()[1::2])
+            assert np.array_equal(test.fighter.to_numpy()[::2],test.opponent.to_numpy()[1::2])
+            w=train[train.win==1]
+            for u,v in pairs:assert np.array_equal(matrix(train,[u]),matrix(train,[v]),equal_nan=True),(year,u,v)
+            drift[str(year)]={v:int((~(test[u].eq(test[v])|(test[u].isna()&test[v].isna()))).sum()) for u,v in pairs}
+            y=((1-test.win.to_numpy()[::2])*3+np.array([METHODS.index(v) for v in test.fight_method.to_numpy()[::2]])).astype(int)
+            ident=test.iloc[::2][["fight_id","date","event","fighter","opponent"]].reset_index(drop=True)
+            z=frozen[frozen.date.dt.year==year].reset_index(drop=True)
+            pd.testing.assert_frame_equal(ident,z[ident.columns])
+            assert np.array_equal(y,z.actual_joint_class.to_numpy())
+            pp=z.p_a.to_numpy(float);qq=z[JOINT].to_numpy(float)
+            predictions={"canonical":(pp,qq)}
+            for name,cols in arms.items():
+                W=fit(matrix(train,cols),train.win.to_numpy())
+                M=fit(matrix(w,cols),w.fight_method.to_numpy())
+                wp=predict(W,matrix(test,cols),[0,1])[:,1].reshape(-1,2)
+                p=(wp[:,0]+1-wp[:,1])/2
+                mm=predict(M,matrix(test,cols),list(METHODS)).reshape(-1,2,3)
+                q=np.c_[p[:,None]*mm[:,0],(1-p[:,None])*mm[:,1]]
+                predictions[name]=(p,q)
+                if name=="combined_both":predictions["combined_method"]=(pp,np.c_[pp[:,None]*mm[:,0],(1-pp[:,None])*mm[:,1]])
+            yearly[str(year)]={"train_fights":len(train)//2,"test_fights":len(y),"arms":{}}
+            for name,(p,q) in predictions.items():
+                assert np.isfinite(q).all() and (q>=0).all() and np.allclose(q.sum(1),1) and np.allclose(q[:,:3].sum(1),p)
+                yearly[str(year)]["arms"][name]=scores(y,p,q)[0]
+                zz=ident.copy();zz["arm"]=name;zz["actual_joint_class"]=y;zz["p_a"]=p
+                for i,k in enumerate(JOINT):zz[k]=q[:,i]
+                records.append(zz)
+            print("COMPREHENSIVE_YEAR",year,json.dumps(yearly[str(year)],allow_nan=False),flush=True)
+    rows=pd.concat(records,ignore_index=True)
+    canonical=rows[rows.arm=="canonical"].reset_index(drop=True);assert len(canonical)==2570
+    y=canonical.actual_joint_class.to_numpy(int);f=canonical[["fight_id","date","event"]]
+    summary={};hits={}
+    for name,z in rows.groupby("arm"):
+        z=z.reset_index(drop=True)
+        pd.testing.assert_frame_equal(z[f.columns],f)
+        assert np.array_equal(y,z.actual_joint_class.to_numpy())
+        summary[name],hits[name]=metrics(f,y,z.p_a.to_numpy(float),z[JOINT].to_numpy(float))
+    for key in ("n","exact_hits","winner_hits","dc_hits"):assert summary["canonical"][key]==b["summary"][key],key
+    comparisons={}
+    for name in summary:
+        if name=="canonical":continue
+        c=summary[name];v=summary["canonical"];ci=paired_ci(f,hits[name]-hits["canonical"]);gain=c["accuracy"]-v["accuracy"]
+        checks=dict(exact_gain=gain>=.01,paired_lower=ci[0]>0,logloss=c["logloss"]<=v["logloss"],brier=c["brier"]<=v["brier"],winner_accuracy=c["winner_hits"]>=v["winner_hits"]-.01*len(y),winner_logloss=c["winner_logloss"]<=v["winner_logloss"]+.005,sub_recall=c["methods"]["SUB"]["exact_recall"]>=v["methods"]["SUB"]["exact_recall"]-.01,double_chance=c["dc_hits"]>=v["dc_hits"]-.01*len(y))
+        comparisons[name]=dict(exact_gain=gain,paired_ci95=ci,logloss_delta=c["logloss"]-v["logloss"],brier_delta=c["brier"]-v["brier"],checks=checks,passed=all(checks.values()))
+    paired={}
+    for name in ("without_grappling","without_knockdown","combined_method"):
+        paired[name]=dict(exact_delta=summary["combined_both"]["accuracy"]-summary[name]["accuracy"],paired_ci95=paired_ci(f,hits["combined_both"]-hits[name]),logloss_delta=summary["combined_both"]["logloss"]-summary[name]["logloss"],brier_delta=summary["combined_both"]["brier"]-summary[name]["brier"])
+    rows.to_csv(a.output/"forecasts.csv",index=False,float_format="%.17g")
+    report=dict(schema="WSHLX_COMPREHENSIVE_LINEAR_BENCHMARK_RESULT_V1",config_sha256=sha(cfg),matrix_sha256=m["feature_matrix_sha256"],baseline_forecast_sha256=b["forecast_sha256"],n=len(y),feature_counts={"canonical":95,"combined_method":158,**{k:len(v) for k,v in arms.items()}},summary=summary,comparisons=comparisons,combined_vs_diagnostic=paired,yearly=yearly,duplicate_drift=drift,forecast_sha256=sha(a.output/"forecasts.csv"),screen_passed=comparisons["combined_both"]["passed"],monte_carlo_used=False,production_migrated=False,prospective_credit=0,limits=reg["limitations"])
+    with (a.output/"manifest.json").open("x") as h:json.dump(report,h,indent=2,allow_nan=False)
+    print("COMPREHENSIVE_LINEAR",json.dumps({k:v for k,v in report.items() if k!="yearly"},allow_nan=False))
+if __name__=="__main__":main()

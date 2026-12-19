@@ -1,0 +1,16 @@
+{
+  "schema": "WSHLX_DEC05_HISTORICAL_REGISTRATION_V1",
+  "run_id": 47937027112,
+  "job_id": 147040296559,
+  "artifact_id": 16113866870,
+  "artifact_sha256": "6a76457e70a9bf256b989db2d82291c3adcd6c6a71133acae1f6a5287841e9d7",
+  "history_through": "2026-12-05",
+  "model_sha256": {
+    "historical_winner": "a777da379421772cdceb1b7f4ba99b5f3ea6f9878ea38bbbbc491c4b7e430d42",
+    "historical_method": "07b6f0212bfa4cb3b968458d996953b2d3c74daac01706eaa687a35fc7b1f5a5",
+    "historical_timing": "7f4b1dc3f53caa57516ac35431106c2a7c59f5437d52af0272acc4f81905d340"
+  },
+  "research_only": true,
+  "production_migrated": false,
+  "prospective_validation": false
+}

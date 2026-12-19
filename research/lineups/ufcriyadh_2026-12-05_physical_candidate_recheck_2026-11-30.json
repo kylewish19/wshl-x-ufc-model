@@ -1,0 +1,176 @@
+{
+  "schema": "WSHLX_PHYSICAL_CANDIDATE_RECHECK_V1",
+  "observed_date": "2026-11-30",
+  "event_date": "2026-12-05",
+  "units": "inches",
+  "status": "RESEARCH_ONLY_NOT_APPROVED_FOR_MODEL_INPUT",
+  "fighters": [
+    {
+      "name": "Akbar Abdullaev",
+      "regional_id": 138491,
+      "height_candidates": [
+        67,
+        69,
+        70
+      ],
+      "reach_candidates": [
+        70
+      ],
+      "official_height": null,
+      "official_reach": null,
+      "sources": [
+        [
+          "https://www.sherdog.com/fighter/Akbar-Abdullaev-377895",
+          "69 height"
+        ],
+        [
+          "https://thefightlife.com/athletes/akbar-abdullaev/",
+          "67 height, 70 reach"
+        ],
+        [
+          "https://cagestank.com/fighters/akbar-abdullaev",
+          "70 height, 70 reach"
+        ],
+        [
+          "https://www.onefc.com/athletes/akbar-abdullaev/",
+          "Former promotion profile: measurements not published in retrieved text"
+        ]
+      ],
+      "status": "HEIGHT_CONFLICT_REACH_SECONDARY"
+    },
+    {
+      "name": "Magomed Tuchalov",
+      "regional_id": 166491,
+      "height_candidates": [
+        75,
+        77
+      ],
+      "reach_candidates": [
+        78,
+        78.5
+      ],
+      "official_height": 77,
+      "official_reach": null,
+      "sources": [
+        [
+          "https://www.ufc.com/athlete/magomed-tuchalov",
+          "Indexed height 77, no reach"
+        ],
+        [
+          "https://www.sherdog.com/fighter/Magomed-Tuchalov-339963",
+          "77 height"
+        ],
+        [
+          "https://848combat.com/fighters/magomed-tuchalov",
+          "75 height, 78 reach"
+        ],
+        [
+          "https://www.cbssports.com/ufc/fighter/50048231/magomed-tuchalov/",
+          "78.5 reach"
+        ],
+        [
+          "https://cagealmanac.com/fighters/magomed-tuchalov-bc5a51",
+          "78 reach"
+        ]
+      ],
+      "status": "OFFICIAL_HEIGHT_REACH_SECONDARY_CONFLICT"
+    },
+    {
+      "name": "Ivan Gnizditskiy",
+      "regional_id": 121393,
+      "height_candidates": [
+        73
+      ],
+      "reach_candidates": [
+        72.83464566929133
+      ],
+      "official_height": null,
+      "official_reach": null,
+      "sources": [
+        [
+          "https://www.sherdog.com/fighter/Ivan-Gnizditskiy-291329",
+          "73 height"
+        ],
+        [
+          "https://www.sofascore.com/mma/fighter/ivan-gnizditskiy/1079519",
+          "185 cm height and reach; division metadata inconsistent with provisional LHW bout"
+        ]
+      ],
+      "status": "SECONDARY_ONLY_REACH_SINGLE_SOURCE"
+    },
+    {
+      "name": "Abdul Hussein",
+      "regional_id": 107541,
+      "height_candidates": [
+        65,
+        67
+      ],
+      "reach_candidates": [
+        67
+      ],
+      "official_height": 65,
+      "official_reach": null,
+      "sources": [
+        [
+          "https://www.ufc.com/athlete/abdul-hussein",
+          "Indexed height 65, no reach"
+        ],
+        [
+          "https://cagealmanac.com/fighters/abdul-hussein-0e6bc8",
+          "67 reach"
+        ],
+        [
+          "https://edgeup.gg/mma/fighters/mma-0e6bc8d1d6c0ad90",
+          "67 reach"
+        ],
+        [
+          "https://www.cbssports.com/ufc/fighter/50049374/abdul-hussein/",
+          "Secondary profile"
+        ]
+      ],
+      "status": "OFFICIAL_HEIGHT_REACH_SECONDARY_POSSIBLY_SHARED_PROVENANCE"
+    },
+    {
+      "name": "Anvarbek Daniyalbekov",
+      "regional_id": 117690,
+      "height_candidates": [
+        70,
+        70.86614173228347
+      ],
+      "reach_candidates": [
+        72.83464566929133,
+        73
+      ],
+      "official_height": null,
+      "official_reach": null,
+      "sources": [
+        [
+          "https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397",
+          "70 height"
+        ],
+        [
+          "https://www.sofascore.com/mma/fighter/anvarbek-daniyalbekov/821564",
+          "180 cm height, 185 cm reach"
+        ],
+        [
+          "https://848combat.com/fighters/anvarbek-daniyalbekov",
+          "70 height, 73 reach"
+        ],
+        [
+          "https://greyball.com/fighters/anvarbek-daniyalbekov-48992",
+          "180 cm height, 185 cm reach"
+        ]
+      ],
+      "status": "HEIGHT_CONFLICT_REACH_SECONDARY"
+    }
+  ],
+  "limitations": [
+    "All five direct UFCStats profile requests failed (inaccessible, 502 or timeout). No new primary-source fields verified.",
+    "An indexed official athlete profile returned temporally inconsistent aggregate statistics relative to the pre-event cutoff; do not ingest dynamic page stats or outcomes. Use pinned pre-event archives for performance inputs. No future outcome stored.",
+    "Secondary sources may share data provenance. Do not treat cross-site repetition as independent measurement.",
+    "Candidate ranges are not uncertainty intervals or measured bounds; no physical imputation, no frozen input changes, no new predictions, no tape reviewed."
+  ],
+  "new_verified_fields": 0,
+  "registered_overlay_changed": false,
+  "actual_predictions": 0
+}

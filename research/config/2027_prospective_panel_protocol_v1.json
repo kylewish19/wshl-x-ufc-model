@@ -1,0 +1,67 @@
+{
+  "schema": "WSHLX_2027_PROSPECTIVE_PANEL_PROTOCOL_V1",
+  "registered_date": "2026-12-18",
+  "status": "registered_design_not_inference_ready",
+  "dataset": {
+    "history_through": "2026-12-12",
+    "manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "archive_id": 16932507896
+  },
+  "incumbents": {
+    "policy": "Retain every current operational and registered research view, unchanged. Reference, Historical and Unified remain primary comparators; preserve Coherent Challenger, New Prospective Sample and other existing ledgers. No replacement, retroactive edits or mixing versions."
+  },
+  "new_panel": {
+    "comprehensive_method_anchor": {
+      "role": "primary new prospective shadow",
+      "winner_method": "Ten-component separate simplex ensemble; fit final weights from all archived 2023–26 chronological component predictions, fixed family prior and penalty .02",
+      "timing": "Compact 158-input duration-state distribution with method-anchor coherence; earlier history format-specific technical-decision estimate",
+      "ranking": "Raw chosen exact joint probability; no agreement gate"
+    },
+    "comprehensive_raw": {
+      "role": "paired diagnostic",
+      "description": "Identical winner/method, unadjusted compact timing"
+    },
+    "narrow_1037": {
+      "role": "standalone diagnostic",
+      "description": "Stronger L2, same existing feature and probability semantics"
+    },
+    "compact_regional": {
+      "role": "restricted-coverage paired shadow",
+      "description": "190-input compact regional vs matched 158-input control; only if both identities and prior UFC counts verified; no missing-record substitution"
+    },
+    "full_regional": {
+      "role": "archived research only",
+      "description": "No advancement; preserve evidence"
+    }
+  },
+  "refit_policy": "Use each component's last registered outer-fold selected hyperparameters (2026, selected using 2025 only); fixed V1 C=.2. Refit models on all eligible history through Dec12 2026 with original feature sets, mirrored semantics and strictly earlier-day features. Fit full-history conditional tables for future forecasts; freeze tables through cutoff for fixed version. Use latest timing fold's selected C per format. Fit regional control and challenger only on same verified eligible training bouts. Do not use 2026 predictions to select new hyperparameter grids. Refit final ensemble weights on all 2065 archived component OOF bouts with predeclared objective, not on fitted training predictions.",
+  "sources": {
+    "nested": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+    "architecture": "reports/model_health/2026-12-17_NESTED_ARCHITECTURE_VERIFIED.json",
+    "elastic": "reports/model_health/2026-12-17_NESTED_ELASTIC_NET_VERIFIED.json",
+    "boost": "reports/model_health/2026-12-17_NESTED_GRADIENT_BOOSTING_VERIFIED.json",
+    "hierarchical": "reports/model_health/2026-12-17_NESTED_HIERARCHICAL_METHOD_VERIFIED.json",
+    "ensemble": "reports/model_health/2026-12-17_CHRONOLOGICAL_ENSEMBLE_VERIFIED.json",
+    "timing": "reports/model_health/2026-12-18_COMPREHENSIVE_TIMING_VERIFIED.json",
+    "regional": "reports/model_health/2026-12-17_REGIONAL_MATCHED_ERA_VERIFIED.json",
+    "coherence": "reports/model_health/2026-12-18_WINNER_METHOD_TIMING_COHERENCE_VERIFIED.json",
+    "confidence": "reports/model_health/2026-12-18_CHRONOLOGICAL_CONFIDENCE_SELECTION_VERIFIED.json",
+    "incumbent": "reports/model_health/2026-12-15_UFC335_INTEGRATION_VERIFIED_DECISION.json"
+  },
+  "readiness": [
+    "Verify input archives, all model/data/config hashes and source cutoff",
+    "Fit and persist isolated shadow heads, check deterministic replay and all component outputs",
+    "Implement future as-of features using strict pre-event data, no fabricated regional or spatial inputs, reject unresolved identities and unsupported format",
+    "Verify fighter-order invariance and winner/method/timing coherence; test missing data and debutants",
+    "Freeze code/model/encoder/weights plus Stage A predictions before event; no odds",
+    "Stage B FanDuel-only exact matching and timestamps; no forced bets, missing price PASS; settlement rule verification required",
+    "Append prospective grades by frozen version and matched bout; NC/draw excluded from decisive scores; no retrospective credit"
+  ],
+  "promotion": {
+    "minimum_fixed_version_matched_decisive_fights": 300,
+    "conditions": "Existing eight screens plus timing proper-score nonregression, operational tests and paired prospective interval; no calendar-driven relaxation; if model version changes, start its separate prospective count. Preserve every earlier record. Any chosen hyperparameter or model change requires new version.",
+    "current_credit": 0
+  },
+  "limits": "Panel design based on repeatedly examined historical data, not proven superiority. Full fit and future feature builder not yet implemented or verified; no actual 2027 predictions. Stage A/B readiness not certified. Regional later-vintage records and source coverage limits remain. No direct spatial tracking. Manual continuation only.",
+  "production_changes": false
+}

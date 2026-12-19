@@ -1,0 +1,249 @@
+{
+  "schema": "WSHLX_SELECTIVE_EXACT_UNANIMITY_VERIFIED_DECISION_V1",
+  "date": "2026-12-08",
+  "run_id": 48166429352,
+  "job_id": 147832446552,
+  "source_commit": "a451776cbda1110c62374ae2ad86b1e395b3d12f",
+  "artifact": {
+    "id": 16218068904,
+    "name": "selective-exact-unanimity",
+    "size_in_bytes": 2970,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16218068904",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16218068904/zip",
+    "expired": false,
+    "created_at": "2026-12-08T21:33:25Z",
+    "expires_at": "2027-03-08T21:32:54Z",
+    "updated_at": "2026-12-08T21:33:25Z",
+    "digest": "sha256:33f58c8e7e2c3de7e81af22ad70bda39e89348e0d1b2f34f7b9c177e974929ec",
+    "workflow_run": {
+      "id": 48166429352,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "a451776cbda1110c62374ae2ad86b1e395b3d12f"
+    }
+  },
+  "verification": "Execution log summary verified; full artifact bytes not independently downloaded.",
+  "report": {
+    "schema": "WSHLX_EXACT_UNANIMITY_METHOD_GATE_V1",
+    "research_only": true,
+    "prospective_credit": 0,
+    "no_new_training": true,
+    "no_prices": true,
+    "no_model_promoted": true,
+    "source_sha256": "d1bcaf1e085fdd5aad8ba4ec0dc8bc5cd15e64d8e10936626528ee3d5dea0d05",
+    "calibration_years": [
+      2020,
+      2021
+    ],
+    "test_years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "fixed_rule": "Own winner+method unanimity across native current-style, historical and derived Unified; per-method earlier calibration >=30 bouts and >=20 events and one-sided 95% event-bootstrap lower bound >=60%; maximum five per card ranked by minimum joint probability; never force picks.",
+    "calibration": {
+      "KO": {
+        "n": 168,
+        "hits": 50,
+        "accuracy": 0.2976190476190476,
+        "events": 72,
+        "cluster_lower_95": 0.23376623376623376
+      },
+      "SUB": {
+        "n": 13,
+        "hits": 5,
+        "accuracy": 0.38461538461538464,
+        "events": 11,
+        "cluster_lower_95": null
+      },
+      "DEC": {
+        "n": 430,
+        "hits": 152,
+        "accuracy": 0.35348837209302325,
+        "events": 84,
+        "cluster_lower_95": 0.3146853146853147
+      }
+    },
+    "qualified_methods": [],
+    "calibration_diagnostic": {
+      "all": {
+        "n": 937,
+        "hits": 313,
+        "accuracy": 0.33404482390608325,
+        "events": 84,
+        "cluster_lower_95": 0.30695839169155154
+      },
+      "winner_only_agree": {
+        "n": 159,
+        "hits": 51,
+        "accuracy": 0.32075471698113206,
+        "events": 73,
+        "cluster_lower_95": 0.2535163032992475
+      },
+      "exact_unanimity": {
+        "n": 611,
+        "hits": 207,
+        "accuracy": 0.33878887070376434,
+        "events": 84,
+        "cluster_lower_95": 0.3051948051948052
+      },
+      "winner_disagree": {
+        "n": 167,
+        "hits": 55,
+        "accuracy": 0.32934131736526945,
+        "events": 72,
+        "cluster_lower_95": 0.2733333333333333
+      },
+      "unanimous_by_method": {
+        "KO": {
+          "n": 168,
+          "hits": 50,
+          "accuracy": 0.2976190476190476,
+          "events": 72,
+          "cluster_lower_95": 0.23376623376623376
+        },
+        "SUB": {
+          "n": 13,
+          "hits": 5,
+          "accuracy": 0.38461538461538464,
+          "events": 11,
+          "cluster_lower_95": null
+        },
+        "DEC": {
+          "n": 430,
+          "hits": 152,
+          "accuracy": 0.35348837209302325,
+          "events": 84,
+          "cluster_lower_95": 0.3146853146853147
+        }
+      },
+      "diagnostic_unanimity_cards": {
+        "cards": 57,
+        "picks": 285,
+        "hits": 113,
+        "accuracy": 0.39649122807017545,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 57
+        },
+        "cards_with_two_to_five": 57,
+        "perfect_two_to_five_cards": 0,
+        "perfect_nonempty_cards": 0
+      },
+      "strict_calibrated_cards": {
+        "cards": 57,
+        "picks": 0,
+        "hits": 0,
+        "accuracy": null,
+        "selection_sizes": {
+          "0": 57,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "cards_with_two_to_five": 0,
+        "perfect_two_to_five_cards": 0,
+        "perfect_nonempty_cards": 0
+      }
+    },
+    "test": {
+      "all": {
+        "n": 2479,
+        "hits": 825,
+        "accuracy": 0.3327954820492134,
+        "events": 205,
+        "cluster_lower_95": 0.31644551668677123
+      },
+      "winner_only_agree": {
+        "n": 504,
+        "hits": 135,
+        "accuracy": 0.26785714285714285,
+        "events": 191,
+        "cluster_lower_95": 0.23379047278850815
+      },
+      "exact_unanimity": {
+        "n": 1613,
+        "hits": 592,
+        "accuracy": 0.3670179789212647,
+        "events": 205,
+        "cluster_lower_95": 0.3467171011705079
+      },
+      "winner_disagree": {
+        "n": 362,
+        "hits": 98,
+        "accuracy": 0.27071823204419887,
+        "events": 174,
+        "cluster_lower_95": 0.22945925679053492
+      },
+      "unanimous_by_method": {
+        "KO": {
+          "n": 496,
+          "hits": 178,
+          "accuracy": 0.3588709677419355,
+          "events": 194,
+          "cluster_lower_95": 0.3246477704865068
+        },
+        "SUB": {
+          "n": 54,
+          "hits": 13,
+          "accuracy": 0.24074074074074073,
+          "events": 52,
+          "cluster_lower_95": 0.14814814814814814
+        },
+        "DEC": {
+          "n": 1063,
+          "hits": 401,
+          "accuracy": 0.37723424270931327,
+          "events": 204,
+          "cluster_lower_95": 0.3516483516483517
+        }
+      },
+      "diagnostic_unanimity_cards": {
+        "cards": 185,
+        "picks": 917,
+        "hits": 370,
+        "accuracy": 0.4034896401308615,
+        "selection_sizes": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 6,
+          "5": 178
+        },
+        "cards_with_two_to_five": 185,
+        "perfect_two_to_five_cards": 0,
+        "perfect_nonempty_cards": 0
+      },
+      "strict_calibrated_cards": {
+        "cards": 185,
+        "picks": 0,
+        "hits": 0,
+        "accuracy": null,
+        "selection_sizes": {
+          "0": 185,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "cards_with_two_to_five": 0,
+        "perfect_two_to_five_cards": 0,
+        "perfect_nonempty_cards": 0
+      }
+    },
+    "limitations": "Previously examined historical sample; bootstrap diagnostic, not guarantee or independent validation; three views correlated; method-stratum gate calibrates uncapped unanimous population, capped selection evaluated separately; no bet qualification."
+  },
+  "decision": "Reject blanket exact unanimity as an official selection gate. Test exact agreement accuracy 36.70% vs 33.28% for all Unified picks; no earlier method meets lower-bound threshold. Strict policy selects zero; diagnostic capped policy 370/917 with zero perfect cards. Preserve all official models and prospective records.",
+  "next": "Investigate submission-specific mechanism and data coverage, particularly offensive submission access and opponent escape/defense, compare with existing Round86 and prior submission research before adding a genuinely distinct feature hypothesis; do not retune the same historical cohort to force target accuracy."
+}

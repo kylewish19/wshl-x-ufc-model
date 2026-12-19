@@ -1,0 +1,26 @@
+name: UFC timing market historical audit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/audit_timing_markets_oof.py", ".github/workflows/ufc-timing-market-audit.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/audit_timing_markets_oof.py
+      - run: git diff --exit-code -- data artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: timing-market-audit
+          path: timing_market_audit.json
+          if-no-files-found: error
+          retention-days: 90

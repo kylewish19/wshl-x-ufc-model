@@ -1,0 +1,18 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_STRIKING_LINEAR_V3_BENCHMARK",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_STRIKING_MATRIX_V3_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "primary": "v3_striking vs frozen V1 combined_both; test incremental striking features in combined model",
+  "arms": {
+    "v1": "Frozen 158-input comprehensive V1",
+    "v3_style": "V1 + 60 style features = 218",
+    "v3_striking": "V1 + 60 style + 76 residual features = 294",
+    "v3_all": "V1 + 132 progression + 136 striking features = 426"
+  },
+  "evaluation": "Same 2570 matched fights, annual rolling-origin 2022–26, train strictly earlier. Fixed logistic C=.2, train-only median imputation and scaling, missing indicators, mirrored winner, conditional method on training winners. No Monte Carlo, no test tuning. Exclude only four previously documented redundant exposure columns; preserve all columns in library.",
+  "criteria": "Eight registered screening checks against frozen V1. Primary v3_striking. Others diagnostic; report all arms, paired uncertainty, per-year and method metrics, selection performance and scheduled-round strata. Archive per-fight forecasts. No production promotion.",
+  "limitations": "Previously examined historical cohort; feature groups not independent. V2 round block degraded fixed linear performance; v3_all tests combined interaction value without assuming improvement. Existing physical profile and identity limitations. Native-model comparison and prospective validation required.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

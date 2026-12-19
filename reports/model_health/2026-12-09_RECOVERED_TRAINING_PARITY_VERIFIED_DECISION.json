@@ -1,0 +1,55 @@
+{
+  "schema": "WSHLX_RECOVERED_TRAINING_PARITY_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48404849137,
+  "job_id": 148664164854,
+  "artifact": {
+    "id": 16336531023,
+    "name": "recovered-training-input-parity",
+    "size_in_bytes": 754,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16336531023",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16336531023/zip",
+    "expired": false,
+    "created_at": "2026-12-09T21:08:17Z",
+    "expires_at": "2027-03-09T21:04:13Z",
+    "updated_at": "2026-12-09T21:08:17Z",
+    "digest": "sha256:bbf1eb68527da9ea4b23c3f456ca75a3f681426f71d7af296c8fa9f0f7a42845",
+    "workflow_run": {
+      "id": 48404849137,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "31b53a720d181d6ecc85a2c57ce95a0d0ba07e51"
+    }
+  },
+  "verification": "Successful execution log and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_RECOVERED_INPUT_PARITY_V1",
+    "dataset_hashes": {
+      "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+      "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+      "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "reference_training_frames_exact": true,
+    "historical_training_frame_exact": true,
+    "recovered_fighter_history_entries": 48,
+    "affected_fighters": 48,
+    "reference_future_summary_changed": 48,
+    "historical_future_exposure_changed": 48,
+    "previous_coverage": {
+      "paired": 8800,
+      "missing": 45
+    },
+    "recovered_coverage": {
+      "paired": 8824,
+      "missing": 21
+    },
+    "synthetic_query_only": true,
+    "real_predictions": 0,
+    "refit_needed_for_identical_inputs": false,
+    "production_migrated": false,
+    "limits": "Exact equality of serialized input feature frames and unchanged results. Existing training artifacts retained; no claim of predictive improvement."
+  },
+  "decision": "Retain December 5 Reference and Historical trained artifacts, method offsets and pinned Unified weights: identical saved training input frames, unchanged outcome tables, no justified refit. Validate recovered data with same existing three-view artifacts in synthetic fixtures prior to any future research runner registration. No production migration, frozen forecast changes or prospective accuracy credit."
+}

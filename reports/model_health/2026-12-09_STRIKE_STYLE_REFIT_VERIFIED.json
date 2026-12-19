@@ -1,0 +1,102 @@
+{
+  "schema": "WSHLX_STRIKE_STYLE_DEC05_REFIT_VERIFIED_V1",
+  "date": "2026-12-09",
+  "run_id": 48423462703,
+  "job_id": 148730674738,
+  "artifact": {
+    "id": 16343409216,
+    "name": "strike-style-dec05-research-heads",
+    "size_in_bytes": 2079827,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343409216",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343409216/zip",
+    "expired": false,
+    "created_at": "2026-12-09T22:45:39Z",
+    "expires_at": "2027-03-09T22:44:49Z",
+    "updated_at": "2026-12-09T22:45:39Z",
+    "digest": "sha256:1f444355b5c328dde9c34c848287bda09c874e1983264e8f43996e804f0b0f8e",
+    "workflow_run": {
+      "id": 48423462703,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "faa41acfa5fa5def3a9d81a509b4c46933a52a21"
+    }
+  },
+  "implementation_commit": "1c21da93af4fb90d0d0337ff6909e492d07adeaf",
+  "workflow_commit": "faa41acfa5fa5def3a9d81a509b4c46933a52a21",
+  "verification": "Successful execution logs and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_STRIKE_STYLE_DEC05_REFIT_V1",
+    "history_through": "2026-12-05",
+    "registration_sha256": "702850924b141dac64aecd36993e411773f5f1cef23c26508123d974e44f02a7",
+    "training_fights": 2999,
+    "feature_dimensions": {
+      "linear_joint": 159,
+      "strike_style_joint": 219
+    },
+    "C": 0.005,
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.4.6",
+    "by_year": {
+      "2021": 492,
+      "2022": 501,
+      "2023": 495,
+      "2024": 504,
+      "2025": 510,
+      "2026": 497
+    },
+    "method_counts": {
+      "KO_TKO": 1008,
+      "SUB": 528,
+      "DEC": 1463
+    },
+    "audit": {
+      "history": {
+        "fights": 8910,
+        "missing_fighter_stats": 44,
+        "complete_stat_bouts": 8888,
+        "knockdown_nonko_survival_bouts": 1275,
+        "prior_threat_submission_bouts": 4284,
+        "historical_round_format_mismatches": 27,
+        "snapshot_rows": 8910,
+        "fighters": 2781,
+        "direct_getups_available": false,
+        "query_bouts": 0
+      },
+      "style": {
+        "paired_style_bouts": 8646,
+        "ambiguous_bouts_excluded": 0,
+        "features_per_fighter": 30,
+        "same_day_excluded": true
+      },
+      "timing": {
+        "eligible_prior_bouts": 8506,
+        "excluded_prior_bouts": 404
+      },
+      "rounds": {
+        "parsed_round_fighter_rows": 42520,
+        "duplicate_rows_excluded": 2,
+        "bouts_with_paired_full_round_data": 6359,
+        "bouts_with_first_two_full_rounds": 4954
+      },
+      "source_hashes": {
+        "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+        "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+        "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+        "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+      }
+    },
+    "artifact_hashes": {
+      "training_matrix.npz": "0aefb115e70c9b940dd2df4ab1e824c501aa53011ac194859243d9668c81e944",
+      "strike_style_joint.joblib": "7d787a109ad23f23fe4f6162e589a42b78a1614d5462eb077f9f523de6a873ba",
+      "linear_joint.joblib": "bd296de214ff505e70a0b64c3926a8f3268dfb84fec237d618e449a87f5ba4cc",
+      "timing_priors.json": "237fd06c54bf25e401f0fb751a4c7565a91ab2d17de21c37447a068820da49d5"
+    },
+    "prospective_fights": 0,
+    "actual_predictions": 0,
+    "production_migrated": false,
+    "limits": "Fixed refit on identity-corrected recovered source; not matched historical evaluation or independent validation. Same learner and fixed coefficient; no search. Training matrix contains past labels, not deployable predictions.",
+    "excluded_count": 54
+  },
+  "decision": "Register fixed research heads for matched future inference only after loading and query contract verified. No production promotion or prospective credit."
+}

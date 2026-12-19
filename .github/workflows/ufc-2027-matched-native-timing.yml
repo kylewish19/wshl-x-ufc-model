@@ -1,0 +1,41 @@
+name: UFC 2027 matched native timing V1
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-matched-native-timing.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: d76494bff2d23af2402badb88672b175b2997e15
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable timing archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir /tmp/timing
+          curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17183638300/zip -o /tmp/timing.zip
+          echo "8bccc2eacf248483830156726018410b39c57e505f597963878fd5c83060d1b2  /tmp/timing.zip" | sha256sum -c -
+          unzip -q /tmp/timing.zip -d /tmp/timing
+      - run: python tools/benchmark_offseason_matched_native_timing.py --timing /tmp/timing --output /tmp/matched-native-timing
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-matched-native-timing-v1
+          path: /tmp/matched-native-timing/
+          if-no-files-found: error
+          retention-days: 90

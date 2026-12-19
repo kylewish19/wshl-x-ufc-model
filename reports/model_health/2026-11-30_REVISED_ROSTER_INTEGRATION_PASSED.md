@@ -1,0 +1,7 @@
+# November 30 — revised roster integration passed
+
+Verified GitHub run 46465459903, job 142012801548, correction commit 28241f13603eae434ccf524c1448f6061f0c84ac. Completed success. Both corrected challenger run 46465459807 and historical benchmark run 46465459869 also completed success.
+
+Original and revised synthetic fixtures each: 14 fictional fights, 42 core views, 126 core coherence variants, 56 challenger outputs, 14 regional eligible. Revised identities 28, added IDs 117690 and 59865, removed IDs 87879 and 144863. Physical profile gaps before overlay 10, after 5; 12 verified physical fields. Original gaps before 9, after 4. Six double chance tests passed. Both grader contracts: 13 registered arms, 13 graded fictional bouts, one DQ excluded, synthetic fixture rejected by real grader and real cumulative summary. No actual prospective bouts, no actual forecasts, no production migration. These are integration counts, not accuracy estimates. Logs timestamp 2026-11-30T16:53:50Z for revised contract.
+
+No changes to coefficients, frozen records, source DB, price gate, or physical overlay. Maintain 72h official lineup verification gate. Provisional roster corroboration is not official attestation; actual visual tape review remains outstanding. Next: inventory missing physical measurements by named fighter and investigate official sources without changing registered shadow or frozen core; then prepare verified lineup once eligible.

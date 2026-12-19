@@ -1,0 +1,477 @@
+{
+  "schema": "WSHLX_CHRONOLOGICAL_COHERENCE_VERIFIED_DECISION_V1",
+  "date": "2026-12-08",
+  "source_run": 48165374456,
+  "source_job": 147828709663,
+  "source_commit": "8bdfe11067ce3b04b63134581b3f38d20c44d407",
+  "source_artifact": {
+    "id": 16220442089,
+    "name": "chronological-coherence-ablation",
+    "size_in_bytes": 6991,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16220442089",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16220442089/zip",
+    "expired": false,
+    "created_at": "2026-12-08T21:27:54Z",
+    "expires_at": "2027-03-08T21:27:21Z",
+    "updated_at": "2026-12-08T21:27:54Z",
+    "digest": "sha256:630e0e8d994c948fb845771990e83fc96f2114078250432987901dae51516b67",
+    "workflow_run": {
+      "id": 48165374456,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "8bdfe11067ce3b04b63134581b3f38d20c44d407"
+    }
+  },
+  "source_scope": "Verified workflow log summaries; full artifact bytes not independently downloaded",
+  "historical_only": true,
+  "previously_examined_cohort": true,
+  "prospective_credit": 0,
+  "promotion": false,
+  "production_changes": false,
+  "target_definition_audit": {
+    "total": 10,
+    "test": 6,
+    "rows": [
+      {
+        "fight_key": "2013-04-27|Gian Villante vs. Ovince Saint Preux",
+        "date": "2013-04-27",
+        "a": "Gian Villante",
+        "b": "Ovince Saint Preux"
+      },
+      {
+        "fight_key": "2013-04-27|Michael Bisping vs. Alan Belcher",
+        "date": "2013-04-27",
+        "a": "Michael Bisping",
+        "b": "Alan Belcher"
+      },
+      {
+        "fight_key": "2016-02-27|Daniel Omielanczuk vs. Jarjis Danho",
+        "date": "2016-02-27",
+        "a": "Daniel Omielanczuk",
+        "b": "Jarjis Danho"
+      },
+      {
+        "fight_key": "2021-04-17|Alexandr Romanov vs. Juan Espino",
+        "date": "2021-04-17",
+        "a": "Alexandr Romanov",
+        "b": "Juan Espino"
+      },
+      {
+        "fight_key": "2022-04-16|Caio Borralho vs. Gadzhi Omargadzhiev",
+        "date": "2022-04-16",
+        "a": "Caio Borralho",
+        "b": "Gadzhi Omargadzhiev"
+      },
+      {
+        "fight_key": "2022-04-16|Chris Barnett vs. Martin Buday",
+        "date": "2022-04-16",
+        "a": "Chris Barnett",
+        "b": "Martin Buday"
+      },
+      {
+        "fight_key": "2023-05-13|Ji Yeon Kim vs. Mandy Bohm",
+        "date": "2023-05-13",
+        "a": "Ji Yeon Kim",
+        "b": "Mandy Bohm"
+      },
+      {
+        "fight_key": "2023-06-17|Carlos Hernandez vs. Denys Bondar",
+        "date": "2023-06-17",
+        "a": "Carlos Hernandez",
+        "b": "Denys Bondar"
+      },
+      {
+        "fight_key": "2024-03-30|Chris Weidman vs. Bruno Silva",
+        "date": "2024-03-30",
+        "a": "Chris Weidman",
+        "b": "Bruno Silva"
+      },
+      {
+        "fight_key": "2025-02-22|Henry Cejudo vs. Song Yadong",
+        "date": "2025-02-22",
+        "a": "Henry Cejudo",
+        "b": "Song Yadong"
+      }
+    ]
+  },
+  "models": {
+    "current_style": {
+      "raw": {
+        "n": 2479,
+        "winner_hits": 1535,
+        "exact_hits": 797,
+        "double_chance_hits": 1277,
+        "logloss": 1.7233125456170042,
+        "brier": 0.7923193181992636,
+        "method_counts": {
+          "KO": 736,
+          "SUB": 83,
+          "DEC": 1660
+        },
+        "exact_recall": {
+          "KO": 0.26844014510278114,
+          "SUB": 0.035164835164835165,
+          "DEC": 0.467000835421888
+        },
+        "method_recall": {
+          "KO": 0.40991535671100365,
+          "SUB": 0.03956043956043956,
+          "DEC": 0.7376775271512114
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 166,
+            "perfect_cards": 37
+          },
+          "3": {
+            "picks": 555,
+            "hits": 232,
+            "perfect_cards": 15
+          },
+          "5": {
+            "picks": 925,
+            "hits": 345,
+            "perfect_cards": 0
+          }
+        }
+      },
+      "winner_aligned": {
+        "n": 2479,
+        "winner_hits": 1535,
+        "exact_hits": 797,
+        "double_chance_hits": 1277,
+        "logloss": 1.7233125456170042,
+        "brier": 0.7923193181992637,
+        "method_counts": {
+          "KO": 736,
+          "SUB": 83,
+          "DEC": 1660
+        },
+        "exact_recall": {
+          "KO": 0.26844014510278114,
+          "SUB": 0.035164835164835165,
+          "DEC": 0.467000835421888
+        },
+        "method_recall": {
+          "KO": 0.40991535671100365,
+          "SUB": 0.03956043956043956,
+          "DEC": 0.7376775271512114
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 166,
+            "perfect_cards": 37
+          },
+          "3": {
+            "picks": 555,
+            "hits": 232,
+            "perfect_cards": 15
+          },
+          "5": {
+            "picks": 925,
+            "hits": 345,
+            "perfect_cards": 0
+          }
+        }
+      },
+      "winner_timing_aligned": {
+        "n": 2479,
+        "winner_hits": 1535,
+        "exact_hits": 803,
+        "double_chance_hits": 1268,
+        "logloss": 1.7336276951252045,
+        "brier": 0.79519026181495,
+        "method_counts": {
+          "KO": 727,
+          "SUB": 68,
+          "DEC": 1684
+        },
+        "exact_recall": {
+          "KO": 0.26481257557436516,
+          "SUB": 0.03296703296703297,
+          "DEC": 0.4753550543024227
+        },
+        "method_recall": {
+          "KO": 0.4159613059250302,
+          "SUB": 0.03736263736263736,
+          "DEC": 0.7610693400167085
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 147,
+            "perfect_cards": 30
+          },
+          "3": {
+            "picks": 555,
+            "hits": 212,
+            "perfect_cards": 12
+          },
+          "5": {
+            "picks": 925,
+            "hits": 348,
+            "perfect_cards": 2
+          }
+        }
+      }
+    },
+    "historical": {
+      "raw": {
+        "n": 2479,
+        "winner_hits": 1545,
+        "exact_hits": 812,
+        "double_chance_hits": 1288,
+        "logloss": 1.6184724390236864,
+        "brier": 0.7748632966754351,
+        "method_counts": {
+          "KO": 811,
+          "SUB": 291,
+          "DEC": 1377
+        },
+        "exact_recall": {
+          "KO": 0.3059250302297461,
+          "SUB": 0.16263736263736264,
+          "DEC": 0.4051796157059315
+        },
+        "method_recall": {
+          "KO": 0.4534461910519952,
+          "SUB": 0.2021978021978022,
+          "DEC": 0.6482873851294904
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 164,
+            "perfect_cards": 34
+          },
+          "3": {
+            "picks": 555,
+            "hits": 243,
+            "perfect_cards": 16
+          },
+          "5": {
+            "picks": 925,
+            "hits": 363,
+            "perfect_cards": 3
+          }
+        }
+      },
+      "winner_aligned": {
+        "n": 2479,
+        "winner_hits": 1545,
+        "exact_hits": 812,
+        "double_chance_hits": 1288,
+        "logloss": 1.6206127447021608,
+        "brier": 0.7748018181411969,
+        "method_counts": {
+          "KO": 811,
+          "SUB": 291,
+          "DEC": 1377
+        },
+        "exact_recall": {
+          "KO": 0.3059250302297461,
+          "SUB": 0.16263736263736264,
+          "DEC": 0.4051796157059315
+        },
+        "method_recall": {
+          "KO": 0.4534461910519952,
+          "SUB": 0.2021978021978022,
+          "DEC": 0.6482873851294904
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 160,
+            "perfect_cards": 31
+          },
+          "3": {
+            "picks": 555,
+            "hits": 243,
+            "perfect_cards": 14
+          },
+          "5": {
+            "picks": 925,
+            "hits": 369,
+            "perfect_cards": 0
+          }
+        }
+      },
+      "winner_timing_aligned": {
+        "n": 2479,
+        "winner_hits": 1545,
+        "exact_hits": 783,
+        "double_chance_hits": 1276,
+        "logloss": 1.6565178695628318,
+        "brier": 0.7784034996516166,
+        "method_counts": {
+          "KO": 539,
+          "SUB": 145,
+          "DEC": 1795
+        },
+        "exact_recall": {
+          "KO": 0.2140266021765417,
+          "SUB": 0.06593406593406594,
+          "DEC": 0.48120300751879697
+        },
+        "method_recall": {
+          "KO": 0.31680773881499397,
+          "SUB": 0.08571428571428572,
+          "DEC": 0.7919799498746867
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 157,
+            "perfect_cards": 36
+          },
+          "3": {
+            "picks": 555,
+            "hits": 232,
+            "perfect_cards": 14
+          },
+          "5": {
+            "picks": 925,
+            "hits": 361,
+            "perfect_cards": 1
+          }
+        }
+      }
+    },
+    "unified": {
+      "raw": {
+        "n": 2479,
+        "winner_hits": 1548,
+        "exact_hits": 825,
+        "double_chance_hits": 1298,
+        "logloss": 1.6272254824744712,
+        "brier": 0.7745401440414647,
+        "method_counts": {
+          "KO": 794,
+          "SUB": 174,
+          "DEC": 1511
+        },
+        "exact_recall": {
+          "KO": 0.31197097944377267,
+          "SUB": 0.0967032967032967,
+          "DEC": 0.4369256474519632
+        },
+        "method_recall": {
+          "KO": 0.46432889963724305,
+          "SUB": 0.11648351648351649,
+          "DEC": 0.695906432748538
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 169,
+            "perfect_cards": 36
+          },
+          "3": {
+            "picks": 555,
+            "hits": 244,
+            "perfect_cards": 14
+          },
+          "5": {
+            "picks": 925,
+            "hits": 370,
+            "perfect_cards": 1
+          }
+        }
+      },
+      "winner_aligned": {
+        "n": 2479,
+        "winner_hits": 1548,
+        "exact_hits": 825,
+        "double_chance_hits": 1298,
+        "logloss": 1.6259297786433204,
+        "brier": 0.7741266483305379,
+        "method_counts": {
+          "KO": 794,
+          "SUB": 174,
+          "DEC": 1511
+        },
+        "exact_recall": {
+          "KO": 0.31197097944377267,
+          "SUB": 0.0967032967032967,
+          "DEC": 0.4369256474519632
+        },
+        "method_recall": {
+          "KO": 0.46432889963724305,
+          "SUB": 0.11648351648351649,
+          "DEC": 0.695906432748538
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 167,
+            "perfect_cards": 36
+          },
+          "3": {
+            "picks": 555,
+            "hits": 239,
+            "perfect_cards": 13
+          },
+          "5": {
+            "picks": 925,
+            "hits": 365,
+            "perfect_cards": 1
+          }
+        }
+      },
+      "winner_timing_aligned": {
+        "n": 2479,
+        "winner_hits": 1548,
+        "exact_hits": 812,
+        "double_chance_hits": 1292,
+        "logloss": 1.6404282826427132,
+        "brier": 0.7794084218772784,
+        "method_counts": {
+          "KO": 648,
+          "SUB": 104,
+          "DEC": 1727
+        },
+        "exact_recall": {
+          "KO": 0.2551390568319226,
+          "SUB": 0.05714285714285714,
+          "DEC": 0.4803675856307435
+        },
+        "method_recall": {
+          "KO": 0.38210399032648124,
+          "SUB": 0.06813186813186813,
+          "DEC": 0.7744360902255639
+        },
+        "cards": 185,
+        "top": {
+          "2": {
+            "picks": 370,
+            "hits": 153,
+            "perfect_cards": 29
+          },
+          "3": {
+            "picks": 555,
+            "hits": 230,
+            "perfect_cards": 12
+          },
+          "5": {
+            "picks": 925,
+            "hits": 351,
+            "perfect_cards": 0
+          }
+        }
+      }
+    }
+  },
+  "decision": "Reject blanket winner+timing alignment for promotion: all three log losses worsen versus native distributions, all three double-chance hit totals decline, and all three top-two selection hit totals decline. Current-style exact +6, Historical -29, Unified -13. Winner-only Unified alignment modestly improves proper scores without improving exact picks. Retain existing prospective frozen variants, separate from production. No further parameter tuning on this cohort without a distinct research hypothesis.",
+  "next": "Selective exact-method research: prior fixed-pick ranking already failed the 60% calibration threshold; do not repeat it. Investigate uncertainty and agreement conditional on both side and method, with predeclared abstention and no forced selections. New prospective locks required for independent validation."
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "WSHLX_2027_PICK_TRACKING_AND_FANDUEL_TIMING_RULES_V1",
+  "registered_date": "2026-12-18",
+  "effective_season": 2027,
+  "status": "user_directive_registered_implementation_pending",
+  "user_requirements": {
+    "track_every_pick": true,
+    "track_odds_and_units": true,
+    "full_year_cumulative_record": true,
+    "per_fight": [
+      "winner",
+      "winner_plus_method",
+      "one_timing_prop_from_actual_fanduel_markets"
+    ],
+    "eligible_timing_families": [
+      "offered round total over/under at exact quoted line",
+      "fight goes the distance yes/no",
+      "fight to start an offered round yes/no as offered"
+    ],
+    "book": "FanDuel",
+    "no_unoffered_timing_lines": true
+  },
+  "workflow": {
+    "stage_a": "Odds-blind model predictions, freeze before Stage B; retain all candidate timing probabilities as research only.",
+    "stage_b": "Record timestamped actual FanDuel markets per fight, exact line and side, select one final timing prop only from offered quoted choices; never transfer probabilities from a different line. If no eligible timing quote is available, flag unavailable, not a manufactured pick or odds. Track winner and exact winner+method with matching FanDuel quotes; missing quotes explicitly marked, no imputation. Preserve all final picks including losing picks, separate official playable status from full-card graded selections.",
+    "grading": "Append outcomes including wins, losses, pushes, voids and pending; use verified FanDuel settlement conventions. Keep full-card selection accuracy even if no price exists; calculate priced units only for verifiable odds. Separate method-only accuracy diagnostic, winner+method and any separately made double-chance or other picks; no unit double counting for diagnostic or component model forecasts unless explicitly registered as separate hypothetical or actual picks. Distinguish model forecast, final selection, official play and actual stake.",
+    "year_end": "Per-fight audit trail, event totals, category totals and year-to-date totals; all picks made, prices, graded outcomes, units risked and returned, net units, ROI, missing prices and coverage. Preserve immutable pre-event picks and odds with version and timestamps; append corrections transparently."
+  },
+  "proposed_defaults_not_user_confirmed": {
+    "hypothetical_stake_units": 1,
+    "record_actual_stakes_separately": true,
+    "price_selection_policy": "Use model probability at exact offered line and compare with price, keep official value/price gate separate; do not invent minimum EV or force official wagers.",
+    "additional_picks": "If double chance, props or parlays are actually issued as picks, record individually in separate categories with exact odds and no double counting of the same wager."
+  },
+  "implementation_pending": [
+    "Persistent append-only 2027 ledger and unique pick IDs",
+    "Exact market mapping and available timing selection",
+    "Full-card freeze and FanDuel quote provenance",
+    "Settlement-aware grading and cumulative category/season totals",
+    "Regression and hypothetical fixture verification"
+  ],
+  "production_changes": false,
+  "prospective_credit": 0
+}

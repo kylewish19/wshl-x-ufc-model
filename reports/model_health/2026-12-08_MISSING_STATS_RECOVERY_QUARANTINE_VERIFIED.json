@@ -1,0 +1,811 @@
+{
+  "schema": "WSHLX_MISSING_STATS_RECOVERY_QUARANTINE_VERIFIED_V1",
+  "date": "2026-12-08",
+  "run_id": 48171677832,
+  "job_id": 147850976134,
+  "artifact": {
+    "id": 16221553250,
+    "name": "missing-stats-canonical-quarantine",
+    "size_in_bytes": 11263,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16221553250",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16221553250/zip",
+    "expired": false,
+    "created_at": "2026-12-08T22:01:44Z",
+    "expires_at": "2027-03-08T22:01:13Z",
+    "updated_at": "2026-12-08T22:01:44Z",
+    "digest": "sha256:ccdc8408f9d1392d998e288db4a6fcd2c9c3f122d19cb3c5a6d6227d73171d69",
+    "workflow_run": {
+      "id": 48171677832,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "c3ff7e1c6880688d93ff7c1954720b363f87c142"
+    }
+  },
+  "verification": "Execution summary and artifact metadata verified; complete artifact bytes not independently downloaded.",
+  "report": {
+    "schema": "WSHLX_MISSING_STATS_CANONICAL_QUARANTINE_V1",
+    "source_sha256": "3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff",
+    "inventory_sha256": "6ace50ab37aafc777873831eaeffa0b1d7c8c50cae9cde34a2ed3ea5bd4787f8",
+    "source_tag": "db-2026-12-06-1926",
+    "summary": {
+      "MATCHED_INCOMPLETE_STATS": 21,
+      "CANDIDATE_COMPLETE_REQUIRED_FIELDS": 24
+    },
+    "recent_summary": {
+      "CANDIDATE_COMPLETE_REQUIRED_FIELDS": 24
+    },
+    "training_eligible": false,
+    "repairs": 0,
+    "limits": "Canonical UFCStats-derived, not direct official scrape. Recent result and date/alias checks, older outcome winner not verified here. Required-field checks only; secondary comparison and chronological rebuild still required. No automatic fill.",
+    "cases": [
+      {
+        "fight_key": "1994-12-16|Joe Charles vs. Kevin Rosier",
+        "date": "1994-12-16",
+        "fighters": [
+          "Joe Charles",
+          "Kevin Rosier"
+        ],
+        "source_id": "a1db4c917777aa79",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 361,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 14
+      },
+      {
+        "fight_key": "1994-12-16|Marcus Bossett vs. Eldo Xavier Dias",
+        "date": "1994-12-16",
+        "fighters": [
+          "Marcus Bossett",
+          "Eldo Xavier Dias"
+        ],
+        "source_id": "b80e6a799c95d499",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 360,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 295
+      },
+      {
+        "fight_key": "1995-07-14|Anthony Macias vs. He-Man Gipson",
+        "date": "1995-07-14",
+        "fighters": [
+          "Anthony Macias",
+          "He-Man Gipson"
+        ],
+        "source_id": "8e03db41687d9132",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 538,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 186
+      },
+      {
+        "fight_key": "1995-07-14|Joel Sutton vs. Jack McGlaughlin",
+        "date": "1995-07-14",
+        "fighters": [
+          "Joel Sutton",
+          "Jack McGlaughlin"
+        ],
+        "source_id": "b297c3e938e1005e",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 539,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 121
+      },
+      {
+        "fight_key": "1995-09-08|Joel Sutton vs. Geza Kalman",
+        "date": "1995-09-08",
+        "fighters": [
+          "Joel Sutton",
+          "Geza Kalman"
+        ],
+        "source_id": "4b334c9727eee450",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 587,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 48
+      },
+      {
+        "fight_key": "1995-09-08|Onassis Parungao vs. Francesco Maturi",
+        "date": "1995-09-08",
+        "fighters": [
+          "Onassis Parungao",
+          "Francesco Maturi"
+        ],
+        "source_id": "e4fe950846b51bdf",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 586,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 326
+      },
+      {
+        "fight_key": "1995-12-16|Joe Charles vs. Scott Bessac",
+        "date": "1995-12-16",
+        "fighters": [
+          "Joe Charles",
+          "Scott Bessac"
+        ],
+        "source_id": "6449a1a9a69a830c",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 746,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 278
+      },
+      {
+        "fight_key": "1995-12-16|Mark Hall vs. Trent Jenkins",
+        "date": "1995-12-16",
+        "fighters": [
+          "Mark Hall",
+          "Trent Jenkins"
+        ],
+        "source_id": "7ffcc3a72e082ace",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 745,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 329
+      },
+      {
+        "fight_key": "1996-02-16|Sam Adkins vs. Keith Mielke",
+        "date": "1996-02-16",
+        "fighters": [
+          "Sam Adkins",
+          "Keith Mielke"
+        ],
+        "source_id": "5701dbbbfa4f8313",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 826,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 50
+      },
+      {
+        "fight_key": "1996-07-12|Sam Adkins vs. Felix Lee Mitchell",
+        "date": "1996-07-12",
+        "fighters": [
+          "Sam Adkins",
+          "Felix Lee Mitchell"
+        ],
+        "source_id": "f59b1215176636f6",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1131,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 480
+      },
+      {
+        "fight_key": "1996-09-20|Roberto Traven vs. Dave Berry",
+        "date": "1996-09-20",
+        "fighters": [
+          "Roberto Traven",
+          "Dave Berry"
+        ],
+        "source_id": "3badedeb2c5533f4",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1291,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 93
+      },
+      {
+        "fight_key": "1996-09-20|Scott Ferrozzo vs. Sam Fulton",
+        "date": "1996-09-20",
+        "fighters": [
+          "Scott Ferrozzo",
+          "Sam Fulton"
+        ],
+        "source_id": "c413b0abc04358c3",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1292,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 105
+      },
+      {
+        "fight_key": "1996-12-07|Mark Hall vs. Felix Lee Mitchell",
+        "date": "1996-12-07",
+        "fighters": [
+          "Mark Hall",
+          "Felix Lee Mitchell"
+        ],
+        "source_id": "a5c90086fb65f58e",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1463,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 105
+      },
+      {
+        "fight_key": "1996-12-07|Steve Nelmark vs. Marcus Bossett",
+        "date": "1996-12-07",
+        "fighters": [
+          "Steve Nelmark",
+          "Marcus Bossett"
+        ],
+        "source_id": "d93c8c77e1091a16",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1462,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 97
+      },
+      {
+        "fight_key": "1996-12-07|Tai Bowden vs. Jack Nilson",
+        "date": "1996-12-07",
+        "fighters": [
+          "Tai Bowden",
+          "Jack Nilson"
+        ],
+        "source_id": "2f449bd58b3d9a99",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1461,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 286
+      },
+      {
+        "fight_key": "1997-02-07|Justin Martin vs. Eric Martin",
+        "date": "1997-02-07",
+        "fighters": [
+          "Justin Martin",
+          "Eric Martin"
+        ],
+        "source_id": "77bf1e37929b0d59",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1572,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 14
+      },
+      {
+        "fight_key": "1997-02-07|Nick Sanzo vs. Jackie Lee",
+        "date": "1997-02-07",
+        "fighters": [
+          "Nick Sanzo",
+          "Jackie Lee"
+        ],
+        "source_id": "565ecefd8a37ad7e",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 1573,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 48
+      },
+      {
+        "fight_key": "1998-03-13|Chris Brennan vs. Courtney Turner",
+        "date": "1998-03-13",
+        "fighters": [
+          "Chris Brennan",
+          "Courtney Turner"
+        ],
+        "source_id": "4bce0ce561a65288",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 2693,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 80
+      },
+      {
+        "fight_key": "1998-03-13|Laverne Clark vs. Josh Stuart",
+        "date": "1998-03-13",
+        "fighters": [
+          "Laverne Clark",
+          "Josh Stuart"
+        ],
+        "source_id": "b80872821bc4f6ba",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 2694,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 75
+      },
+      {
+        "fight_key": "1998-05-15|Andre Roberts vs. Harry Moskowitz",
+        "date": "1998-05-15",
+        "fighters": [
+          "Andre Roberts",
+          "Harry Moskowitz"
+        ],
+        "source_id": "8b258bbb37f74a66",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 2965,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 480
+      },
+      {
+        "fight_key": "1998-10-16|Cesar Marscucci vs. Paulo Santos",
+        "date": "1998-10-16",
+        "fighters": [
+          "Cesar Marscucci",
+          "Paulo Santos"
+        ],
+        "source_id": "635fbf57001897c7",
+        "recent": false,
+        "match_count": 1,
+        "status": "MATCHED_INCOMPLETE_STATS",
+        "canonical_id": 3585,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": null,
+        "canonical_duration": 627
+      },
+      {
+        "fight_key": "2026-11-14|Alatengheili vs. Juan Diaz",
+        "date": "2026-11-14",
+        "fighters": [
+          "Alatengheili",
+          "Juan Diaz"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375068,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-14|Bilal Hasan vs. Luis Gurule",
+        "date": "2026-11-14",
+        "fighters": [
+          "Bilal Hasan",
+          "Luis Gurule"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375061,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-14|Caio Borralho vs. Yousri Belgaroui",
+        "date": "2026-11-14",
+        "fighters": [
+          "Caio Borralho",
+          "Yousri Belgaroui"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375059,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-14|Ciryl Gane vs. Josh Hokit",
+        "date": "2026-11-14",
+        "fighters": [
+          "Ciryl Gane",
+          "Josh Hokit"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375057,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 1500
+      },
+      {
+        "fight_key": "2026-11-14|Donte Johnson vs. Cesar Almeida",
+        "date": "2026-11-14",
+        "fighters": [
+          "Donte Johnson",
+          "Cesar Almeida"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375065,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 200
+      },
+      {
+        "fight_key": "2026-11-14|Drew Dober vs. Chris Duncan",
+        "date": "2026-11-14",
+        "fighters": [
+          "Drew Dober",
+          "Chris Duncan"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375063,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-14|Evan Elder vs. Samuel Sanches",
+        "date": "2026-11-14",
+        "fighters": [
+          "Evan Elder",
+          "Samuel Sanches"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375069,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-14|Jared Gordon vs. Melquizael Costa",
+        "date": "2026-11-14",
+        "fighters": [
+          "Jared Gordon",
+          "Melquizael Costa"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375066,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-14|Jim Miller vs. Terrance McKinney",
+        "date": "2026-11-14",
+        "fighters": [
+          "Jim Miller",
+          "Terrance McKinney"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375064,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 113
+      },
+      {
+        "fight_key": "2026-11-14|Kayla Harrison vs. Amanda Nunes",
+        "date": "2026-11-14",
+        "fighters": [
+          "Kayla Harrison",
+          "Amanda Nunes"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375058,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 989
+      },
+      {
+        "fight_key": "2026-11-14|Macy Chiasson vs. Bia Mesquita",
+        "date": "2026-11-14",
+        "fighters": [
+          "Macy Chiasson",
+          "Bia Mesquita"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375067,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 203
+      },
+      {
+        "fight_key": "2026-11-14|Stephen Thompson vs. Charles Radtke",
+        "date": "2026-11-14",
+        "fighters": [
+          "Stephen Thompson",
+          "Charles Radtke"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375062,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 774
+      },
+      {
+        "fight_key": "2026-11-21|Aleksandre Topuria vs. Santiago Luna",
+        "date": "2026-11-21",
+        "fighters": [
+          "Aleksandre Topuria",
+          "Santiago Luna"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375842,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Aljamain Sterling vs. Kevin Vallejos",
+        "date": "2026-11-21",
+        "fighters": [
+          "Aljamain Sterling",
+          "Kevin Vallejos"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375838,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Amir Albazi vs. Alessandro Costa",
+        "date": "2026-11-21",
+        "fighters": [
+          "Amir Albazi",
+          "Alessandro Costa"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375670,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 874
+      },
+      {
+        "fight_key": "2026-11-21|Dan Hooker vs. Brian Ortega",
+        "date": "2026-11-21",
+        "fighters": [
+          "Dan Hooker",
+          "Brian Ortega"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375839,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Diyar Nurgozhay vs. Alik Lorenz",
+        "date": "2026-11-21",
+        "fighters": [
+          "Diyar Nurgozhay",
+          "Alik Lorenz"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375673,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 324
+      },
+      {
+        "fight_key": "2026-11-21|Jake Matthews vs. Tahir Abdullayev",
+        "date": "2026-11-21",
+        "fighters": [
+          "Jake Matthews",
+          "Tahir Abdullayev"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375671,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Jared Cannonier vs. Ikram Aliskerov",
+        "date": "2026-11-21",
+        "fighters": [
+          "Jared Cannonier",
+          "Ikram Aliskerov"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375841,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Jiri Prochazka vs. Navajo Stirling",
+        "date": "2026-11-21",
+        "fighters": [
+          "Jiri Prochazka",
+          "Navajo Stirling"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375837,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 598
+      },
+      {
+        "fight_key": "2026-11-21|John Mitchell vs. Shoaib Yousaf",
+        "date": "2026-11-21",
+        "fighters": [
+          "John Mitchell",
+          "Shoaib Yousaf"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375674,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 230
+      },
+      {
+        "fight_key": "2026-11-21|Kyoji Horiguchi vs. Asu Almabayev",
+        "date": "2026-11-21",
+        "fighters": [
+          "Kyoji Horiguchi",
+          "Asu Almabayev"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375840,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Nikolas Motta vs. Dom Mar Fan",
+        "date": "2026-11-21",
+        "fighters": [
+          "Nikolas Motta",
+          "Dom Mar Fan"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375672,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      },
+      {
+        "fight_key": "2026-11-21|Shamil Gaziev vs. Tallison Teixeira",
+        "date": "2026-11-21",
+        "fighters": [
+          "Shamil Gaziev",
+          "Tallison Teixeira"
+        ],
+        "source_id": null,
+        "recent": true,
+        "match_count": 1,
+        "status": "CANDIDATE_COMPLETE_REQUIRED_FIELDS",
+        "canonical_id": 375669,
+        "method_match": true,
+        "duration_match": true,
+        "winner_match": true,
+        "canonical_duration": 900
+      }
+    ]
+  },
+  "decision": "24 recent decisive bouts have complete required canonical round fields and matched outcomes; 21 legacy bouts matched but incomplete. No data repairs approved yet. Next reconcile all 24 against archived secondary round tables and Qatar totals, verify field-level discrepancies, rebuild versioned historical dataset only for accepted bouts, preserving all old locks.",
+  "next": "Continue missing-stat reconciliation, chronological rebuild and affected research refits if justified; then inspect previous Hybrid AI v0.5 plan and complete its research evaluation."
+}

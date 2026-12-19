@@ -1,0 +1,319 @@
+{
+  "schema": "WSHLX_RIYADH_ALL_QUOTE_VERIFIED_DECISION_V1",
+  "date": "2026-12-08",
+  "run_id": 48169078692,
+  "job_id": 147841811242,
+  "source_commit": "28247484f6da78552b3a4d532b825c40bca08a6b",
+  "artifact": {
+    "id": 16220439561,
+    "name": "riyadh-all-quote-settlement-research",
+    "size_in_bytes": 25896,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16220439561",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16220439561/zip",
+    "expired": false,
+    "created_at": "2026-12-08T21:47:29Z",
+    "expires_at": "2027-03-08T21:47:05Z",
+    "updated_at": "2026-12-08T21:47:29Z",
+    "digest": "sha256:49fc2469a7e3af6b4a9204de9142383182ba308c08e15e4e5ffc389d3ed80ed7",
+    "workflow_run": {
+      "id": 48169078692,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "28247484f6da78552b3a4d532b825c40bca08a6b"
+    }
+  },
+  "verification": "Execution log summary verified; full artifact bytes not independently downloaded.",
+  "report": {
+    "schema": "WSHLX_RIYADH_ALL_QUOTE_SETTLEMENT_RESEARCH_V1",
+    "strict13": {
+      "quotes": 353,
+      "modeled": 327,
+      "families": {
+        "double_chance": {
+          "all_quotes": {
+            "n": 78,
+            "w": 26,
+            "l": 52,
+            "unresolved": 0,
+            "units": -0.5635849657588792,
+            "roi": -0.007225448278959989
+          },
+          "raw_positive_two_view": {
+            "n": 20,
+            "w": 9,
+            "l": 11,
+            "unresolved": 0,
+            "units": 15,
+            "roi": 0.75
+          }
+        },
+        "fight_end_method": {
+          "all_quotes": {
+            "n": 39,
+            "w": 13,
+            "l": 26,
+            "unresolved": 0,
+            "units": -4.111808561808562,
+            "roi": -0.10543098876432211
+          },
+          "raw_positive_two_view": {
+            "n": 12,
+            "w": 3,
+            "l": 9,
+            "unresolved": 0,
+            "units": -0.5,
+            "roi": -0.041666666666666664
+          }
+        },
+        "goes_distance": {
+          "all_quotes": {
+            "n": 24,
+            "w": 12,
+            "l": 12,
+            "unresolved": 0,
+            "units": 5.216156421098282,
+            "roi": 0.2173398508790951
+          },
+          "raw_positive_two_view": {
+            "n": 9,
+            "w": 5,
+            "l": 4,
+            "unresolved": 0,
+            "units": 5.189230769230769,
+            "roi": 0.5765811965811966
+          }
+        },
+        "method": {
+          "all_quotes": {
+            "n": 78,
+            "w": 13,
+            "l": 65,
+            "unresolved": 0,
+            "units": -13.5,
+            "roi": -0.17307692307692307
+          },
+          "raw_positive_two_view": {
+            "n": 20,
+            "w": 5,
+            "l": 15,
+            "unresolved": 0,
+            "units": 11.899999999999999,
+            "roi": 0.595
+          }
+        },
+        "moneyline": {
+          "all_quotes": {
+            "n": 26,
+            "w": 13,
+            "l": 13,
+            "unresolved": 0,
+            "units": -0.5107799521197477,
+            "roi": -0.01964538277383645
+          },
+          "raw_positive_two_view": {
+            "n": 7,
+            "w": 5,
+            "l": 2,
+            "unresolved": 0,
+            "units": 4.3617325742421915,
+            "roi": 0.6231046534631702
+          }
+        },
+        "round_to_start": {
+          "all_quotes": {
+            "n": 56,
+            "w": 28,
+            "l": 28,
+            "unresolved": 0,
+            "units": -5.033383773672271,
+            "roi": -0.08988185310129056
+          },
+          "raw_positive_two_view": {
+            "n": 20,
+            "w": 11,
+            "l": 9,
+            "unresolved": 0,
+            "units": 3.32090415725329,
+            "roi": 0.1660452078626645
+          }
+        },
+        "total_rounds": {
+          "all_quotes": {
+            "n": 26,
+            "w": 13,
+            "l": 13,
+            "unresolved": 0,
+            "units": 0.5375453946843323,
+            "roi": 0.020674822872474317
+          },
+          "raw_positive_two_view": {
+            "n": 10,
+            "w": 6,
+            "l": 4,
+            "unresolved": 0,
+            "units": 3.6979679144385025,
+            "roi": 0.36979679144385025
+          }
+        }
+      }
+    },
+    "conditional14": {
+      "quotes": 384,
+      "modeled": 356,
+      "families": {
+        "double_chance": {
+          "all_quotes": {
+            "n": 84,
+            "w": 28,
+            "l": 56,
+            "unresolved": 0,
+            "units": 2.9364150342411204,
+            "roi": 0.034957321836203814
+          },
+          "raw_positive_two_view": {
+            "n": 22,
+            "w": 10,
+            "l": 12,
+            "unresolved": 0,
+            "units": 15.5,
+            "roi": 0.7045454545454546
+          }
+        },
+        "fight_end_method": {
+          "all_quotes": {
+            "n": 42,
+            "w": 14,
+            "l": 28,
+            "unresolved": 0,
+            "units": -5.011808561808563,
+            "roi": -0.11932877528115625
+          },
+          "raw_positive_two_view": {
+            "n": 13,
+            "w": 3,
+            "l": 10,
+            "unresolved": 0,
+            "units": -1.5,
+            "roi": -0.11538461538461539
+          }
+        },
+        "goes_distance": {
+          "all_quotes": {
+            "n": 26,
+            "w": 13,
+            "l": 13,
+            "unresolved": 0,
+            "units": 5.4561564210982825,
+            "roi": 0.20985217004224163
+          },
+          "raw_positive_two_view": {
+            "n": 10,
+            "w": 5,
+            "l": 5,
+            "unresolved": 0,
+            "units": 4.189230769230769,
+            "roi": 0.4189230769230769
+          }
+        },
+        "method": {
+          "all_quotes": {
+            "n": 84,
+            "w": 14,
+            "l": 70,
+            "unresolved": 0,
+            "units": -11,
+            "roi": -0.13095238095238096
+          },
+          "raw_positive_two_view": {
+            "n": 22,
+            "w": 5,
+            "l": 17,
+            "unresolved": 0,
+            "units": 9.899999999999999,
+            "roi": 0.44999999999999996
+          }
+        },
+        "moneyline": {
+          "all_quotes": {
+            "n": 28,
+            "w": 14,
+            "l": 14,
+            "unresolved": 0,
+            "units": -0.09077995211974788,
+            "roi": -0.003242141147133853
+          },
+          "raw_positive_two_view": {
+            "n": 8,
+            "w": 6,
+            "l": 2,
+            "unresolved": 0,
+            "units": 5.7817325742421914,
+            "roi": 0.7227165717802739
+          }
+        },
+        "round_to_start": {
+          "all_quotes": {
+            "n": 64,
+            "w": 32,
+            "l": 32,
+            "unresolved": 0,
+            "units": -6.7493985587808645,
+            "roi": -0.10545935248095101
+          },
+          "raw_positive_two_view": {
+            "n": 24,
+            "w": 11,
+            "l": 13,
+            "unresolved": 0,
+            "units": -0.67909584274671,
+            "roi": -0.028295660114446248
+          }
+        },
+        "total_rounds": {
+          "all_quotes": {
+            "n": 28,
+            "w": 14,
+            "l": 14,
+            "unresolved": 0,
+            "units": 0.3850030218029763,
+            "roi": 0.013750107921534869
+          },
+          "raw_positive_two_view": {
+            "n": 11,
+            "w": 6,
+            "l": 5,
+            "unresolved": 0,
+            "units": 2.6979679144385025,
+            "roi": 0.24526981040350024
+          }
+        }
+      }
+    },
+    "raw_ranked_snapshot_tiers": {
+      "top_5_best_bets": {
+        "n": 5,
+        "w": 5,
+        "l": 0,
+        "unresolved": 0,
+        "units": 7.85,
+        "roi": 1.5699999999999998
+      },
+      "top_5_longshots": {
+        "n": 5,
+        "w": 2,
+        "l": 3,
+        "unresolved": 0,
+        "units": 10,
+        "roi": 2
+      }
+    },
+    "official_approved": 0,
+    "actual_wagers": false,
+    "quote_time_verified": false,
+    "exact_round_price_available": false,
+    "limitations": "All-quote and positive-raw-edge settlement are retrospective diagnostics, not a selection strategy or independent wagers. Screenshot capture time unverified. Conditional replacement excluded from strict13. Unmodeled draw and ambiguous boundary rows not assigned P/L."
+  },
+  "decision": "Preserve as separate December 5 research diagnostics; raw ranked tiers are reconstructed using existing snapshot ranking code, not additional approved bets. Do not pool with earlier frozen Top5 ledger because ranking and provenance differ. No Stage B threshold change, official model changes, personal wager or ROI claim.",
+  "next": "Joint winner-method-round modeling; independent future validation and older missing-stat records remain pending."
+}

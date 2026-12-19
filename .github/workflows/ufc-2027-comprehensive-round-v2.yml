@@ -1,0 +1,46 @@
+name: UFC 2027 comprehensive round progression V2
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-comprehensive-round-v2.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f15477b1489ab58ab6a89edd605904ee2282388b
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify frozen V1 forecasts and expanded matrix
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get baseline 16943121295 4de7a6e0d6a0fb5ac51192b4525d803a90b66e43aec4c20dbfae37e97b21b5b3
+          get matrix 16943795624 b79451d00a850c919bc786ff8bf2376c555137e32fff0a9e9d3871c0fa5b023d
+      - run: python tools/benchmark_offseason_comprehensive_round_v2.py --matrix /tmp/matrix --baseline /tmp/baseline --output /tmp/comprehensive-round-v2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-round-linear-v2
+          path: /tmp/comprehensive-round-v2/
+          if-no-files-found: error
+          retention-days: 90

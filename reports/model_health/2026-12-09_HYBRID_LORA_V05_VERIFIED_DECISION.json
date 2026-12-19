@@ -1,0 +1,336 @@
+{
+  "schema": "WSHLX_HYBRID_LORA_V05_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48405323623,
+  "grade_job_id": 148707838848,
+  "training_run_id": 47527750683,
+  "validation_implementation_commit": "22a952587b8de6185fb5d23678f3fcae3fab00c1",
+  "workflow_commit": "b075500551fb767efa150504f0db76e9172afc97",
+  "regression_run_id": 48414216494,
+  "regression_summary": {
+    "passed": 534,
+    "skipped": 1,
+    "warnings": 3
+  },
+  "completed_jobs": 19,
+  "artifacts": [
+    {
+      "id": 16341521232,
+      "name": "lora-v05-screen-grade",
+      "size_in_bytes": 1452,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16341521232",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16341521232/zip",
+      "expired": false,
+      "created_at": "2026-12-09T22:09:40Z",
+      "expires_at": "2027-03-09T21:06:39Z",
+      "updated_at": "2026-12-09T22:09:40Z",
+      "digest": "sha256:babd16ce9b756fbc444ce76822fb07bb5541c6884274596914c8c20837d01385",
+      "workflow_run": {
+        "id": 48405323623,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "b075500551fb767efa150504f0db76e9172afc97"
+      }
+    },
+    {
+      "id": 16339063921,
+      "name": "lora-v05-screen-predictions",
+      "size_in_bytes": 24104,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16339063921",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16339063921/zip",
+      "expired": false,
+      "created_at": "2026-12-09T22:09:08Z",
+      "expires_at": "2027-03-09T21:06:39Z",
+      "updated_at": "2026-12-09T22:09:08Z",
+      "digest": "sha256:b822ff8af7701be25db33a468534e85ca84d5cc1b6f8bbd8cf7aacfcee9dd8c6",
+      "workflow_run": {
+        "id": 48405323623,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "b075500551fb767efa150504f0db76e9172afc97"
+      }
+    },
+    {
+      "id": 16335835884,
+      "name": "lora-v05-screen-inputs",
+      "size_in_bytes": 18066,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16335835884",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16335835884/zip",
+      "expired": false,
+      "created_at": "2026-12-09T21:07:03Z",
+      "expires_at": "2027-03-09T21:06:39Z",
+      "updated_at": "2026-12-09T21:07:03Z",
+      "digest": "sha256:c6a8ff91babd3d97d487a82bbef1a2e2811fc1a5147ccecda9cb8fe1bca9aac8",
+      "workflow_run": {
+        "id": 48405323623,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "b075500551fb767efa150504f0db76e9172afc97"
+      }
+    },
+    {
+      "id": 16335256772,
+      "name": "lora-v05-screen-labels",
+      "size_in_bytes": 2562,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16335256772",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16335256772/zip",
+      "expired": false,
+      "created_at": "2026-12-09T21:07:04Z",
+      "expires_at": "2027-03-09T21:06:39Z",
+      "updated_at": "2026-12-09T21:07:04Z",
+      "digest": "sha256:42a0d53c00d183d5f003bea0eb0038f81c5e6e3b46a871f0a66f68daf7221c02",
+      "workflow_run": {
+        "id": 48405323623,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "b075500551fb767efa150504f0db76e9172afc97"
+      }
+    }
+  ],
+  "verification": "All workflow jobs succeeded; final grading log and artifact metadata verified. Archive bytes not independently inspected.",
+  "grade": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "026ef898ee93472ecf27df9ea89c651fba82ad6a",
+    "v04_adapter_sha256": "b486d2a60d1a092f5fb141e7b61cbdd0154e964ee037d9971d035fab60ddb006",
+    "v05_adapter_sha256": "a4b47144280b8f336fa5d7903864030e34bc47e97376c2ebbe647c4213e4c162",
+    "validation_corpus_sha256": "820ccb3591080469aa506cabf0a4d4b0eb1777b0ad176d58dac435ade6ae7d72",
+    "conditional_on_observed_winner": true,
+    "research_only": true,
+    "promotion_authorized": false,
+    "schema": "WSHLX_LORA_V05_SCREEN_GRADE_V1",
+    "metrics": {
+      "base": {
+        "n": 64,
+        "correct": 21,
+        "log_loss": 1.6235856548112062,
+        "brier": 0.8148593062417007,
+        "macro_recall": 0.28858024691358025,
+        "by_method": {
+          "KO": {
+            "actual": 24,
+            "predicted": 54,
+            "correct": 19,
+            "recall": 0.7916666666666666,
+            "precision": 0.35185185185185186
+          },
+          "SUB": {
+            "actual": 13,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "DEC": {
+            "actual": 27,
+            "predicted": 10,
+            "correct": 2,
+            "recall": 0.07407407407407407,
+            "precision": 0.2
+          }
+        },
+        "confusion": {
+          "DEC": {
+            "KO": 25,
+            "DEC": 2
+          },
+          "SUB": {
+            "KO": 10,
+            "DEC": 3
+          },
+          "KO": {
+            "KO": 19,
+            "DEC": 5
+          }
+        },
+        "changed": 0,
+        "corrected": 0,
+        "regressed": 0,
+        "mean_orientation_tv": 0.1617896978925728,
+        "mean_label_mass": 0.35993757007236127
+      },
+      "v04": {
+        "n": 64,
+        "correct": 25,
+        "log_loss": 1.3578048360914956,
+        "brier": 0.7265407362649818,
+        "macro_recall": 0.3302469135802469,
+        "by_method": {
+          "KO": {
+            "actual": 24,
+            "predicted": 39,
+            "correct": 14,
+            "recall": 0.5833333333333334,
+            "precision": 0.358974358974359
+          },
+          "SUB": {
+            "actual": 13,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "DEC": {
+            "actual": 27,
+            "predicted": 25,
+            "correct": 11,
+            "recall": 0.4074074074074074,
+            "precision": 0.44
+          }
+        },
+        "confusion": {
+          "DEC": {
+            "KO": 16,
+            "DEC": 11
+          },
+          "SUB": {
+            "KO": 9,
+            "DEC": 4
+          },
+          "KO": {
+            "KO": 14,
+            "DEC": 10
+          }
+        },
+        "changed": 15,
+        "corrected": 9,
+        "regressed": 5,
+        "mean_orientation_tv": 0.15505359412964026,
+        "mean_label_mass": 0.38016978587256745
+      },
+      "v05": {
+        "n": 64,
+        "correct": 25,
+        "log_loss": 1.3389114438451841,
+        "brier": 0.7224010482491107,
+        "macro_recall": 0.3302469135802469,
+        "by_method": {
+          "KO": {
+            "actual": 24,
+            "predicted": 39,
+            "correct": 14,
+            "recall": 0.5833333333333334,
+            "precision": 0.358974358974359
+          },
+          "SUB": {
+            "actual": 13,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "DEC": {
+            "actual": 27,
+            "predicted": 25,
+            "correct": 11,
+            "recall": 0.4074074074074074,
+            "precision": 0.44
+          }
+        },
+        "confusion": {
+          "DEC": {
+            "KO": 16,
+            "DEC": 11
+          },
+          "SUB": {
+            "KO": 9,
+            "DEC": 4
+          },
+          "KO": {
+            "KO": 14,
+            "DEC": 10
+          }
+        },
+        "changed": 15,
+        "corrected": 9,
+        "regressed": 5,
+        "mean_orientation_tv": 0.1558638749884267,
+        "mean_label_mass": 0.38675060542300344
+      },
+      "training_prior": {
+        "n": 64,
+        "correct": 27,
+        "log_loss": 1.0584012296048517,
+        "brier": 0.6421440972222221,
+        "macro_recall": 0.3333333333333333,
+        "by_method": {
+          "KO": {
+            "actual": 24,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "SUB": {
+            "actual": 13,
+            "predicted": 0,
+            "correct": 0,
+            "recall": 0,
+            "precision": null
+          },
+          "DEC": {
+            "actual": 27,
+            "predicted": 64,
+            "correct": 27,
+            "recall": 1,
+            "precision": 0.421875
+          }
+        },
+        "confusion": {
+          "DEC": {
+            "DEC": 27
+          },
+          "SUB": {
+            "DEC": 13
+          },
+          "KO": {
+            "DEC": 24
+          }
+        },
+        "changed": 54,
+        "corrected": 25,
+        "regressed": 19,
+        "mean_orientation_tv": null,
+        "mean_label_mass": null
+      }
+    },
+    "prediction_sha256": "b1eb85b0ae91607c294c004533c875a1465c5dfb4443bd923b23a85f95aaea69",
+    "labels_sha256": "fe5ea4246e3bd5186c3cf7a56ef4872c997fbb073cb3ebe78ec3a3dac62fff19",
+    "research_screen_passed": false,
+    "screen_checks": {
+      "base_logloss": true,
+      "v04_logloss": true,
+      "training_prior_logloss": false,
+      "base_accuracy": true,
+      "v04_accuracy": false,
+      "training_prior_accuracy": false,
+      "submission_gain_vs_v04": false
+    },
+    "paired_vs_v04": {
+      "corrected": 1,
+      "regressed": 1,
+      "changed": 2
+    },
+    "validation_slice": [
+      64,
+      128
+    ],
+    "limitations": [
+      "64-fight 2025 validation subset; observed winner supplied. Not winner or winner-method forecast accuracy.",
+      "No 2026 evaluation or betting authorization."
+    ]
+  },
+  "decision": "FAIL registered research screen; do not promote or use for official predictions. Weighted training gives marginal proper-score improvement over v0.4 but no hard accuracy gain, no SUB predictions, and underperforms constant training prior. Preserve trained adapters, locked predictions and validation cohort as research records; no tuning on the evaluated slice.",
+  "cycle_complete": true,
+  "production_migrated": false,
+  "existing_ten_configurations_preserved": true,
+  "limitations": [
+    "Conditional on observed winner, not winner+method forecast.",
+    "Only 96 training fights and 64 disjoint 2025 validation fights; not full-corpus or prospective evaluation.",
+    "No 2026 validation, predictive improvement claim or betting authorization.",
+    "Class weights do not establish calibration."
+  ]
+}

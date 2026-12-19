@@ -1,0 +1,113 @@
+"""Round progression extension: frozen V1 comparator, no simulation or test tuning."""
+import argparse,json,hashlib
+from pathlib import Path
+import numpy as np
+import pandas as pd
+from threadpoolctl import threadpool_limits
+from audit_offseason_baseline_reproducibility import matrix,digest,order
+from benchmark_offseason_grappling_count_ablation import fit,predict,scores,paired_ci,METHODS,KEY
+ROOT=Path(__file__).resolve().parents[1]
+JOINT=["A_KO","A_SUB","A_DEC","B_KO","B_SUB","B_DEC"]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def read(p):return json.loads(p.read_text())
+def csv(p):return pd.read_csv(p,parse_dates=["date"],float_precision="round_trip")
+def metrics(f,y,p,q):
+    s,h,c=scores(y,p,q)
+    cards=[g for _,g in f.assign(hit=h,confidence=c).sort_values(["date","event","confidence","fight_id"],ascending=[True,True,False,True]).groupby(["date","event"]) if 11<=len(g)<=14]
+    s["top"]={str(k):dict(cards=len(cards),picks=k*len(cards),hits=int(sum(g.head(k).hit.sum() for g in cards)),perfect_cards=int(sum(g.head(k).hit.all() for g in cards))) for k in (2,3,5)}
+    return s,h
+def main():
+    a=argparse.ArgumentParser()
+    for k in ("matrix","baseline","output"):a.add_argument("--"+k,type=Path,required=True)
+    a=a.parse_args();a.output.mkdir(parents=True,exist_ok=False)
+    cfg=ROOT/"research/config/2027_comprehensive_round_linear_v2_benchmark.json";reg=read(cfg)
+    rec=read(ROOT/reg["source_receipt"]);v1=read(ROOT/reg["v1_receipt"])
+    m=read(a.matrix/"manifest.json");b=read(a.baseline/"manifest.json")
+    # Verify complete archived manifests against the logged subset and byte hashes.
+    for k,v in rec["report"].items():assert m[k]==v,k
+    for k,v in v1["report"].items():assert b[k]==v,k
+    for k,v in m["files"].items():assert sha(a.matrix/k)==v
+    assert sha(a.baseline/"forecasts.csv")==b["forecast_sha256"]
+    x=csv(a.matrix/"features.csv");labels=csv(a.matrix/"labels.csv")
+    pd.testing.assert_frame_equal(x[KEY],labels[KEY]);assert not x.duplicated(KEY).any()
+    f=order(x.merge(labels,on=KEY,validate="one_to_one"))
+    blocks=m["blocks"];base=blocks["core_numeric"];gr=blocks["grappling"];kd=blocks["knockdown"]
+    rp=blocks["round_progression"]
+    assert digest(matrix(f,base+gr+kd))==m["prior_matrix_sha256"]==b["matrix_sha256"]
+    assert digest(matrix(f,base+gr+kd+rp))==m["feature_matrix_sha256"]
+    assert (f.groupby("fight_id").size()==2).all() and (f.groupby("fight_id").win.sum()==1).all()
+    assert len(f)==17196 and len(base)==95
+    pairs=[("gr_measured_bouts","kdexp_measured_bouts"),("gr_measured_minutes","kdexp_minutes"),("gr_opp_measured_bouts","kdexp_opp_measured_bouts"),("gr_opp_measured_minutes","kdexp_opp_minutes")]
+    drop=["kdexp_measured_bouts","kdexp_minutes","kdexp_opp_measured_bouts","kdexp_opp_minutes"]
+    assert set(y for _,y in pairs)==set(drop)
+    both=base+gr+[k for k in kd if k not in drop]
+    three=[k for k in rp if "rp_3r_" in k]
+    arms={"v2_three":both+three,"v2_full":both+rp}
+    assert len(both)==158 and len(three)==44 and len(rp)==132
+    frozen=csv(a.baseline/"forecasts.csv");frozen=frozen[frozen.arm=="combined_both"].reset_index(drop=True)
+    assert len(frozen)==2570 and not frozen.fight_id.duplicated().any()
+    records=[];yearly={};drift={}
+    with threadpool_limits(limits=1):
+        for year in range(2022,2027):
+            train=f[f.date.dt.year<year];test=f[f.date.dt.year==year]
+            assert train.date.max()<test.date.min()
+            assert np.array_equal(test.fight_id.to_numpy()[::2],test.fight_id.to_numpy()[1::2])
+            assert np.array_equal(test.fighter.to_numpy()[::2],test.opponent.to_numpy()[1::2])
+            w=train[train.win==1]
+            for u,v in pairs:assert np.array_equal(matrix(train,[u]),matrix(train,[v]),equal_nan=True),(year,u,v)
+            drift[str(year)]={v:int((~(test[u].eq(test[v])|(test[u].isna()&test[v].isna()))).sum()) for u,v in pairs}
+            y=((1-test.win.to_numpy()[::2])*3+np.array([METHODS.index(v) for v in test.fight_method.to_numpy()[::2]])).astype(int)
+            ident=test.iloc[::2][["fight_id","date","event","fighter","opponent"]].reset_index(drop=True)
+            z=frozen[frozen.date.dt.year==year].reset_index(drop=True)
+            pd.testing.assert_frame_equal(ident,z[ident.columns])
+            assert np.array_equal(y,z.actual_joint_class.to_numpy())
+            pp=z.p_a.to_numpy(float);qq=z[JOINT].to_numpy(float)
+            predictions={"v1":(pp,qq)}
+            for name,cols in arms.items():
+                W=fit(matrix(train,cols),train.win.to_numpy())
+                M=fit(matrix(w,cols),w.fight_method.to_numpy())
+                wp=predict(W,matrix(test,cols),[0,1])[:,1].reshape(-1,2)
+                p=(wp[:,0]+1-wp[:,1])/2
+                mm=predict(M,matrix(test,cols),list(METHODS)).reshape(-1,2,3)
+                q=np.c_[p[:,None]*mm[:,0],(1-p[:,None])*mm[:,1]]
+                predictions[name]=(p,q)
+                if name=="v2_full":predictions["v2_method"]=(pp,np.c_[pp[:,None]*mm[:,0],(1-pp[:,None])*mm[:,1]])
+            yearly[str(year)]={"train_fights":len(train)//2,"test_fights":len(y),"arms":{}}
+            for name,(p,q) in predictions.items():
+                assert np.isfinite(q).all() and (q>=0).all() and np.allclose(q.sum(1),1) and np.allclose(q[:,:3].sum(1),p)
+                yearly[str(year)]["arms"][name]=scores(y,p,q)[0]
+                zz=ident.copy();zz["scheduled_rounds"]=test.iloc[::2].scheduled_rounds.to_numpy();zz["arm"]=name;zz["actual_joint_class"]=y;zz["p_a"]=p
+                for i,k in enumerate(JOINT):zz[k]=q[:,i]
+                records.append(zz)
+            print("COMPREHENSIVE_ROUND_YEAR",year,json.dumps(yearly[str(year)],allow_nan=False),flush=True)
+    rows=pd.concat(records,ignore_index=True)
+    canonical=rows[rows.arm=="v1"].reset_index(drop=True);assert len(canonical)==2570
+    y=canonical.actual_joint_class.to_numpy(int);f=canonical[["fight_id","date","event"]]
+    summary={};hits={}
+    for name,z in rows.groupby("arm"):
+        z=z.reset_index(drop=True)
+        pd.testing.assert_frame_equal(z[f.columns],f)
+        assert np.array_equal(y,z.actual_joint_class.to_numpy())
+        summary[name],hits[name]=metrics(f,y,z.p_a.to_numpy(float),z[JOINT].to_numpy(float))
+    for key in ("n","exact_hits","winner_hits","dc_hits"):assert summary["v1"][key]==b["summary"]["combined_both"][key],key
+    comparisons={}
+    for name in summary:
+        if name=="v1":continue
+        c=summary[name];v=summary["v1"];ci=paired_ci(f,hits[name]-hits["v1"]);gain=c["accuracy"]-v["accuracy"]
+        checks=dict(exact_gain=gain>=.01,paired_lower=ci[0]>0,logloss=c["logloss"]<=v["logloss"],brier=c["brier"]<=v["brier"],winner_accuracy=c["winner_hits"]>=v["winner_hits"]-.01*len(y),winner_logloss=c["winner_logloss"]<=v["winner_logloss"]+.005,sub_recall=c["methods"]["SUB"]["exact_recall"]>=v["methods"]["SUB"]["exact_recall"]-.01,double_chance=c["dc_hits"]>=v["dc_hits"]-.01*len(y))
+        comparisons[name]=dict(exact_gain=gain,paired_ci95=ci,logloss_delta=c["logloss"]-v["logloss"],brier_delta=c["brier"]-v["brier"],checks=checks,passed=all(checks.values()))
+    paired={}
+    for name in ("v2_three","v2_method"):
+        paired[name]=dict(exact_delta=summary["v2_full"]["accuracy"]-summary[name]["accuracy"],paired_ci95=paired_ci(f,hits["v2_full"]-hits[name]),logloss_delta=summary["v2_full"]["logloss"]-summary[name]["logloss"],brier_delta=summary["v2_full"]["brier"]-summary[name]["brier"])
+    format_scores={}
+    for name,z in rows.groupby("arm"):
+        format_scores[name]={}
+        for n in (3,5):
+            g=z[z.scheduled_rounds==n]
+            assert len(g)>0
+            format_scores[name][str(n)]=scores(g.actual_joint_class.to_numpy(int),g.p_a.to_numpy(float),g[JOINT].to_numpy(float))[0]
+    rows.to_csv(a.output/"forecasts.csv",index=False,float_format="%.17g")
+    report=dict(schema="WSHLX_COMPREHENSIVE_ROUND_LINEAR_BENCHMARK_RESULT_V2",config_sha256=sha(cfg),matrix_sha256=m["feature_matrix_sha256"],baseline_forecast_sha256=b["forecast_sha256"],n=len(y),feature_counts={"v1":158,"v2_method":290,**{k:len(v) for k,v in arms.items()}},summary=summary,comparisons=comparisons,combined_vs_diagnostic=paired,format_scores=format_scores,yearly=yearly,duplicate_drift=drift,forecast_sha256=sha(a.output/"forecasts.csv"),screen_passed=comparisons["v2_full"]["passed"],monte_carlo_used=False,production_migrated=False,prospective_credit=0,limits=reg["limitations"])
+    with (a.output/"manifest.json").open("x") as h:json.dump(report,h,indent=2,allow_nan=False)
+    print("COMPREHENSIVE_ROUND_LINEAR",json.dumps({k:v for k,v in report.items() if k!="yearly"},allow_nan=False))
+if __name__=="__main__":main()

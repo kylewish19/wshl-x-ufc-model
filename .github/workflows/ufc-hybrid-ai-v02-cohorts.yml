@@ -1,0 +1,49 @@
+name: UFC hybrid AI v0.2 registered cohorts
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-v02-cohorts.yml"]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    strategy:
+      fail-fast: false
+      matrix:
+        window: [development,evaluation]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9f5423a8fc8b2318a9ac3bc12ec7be6cbb017b3e
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py tests/test_hybrid_shard_recovery.py tests/test_hybrid_ai_v02.py
+      - name: Retrieve and verify pinned identity database
+        run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          echo 'e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db' | sha256sum -c -
+      - run: python tools/prepare_hybrid_ai_v02_cohort.py --window ${{ matrix.window }} --output /tmp/hybrid-cohort
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-inputs
+          path: |
+            /tmp/hybrid-cohort/inputs.json
+            /tmp/hybrid-cohort/manifest.json
+          if-no-files-found: error
+          overwrite: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v02-${{ matrix.window }}-labels
+          path: /tmp/hybrid-cohort/labels.json
+          if-no-files-found: error
+          overwrite: false

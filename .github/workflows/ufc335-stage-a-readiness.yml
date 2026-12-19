@@ -1,0 +1,37 @@
+name: UFC 335 Stage A source readiness
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-stage-a-readiness.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 509e0f79032f99da78cb43357237cbf9c145e8e7
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-12-06-1926/canon.db
+          echo '3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff  /tmp/canon.db' | sha256sum -c -
+      - run: python tools/audit_ufc335_stage_a_inputs.py --dataset /tmp/history --db /tmp/canon.db --output /tmp/audit/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-stage-a-input-audit
+          path: /tmp/audit/report.json
+          if-no-files-found: error
+          overwrite: false

@@ -1,0 +1,46 @@
+name: UFC 2027 round progression matrix
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-round-progression-matrix.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 5551321a4b3557e03f2fadb46318a5cb94451bad
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable dataset and V1 feature matrix
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          get matrix 16942986140 1bd0ac4458d1bd42abbf4e8705e2dc8083521dd5d3e14db5910bd62b6e925cca
+      - run: python tools/extend_offseason_round_progression_matrix.py --dataset /tmp/dataset --matrix /tmp/matrix --output /tmp/matrix-v2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-matrix-v2-round-progression
+          path: /tmp/matrix-v2/
+          if-no-files-found: error
+          retention-days: 90

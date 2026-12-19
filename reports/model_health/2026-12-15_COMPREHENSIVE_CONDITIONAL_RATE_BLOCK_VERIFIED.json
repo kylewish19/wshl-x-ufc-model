@@ -1,0 +1,105 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49687137824,
+  "job_id": 153051264361,
+  "artifacts": [
+    {
+      "id": 16948960968,
+      "name": "offseason-comprehensive-conditional-rate-block",
+      "size_in_bytes": 18007311,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16948960968",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16948960968/zip",
+      "expired": false,
+      "created_at": "2026-12-16T00:51:11Z",
+      "expires_at": "2027-03-16T00:50:10Z",
+      "updated_at": "2026-12-16T00:51:11Z",
+      "digest": "sha256:7f9c57d65f7edfe4fef48045c41e1b067afa038af3bdc99dc1fb9dd65e0c6782",
+      "workflow_run": {
+        "id": 49687137824,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "cc22d4a146fd9d9d4c546bcaa5e61cd1ee7fd869"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_CONDITIONAL_RATE_BLOCK_RESULT_V1",
+    "config_sha256": "bbd7daec7c5c7998bf79acc1e03f956741bee4d4c406f50aef0ed13b329e2e06",
+    "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "prior_matrix_sha256": "dc00814745e0e8bf0f271cd5c3bd768c1f0e74364d219990ead0ad583ec02332",
+    "prior_labels_sha256": "bf33a26f4bb2950c57092ddd786037b1ee9fc368fdde2d44c588ce0985429ca1",
+    "fights": 8598,
+    "rows": 17196,
+    "evaluation_rows": 5140,
+    "feature_count": 456,
+    "combined_library_inputs": 931,
+    "states": [
+      "WIN_KO_TKO",
+      "WIN_SUB",
+      "WIN_DEC",
+      "LOSS_KO_TKO",
+      "LOSS_SUB",
+      "LOSS_DEC"
+    ],
+    "folds": {
+      "2022": {
+        "train_fights": 6028,
+        "test_fights": 505,
+        "training_asof_sha256": "488cf6918c569346276fbac36a5abfb81615a7fb13ce07f4ce35e1152b6e2e4d",
+        "frozen_test_sha256": "d072b15cd31e3a5a7f39b4aa92d08f1c64b54560617fad787eae5d283230889d",
+        "mean_missing_bucket": 0.1048810144172312,
+        "mean_unseen_or_missing_bucket": 0.1051589369463262
+      },
+      "2023": {
+        "train_fights": 6533,
+        "test_fights": 503,
+        "training_asof_sha256": "7d0fd696499854c283326edd3f5da4d6c8ccedbb23646efcba481fa66a510d08",
+        "frozen_test_sha256": "8d55054aed270b151f87435f2fd82d35d202ac25ed35d88e51614453811e7f8f",
+        "mean_missing_bucket": 0.13100345296641205,
+        "mean_unseen_or_missing_bucket": 0.13145687279829793
+      },
+      "2024": {
+        "train_fights": 7036,
+        "test_fights": 511,
+        "training_asof_sha256": "95aaac9be0e77780fdef57a01a395fc7c97ea2291f30b78bb0d47a5632d56210",
+        "frozen_test_sha256": "8c2f56051bf6b3b62968639440b619f45d5f84a7ddecbfb28c9b85808cbcbfc4",
+        "mean_missing_bucket": 0.10402719126583582,
+        "mean_unseen_or_missing_bucket": 0.10450784495485288
+      },
+      "2025": {
+        "train_fights": 7547,
+        "test_fights": 513,
+        "training_asof_sha256": "0325c5bd20998282b3561ca650041e4b31b431878c90a413d38011ad6950a6a9",
+        "frozen_test_sha256": "ed7c8dfbe08337ad0422c0a6bd0eb00a373c3219ad8cfe7ce751cd96eeb015db",
+        "mean_missing_bucket": 0.10994836017920044,
+        "mean_unseen_or_missing_bucket": 0.11018775007694676
+      },
+      "2026": {
+        "train_fights": 8060,
+        "test_fights": 538,
+        "training_asof_sha256": "31d1ffe673e276d77d2a742e4bb9b46cee9ab332198bf973f01b120d4209e902",
+        "frozen_test_sha256": "6c947b3db9897451d58ee2919a23351916643628acbf9873c6d7183b62aba9ea",
+        "mean_missing_bucket": 0.14969347159720864,
+        "mean_unseen_or_missing_bucket": 0.14992173742907455
+      }
+    },
+    "training_asof_sha256": "bdbeccc0809d68ecac078aa614042e36464d98e83639b93a6e4851bc8e3d9945",
+    "frozen_evaluation_sha256": "593d67bd08260c811023b53d9639328c66303d44be26d73752644e87c12f0aa2",
+    "files": {
+      "conditional_rates.npz": "ff87654eab7dca8151f8e48beb528ec12b785a4e0bd5a4e1b9ff5b74319616a0",
+      "keys.csv": "c773cb9ffeed837c52ef0b53dcaf88fa962b64016ec81d94cb0e649314661761"
+    },
+    "synthetic_tests_passed": true,
+    "full_2022_outcome_perturbation_passed": true,
+    "model_fit": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "456 derived features, not independent inputs. Fixed shrinkage settings chosen prior to benchmark; not optimized. Historical cohort inspected; existing profile/identity limitations. No native model modifications."
+  },
+  "decision": "Accept strictly earlier-date training encodings and frozen annual evaluation conditional-rate block for research. Preserve 475 prior inputs, append 456 derived columns via separate aligned arrays. No claim of independence or predictive improvement. Full 2022 label mutation and synthetic tests passed; physical profile and source identity limitations remain.",
+  "verification": "Successful job logs and artifact metadata verified; subsequent benchmark verifies archive and file checksums.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

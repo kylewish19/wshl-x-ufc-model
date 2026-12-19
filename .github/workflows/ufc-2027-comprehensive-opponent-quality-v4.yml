@@ -1,0 +1,47 @@
+name: UFC 2027 comprehensive opponent quality V4
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-comprehensive-opponent-quality-v4.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 942e9c88677863a9585af6d7223a7588ee1a1673
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable V1 and V3 forecasts and V4 matrix
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get baseline 16943121295 4de7a6e0d6a0fb5ac51192b4525d803a90b66e43aec4c20dbfae37e97b21b5b3
+          get v3 16944577338 89e53704637425ec68cf68cf25dc8d7ac4f0e69282c469802143346cf3e96fb0
+          get matrix 16947946528 312db1a31df90ec652a6f52641eb7f65091eae356e43776ba1606385c8b37a3e
+      - run: python tools/benchmark_offseason_comprehensive_opponent_quality_v4.py --matrix /tmp/matrix --baseline /tmp/baseline --v3 /tmp/v3 --output /tmp/comprehensive-opponent-quality-v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-opponent-quality-linear-v4
+          path: /tmp/comprehensive-opponent-quality-v4/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,6 @@
+{
+  "schema": "WSHLX_RESEARCH_PUBLICATION_REQUEST_V1",
+  "event_date": "2026-12-05",
+  "lineup_sha256": "beb540376eac8e56144a36a9eae747c06be61daf76b12cbdde1c93d061384aab",
+  "authorize_research_publication": true
+}

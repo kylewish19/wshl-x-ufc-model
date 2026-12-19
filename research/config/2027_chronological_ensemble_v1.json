@@ -1,0 +1,58 @@
+{
+  "schema": "WSHLX_CHRONOLOGICAL_ENSEMBLE_V1",
+  "registered_date": "2026-12-17",
+  "sources": {
+    "nested": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+      "arms": [
+        "expanded_tuned"
+      ]
+    },
+    "architecture": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_ARCHITECTURE_VERIFIED.json",
+      "arms": [
+        "v1",
+        "narrow_1037",
+        "factorized_1144",
+        "direct_1144"
+      ]
+    },
+    "elastic": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_ELASTIC_NET_VERIFIED.json",
+      "arms": [
+        "elastic_1144"
+      ]
+    },
+    "boost": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_GRADIENT_BOOSTING_VERIFIED.json",
+      "arms": [
+        "boost_1144",
+        "boost_158"
+      ]
+    },
+    "hierarchical": {
+      "receipt": "reports/model_health/2026-12-17_NESTED_HIERARCHICAL_METHOD_VERIFIED.json",
+      "arms": [
+        "hier_finish_first",
+        "hier_submission_first"
+      ]
+    }
+  },
+  "outer_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "history": "For Y, use only 2023 through Y-1 archived chronological forecasts; 1562 outer bouts. Same ordered identities, outcomes, scheduled rounds, and probability simplex checks.",
+  "arms": {
+    "equal_joint": "Equal-weight six-state arithmetic pool across ten forecasts",
+    "family_equal_joint": "Equal five-family weights: linear factorized (v1,expanded_tuned,narrow_1037,factorized_1144), direct (direct_1144), sparse (elastic_1144), nonlinear (boost_158,boost_1144), hierarchical (hier_finish_first,hier_submission_first); equal within family",
+    "learned_joint": "Learn nonnegative weights summing to one on six-state joint probabilities",
+    "learned_separate": "Learn separate simplex weights for winner marginals and conditional method probabilities, then factorize. Winner uses one orientation per fight; conditional method uses actual winner side on earlier folds only."
+  },
+  "penalty": "Fixed .02 * squared Euclidean distance to family-equal component weight vector, no outer-year selection. SLSQP nonnegative simplex, deterministic family-equal start, ftol 1e-12, maxiter 1000; fail if solver fails or invalid probabilities. Report all weights and loss objectives per year.",
+  "comparators": "Retain all ten raw forecasts and equal pools. Primary learned_separate vs frozen V1 and vs family_equal_joint; learned_joint diagnostic. Existing eight screens, matched paired event intervals, conditional method score, exact KO/SUB/DEC, confidence top2/3/5, 3R/5R, yearly. No odds or changes to frozen models. No post-hoc selection by outer scores.",
+  "limits": "Raw components chosen because calibration screen failed. Related models correlated; family-equal prior avoids simply overweighting number of variants but not statistical independence. Historical cohort repeatedly examined; learned weights vary with year and are not proof of prospective skill. Fixed penalty selected before run. Regional coverage and direct spatial tracking unresolved; timing separate. No production change or prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

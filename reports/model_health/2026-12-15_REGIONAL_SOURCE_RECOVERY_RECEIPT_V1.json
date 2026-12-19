@@ -1,0 +1,22 @@
+{
+  "schema": "WSHLX_REGIONAL_SOURCE_RECOVERY_RECEIPT_V1",
+  "date": "2026-12-15",
+  "audit_run": 49688472548,
+  "audit_job": 153055817103,
+  "audit_artifact": {
+    "id": 16948213090,
+    "sha256": "d5a06a8df817e024346e5f507a25b875b7094d2cac521c83cde5c56a171b90c7"
+  },
+  "recovered_candidate": {
+    "run": 44623849723,
+    "job": 135912330149,
+    "artifact": 14579276578,
+    "sha256": "a3305f7911c19358fd5693a525c88688a8ad4a05df72fd0e7bf702fbcf09ace2",
+    "expected_db_sha256": "8185a2163b5f97071dbc4ec68667cceb43f5e321fadc38c26b5069303af4d949",
+    "release": "db-2026-11-19-1934",
+    "verified": "Original workflow successful including source SHA, identity and prior-date checks, forecast validation and artifact upload. Artifact metadata confirmed nonexpired. Bytes and actual contents not yet verified."
+  },
+  "policy": "Check immutable artifact archive bytes, unique expected JSON files, database hash and original provenance flags. Reconcile exact date and both exact source names, unique match on V4 cohort, verify prior UFC counts both sides. Withhold any mismatches including disputed name identities. Do not infer earlier source rows or late November/December coverage. No production changes, no fit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

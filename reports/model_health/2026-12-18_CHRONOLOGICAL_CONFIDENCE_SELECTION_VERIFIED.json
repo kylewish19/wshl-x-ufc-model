@@ -1,0 +1,305 @@
+{
+  "schema": "WSHLX_CHRONOLOGICAL_CONFIDENCE_SELECTION_VERIFIED_V1",
+  "date": "2026-12-18",
+  "run_id": 50423870179,
+  "job_id": 155580534606,
+  "artifacts": [
+    {
+      "id": 17282842785,
+      "name": "offseason-chronological-confidence-v1",
+      "size_in_bytes": 123095,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282842785",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282842785/zip",
+      "expired": false,
+      "created_at": "2026-12-19T01:15:15Z",
+      "expires_at": "2027-03-19T01:14:42Z",
+      "updated_at": "2026-12-19T01:15:15Z",
+      "digest": "sha256:76f18fd819118a260398ba4dc809ddfd065c2b1020c55e03f587e5ab98fd5712",
+      "workflow_run": {
+        "id": 50423870179,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "28af37107222309cb19f5ded4c24b4f64934694f"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_CHRONOLOGICAL_CONFIDENCE_SELECTION_RESULT_V1",
+    "config_sha256": "5ef138a8e1c381ee74e04a5d9efaa3b0120326f9bc53b7c1d9bbfb0c5beef7df",
+    "source_forecast_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e",
+    "n": 1051,
+    "full_card_count": 81,
+    "all_card_count": 85,
+    "fixed_exact_hits": 384,
+    "summary": {
+      "raw": {
+        "2": {
+          "cards": 81,
+          "picks": 162,
+          "hits": 80,
+          "accuracy": 0.49382716049382713,
+          "perfect_cards": 21
+        },
+        "3": {
+          "cards": 81,
+          "picks": 243,
+          "hits": 118,
+          "accuracy": 0.48559670781893005,
+          "perfect_cards": 10
+        },
+        "4": {
+          "cards": 81,
+          "picks": 324,
+          "hits": 148,
+          "accuracy": 0.4567901234567901,
+          "perfect_cards": 6
+        },
+        "5": {
+          "cards": 81,
+          "picks": 405,
+          "hits": 182,
+          "accuracy": 0.44938271604938274,
+          "perfect_cards": 2
+        }
+      },
+      "agreement": {
+        "2": {
+          "cards": 81,
+          "picks": 162,
+          "hits": 79,
+          "accuracy": 0.4876543209876543,
+          "perfect_cards": 21
+        },
+        "3": {
+          "cards": 81,
+          "picks": 243,
+          "hits": 116,
+          "accuracy": 0.4773662551440329,
+          "perfect_cards": 10
+        },
+        "4": {
+          "cards": 81,
+          "picks": 324,
+          "hits": 148,
+          "accuracy": 0.4567901234567901,
+          "perfect_cards": 4
+        },
+        "5": {
+          "cards": 81,
+          "picks": 405,
+          "hits": 180,
+          "accuracy": 0.4444444444444445,
+          "perfect_cards": 2
+        }
+      },
+      "learned": {
+        "2": {
+          "cards": 81,
+          "picks": 162,
+          "hits": 73,
+          "accuracy": 0.4506172839506173,
+          "perfect_cards": 18
+        },
+        "3": {
+          "cards": 81,
+          "picks": 243,
+          "hits": 114,
+          "accuracy": 0.46913580246913583,
+          "perfect_cards": 11
+        },
+        "4": {
+          "cards": 81,
+          "picks": 324,
+          "hits": 144,
+          "accuracy": 0.4444444444444444,
+          "perfect_cards": 5
+        },
+        "5": {
+          "cards": 81,
+          "picks": 405,
+          "hits": 176,
+          "accuracy": 0.4345679012345679,
+          "perfect_cards": 3
+        }
+      }
+    },
+    "comparisons": {
+      "agreement": {
+        "2": {
+          "accuracy_delta": -0.006172839506172839,
+          "paired_ci95": [
+            -0.037037037037037035,
+            0.024691358024691357
+          ]
+        },
+        "3": {
+          "accuracy_delta": -0.008230452674897118,
+          "paired_ci95": [
+            -0.024691358024691357,
+            0.00411522633744856
+          ]
+        },
+        "4": {
+          "accuracy_delta": 0,
+          "paired_ci95": [
+            -0.021604938271604937,
+            0.021604938271604937
+          ]
+        },
+        "5": {
+          "accuracy_delta": -0.004938271604938271,
+          "paired_ci95": [
+            -0.024691358024691357,
+            0.014814814814814817
+          ]
+        }
+      },
+      "learned": {
+        "2": {
+          "accuracy_delta": -0.043209876543209874,
+          "paired_ci95": [
+            -0.08641975308641975,
+            0
+          ]
+        },
+        "3": {
+          "accuracy_delta": -0.016460905349794237,
+          "paired_ci95": [
+            -0.053497942386831275,
+            0.020576131687242795
+          ]
+        },
+        "4": {
+          "accuracy_delta": -0.012345679012345678,
+          "paired_ci95": [
+            -0.046296296296296294,
+            0.018518518518518517
+          ]
+        },
+        "5": {
+          "accuracy_delta": -0.014814814814814817,
+          "paired_ci95": [
+            -0.0419753086419753,
+            0.012345679012345678
+          ]
+        }
+      }
+    },
+    "thresholds": {
+      "raw": {
+        "0.4": {
+          "picks": 227,
+          "hits": 114,
+          "accuracy": 0.5022026431718062,
+          "cards": 77
+        },
+        "0.5": {
+          "picks": 40,
+          "hits": 19,
+          "accuracy": 0.475,
+          "cards": 32
+        },
+        "0.6": {
+          "picks": 6,
+          "hits": 3,
+          "accuracy": 0.5,
+          "cards": 6
+        },
+        "0.7": {
+          "picks": 0,
+          "hits": 0,
+          "accuracy": null,
+          "cards": 0
+        }
+      },
+      "agreement": {},
+      "learned": {
+        "0.4": {
+          "picks": 439,
+          "hits": 188,
+          "accuracy": 0.428246013667426,
+          "cards": 85
+        },
+        "0.5": {
+          "picks": 186,
+          "hits": 95,
+          "accuracy": 0.510752688172043,
+          "cards": 77
+        },
+        "0.6": {
+          "picks": 53,
+          "hits": 26,
+          "accuracy": 0.49056603773584906,
+          "cards": 39
+        },
+        "0.7": {
+          "picks": 11,
+          "hits": 5,
+          "accuracy": 0.45454545454545453,
+          "cards": 10
+        }
+      }
+    },
+    "calibration": {
+      "raw": {
+        "brier": 0.2265465460142263,
+        "logloss": 0.6452263746230863
+      },
+      "learned": {
+        "brier": 0.22926197787259214,
+        "logloss": 0.6509009450889911
+      }
+    },
+    "fits": {
+      "2025": {
+        "train_fights": 511,
+        "test_fights": 513,
+        "coef": {
+          "raw": 0.10608068650566083,
+          "winner_confidence": 0.05850740273893215,
+          "method_confidence": 0.07485462578132521,
+          "method_margin": 0.03408393420479469,
+          "joint_entropy": -0.18080566965313644,
+          "exact_agreement": 0.05306766830828657,
+          "winner_agreement": 0.03909723487871787,
+          "method_agreement": 0.04204660916852626,
+          "component_sd": -0.07107745650294893,
+          "five_round": 0.0920914307679994,
+          "method_ko": -0.004096941413598633,
+          "method_sub": 0.04809128952172172,
+          "method_dec": -0.019322063275174096
+        },
+        "intercept": -0.5099926902842962
+      },
+      "2026": {
+        "train_fights": 1024,
+        "test_fights": 538,
+        "coef": {
+          "raw": 0.10659493561872181,
+          "winner_confidence": 0.08113049125849191,
+          "method_confidence": 0.07989682902234113,
+          "method_margin": 0.05661821561863422,
+          "joint_entropy": -0.1615412245248752,
+          "exact_agreement": -0.0021681061159045285,
+          "winner_agreement": 0.03443251265814268,
+          "method_agreement": -0.03294623103034222,
+          "component_sd": -0.03453641006353991,
+          "five_round": 0.024228735048976532,
+          "method_ko": -0.020031357900350242,
+          "method_sub": 0.06854163531169599,
+          "method_dec": -0.010325559941982287
+        },
+        "intercept": -0.47450351943778
+      }
+    },
+    "forecast_sha256": "375c062fa60db4bb7f9f03d447befbe6e967ae9d7c4f75eaf606bd673031ee9d",
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "Only two outer years because learned ensemble begins 2024. Learned ranking meta-model trained on prior-year OOF but evaluated on previously examined historical cohort. Fixed C and agreement formula research choices; no optimization on outer outcomes. No production changes, no prospective credit."
+  },
+  "decision": "Retain raw chosen joint probability rank; agreement and learned rank did not improve top-k accuracy, learned worsened proper scores. 81 eligible cards; thresholds sparse, not validated confidence guarantees. Preserve all forecasts. No promotion or prospective credit.",
+  "verification": "Successful job logs and artifact metadata verified; downstream must verify archive bytes and forecast hash.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

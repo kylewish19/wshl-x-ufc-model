@@ -1,0 +1,48 @@
+{
+  "schema": "WSHLX_PROVISIONAL_ROSTER_CHANGE_NOTICE_V1",
+  "observed_date": "2026-11-30",
+  "event_date": "2026-12-05",
+  "prior_roster": "research/lineups/ufcriyadh_2026-12-05_roster_observed_2026-11-25.json",
+  "status": "RECONCILIATION_REQUIRED_NOT_VERIFIED_LINEUP",
+  "changes": [
+    {
+      "fighters": [
+        "Anvarbek Daniyalbekov",
+        "Robert Bryczek"
+      ],
+      "division": "Middleweight",
+      "status": "REPORTED_ADDITION_PROMOTION_ANNOUNCEMENT_NOV27",
+      "sources": [
+        "https://staging-aws.sports.yahoo.com/mma/articles/ufc-saudi-arabia-gets-middleweight-164535634.html",
+        "https://www.si.com/fannation/mma/news/ufc-newcomer-booked-to-fight-on-less-than-2-weeks-notice-ufc-saudi-arabia"
+      ],
+      "next": "Verify official roster, identities and source coverage; write new dossier."
+    },
+    {
+      "fighters": [
+        "Serghei Spivac",
+        "Mario Pinto"
+      ],
+      "status": "REPORTED_REMOVAL_NOV30_PENDING_OFFICIAL_RECONCILIATION",
+      "sources": [
+        "https://www.si.com/fannation/mma/news/ufc-saudi-arabia-reportedly-loses-major-fight-less-than-a-week-out-from-event-",
+        "https://pop-mma.com/news/mario-pinto-vs-serghei-spivac-off-ufc-saudi-arabia-december-5/"
+      ],
+      "next": "Preserve prior research; do not include in final lineup until reconciled."
+    }
+  ],
+  "conflicts": [
+    "Direct UFC event page fetch returned HTTP 403; search index confirms event but does not establish complete roster.",
+    "MMA Fighting card page retains Spivac–Pinto and omits new bout; not synchronized with recent reporting."
+  ],
+  "source_urls": [
+    "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+    "https://www.mmafighting.com/fight-card/520048/ufc-saudi-arabia-adesanya-vs-magomedov"
+  ],
+  "provisional_first_fight_utc": "2026-12-05T15:00:00Z",
+  "earliest_lock_if_unchanged": "2026-12-02T15:00:00Z",
+  "lineup_attested": false,
+  "identity_verification_complete": false,
+  "actual_predictions": 0,
+  "odds_used": false
+}
