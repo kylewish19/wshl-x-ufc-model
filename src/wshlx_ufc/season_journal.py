@@ -7,7 +7,8 @@ import sqlite3
 import os
 from tempfile import TemporaryDirectory
 
-from .season_markets import (POLICY, TIMING, board, check, digest, encode, evidence, full_card,
+from .season_board import transcribe, check_evidence
+from .season_markets import (ROOT, POLICY, TIMING, board, check, digest, encode, evidence, full_card,
                              gate, market, policy_hash, probability, profit, selection, text,
                              utc, validate_stage)
 from .season_results import (OUTCOMES, breakdown, cash, diagnostics, grade, units, validate_result,
@@ -72,11 +73,16 @@ def _correction(entries, kind, field, data, prior, reason):
 
 class Season:
     """Every operation verifies history and commits one atomic transaction."""
-    def __init__(self, path, scope, *, expected_head=None):
+    def __init__(self, path, scope, *, expected_head=None, evidence_dir=None):
         self.path = Path(path).resolve()
         check(scope in ("FIXTURE", "LIVE"), "specify FIXTURE or LIVE")
         self.scope = scope
         self.expected_head = expected_head
+        self.evidence_dir = Path(evidence_dir).resolve() if evidence_dir is not None else None
+        if scope == "LIVE":
+            check(not self.path.is_relative_to(ROOT) and
+                  (self.evidence_dir is None or not self.evidence_dir.is_relative_to(ROOT)),
+                  "LIVE data must remain private")
         # No implicit creation on a typo when reopening a season.
         self.entries(expected_head)
 
@@ -86,6 +92,7 @@ class Season:
         if hypothetical_units is not None:
             units(hypothetical_units)
         path = Path(path)
+        check(scope != "LIVE" or not path.resolve().is_relative_to(ROOT), "private journal required")
         path.touch(mode=0o600, exist_ok=False)
         with closing(sqlite3.connect(path)) as db, db:
             db.executescript("""
@@ -110,6 +117,7 @@ class Season:
     def restore(cls, path, scope, archive, *, pinned_head):
         """Rebuild a private export into a NEW file only, against a separately retained head."""
         target = Path(path)
+        check(scope != "LIVE" or not target.resolve().is_relative_to(ROOT), "private journal required")
         check(not target.exists(), "destination exists")
         data = Path(archive).read_bytes()
         lines = data.splitlines(keepends=True)
@@ -147,6 +155,7 @@ class Season:
         return rows
 
     def export(self, path, pinned_head=None):
+        check(self.scope != "LIVE" or not Path(path).resolve().is_relative_to(ROOT), "private export required")
         rows = self.entries(pinned_head)
         with os.fdopen(os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), "wb") as out:
             for row in rows:
@@ -167,6 +176,17 @@ class Season:
             if prior:
                 check(prior["data"]["request_sha256"] == request_hash, "immutable command conflict")
                 return prior["sha256"]
+            if self.scope == "LIVE":
+                check(self.expected_head is not None, "pin the independently saved LIVE head")
+                if kind in ("CARD", "SNAPSHOT"):
+                    check("transcription" in request, "reviewed transcription required for LIVE")
+                    freeze = identity if kind == "CARD" else request["freeze"]
+                    derived = transcribe(_stages(rows)[freeze],request["transcription"],
+                                         request["at"],self.evidence_dir)
+                    check(encode(sorted(derived,key=encode)) == encode(request["quotes"]),
+                          "prices differ from retained transcription")
+                elif kind != "STAGE_A":
+                    check_evidence(request, self.evidence_dir)
             check(rows[1]["data"]["policy_sha256"] == policy_hash(), "policy drift")
             data = build(rows, request)
             return _append(db, rows, key, kind, dict(data, request_sha256=request_hash))
@@ -179,7 +199,8 @@ class Season:
             check(stage["scope"] == self.scope, "scope mismatch")
             if self.scope == "LIVE":
                 from .season_inputs import authenticate_panel
-                authenticate_panel(stage, proof)
+                review = authenticate_panel(stage, proof)
+                check_evidence([stage["inputs"],review], self.evidence_dir)
                 check(utc(stage["published_at_utc"]) <= datetime.now(timezone.utc)
                       < utc(stage["first_fight_utc"]), "late or future Stage A")
             old = _latest(rows, "STAGE_A", "event_id", stage["event_id"])
@@ -279,7 +300,7 @@ class Season:
                     if utc(quote["quoted_at_utc"]) <= utc(prev["data"]["at"]):
                         offered, _ = board(a, prev["data"]["quotes"], prev["data"]["at"])
                         check(offered.get((bout_id, encode(spec))) == offers.get((bout_id, encode(spec)))
-                              or (not _latest(rows, "SNAPSHOT", "freeze", freeze)
+                              or (self.scope == "FIXTURE" and not _latest(rows, "SNAPSHOT", "freeze", freeze)
                                   and (bout_id, encode(spec)) not in offered
                                   and not any(q["bout_id"] == bout_id and q["market_spec"] == spec
                                               for q in prev["data"]["quotes"])),

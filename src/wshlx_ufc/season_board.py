@@ -18,6 +18,21 @@ def evidence_file(root, sha):
     return path
 
 
+def check_evidence(request, root):
+    """Bind each manual review, result and slip to actual nonempty retained bytes."""
+    if isinstance(request, dict):
+        sha = request.get("source_sha256", request.get("sha") if "source" in request else None)
+        if "reference" in request and "observed_at_utc" in request:
+            sha = request["sha256"]
+        if sha is not None:
+            evidence_file(root, sha)
+        for item in request.values():
+            check_evidence(item, root)
+    elif isinstance(request, list):
+        for item in request:
+            check_evidence(item, root)
+
+
 def price(raw):
     if raw is None:
         return None
@@ -71,12 +86,15 @@ def transcribe(stage, capture, at, root):
           and isinstance(capture["outcomes"], list), "malformed transcription")
     for bid, reason in unavailable.items():
         check(bid in fights and text(reason), "unknown bout")
+    captures = {}
     for name, src in sources.items():
         text(name)
         check(set(src) == {"source_reference", "source_sha256", "quoted_at_utc", "verified"}
               and src["verified"] is True, "unconfirmed capture")
         text(src["source_reference"])
         evidence_file(root, src["source_sha256"])
+        check(captures.setdefault(src["source_sha256"], utc(src["quoted_at_utc"])) ==
+              utc(src["quoted_at_utc"]), "conflicting capture times for identical evidence")
         check(utc(stage["published_at_utc"]) <= utc(src["quoted_at_utc"]) <= utc(at),
               "stale capture")
     quotes, seen, used = [], set(), set()

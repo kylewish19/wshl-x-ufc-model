@@ -148,3 +148,37 @@ class Recovery(unittest.TestCase):
             self.s.issue(self.key,self.bout,OVER,LATER,model="extra",version="1",quote=quote(self.a,OVER))
         with self.assertRaises(ValueError):
             self.s.issue(self.key,self.bout,OVER,LATER,model="extra",version="1",quote={})
+
+    def test_duplicate_source_cannot_move_capture_time(self):
+        c = capture(self.a,self.root)
+        c["sources"]["file2"] = dict(c["sources"]["file1"],quoted_at_utc=AT)
+        c["outcomes"].append(dict(c["outcomes"][0],source="file2",american="+160"))
+        with self.assertRaisesRegex(ValueError,"conflicting capture"):
+            transcribe(self.a,c,AT,self.root)
+
+    def test_live_partition_cannot_bypass_evidence(self):
+        # Test only rejections using an empty private partition. No synthetic rows are admitted.
+        path = self.root/"no-picks"
+        live = Season.create(path,"LIVE",hypothetical_units="1")
+        head = live.entries()[-1]["sha256"]
+        with self.assertRaisesRegex(ValueError,"pin the independently"):
+            live.stage(self.a)
+        db = Season(path,"LIVE",expected_head=head,evidence_dir=self.root)
+        with self.assertRaisesRegex(ValueError,"scope"):
+            db.stage(self.a)
+        with self.assertRaisesRegex(ValueError,"transcription"):
+            db.card(self.key,[quote(self.a,OVER)],AT)
+        with self.assertRaisesRegex(ValueError,"missing or changed"):
+            db.result(self.key,self.bout,facts(),END,"unavailable",SHA)
+        with self.assertRaisesRegex(ValueError,"authenticated"):
+            db.stage(dict(self.a,scope="LIVE"))
+        self.assertEqual(db.report(head)["unique_issued"],0)
+
+    def test_duplicate_regional_profile_is_rejected(self):
+        from test_season_inputs import pack
+        from wshlx_ufc.season_inputs import lineup
+        a = pack()
+        for p in a["profiles"]:
+            p["regional_id"] = 999
+        with self.assertRaisesRegex(ValueError,"regional ID shared"):
+            lineup(a)

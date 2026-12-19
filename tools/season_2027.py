@@ -2,10 +2,11 @@
 import argparse
 from datetime import datetime, timezone
 import json
+import os
 from pathlib import Path
 
 from wshlx_ufc.season_journal import Season
-from wshlx_ufc.season_board import evidence_file, transcribe
+from wshlx_ufc.season_board import transcribe
 from wshlx_ufc.season_markets import check, shadow_input, ROOT
 from wshlx_ufc.season_inputs import verified_publication
 
@@ -23,21 +24,6 @@ def load(path):
     return json.loads(Path(path).read_bytes(), object_pairs_hook=strict)
 
 
-def check_evidence(request, root):
-    """Locally retained bytes for each live price, decision or grading source."""
-    if isinstance(request, dict):
-        sha = request.get("source_sha256", request.get("sha") if "source" in request else None)
-        if "reference" in request and "observed_at_utc" in request:
-            sha = request["sha256"]
-        if sha is not None:
-            evidence_file(root, sha)
-        for item in request.values():
-            check_evidence(item, root)
-    if isinstance(request, list):
-        for item in request:
-            check_evidence(item, root)
-
-
 def run(args):
     path, action, scope = args.db, args.action, args.scope
     if scope == "LIVE":
@@ -53,13 +39,12 @@ def run(args):
     elif action == "init":
         s = Season.create(path,scope,hypothetical_units=args.hypothetical_units)
     else:
-        s = Season(path,scope,expected_head=args.head)
+        s = Season(path,scope,expected_head=args.head,evidence_dir=args.evidence)
     entries = s.entries(args.head)
     result = None
     if action == "report":
         report = s.report(args.head)
         if args.output:
-            import os
             with os.fdopen(os.open(args.output, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), "w") as handle:
                 json.dump(report,handle,allow_nan=False,indent=2)
         else:
@@ -73,11 +58,6 @@ def run(args):
             archive = Path(cmd.pop("archive")).read_bytes()
             proof = dict(archive=archive,run=load(cmd.pop("run")),artifact=load(cmd.pop("artifact")))
             a = verified_publication(archive, proof["run"], proof["artifact"], datetime.now(timezone.utc))
-            check_evidence(a["inputs"], args.evidence)
-            from io import BytesIO
-            from zipfile import ZipFile
-            with ZipFile(BytesIO(archive)) as z:
-                check_evidence(json.loads(z.read("stage_a_final_selection.json"))["review"], args.evidence)
             result = s.stage(a,proof=proof,**cmd)
         else:
             receipt = load(ROOT/"reports/model_health/2026-12-18_STAGE_A_SHADOW_SMOKE_VERIFIED.json")
@@ -90,8 +70,6 @@ def run(args):
             stage = next(e["data"]["stage"] for e in entries if e["kind"] == "STAGE_A"
                          and e["data"]["freeze"] == cmd["freeze"])
             cmd["quotes"] = transcribe(stage, cmd["transcription"], cmd["at"], args.evidence)
-        elif scope == "LIVE":
-            check_evidence(cmd,args.evidence)
         result = getattr(s,action)(**cmd)
     rows = s.entries()
     return dict(scope=scope, action=action, result=result, appended=len(rows)-len(entries),

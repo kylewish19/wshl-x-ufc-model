@@ -16,7 +16,8 @@ from prepare_2027_sources import attach_profiles, verified_tables
 from refit_reference_identity_corrected import rebuild
 from refit_ufc335_research_heads import load as training_snapshot
 from run_refreshed_three_view_card import batch_historical
-from season_2027 import load, check_evidence
+from season_2027 import load
+from wshlx_ufc.season_board import check_evidence
 from smoke_legacy_stage_a_refreshed_history import ARTIFACTS, infer_row, models
 from wshlx_ufc.nonperformance import activity_dates_from_raw
 from wshlx_ufc.season_inputs import lineup, provenance, normalize_panel

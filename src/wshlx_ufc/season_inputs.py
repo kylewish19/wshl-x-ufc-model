@@ -52,7 +52,7 @@ def lineup(data):
     check(isinstance(history["files"], dict) and history["files"], "source manifest")
     for value in history["files"].values():
         fingerprint(value)
-    aliases, profiles = {}, {}
+    aliases, profiles, regionals = {}, {}, set()
     for p in data["profiles"]:
         check(set(p) == {"profile_id", "name", "aliases", "height", "reach", "dob", "stance",
                          "source", "prior_ufc_bouts", "regional_id"}, "profile fields")
@@ -62,6 +62,9 @@ def lineup(data):
         check(type(p["prior_ufc_bouts"]) is int and p["prior_ufc_bouts"] >= 0, "UFC count")
         check(p["regional_id"] is None or type(p["regional_id"]) is int and p["regional_id"] > 0,
               "regional ID")
+        if p["regional_id"] is not None:
+            check(p["regional_id"] not in regionals, "regional ID shared by different profiles")
+            regionals.add(p["regional_id"])
         check(isinstance(p["aliases"], list), "registered aliases required")
         for name in [p["name"], *p["aliases"]]:
             key = text(name).casefold()
@@ -144,6 +147,8 @@ def normalize_panel(raw_bytes, stage_bytes, inputs, published_at_utc, *, fixture
 
 def verified_publication(blob, run, artifact, now):
     """Check the exact remote archive supplied by the operator, never local timestamps."""
+    check(type(run["id"]) is int and run["id"] > 0 and type(artifact["id"]) is int and artifact["id"] > 0
+          and re.fullmatch(r"[0-9a-f]{40}",text(run["head_sha"])), "invalid publication identity")
     check(run["repository"]["full_name"] == REPO and run["head_branch"] == BRANCH
           and run["status"] == "completed" and run["conclusion"] == "success"
           and run["run_attempt"] == 1 and run["event"] == "push"
@@ -181,3 +186,4 @@ def authenticate_panel(a, proof):
         lock = json.loads(z.read("stage_a_final_selection.json"))
     check(raw.get("schema") == "WSHLX_MANUAL_NATIVE_2027_V1"
           and lock.get("schema") == "WSHLX_MANUAL_STAGE_A_2027_V1", "unregistered live archive")
+    return lock["review"]
