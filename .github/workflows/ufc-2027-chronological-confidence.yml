@@ -1,0 +1,45 @@
+name: UFC 2027 chronological confidence selection V1
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-chronological-confidence.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 49641fe9f670eafed76f281d9676a4b81bf654ed
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable ensemble and timing archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get ensemble 17181833688 66ea68d4a3c2e47ebe2a3a261c49fcec37f2d7e61176960d4b247d224a43d557
+      - run: python tools/benchmark_offseason_chronological_confidence.py --ensemble /tmp/ensemble --output /tmp/confidence
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-chronological-confidence-v1
+          path: /tmp/confidence/
+          if-no-files-found: error
+          retention-days: 90
