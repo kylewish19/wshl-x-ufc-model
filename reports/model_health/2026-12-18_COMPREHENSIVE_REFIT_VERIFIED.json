@@ -1,0 +1,139 @@
+{
+  "schema": "WSHLX_2027_ISOLATED_REFIT_VERIFIED_V1",
+  "date": "2026-12-18",
+  "run_id": 50424669521,
+  "job_id": 155583178608,
+  "artifacts": [
+    {
+      "id": 17282987287,
+      "name": "offseason-comprehensive-refit-v1",
+      "size_in_bytes": 1849041,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282987287",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282987287/zip",
+      "expired": false,
+      "created_at": "2026-12-19T01:23:44Z",
+      "expires_at": "2027-03-19T01:21:37Z",
+      "updated_at": "2026-12-19T01:23:44Z",
+      "digest": "sha256:3bbacfac2f4516837ff7a7667a2810a5d9c50d5200441bc13267cd1884f86a2d",
+      "workflow_run": {
+        "id": 50424669521,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "539394950dbd1a4e4633e06ec437e4f6a2d59f80"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_2027_ISOLATED_REFIT_RESULT_V1",
+    "history_through": "2026-12-12",
+    "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "matrix_sha256": "341d8fc4cedd5967f40b38115f46e1430214a5e5f71908b82b9e317f0f037893",
+    "rate_training_sha256": "bdbeccc0809d68ecac078aa614042e36464d98e83639b93a6e4851bc8e3d9945",
+    "plan_sha256": "aaeb314c3bfd9fd460acc8d61fce33946bcec76063919c43fc44031e2c2c1b2d",
+    "training": {
+      "v1": {
+        "fights": 8598,
+        "features": 158,
+        "kind": "factorized"
+      },
+      "expanded_tuned": {
+        "fights": 8598,
+        "features": 1037,
+        "kind": "factorized"
+      },
+      "narrow_1037": {
+        "fights": 8598,
+        "features": 1037,
+        "kind": "factorized"
+      },
+      "factorized_1144": {
+        "fights": 8598,
+        "features": 1144,
+        "kind": "factorized"
+      },
+      "direct_1144": {
+        "fights": 8598,
+        "features": 1144,
+        "kind": "direct"
+      },
+      "elastic_1144": {
+        "fights": 8598,
+        "features": 1144,
+        "kind": "factorized"
+      },
+      "boost_158": {
+        "fights": 8598,
+        "features": 158,
+        "kind": "boost"
+      },
+      "boost_1144": {
+        "fights": 8598,
+        "features": 1144,
+        "kind": "boost"
+      },
+      "hier_finish_first": {
+        "fights": 8598,
+        "features": 1144,
+        "kind": "hier"
+      },
+      "hier_submission_first": {
+        "fights": 8598,
+        "features": 1144,
+        "kind": "hier"
+      },
+      "compact_control": {
+        "fights": 2518,
+        "features": 158,
+        "kind": "factorized"
+      },
+      "compact_regional": {
+        "fights": 2518,
+        "features": 190,
+        "kind": "factorized"
+      },
+      "timing_3": {
+        "fights": 7746,
+        "features": 158,
+        "kind": "duration"
+      },
+      "timing_5": {
+        "fights": 782,
+        "features": 158,
+        "kind": "duration"
+      }
+    },
+    "conditional_rate_tables": 57,
+    "encoder_2026_replay": true,
+    "smoke_fights": 12,
+    "regional_smoke_fights": 4,
+    "serialization_replay": true,
+    "mirror_invariance": true,
+    "coherence_passed": true,
+    "files": {
+      "heads.joblib": "c6f0957658df1d63b5c6ee1ec8dcc3fe2c484fe2b3aafaaa0d2037d514fbab5b",
+      "feature_schema.json": "84b1388b4105c9c988cabdd6eaae2075d5ef6b088e014f3cea0cd2d50d8b943c",
+      "rate_tables.json": "0dec7d7b42093348e75aa8641b34e5b8ee3a49758b8004f37fdc670d2565fbfa",
+      "fit_plan.json": "aaeb314c3bfd9fd460acc8d61fce33946bcec76063919c43fc44031e2c2c1b2d"
+    },
+    "versions": {
+      "python": "3.11.18",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "sklearn": "1.9.1",
+      "scipy": "1.17.1",
+      "joblib": "1.6.0"
+    },
+    "model_fit": true,
+    "stage_a_ready": false,
+    "stage_b_ready": false,
+    "real_card_predictions": 0,
+    "prospective_credit": 0,
+    "production_migrated": false,
+    "limits": "Historical feature input smoke tests only, not accuracy or prospective validation. Future as-of feature assembly, exact identities, regional source update, Stage A and B integration remain unverified. No operational promotion."
+  },
+  "decision": "Accept isolated fitted research heads and frozen rate tables. Serialization, mirrored predictions and encoder replay verified. Future feature assembly remains unverified; no operational promotion or prospective credit.",
+  "verification": "Successful job logs and artifact metadata verified; consuming workflow must verify archive and file hashes.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
