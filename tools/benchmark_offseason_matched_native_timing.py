@@ -23,16 +23,14 @@ def main():
     import hashlib
     raw=path.read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==reg["native_git_blob"]
     native=csv(path);native=native[native.date.dt.year>=2023].copy()
-    native["lo"]=np.minimum(native.a.to_numpy(str),native.b.to_numpy(str))
-    native["hi"]=np.maximum(native.a.to_numpy(str),native.b.to_numpy(str))
+    native[["lo","hi"]]=pd.DataFrame([sorted((str(a),str(b))) for a,b in zip(native.a,native.b)],index=native.index)
     native["scheduled_rounds"]=np.where(native.five_round==1,5,3)
     native["market"]=native.market.str.replace(r"_YES$","",regex=True)
     keys=["date","event","lo","hi","scheduled_rounds","market"]
     assert not native.duplicated(keys).any()
     f=csv(a.timing/"forecasts.csv");f=f[f.arm=="compact_timing"].copy()
     assert len(f)==manifest["n"] and not f.fight_id.duplicated().any()
-    f["lo"]=np.minimum(f.fighter.to_numpy(str),f.opponent.to_numpy(str))
-    f["hi"]=np.maximum(f.fighter.to_numpy(str),f.opponent.to_numpy(str))
+    f[["lo","hi"]]=pd.DataFrame([sorted((str(a),str(b))) for a,b in zip(f.fighter,f.opponent)],index=f.index)
     markets=csv(a.timing/"market_forecasts.csv")
     p=markets.pivot(index=["fight_id","date","event","scheduled_rounds","market","family"],columns="arm",values="conditional_yes").reset_index()
     truth=markets[markets.arm=="compact_timing"][["fight_id","market","actual"]]
