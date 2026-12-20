@@ -1,0 +1,35 @@
+{
+  "schema": "WSHLX_CAUSE_SPECIFIC_FINISH_HAZARD_PROTOCOL_V1",
+  "registered_date": "2026-12-20",
+  "status": "retrospective screen only, registered and pushed before any fit",
+  "direction": "Handoff section 9 item 4; research/config/2027_comprehensive_model_direction_v1.json (analytical probabilities, no Monte Carlo).",
+  "hypothesis": "A discrete-time cause-specific hazard (own KO, own SUB, opponent KO, opponent SUB, early decision per half-round) shares information across rounds and formats, so it may forecast fight duration and the FanDuel-style timing markets (GTD, round totals, round starts) at least as well as the direct 16-state compact timing head, while also producing one coherent side x method x time distribution with no GTD > DEC conflicts.",
+  "comparator": {
+    "arm": "compact_timing (158 inputs) from reports/model_health/2026-12-18_COMPREHENSIVE_TIMING_VERIFIED.json",
+    "archive_id": 17183638300,
+    "archive_sha256": "8bccc2eacf248483830156726018410b39c57e505f597963878fd5c83060d1b2",
+    "cohort": "Identical 2,022 eligible fights 2023-2026 (strict standard 3/5 x 5-minute, valid elapsed time). Archived forecasts are used as-is; labels joined and asserted equal."
+  },
+  "inputs": "The same 158 compact inputs (equal to V1 static_columns) from feature matrix archive 17180650448, features sha256 4a95260040fda74e1793c4e0ae171fa5d63a270f0069eda42540166740f4079d. Timing labels from timing_labels.csv in the comparator archive. No odds, no conditional rates, no regional data.",
+  "model": {
+    "periods": "Two bins per round: first half elapsed 1-150 s, second half 151-300 s (elapsed-based round as in the comparator). A fight contributes one row per bin at risk through its ending bin; GTD fights contribute all 2R bins with no event.",
+    "classes": "none, own_KO, own_SUB, opp_KO, opp_SUB, early_DEC, from the row fighter's perspective. Both mirrored perspectives are training rows.",
+    "covariates": "158 inputs plus period design: round 1-5 indicators, second-half indicator, final scheduled round indicator, five-round format indicator. Covariate effects are cause-specific and constant over time (multinomial logistic, one coefficient vector per cause).",
+    "fit": "Pooled 3R and 5R. L2 multinomial logistic, median imputation with missing indicators, scaling, all fit on training rows only (existing fit_c helper). C chosen per outer year from grid [0.0001, 0.001, 0.01, 0.1] by 16-state log loss on the prior year after fitting on years before it, the same inner design as the comparator; refit on all earlier years. Seed 23, single thread.",
+    "midpoint": "Exactly 150 s is a separate comparator state (push for x.5 totals). Split each first-half-bin event probability into before-half and exactly-half by the training share of first-half-bin finishes that ended at exactly 150 s (pooled, +0.5/+1 pseudocounts). Disclosed modelling assumption, not sportsbook settlement.",
+    "decision_side": "P(row fighter wins | went the distance or early decision): separate L2 logistic (C 0.2, 158 inputs) on training fights that ended by decision. Used only for the secondary six-state outputs.",
+    "mirroring": "Forecast both perspectives and average after mapping the opponent perspective onto the same sides. Assert both orientations give identical averaged outputs.",
+    "outputs": "16 comparator duration states; GTD, totals and round-start markets through the comparator's own market_specs and summarize code; six-state joint (A/B x KO/SUB/DEC) for secondary reporting. Analytical; no simulation."
+  },
+  "leakage_and_validity": [
+    "Training rows strictly before 1 January of the outer year; inner fit strictly before the inner year.",
+    "Probability simplex, monotone survival, label equality with comparator, mirror invariance.",
+    "Coherence: count of forecasts with GTD probability greater than total DEC probability must be 0."
+  ],
+  "primary_metrics": "16-state log loss and Brier; GTD, totals and round-start accuracy, log loss and Brier; end-round-or-GTD accuracy; 3R/5R and yearly. Paired event bootstrap stratified by year, 2000 draws, seed 20271215, for state log loss difference and pooled timing binary hits.",
+  "advance_rule": "Advance as a shadow timing challenger only if 16-state log loss improves with the paired 95% interval entirely below zero AND GTD, totals and round-start log loss are each nonworse AND pooled timing binary accuracy is not more than 0.5 pp below the comparator. Otherwise reject. Advancement is not promotion; the 300-fight prospective rule still applies.",
+  "secondary": "Report six-state exact winner+method, winner, DC, joint log loss and SUB/KO/DEC exact hits for the hazard, beside a V1-158 factorized winner/method baseline refit on the same folds and cohort. Diagnostic only; cannot advance anything.",
+  "limits": "Repeatedly examined 2023-26 outer years; small regularization grid; exact-150 split assumption; elapsed-boundary conventions differ from FanDuel settlement; correlated timing markets; no odds, units or prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}
