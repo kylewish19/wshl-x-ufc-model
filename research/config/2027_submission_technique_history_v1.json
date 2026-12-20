@@ -1,0 +1,52 @@
+{
+  "schema": "WSHLX_SUBMISSION_TECHNIQUE_HISTORY_PROTOCOL_V1",
+  "registered_date": "2026-12-20",
+  "status": "retrospective screen only, registered before any fit",
+  "motivation": "reports/model_health/2026-12-20_SUB_DISCRIMINATION_AUDIT_VERIFIED.json: SUB conditional AUC ~0.72 across all 14 archived arms and calibrated (0.175 predicted vs 0.176 observed), so decision rules cannot add SUB hits. Test whether new pre-fight information separates submissions better.",
+  "hypothesis": "The technique and position of each fighter's prior UFC submission wins and losses (back, front headlock, top control, bottom guard, leg locks) carry information about submission outcomes beyond the submission counts, rates and residuals already in the 1,144-input library.",
+  "novelty_check": "ufc_fight_results.DETAILS is read by no feature builder in src/ or tools/ (only tools/gather_ufcvegas123_full_stats.py copies it). No sth_ input exists in the refit feature_schema.json. Stance is already present as stance_matchup. REFEREE excluded: assignment is not reliably known before the Stage A freeze.",
+  "dataset": {
+    "archive_id": 16932507896,
+    "manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "feature_matrix_archive_id": 17180650448,
+    "features_sha256": "4a95260040fda74e1793c4e0ae171fa5d63a270f0069eda42540166740f4079d",
+    "labels_sha256": "bf33a26f4bb2950c57092ddd786037b1ee9fc368fdde2d44c588ce0985429ca1",
+    "ensemble_archive_id": 17181833688,
+    "ensemble_forecasts_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e"
+  },
+  "families": {
+    "rule": "METHOD starting 'Submission'; lowercase DETAILS; first matching family in this order; otherwise 'other' (not a feature).",
+    "order": ["leg", "back", "bottom", "front", "top"],
+    "patterns": {
+      "leg": "heel hook|kneebar|knee bar|toe hold|ankle lock|calf slicer|leg lock|achilles|banana split",
+      "back": "rear naked|back",
+      "bottom": "bottom guard|omoplata|gogoplata|triangle choke|triangle armbar|rubber guard",
+      "front": "guillotine|d'arce|darce|anaconda|peruvian|necktie|front",
+      "top": "arm triangle|kimura|americana|north|von flue|mount|side control|half guard|scarf|crucifix|keylock|ezekiel"
+    }
+  },
+  "features": {
+    "history": "All dated UFC results in the registered dataset from 1993 onward. Strict prior day: only events with date earlier than the bout date. Rows without an event date are excluded and counted. Decisive prior = W or L outcome.",
+    "per_family": "sth_win_F = prior SUB wins in F / (prior decisive + 2); sth_loss_F = prior SUB losses in F / (prior decisive + 2); opponent mirrors sth_opp_win_F, sth_opp_loss_F. F in leg, back, bottom, front, top.",
+    "matchup": "sth_match_off = sum_F sth_win_F * sth_opp_loss_F; sth_match_def = sum_F sth_opp_win_F * sth_loss_F.",
+    "count": 22,
+    "missing": "No history gives 0, never imputed from future."
+  },
+  "primary_screen": {
+    "design": "Mirror tools/benchmark_offseason_grappling_count_ablation.py. Fights 2001+ with KO_TKO/SUB/DEC labels. Outer years 2022-2026; train strictly before 1 January of the outer year. One shared winner model on the 158 V1 static inputs (fit helper, C 0.2). Method heads on winner rows only, same helper and C 0.2 in both arms. No tuning.",
+    "arms": {"v1_base": "158 V1 static inputs", "v1_plus_sth": "158 V1 + 22 sth inputs"},
+    "metrics": "Registered 8 checks (exact gain >=1pp, paired lower bound >0, joint log loss and Brier nonworse, winner loss <=1pp, winner log loss delta <=0.005, exact SUB recall loss <=1pp, DC loss <=1pp). Also conditional method log loss given the actual winner, conditional SUB AUC, KO/SUB/DEC exact hits, yearly and 3R/5R breakdown. Paired event bootstrap stratified by year, 2000 draws, seed 20271215.",
+    "advance_rule": "Advance to a full-library (1,144-input) comparison only if conditional method log loss improves with the paired 95% interval entirely below zero AND SUB exact hits do not fall AND joint log loss and Brier are nonworse. Exact-gain gates are reported but a 1pp exact gain is not expected from one block on a 158-input base. Advancement is not promotion."
+  },
+  "secondary_comparability": {
+    "design": "Offsets on archived learned_separate OOF, 2025 and 2026 outer years, trained on prior archived rows from 2024, realized winner conditional method, as in 2027_conditional_matchup_residual_v1 mechanics: standardized sth inputs (RMS from training winners, floor 1e-6, clip 4), no intercept, linear offsets on log odds vs DEC, penalty 50 * sum of squared coefficients, L-BFGS-B. Arms: unchanged, sth_sub (SUB offset only), sth_both.",
+    "use": "Diagnostic comparison with previously rejected studies on the same 1,051 fights. Cannot advance anything by itself."
+  },
+  "leakage_tests": [
+    "Truncation: for 60 sampled bout dates, features from history truncated to earlier dates equal full-history features.",
+    "Target scramble: permuting DETAILS and outcomes of every fight on the bout's own date leaves that date's features unchanged.",
+    "Fighter reversal: A-side features equal B-side opponent features."
+  ],
+  "production_changes": false,
+  "prospective_credit": 0
+}
