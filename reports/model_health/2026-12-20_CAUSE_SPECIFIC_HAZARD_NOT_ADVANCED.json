@@ -1,0 +1,318 @@
+{
+ "schema": "WSHLX_CAUSE_SPECIFIC_HAZARD_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "registration": {
+  "config": "research/config/2027_cause_specific_finish_hazard_v1.json",
+  "config_sha256": "f536a0b3845a99fb18f910d7ef4bd3288d30f7a9e68d49ad7d2a1f1bf788255d",
+  "registered_commit": "f2e432042f7e17b30167181b51c30d6a4726fb1e (pushed 2026-12-20 18:12 -05:00, before any fit)"
+ },
+ "executor": "Claude, local pinned environment (Python 3.11.18, numpy 2.4.6, pandas 3.1.2, scikit-learn 1.9.1, scipy 1.17.1), single thread. Not a GitHub Actions run.",
+ "tool": "tools/benchmark_2027_cause_specific_hazard.py",
+ "tool_sha256": "5533352b839a7bd5f6517c5d77f999362fc2b2a5aefffac9a588c6018664be8a",
+ "inputs": {
+  "timing_archive": 17183638300,
+  "timing_archive_sha256": "8bccc2eacf248483830156726018410b39c57e505f597963878fd5c83060d1b2",
+  "matrix_archive": 17180650448,
+  "refit_archive": 17282987287
+ },
+ "outputs": {
+  "hazard_states.csv": "1ce5a684db2b2b4c36428d090f52aead309fa4a61d16f97e8dc6f8a0112c76b9",
+  "hazard_six_state.csv": "cdbbcff5aa34ec242df2ea88be47b496e6e0cd3e2c8e3431233401fcf18783f1",
+  "manifest_sha256": "46f7ce0c5699becb7e90ef5585646dc7e9e3d8420431a99c91e6ea0bab41e140",
+  "repeat_run_identical": true
+ },
+ "process_note": "First launch stopped before any fit on a column-name clash (scheduled_rounds present in both inputs and timing labels). Fixed by renaming the label copy and asserting equality with the input. No model, feature or metric change.",
+ "reproduces": "Compact comparator scored through the archived summarize code reproduces the receipt: GTD 1216, totals 4649, round start 3007, end round 1015, state log loss 1.5600 on 2,022 fights.",
+ "folds": {
+  "2023": {
+   "C": 0.0001,
+   "inner_losses": {
+    "0.0001": 1.6295144351540047,
+    "0.001": 1.633631667908154,
+    "0.01": 1.6331912634960772,
+    "0.1": 1.6319366401467954
+   },
+   "train_fights": 6506,
+   "person_periods": 58388,
+   "test": 497,
+   "tau": 0.010267579340385812,
+   "decision_train_fights": 3055
+  },
+  "2024": {
+   "C": 0.01,
+   "inner_losses": {
+    "0.0001": 1.570217509391228,
+    "0.001": 1.5602578940402734,
+    "0.01": 1.5594688130045349,
+    "0.1": 1.560680257591359
+   },
+   "train_fights": 7003,
+   "person_periods": 62944,
+   "test": 505,
+   "tau": 0.00958744915746659,
+   "decision_train_fights": 3295
+  },
+  "2025": {
+   "C": 0.001,
+   "inner_losses": {
+    "0.0001": 1.462978504024488,
+    "0.001": 1.4606498797917433,
+    "0.01": 1.4623862857413952,
+    "0.1": 1.4654754321933745
+   },
+   "train_fights": 7508,
+   "person_periods": 67942,
+   "test": 511,
+   "tau": 0.009036144578313253,
+   "decision_train_fights": 3574
+  },
+  "2026": {
+   "C": 0.01,
+   "inner_losses": {
+    "0.0001": 1.5422376052439117,
+    "0.001": 1.528735120919005,
+    "0.01": 1.5279636274360242,
+    "0.1": 1.5299352166934232
+   },
+   "train_fights": 8019,
+   "person_periods": 72612,
+   "test": 509,
+   "tau": 0.010046367851622875,
+   "decision_train_fights": 3827
+  }
+ },
+ "coherence": {
+  "gtd_greater_than_dec": 0
+ },
+ "primary_summary": {
+  "hazard": {
+   "state_logloss": 1.554565557113443,
+   "state_brier": 0.6905895835148639,
+   "end_round_or_gtd": 1029,
+   "families": {
+    "GTD": {
+     "hits": 1231,
+     "n": 2022,
+     "accuracy": 0.6088031651829872,
+     "logloss": 0.6610357630606154,
+     "brier": 0.23426176327398923
+    },
+    "round_start": {
+     "hits": 3013,
+     "n": 4448,
+     "accuracy": 0.6773830935251799,
+     "logloss": 0.5989205812285701,
+     "brier": 0.2061530069386195
+    },
+    "totals": {
+     "hits": 4661,
+     "n": 6466,
+     "accuracy": 0.7208475100525827,
+     "logloss": 0.5373972755125874,
+     "brier": 0.18116998806805545
+    }
+   }
+  },
+  "compact": {
+   "state_logloss": 1.5600215886942257,
+   "state_brier": 0.6937893322404574,
+   "end_round_or_gtd": 1015,
+   "families": {
+    "GTD": {
+     "hits": 1216,
+     "n": 2022,
+     "accuracy": 0.6013847675568744,
+     "logloss": 0.663869284173792,
+     "brier": 0.2357795974528684
+    },
+    "round_start": {
+     "hits": 3007,
+     "n": 4448,
+     "accuracy": 0.6760341726618705,
+     "logloss": 0.6014794070154716,
+     "brier": 0.2072946841848289
+    },
+    "totals": {
+     "hits": 4649,
+     "n": 6466,
+     "accuracy": 0.7189916486235695,
+     "logloss": 0.5393828728831827,
+     "brier": 0.1820578596295922
+    }
+   }
+  },
+  "state_logloss_delta": -0.005456031580782783,
+  "state_logloss_delta_ci": [
+   -0.014525942372897815,
+   0.0032156908165226683
+  ],
+  "binary_markets": 12936,
+  "binary_accuracy": {
+   "hazard": 0.6883889919604206,
+   "compact": 0.6858379715522572
+  },
+  "binary_hit_delta_ci": [
+   -0.0027946141441195053,
+   0.008066517822087236
+  ],
+  "family_logloss_nonworse": {
+   "GTD": true,
+   "totals": true,
+   "round_start": true
+  },
+  "advance": false
+ },
+ "by_format": {
+  "3": {
+   "hazard": {
+    "n": 1820,
+    "state_logloss": 1.5264846706366897,
+    "end": 930,
+    "families": {
+     "GTD": {
+      "hits": 1104,
+      "n": 1820,
+      "accuracy": 0.6065934065934065,
+      "logloss": 0.6657521567227083,
+      "brier": 0.23628248009138722
+     },
+     "round_start": {
+      "hits": 2436,
+      "n": 3640,
+      "accuracy": 0.6692307692307692,
+      "logloss": 0.6074294946990129,
+      "brier": 0.2097098757399806
+     },
+     "totals": {
+      "hits": 3918,
+      "n": 5456,
+      "accuracy": 0.718108504398827,
+      "logloss": 0.5401388656256765,
+      "brier": 0.18227451650658322
+     }
+    }
+   },
+   "compact": {
+    "n": 1820,
+    "state_logloss": 1.531069700275673,
+    "end": 920,
+    "families": {
+     "GTD": {
+      "hits": 1091,
+      "n": 1820,
+      "accuracy": 0.5994505494505494,
+      "logloss": 0.6672549133886062,
+      "brier": 0.23734425363179676
+     },
+     "round_start": {
+      "hits": 2434,
+      "n": 3640,
+      "accuracy": 0.6686813186813186,
+      "logloss": 0.6077955897508757,
+      "brier": 0.2100600853801374
+     },
+     "totals": {
+      "hits": 3908,
+      "n": 5456,
+      "accuracy": 0.716275659824047,
+      "logloss": 0.5403941925479252,
+      "brier": 0.1825305713257342
+     }
+    }
+   }
+  },
+  "5": {
+   "hazard": {
+    "n": 202,
+    "state_logloss": 1.8075715639831982,
+    "end": 99,
+    "families": {
+     "GTD": {
+      "hits": 127,
+      "n": 202,
+      "accuracy": 0.6287128712871287,
+      "logloss": 0.6185415231348309,
+      "brier": 0.21605530482020502
+     },
+     "round_start": {
+      "hits": 577,
+      "n": 808,
+      "accuracy": 0.7141089108910891,
+      "logloss": 0.5605883472775653,
+      "brier": 0.1901294890711016
+     },
+     "totals": {
+      "hits": 743,
+      "n": 1010,
+      "accuracy": 0.7356435643564356,
+      "logloss": 0.5225872600105931,
+      "brier": 0.17520334731497864
+     }
+    }
+   },
+   "compact": {
+    "n": 202,
+    "state_logloss": 1.8208752368217824,
+    "end": 95,
+    "families": {
+     "GTD": {
+      "hits": 125,
+      "n": 202,
+      "accuracy": 0.6188118811881188,
+      "logloss": 0.6333651001591304,
+      "brier": 0.22168220019717694
+     },
+     "round_start": {
+      "hits": 573,
+      "n": 808,
+      "accuracy": 0.7091584158415841,
+      "logloss": 0.5730253164747906,
+      "brier": 0.19483668870101337
+     },
+     "totals": {
+      "hits": 741,
+      "n": 1010,
+      "accuracy": 0.7336633663366336,
+      "logloss": 0.5339197440803759,
+      "brier": 0.17950428040766106
+     }
+    }
+   }
+  }
+ },
+ "secondary_six_state": {
+  "hazard": {
+   "exact": 700,
+   "winner": 1263,
+   "dc": 1074,
+   "logloss": 1.6065821468951147,
+   "brier": 0.7690281720393374,
+   "sub": 21,
+   "ko": 166,
+   "dec": 513
+  },
+  "v1_factorized": {
+   "exact": 697,
+   "winner": 1284,
+   "dc": 1085,
+   "logloss": 1.616041713256922,
+   "brier": 0.7704709683258514,
+   "sub": 34,
+   "ko": 201,
+   "dec": 462
+  },
+  "exact_delta_ci": [
+   -0.011966967742971388,
+   0.015438824502488796
+  ]
+ },
+ "decision": "NOT ADVANCED under the registered rule. The hazard was better than compact timing on every primary timing metric (state log loss 1.5546 vs 1.5600, Brier 0.6906 vs 0.6938, GTD 1231 vs 1216, totals 4661 vs 4649, round start 3013 vs 3007, end round 1029 vs 1015 of 2,022; all three family log losses lower) with 0 GTD>DEC conflicts, but the paired 95% interval for state log loss (-0.0145 to +0.0032) includes zero, so the registered advance condition is not met. Recorded as positive but inconclusive. Do not retune or re-screen on 2023-26 to rescue it. Operational timing views unchanged.",
+ "observations": [
+  "Largest gains in 5-round fights (202): state log loss 1.8076 vs 1.8209; GTD, totals and round-start log loss 0.6185/0.5226/0.5606 vs 0.6334/0.5339/0.5730, consistent with pooling across rounds and formats helping sparse five-round data.",
+  "Secondary six-state (diagnostic only): exact 700 vs 697 and joint log loss 1.6066 vs 1.6160 for V1 factorized, but winner 1263 vs 1284 and SUB 21 vs 34. The hazard is a timing model; its implied winner is weaker and should not replace the winner layer."
+ ],
+ "next": "Registering a combined design is the natural follow-up only with new evaluation data: keep the existing winner and method layers and use hazard timing conditional on them (the method-anchor coherence idea), evaluated prospectively in 2027 as a shadow column, not re-screened on 2023-26.",
+ "production_changes": false,
+ "prospective_credit": 0
+}
