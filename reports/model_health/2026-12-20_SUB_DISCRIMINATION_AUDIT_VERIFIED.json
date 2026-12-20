@@ -1,0 +1,3537 @@
+{
+ "schema": "WSHLX_SUB_DISCRIMINATION_AUDIT_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "parent_commit": "752494dd2620841b68a676378fc364bedc8f4153",
+ "executor": "Claude, local run in pinned environment (Python 3.11.18, numpy 2.4.6, pandas 3.1.2, scikit-learn 1.9.1, scipy 1.17.1). Not a GitHub Actions run; no run_id.",
+ "pre_checks": {
+  "branch_head_verified": "752494dd2620841b68a676378fc364bedc8f4153",
+  "regression_suite_at_head": {
+   "passed": 582,
+   "skipped": 1,
+   "failed": 0,
+   "subtests": 16,
+   "skip": "tests/test_ufc_updated_method_panel.py:33 dedicated integration job supplies pinned external DB",
+   "note": "Independent local reproduction of reports/model_health/2026-12-19_SEASON_READINESS_VERIFIED.json counts. Two extra DeprecationWarnings from tools/rebuild_v027.py escape sequences under local collection; no failures."
+  },
+  "recovery_package_sha256": "5e70f76fe02e7c98624ef884bbb57d30ff4cfe478dee071bb898eeb6adf6d1ec",
+  "recovery_manifest_sha256": "7dc574228929dcbf853eef735ad3d570af67d6ff46279ed44c794b4f53db51ee",
+  "recovery_sha256sums_all_ok": true,
+  "live_journal": {
+   "file_sha256": "0d72d87a045440534a182bca84a9e312d34be39126afd64f78e375aab46509e3",
+   "entries": 2,
+   "head": "afa43d4b3316529aae3653bb395ce399c99e5cdf2a71a3b9293ee2d52d0f9e29",
+   "scope": "LIVE",
+   "policy_sha256_matches_repo": true,
+   "picks": 0,
+   "tickets": 0,
+   "note": "Opened read-only copy with season_journal.Season; chain verified. Private file not committed."
+  }
+ },
+ "inputs": {
+  "ensemble_archive_id": 17181833688,
+  "ensemble_archive_sha256": "66ea68d4a3c2e47ebe2a3a261c49fcec37f2d7e61176960d4b247d224a43d557",
+  "forecasts_csv_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e",
+  "receipt": "reports/model_health/2026-12-17_CHRONOLOGICAL_ENSEMBLE_VERIFIED.json"
+ },
+ "tool": "tools/audit_2027_sub_discrimination.py",
+ "tool_sha256": "5af6646d2d8f067328aaae16c0ebf0a141764ee44be0816a1c3d4f391856c223",
+ "report_sha256": "95eba1e3cc4f7dd53259d07941a94fdf40b6286b2868f1c16056e17d1e02eaa8",
+ "reproduces": "learned_separate 2025-26: 125 SUB with winner correct, SUB ranked last 70, chosen 16 (matches method_rank_diagnostic in 2026-12-19_SEASON_READINESS_VERIFIED.json)",
+ "findings": [
+  "SUB conditional ranking is about as good as KO: AUC 0.69-0.74 across all 14 arms (learned_separate 0.717 SUB vs 0.723 KO on 2024-26). Architecture choice moves SUB AUC by ~0.04 at most.",
+  "SUB probabilities are calibrated: learned_separate mean predicted 0.175 vs observed 0.176 (2024-26); top quintile mean predicted 0.341 vs observed 0.351.",
+  "Even the top fifth of SUB scores realizes only ~35% SUB, so SUB is rarely the most likely method; ranking last 70/125 is mainly the low base rate, not a ranking defect.",
+  "When SUB is chosen it is as precise as other methods: 27/47 (57%) on 2024-26 vs KO 160/294 (54%), DEC 391/681 (57%).",
+  "Model's own expected exact accuracy is 0.337 (2024-26) and 0.342 (2025-26) vs realized 0.370 and 0.365; chosen exact probability >=0.5 in only 3.2% / 3.8% of fights."
+ ],
+ "interpretation": "With calibrated probabilities and similar discrimination across ten architectures, further decision-rule, bias, temperature, pooling or architecture changes are unlikely to add SUB hits; this is consistent with the rejected calibration, residual, pooling and max-of-six studies. More exact SUB hits require new pre-fight information that separates submission finishes more sharply, not reweighting existing outputs.",
+ "next_research": "Register before fitting: (1) information-gain audit of candidate SUB evidence not yet in the 1144-input library, measured as out-of-fold conditional SUB log-loss and AUC gain on prior-year folds; (2) cause-specific finish hazard by round per registered direction. Do not tune thresholds to inspected 2025-26 outcomes.",
+ "report": {
+  "cohorts": {
+   "2024_26": {
+    "boost_1144": {
+     "DEC": {
+      "actual_when_winner_right": 489,
+      "argmax_hits": 377,
+      "argmax_picks": 658,
+      "auc_conditional": 0.6747,
+      "max_predicted": 0.8535,
+      "mean_predicted": 0.4891,
+      "observed_rate": 0.4929,
+      "quintiles": [
+       {
+        "mean_pred": 0.2912,
+        "n": 199,
+        "observed": 0.2814
+       },
+       {
+        "mean_pred": 0.3977,
+        "n": 198,
+        "observed": 0.3788
+       },
+       {
+        "mean_pred": 0.4844,
+        "n": 198,
+        "observed": 0.5152
+       },
+       {
+        "mean_pred": 0.5764,
+        "n": 198,
+        "observed": 0.5657
+       },
+       {
+        "mean_pred": 0.6961,
+        "n": 199,
+        "observed": 0.7236
+       }
+      ],
+      "ranked_first": 377,
+      "ranked_last": 9,
+      "ranked_second": 103,
+      "share_fights_where_largest": 0.6633
+     },
+     "KO": {
+      "actual_when_winner_right": 339,
+      "argmax_hits": 147,
+      "argmax_picks": 276,
+      "auc_conditional": 0.7134,
+      "max_predicted": 0.7628,
+      "mean_predicted": 0.3346,
+      "observed_rate": 0.3417,
+      "quintiles": [
+       {
+        "mean_pred": 0.1508,
+        "n": 199,
+        "observed": 0.1206
+       },
+       {
+        "mean_pred": 0.2363,
+        "n": 198,
+        "observed": 0.202
+       },
+       {
+        "mean_pred": 0.3174,
+        "n": 198,
+        "observed": 0.3737
+       },
+       {
+        "mean_pred": 0.4068,
+        "n": 198,
+        "observed": 0.4646
+       },
+       {
+        "mean_pred": 0.5614,
+        "n": 199,
+        "observed": 0.5477
+       }
+      ],
+      "ranked_first": 147,
+      "ranked_last": 37,
+      "ranked_second": 155,
+      "share_fights_where_largest": 0.2782
+     },
+     "SUB": {
+      "actual_when_winner_right": 164,
+      "argmax_hits": 26,
+      "argmax_picks": 58,
+      "auc_conditional": 0.7136,
+      "max_predicted": 0.6078,
+      "mean_predicted": 0.1763,
+      "observed_rate": 0.1653,
+      "quintiles": [
+       {
+        "mean_pred": 0.0616,
+        "n": 199,
+        "observed": 0.0452
+       },
+       {
+        "mean_pred": 0.1023,
+        "n": 198,
+        "observed": 0.096
+       },
+       {
+        "mean_pred": 0.1462,
+        "n": 198,
+        "observed": 0.1515
+       },
+       {
+        "mean_pred": 0.2104,
+        "n": 198,
+        "observed": 0.197
+       },
+       {
+        "mean_pred": 0.3606,
+        "n": 199,
+        "observed": 0.3367
+       }
+      ],
+      "ranked_first": 26,
+      "ranked_last": 90,
+      "ranked_second": 48,
+      "share_fights_where_largest": 0.0585
+     },
+     "fights": 1562,
+     "winner_correct": 992
+    },
+    "boost_158": {
+     "DEC": {
+      "actual_when_winner_right": 478,
+      "argmax_hits": 363,
+      "argmax_picks": 633,
+      "auc_conditional": 0.6726,
+      "max_predicted": 0.8516,
+      "mean_predicted": 0.486,
+      "observed_rate": 0.4853,
+      "quintiles": [
+       {
+        "mean_pred": 0.2872,
+        "n": 197,
+        "observed": 0.2944
+       },
+       {
+        "mean_pred": 0.3908,
+        "n": 197,
+        "observed": 0.3807
+       },
+       {
+        "mean_pred": 0.4793,
+        "n": 197,
+        "observed": 0.4772
+       },
+       {
+        "mean_pred": 0.5732,
+        "n": 197,
+        "observed": 0.5431
+       },
+       {
+        "mean_pred": 0.6992,
+        "n": 197,
+        "observed": 0.731
+       }
+      ],
+      "ranked_first": 363,
+      "ranked_last": 13,
+      "ranked_second": 102,
+      "share_fights_where_largest": 0.6426
+     },
+     "KO": {
+      "actual_when_winner_right": 345,
+      "argmax_hits": 163,
+      "argmax_picks": 294,
+      "auc_conditional": 0.7245,
+      "max_predicted": 0.767,
+      "mean_predicted": 0.3395,
+      "observed_rate": 0.3503,
+      "quintiles": [
+       {
+        "mean_pred": 0.1542,
+        "n": 197,
+        "observed": 0.1117
+       },
+       {
+        "mean_pred": 0.2388,
+        "n": 197,
+        "observed": 0.2132
+       },
+       {
+        "mean_pred": 0.3247,
+        "n": 197,
+        "observed": 0.3604
+       },
+       {
+        "mean_pred": 0.4131,
+        "n": 197,
+        "observed": 0.4619
+       },
+       {
+        "mean_pred": 0.5669,
+        "n": 197,
+        "observed": 0.6041
+       }
+      ],
+      "ranked_first": 163,
+      "ranked_last": 30,
+      "ranked_second": 152,
+      "share_fights_where_largest": 0.2985
+     },
+     "SUB": {
+      "actual_when_winner_right": 162,
+      "argmax_hits": 30,
+      "argmax_picks": 58,
+      "auc_conditional": 0.7355,
+      "max_predicted": 0.6082,
+      "mean_predicted": 0.1745,
+      "observed_rate": 0.1645,
+      "quintiles": [
+       {
+        "mean_pred": 0.06,
+        "n": 197,
+        "observed": 0.0355
+       },
+       {
+        "mean_pred": 0.1008,
+        "n": 197,
+        "observed": 0.0761
+       },
+       {
+        "mean_pred": 0.1442,
+        "n": 197,
+        "observed": 0.1168
+       },
+       {
+        "mean_pred": 0.218,
+        "n": 197,
+        "observed": 0.269
+       },
+       {
+        "mean_pred": 0.3496,
+        "n": 197,
+        "observed": 0.3249
+       }
+      ],
+      "ranked_first": 30,
+      "ranked_last": 90,
+      "ranked_second": 42,
+      "share_fights_where_largest": 0.0589
+     },
+     "fights": 1562,
+     "winner_correct": 985
+    },
+    "direct_1144": {
+     "DEC": {
+      "actual_when_winner_right": 501,
+      "argmax_hits": 384,
+      "argmax_picks": 687,
+      "auc_conditional": 0.6561,
+      "max_predicted": 0.9064,
+      "mean_predicted": 0.4925,
+      "observed_rate": 0.4936,
+      "quintiles": [
+       {
+        "mean_pred": 0.2805,
+        "n": 203,
+        "observed": 0.3153
+       },
+       {
+        "mean_pred": 0.4094,
+        "n": 203,
+        "observed": 0.3941
+       },
+       {
+        "mean_pred": 0.4924,
+        "n": 203,
+        "observed": 0.4975
+       },
+       {
+        "mean_pred": 0.5715,
+        "n": 203,
+        "observed": 0.5419
+       },
+       {
+        "mean_pred": 0.7086,
+        "n": 203,
+        "observed": 0.7192
+       }
+      ],
+      "ranked_first": 384,
+      "ranked_last": 9,
+      "ranked_second": 108,
+      "share_fights_where_largest": 0.6768
+     },
+     "KO": {
+      "actual_when_winner_right": 342,
+      "argmax_hits": 146,
+      "argmax_picks": 283,
+      "auc_conditional": 0.7022,
+      "max_predicted": 0.8371,
+      "mean_predicted": 0.3338,
+      "observed_rate": 0.3369,
+      "quintiles": [
+       {
+        "mean_pred": 0.1357,
+        "n": 203,
+        "observed": 0.1281
+       },
+       {
+        "mean_pred": 0.2304,
+        "n": 203,
+        "observed": 0.202
+       },
+       {
+        "mean_pred": 0.3203,
+        "n": 203,
+        "observed": 0.3892
+       },
+       {
+        "mean_pred": 0.4139,
+        "n": 203,
+        "observed": 0.4286
+       },
+       {
+        "mean_pred": 0.5686,
+        "n": 203,
+        "observed": 0.5369
+       }
+      ],
+      "ranked_first": 146,
+      "ranked_last": 36,
+      "ranked_second": 160,
+      "share_fights_where_largest": 0.2788
+     },
+     "SUB": {
+      "actual_when_winner_right": 172,
+      "argmax_hits": 24,
+      "argmax_picks": 45,
+      "auc_conditional": 0.6948,
+      "max_predicted": 0.6699,
+      "mean_predicted": 0.1737,
+      "observed_rate": 0.1695,
+      "quintiles": [
+       {
+        "mean_pred": 0.0665,
+        "n": 203,
+        "observed": 0.0542
+       },
+       {
+        "mean_pred": 0.1111,
+        "n": 203,
+        "observed": 0.1034
+       },
+       {
+        "mean_pred": 0.1536,
+        "n": 203,
+        "observed": 0.1675
+       },
+       {
+        "mean_pred": 0.202,
+        "n": 203,
+        "observed": 0.202
+       },
+       {
+        "mean_pred": 0.3354,
+        "n": 203,
+        "observed": 0.3202
+       }
+      ],
+      "ranked_first": 24,
+      "ranked_last": 98,
+      "ranked_second": 50,
+      "share_fights_where_largest": 0.0443
+     },
+     "fights": 1562,
+     "winner_correct": 1015
+    },
+    "elastic_1144": {
+     "DEC": {
+      "actual_when_winner_right": 492,
+      "argmax_hits": 382,
+      "argmax_picks": 687,
+      "auc_conditional": 0.6647,
+      "max_predicted": 0.8828,
+      "mean_predicted": 0.4883,
+      "observed_rate": 0.492,
+      "quintiles": [
+       {
+        "mean_pred": 0.2899,
+        "n": 200,
+        "observed": 0.28
+       },
+       {
+        "mean_pred": 0.4092,
+        "n": 200,
+        "observed": 0.44
+       },
+       {
+        "mean_pred": 0.4838,
+        "n": 200,
+        "observed": 0.46
+       },
+       {
+        "mean_pred": 0.5692,
+        "n": 200,
+        "observed": 0.595
+       },
+       {
+        "mean_pred": 0.6894,
+        "n": 200,
+        "observed": 0.685
+       }
+      ],
+      "ranked_first": 382,
+      "ranked_last": 8,
+      "ranked_second": 102,
+      "share_fights_where_largest": 0.687
+     },
+     "KO": {
+      "actual_when_winner_right": 337,
+      "argmax_hits": 139,
+      "argmax_picks": 265,
+      "auc_conditional": 0.7099,
+      "max_predicted": 0.8285,
+      "mean_predicted": 0.3369,
+      "observed_rate": 0.337,
+      "quintiles": [
+       {
+        "mean_pred": 0.1565,
+        "n": 200,
+        "observed": 0.095
+       },
+       {
+        "mean_pred": 0.2418,
+        "n": 200,
+        "observed": 0.225
+       },
+       {
+        "mean_pred": 0.3222,
+        "n": 200,
+        "observed": 0.405
+       },
+       {
+        "mean_pred": 0.4132,
+        "n": 200,
+        "observed": 0.375
+       },
+       {
+        "mean_pred": 0.5508,
+        "n": 200,
+        "observed": 0.585
+       }
+      ],
+      "ranked_first": 139,
+      "ranked_last": 26,
+      "ranked_second": 172,
+      "share_fights_where_largest": 0.265
+     },
+     "SUB": {
+      "actual_when_winner_right": 171,
+      "argmax_hits": 23,
+      "argmax_picks": 48,
+      "auc_conditional": 0.7055,
+      "max_predicted": 0.6448,
+      "mean_predicted": 0.1748,
+      "observed_rate": 0.171,
+      "quintiles": [
+       {
+        "mean_pred": 0.0686,
+        "n": 200,
+        "observed": 0.05
+       },
+       {
+        "mean_pred": 0.1102,
+        "n": 200,
+        "observed": 0.12
+       },
+       {
+        "mean_pred": 0.1508,
+        "n": 200,
+        "observed": 0.125
+       },
+       {
+        "mean_pred": 0.2014,
+        "n": 200,
+        "observed": 0.225
+       },
+       {
+        "mean_pred": 0.343,
+        "n": 200,
+        "observed": 0.335
+       }
+      ],
+      "ranked_first": 23,
+      "ranked_last": 101,
+      "ranked_second": 47,
+      "share_fights_where_largest": 0.048
+     },
+     "fights": 1562,
+     "winner_correct": 1000
+    },
+    "equal_joint": {
+     "DEC": {
+      "actual_when_winner_right": 496,
+      "argmax_hits": 393,
+      "argmax_picks": 689,
+      "auc_conditional": 0.6744,
+      "max_predicted": 0.8307,
+      "mean_predicted": 0.4906,
+      "observed_rate": 0.4916,
+      "quintiles": [
+       {
+        "mean_pred": 0.3,
+        "n": 202,
+        "observed": 0.2921
+       },
+       {
+        "mean_pred": 0.4106,
+        "n": 202,
+        "observed": 0.3762
+       },
+       {
+        "mean_pred": 0.4878,
+        "n": 201,
+        "observed": 0.5025
+       },
+       {
+        "mean_pred": 0.5672,
+        "n": 202,
+        "observed": 0.5644
+       },
+       {
+        "mean_pred": 0.6872,
+        "n": 202,
+        "observed": 0.7228
+       }
+      ],
+      "ranked_first": 393,
+      "ranked_last": 7,
+      "ranked_second": 96,
+      "share_fights_where_largest": 0.6829
+     },
+     "KO": {
+      "actual_when_winner_right": 335,
+      "argmax_hits": 151,
+      "argmax_picks": 274,
+      "auc_conditional": 0.7219,
+      "max_predicted": 0.7968,
+      "mean_predicted": 0.334,
+      "observed_rate": 0.332,
+      "quintiles": [
+       {
+        "mean_pred": 0.152,
+        "n": 202,
+        "observed": 0.0941
+       },
+       {
+        "mean_pred": 0.2387,
+        "n": 202,
+        "observed": 0.2079
+       },
+       {
+        "mean_pred": 0.3206,
+        "n": 201,
+        "observed": 0.3682
+       },
+       {
+        "mean_pred": 0.4114,
+        "n": 202,
+        "observed": 0.396
+       },
+       {
+        "mean_pred": 0.5474,
+        "n": 202,
+        "observed": 0.5941
+       }
+      ],
+      "ranked_first": 151,
+      "ranked_last": 26,
+      "ranked_second": 158,
+      "share_fights_where_largest": 0.2716
+     },
+     "SUB": {
+      "actual_when_winner_right": 178,
+      "argmax_hits": 24,
+      "argmax_picks": 46,
+      "auc_conditional": 0.7186,
+      "max_predicted": 0.6011,
+      "mean_predicted": 0.1754,
+      "observed_rate": 0.1764,
+      "quintiles": [
+       {
+        "mean_pred": 0.0701,
+        "n": 202,
+        "observed": 0.0495
+       },
+       {
+        "mean_pred": 0.1133,
+        "n": 202,
+        "observed": 0.0941
+       },
+       {
+        "mean_pred": 0.1533,
+        "n": 201,
+        "observed": 0.1294
+       },
+       {
+        "mean_pred": 0.2062,
+        "n": 202,
+        "observed": 0.2525
+       },
+       {
+        "mean_pred": 0.334,
+        "n": 202,
+        "observed": 0.3564
+       }
+      ],
+      "ranked_first": 24,
+      "ranked_last": 99,
+      "ranked_second": 55,
+      "share_fights_where_largest": 0.0456
+     },
+     "fights": 1562,
+     "winner_correct": 1009
+    },
+    "expanded_tuned": {
+     "DEC": {
+      "actual_when_winner_right": 507,
+      "argmax_hits": 376,
+      "argmax_picks": 646,
+      "auc_conditional": 0.6552,
+      "max_predicted": 0.9314,
+      "mean_predicted": 0.4906,
+      "observed_rate": 0.4985,
+      "quintiles": [
+       {
+        "mean_pred": 0.2515,
+        "n": 204,
+        "observed": 0.3333
+       },
+       {
+        "mean_pred": 0.388,
+        "n": 203,
+        "observed": 0.4039
+       },
+       {
+        "mean_pred": 0.4909,
+        "n": 203,
+        "observed": 0.4778
+       },
+       {
+        "mean_pred": 0.587,
+        "n": 203,
+        "observed": 0.5911
+       },
+       {
+        "mean_pred": 0.7358,
+        "n": 204,
+        "observed": 0.6863
+       }
+      ],
+      "ranked_first": 376,
+      "ranked_last": 15,
+      "ranked_second": 116,
+      "share_fights_where_largest": 0.6352
+     },
+     "KO": {
+      "actual_when_winner_right": 332,
+      "argmax_hits": 156,
+      "argmax_picks": 303,
+      "auc_conditional": 0.7017,
+      "max_predicted": 0.9122,
+      "mean_predicted": 0.3314,
+      "observed_rate": 0.3265,
+      "quintiles": [
+       {
+        "mean_pred": 0.1114,
+        "n": 204,
+        "observed": 0.0686
+       },
+       {
+        "mean_pred": 0.2146,
+        "n": 203,
+        "observed": 0.2759
+       },
+       {
+        "mean_pred": 0.3123,
+        "n": 203,
+        "observed": 0.33
+       },
+       {
+        "mean_pred": 0.4237,
+        "n": 203,
+        "observed": 0.4187
+       },
+       {
+        "mean_pred": 0.5945,
+        "n": 204,
+        "observed": 0.5392
+       }
+      ],
+      "ranked_first": 156,
+      "ranked_last": 34,
+      "ranked_second": 142,
+      "share_fights_where_largest": 0.2979
+     },
+     "SUB": {
+      "actual_when_winner_right": 178,
+      "argmax_hits": 30,
+      "argmax_picks": 68,
+      "auc_conditional": 0.6904,
+      "max_predicted": 0.7445,
+      "mean_predicted": 0.178,
+      "observed_rate": 0.175,
+      "quintiles": [
+       {
+        "mean_pred": 0.0522,
+        "n": 204,
+        "observed": 0.0588
+       },
+       {
+        "mean_pred": 0.1007,
+        "n": 203,
+        "observed": 0.0985
+       },
+       {
+        "mean_pred": 0.1489,
+        "n": 203,
+        "observed": 0.1724
+       },
+       {
+        "mean_pred": 0.2085,
+        "n": 203,
+        "observed": 0.2414
+       },
+       {
+        "mean_pred": 0.3794,
+        "n": 204,
+        "observed": 0.3039
+       }
+      ],
+      "ranked_first": 30,
+      "ranked_last": 90,
+      "ranked_second": 58,
+      "share_fights_where_largest": 0.0669
+     },
+     "fights": 1562,
+     "winner_correct": 1017
+    },
+    "factorized_1144": {
+     "DEC": {
+      "actual_when_winner_right": 501,
+      "argmax_hits": 399,
+      "argmax_picks": 725,
+      "auc_conditional": 0.667,
+      "max_predicted": 0.878,
+      "mean_predicted": 0.491,
+      "observed_rate": 0.4926,
+      "quintiles": [
+       {
+        "mean_pred": 0.3114,
+        "n": 204,
+        "observed": 0.3088
+       },
+       {
+        "mean_pred": 0.4202,
+        "n": 203,
+        "observed": 0.3744
+       },
+       {
+        "mean_pred": 0.4893,
+        "n": 203,
+        "observed": 0.5025
+       },
+       {
+        "mean_pred": 0.5595,
+        "n": 203,
+        "observed": 0.5665
+       },
+       {
+        "mean_pred": 0.6749,
+        "n": 204,
+        "observed": 0.7108
+       }
+      ],
+      "ranked_first": 399,
+      "ranked_last": 4,
+      "ranked_second": 98,
+      "share_fights_where_largest": 0.7129
+     },
+     "KO": {
+      "actual_when_winner_right": 335,
+      "argmax_hits": 135,
+      "argmax_picks": 260,
+      "auc_conditional": 0.7076,
+      "max_predicted": 0.7683,
+      "mean_predicted": 0.3324,
+      "observed_rate": 0.3294,
+      "quintiles": [
+       {
+        "mean_pred": 0.159,
+        "n": 204,
+        "observed": 0.0931
+       },
+       {
+        "mean_pred": 0.2454,
+        "n": 203,
+        "observed": 0.2118
+       },
+       {
+        "mean_pred": 0.3206,
+        "n": 203,
+        "observed": 0.3941
+       },
+       {
+        "mean_pred": 0.4018,
+        "n": 203,
+        "observed": 0.3941
+       },
+       {
+        "mean_pred": 0.535,
+        "n": 204,
+        "observed": 0.5539
+       }
+      ],
+      "ranked_first": 135,
+      "ranked_last": 27,
+      "ranked_second": 173,
+      "share_fights_where_largest": 0.2557
+     },
+     "SUB": {
+      "actual_when_winner_right": 181,
+      "argmax_hits": 18,
+      "argmax_picks": 32,
+      "auc_conditional": 0.7037,
+      "max_predicted": 0.6438,
+      "mean_predicted": 0.1766,
+      "observed_rate": 0.178,
+      "quintiles": [
+       {
+        "mean_pred": 0.0811,
+        "n": 204,
+        "observed": 0.0637
+       },
+       {
+        "mean_pred": 0.1232,
+        "n": 203,
+        "observed": 0.0887
+       },
+       {
+        "mean_pred": 0.1601,
+        "n": 203,
+        "observed": 0.1626
+       },
+       {
+        "mean_pred": 0.2046,
+        "n": 203,
+        "observed": 0.2266
+       },
+       {
+        "mean_pred": 0.3136,
+        "n": 204,
+        "observed": 0.348
+       }
+      ],
+      "ranked_first": 18,
+      "ranked_last": 109,
+      "ranked_second": 54,
+      "share_fights_where_largest": 0.0315
+     },
+     "fights": 1562,
+     "winner_correct": 1017
+    },
+    "family_equal_joint": {
+     "DEC": {
+      "actual_when_winner_right": 497,
+      "argmax_hits": 392,
+      "argmax_picks": 690,
+      "auc_conditional": 0.6733,
+      "max_predicted": 0.8283,
+      "mean_predicted": 0.4899,
+      "observed_rate": 0.4892,
+      "quintiles": [
+       {
+        "mean_pred": 0.3,
+        "n": 204,
+        "observed": 0.2892
+       },
+       {
+        "mean_pred": 0.4114,
+        "n": 203,
+        "observed": 0.3793
+       },
+       {
+        "mean_pred": 0.4866,
+        "n": 203,
+        "observed": 0.4926
+       },
+       {
+        "mean_pred": 0.5659,
+        "n": 203,
+        "observed": 0.5813
+       },
+       {
+        "mean_pred": 0.6864,
+        "n": 203,
+        "observed": 0.7044
+       }
+      ],
+      "ranked_first": 392,
+      "ranked_last": 7,
+      "ranked_second": 98,
+      "share_fights_where_largest": 0.6791
+     },
+     "KO": {
+      "actual_when_winner_right": 343,
+      "argmax_hits": 153,
+      "argmax_picks": 282,
+      "auc_conditional": 0.7174,
+      "max_predicted": 0.7871,
+      "mean_predicted": 0.3353,
+      "observed_rate": 0.3376,
+      "quintiles": [
+       {
+        "mean_pred": 0.1538,
+        "n": 204,
+        "observed": 0.1029
+       },
+       {
+        "mean_pred": 0.24,
+        "n": 203,
+        "observed": 0.202
+       },
+       {
+        "mean_pred": 0.3224,
+        "n": 203,
+        "observed": 0.4089
+       },
+       {
+        "mean_pred": 0.412,
+        "n": 203,
+        "observed": 0.3842
+       },
+       {
+        "mean_pred": 0.5492,
+        "n": 203,
+        "observed": 0.5911
+       }
+      ],
+      "ranked_first": 153,
+      "ranked_last": 26,
+      "ranked_second": 164,
+      "share_fights_where_largest": 0.2776
+     },
+     "SUB": {
+      "actual_when_winner_right": 176,
+      "argmax_hits": 26,
+      "argmax_picks": 44,
+      "auc_conditional": 0.7227,
+      "max_predicted": 0.5898,
+      "mean_predicted": 0.1748,
+      "observed_rate": 0.1732,
+      "quintiles": [
+       {
+        "mean_pred": 0.0696,
+        "n": 204,
+        "observed": 0.049
+       },
+       {
+        "mean_pred": 0.1127,
+        "n": 203,
+        "observed": 0.0936
+       },
+       {
+        "mean_pred": 0.1531,
+        "n": 203,
+        "observed": 0.133
+       },
+       {
+        "mean_pred": 0.2057,
+        "n": 203,
+        "observed": 0.2414
+       },
+       {
+        "mean_pred": 0.3336,
+        "n": 203,
+        "observed": 0.3498
+       }
+      ],
+      "ranked_first": 26,
+      "ranked_last": 96,
+      "ranked_second": 54,
+      "share_fights_where_largest": 0.0433
+     },
+     "fights": 1562,
+     "winner_correct": 1016
+    },
+    "hier_finish_first": {
+     "DEC": {
+      "actual_when_winner_right": 501,
+      "argmax_hits": 405,
+      "argmax_picks": 734,
+      "auc_conditional": 0.6636,
+      "max_predicted": 0.8386,
+      "mean_predicted": 0.4931,
+      "observed_rate": 0.4931,
+      "quintiles": [
+       {
+        "mean_pred": 0.3158,
+        "n": 204,
+        "observed": 0.3088
+       },
+       {
+        "mean_pred": 0.4215,
+        "n": 203,
+        "observed": 0.3842
+       },
+       {
+        "mean_pred": 0.4929,
+        "n": 203,
+        "observed": 0.4828
+       },
+       {
+        "mean_pred": 0.5607,
+        "n": 203,
+        "observed": 0.601
+       },
+       {
+        "mean_pred": 0.6754,
+        "n": 203,
+        "observed": 0.6897
+       }
+      ],
+      "ranked_first": 405,
+      "ranked_last": 8,
+      "ranked_second": 88,
+      "share_fights_where_largest": 0.7224
+     },
+     "KO": {
+      "actual_when_winner_right": 334,
+      "argmax_hits": 130,
+      "argmax_picks": 258,
+      "auc_conditional": 0.7047,
+      "max_predicted": 0.7622,
+      "mean_predicted": 0.3313,
+      "observed_rate": 0.3287,
+      "quintiles": [
+       {
+        "mean_pred": 0.1591,
+        "n": 204,
+        "observed": 0.098
+       },
+       {
+        "mean_pred": 0.255,
+        "n": 203,
+        "observed": 0.2167
+       },
+       {
+        "mean_pred": 0.3233,
+        "n": 203,
+        "observed": 0.3695
+       },
+       {
+        "mean_pred": 0.3989,
+        "n": 203,
+        "observed": 0.4286
+       },
+       {
+        "mean_pred": 0.521,
+        "n": 203,
+        "observed": 0.532
+       }
+      ],
+      "ranked_first": 130,
+      "ranked_last": 30,
+      "ranked_second": 174,
+      "share_fights_where_largest": 0.2539
+     },
+     "SUB": {
+      "actual_when_winner_right": 181,
+      "argmax_hits": 14,
+      "argmax_picks": 24,
+      "auc_conditional": 0.6975,
+      "max_predicted": 0.6411,
+      "mean_predicted": 0.1756,
+      "observed_rate": 0.1781,
+      "quintiles": [
+       {
+        "mean_pred": 0.0748,
+        "n": 204,
+        "observed": 0.0882
+       },
+       {
+        "mean_pred": 0.1247,
+        "n": 203,
+        "observed": 0.0739
+       },
+       {
+        "mean_pred": 0.1616,
+        "n": 203,
+        "observed": 0.1527
+       },
+       {
+        "mean_pred": 0.2073,
+        "n": 203,
+        "observed": 0.2463
+       },
+       {
+        "mean_pred": 0.3102,
+        "n": 203,
+        "observed": 0.33
+       }
+      ],
+      "ranked_first": 14,
+      "ranked_last": 113,
+      "ranked_second": 54,
+      "share_fights_where_largest": 0.0236
+     },
+     "fights": 1562,
+     "winner_correct": 1016
+    },
+    "hier_submission_first": {
+     "DEC": {
+      "actual_when_winner_right": 501,
+      "argmax_hits": 404,
+      "argmax_picks": 731,
+      "auc_conditional": 0.6617,
+      "max_predicted": 0.8081,
+      "mean_predicted": 0.4903,
+      "observed_rate": 0.4926,
+      "quintiles": [
+       {
+        "mean_pred": 0.3173,
+        "n": 204,
+        "observed": 0.3235
+       },
+       {
+        "mean_pred": 0.4248,
+        "n": 203,
+        "observed": 0.3645
+       },
+       {
+        "mean_pred": 0.4902,
+        "n": 203,
+        "observed": 0.4926
+       },
+       {
+        "mean_pred": 0.5572,
+        "n": 203,
+        "observed": 0.6108
+       },
+       {
+        "mean_pred": 0.6618,
+        "n": 204,
+        "observed": 0.6716
+       }
+      ],
+      "ranked_first": 404,
+      "ranked_last": 6,
+      "ranked_second": 91,
+      "share_fights_where_largest": 0.7188
+     },
+     "KO": {
+      "actual_when_winner_right": 335,
+      "argmax_hits": 128,
+      "argmax_picks": 239,
+      "auc_conditional": 0.7097,
+      "max_predicted": 0.7484,
+      "mean_predicted": 0.3304,
+      "observed_rate": 0.3294,
+      "quintiles": [
+       {
+        "mean_pred": 0.1588,
+        "n": 204,
+        "observed": 0.1127
+       },
+       {
+        "mean_pred": 0.2476,
+        "n": 203,
+        "observed": 0.1921
+       },
+       {
+        "mean_pred": 0.3193,
+        "n": 203,
+        "observed": 0.3793
+       },
+       {
+        "mean_pred": 0.3986,
+        "n": 203,
+        "observed": 0.4039
+       },
+       {
+        "mean_pred": 0.5275,
+        "n": 204,
+        "observed": 0.5588
+       }
+      ],
+      "ranked_first": 128,
+      "ranked_last": 35,
+      "ranked_second": 172,
+      "share_fights_where_largest": 0.235
+     },
+     "SUB": {
+      "actual_when_winner_right": 181,
+      "argmax_hits": 23,
+      "argmax_picks": 47,
+      "auc_conditional": 0.6983,
+      "max_predicted": 0.7311,
+      "mean_predicted": 0.1793,
+      "observed_rate": 0.178,
+      "quintiles": [
+       {
+        "mean_pred": 0.0687,
+        "n": 204,
+        "observed": 0.0735
+       },
+       {
+        "mean_pred": 0.1153,
+        "n": 203,
+        "observed": 0.0837
+       },
+       {
+        "mean_pred": 0.1577,
+        "n": 203,
+        "observed": 0.1724
+       },
+       {
+        "mean_pred": 0.2099,
+        "n": 203,
+        "observed": 0.2266
+       },
+       {
+        "mean_pred": 0.3448,
+        "n": 204,
+        "observed": 0.3333
+       }
+      ],
+      "ranked_first": 23,
+      "ranked_last": 104,
+      "ranked_second": 54,
+      "share_fights_where_largest": 0.0462
+     },
+     "fights": 1562,
+     "winner_correct": 1017
+    },
+    "learned_joint": {
+     "DEC": {
+      "actual_when_winner_right": 498,
+      "argmax_hits": 393,
+      "argmax_picks": 684,
+      "auc_conditional": 0.6764,
+      "max_predicted": 0.8342,
+      "mean_predicted": 0.4903,
+      "observed_rate": 0.4921,
+      "quintiles": [
+       {
+        "mean_pred": 0.2944,
+        "n": 203,
+        "observed": 0.266
+       },
+       {
+        "mean_pred": 0.4075,
+        "n": 202,
+        "observed": 0.4059
+       },
+       {
+        "mean_pred": 0.4866,
+        "n": 202,
+        "observed": 0.5
+       },
+       {
+        "mean_pred": 0.571,
+        "n": 202,
+        "observed": 0.5594
+       },
+       {
+        "mean_pred": 0.6919,
+        "n": 203,
+        "observed": 0.7291
+       }
+      ],
+      "ranked_first": 393,
+      "ranked_last": 8,
+      "ranked_second": 97,
+      "share_fights_where_largest": 0.6759
+     },
+     "KO": {
+      "actual_when_winner_right": 340,
+      "argmax_hits": 155,
+      "argmax_picks": 283,
+      "auc_conditional": 0.7232,
+      "max_predicted": 0.7907,
+      "mean_predicted": 0.3355,
+      "observed_rate": 0.336,
+      "quintiles": [
+       {
+        "mean_pred": 0.1516,
+        "n": 203,
+        "observed": 0.0985
+       },
+       {
+        "mean_pred": 0.2376,
+        "n": 202,
+        "observed": 0.2079
+       },
+       {
+        "mean_pred": 0.3196,
+        "n": 202,
+        "observed": 0.3861
+       },
+       {
+        "mean_pred": 0.4137,
+        "n": 202,
+        "observed": 0.3861
+       },
+       {
+        "mean_pred": 0.5549,
+        "n": 203,
+        "observed": 0.601
+       }
+      ],
+      "ranked_first": 155,
+      "ranked_last": 25,
+      "ranked_second": 160,
+      "share_fights_where_largest": 0.2796
+     },
+     "SUB": {
+      "actual_when_winner_right": 174,
+      "argmax_hits": 26,
+      "argmax_picks": 45,
+      "auc_conditional": 0.7212,
+      "max_predicted": 0.586,
+      "mean_predicted": 0.1742,
+      "observed_rate": 0.1719,
+      "quintiles": [
+       {
+        "mean_pred": 0.0666,
+        "n": 203,
+        "observed": 0.0443
+       },
+       {
+        "mean_pred": 0.1091,
+        "n": 202,
+        "observed": 0.1089
+       },
+       {
+        "mean_pred": 0.1507,
+        "n": 202,
+        "observed": 0.1188
+       },
+       {
+        "mean_pred": 0.2055,
+        "n": 202,
+        "observed": 0.2475
+       },
+       {
+        "mean_pred": 0.339,
+        "n": 203,
+        "observed": 0.3399
+       }
+      ],
+      "ranked_first": 26,
+      "ranked_last": 95,
+      "ranked_second": 53,
+      "share_fights_where_largest": 0.0445
+     },
+     "fights": 1562,
+     "winner_correct": 1012
+    },
+    "learned_separate": {
+     "DEC": {
+      "actual_when_winner_right": 499,
+      "argmax_hits": 391,
+      "argmax_picks": 681,
+      "auc_conditional": 0.6733,
+      "max_predicted": 0.8324,
+      "mean_predicted": 0.4875,
+      "observed_rate": 0.4883,
+      "quintiles": [
+       {
+        "mean_pred": 0.2968,
+        "n": 205,
+        "observed": 0.2683
+       },
+       {
+        "mean_pred": 0.4039,
+        "n": 204,
+        "observed": 0.3922
+       },
+       {
+        "mean_pred": 0.4818,
+        "n": 204,
+        "observed": 0.5049
+       },
+       {
+        "mean_pred": 0.5681,
+        "n": 204,
+        "observed": 0.5637
+       },
+       {
+        "mean_pred": 0.6866,
+        "n": 205,
+        "observed": 0.7122
+       }
+      ],
+      "ranked_first": 391,
+      "ranked_last": 8,
+      "ranked_second": 100,
+      "share_fights_where_largest": 0.6663
+     },
+     "KO": {
+      "actual_when_winner_right": 343,
+      "argmax_hits": 160,
+      "argmax_picks": 294,
+      "auc_conditional": 0.7226,
+      "max_predicted": 0.7772,
+      "mean_predicted": 0.3375,
+      "observed_rate": 0.3356,
+      "quintiles": [
+       {
+        "mean_pred": 0.1543,
+        "n": 205,
+        "observed": 0.0976
+       },
+       {
+        "mean_pred": 0.239,
+        "n": 204,
+        "observed": 0.2157
+       },
+       {
+        "mean_pred": 0.3242,
+        "n": 204,
+        "observed": 0.3775
+       },
+       {
+        "mean_pred": 0.4152,
+        "n": 204,
+        "observed": 0.3971
+       },
+       {
+        "mean_pred": 0.5546,
+        "n": 205,
+        "observed": 0.5902
+       }
+      ],
+      "ranked_first": 160,
+      "ranked_last": 24,
+      "ranked_second": 159,
+      "share_fights_where_largest": 0.2877
+     },
+     "SUB": {
+      "actual_when_winner_right": 180,
+      "argmax_hits": 27,
+      "argmax_picks": 47,
+      "auc_conditional": 0.7173,
+      "max_predicted": 0.5832,
+      "mean_predicted": 0.175,
+      "observed_rate": 0.1761,
+      "quintiles": [
+       {
+        "mean_pred": 0.0679,
+        "n": 205,
+        "observed": 0.0488
+       },
+       {
+        "mean_pred": 0.1087,
+        "n": 204,
+        "observed": 0.1078
+       },
+       {
+        "mean_pred": 0.1502,
+        "n": 204,
+        "observed": 0.1275
+       },
+       {
+        "mean_pred": 0.2073,
+        "n": 204,
+        "observed": 0.2451
+       },
+       {
+        "mean_pred": 0.3407,
+        "n": 205,
+        "observed": 0.3512
+       }
+      ],
+      "ranked_first": 27,
+      "ranked_last": 99,
+      "ranked_second": 54,
+      "share_fights_where_largest": 0.046
+     },
+     "fights": 1562,
+     "winner_correct": 1022
+    },
+    "narrow_1037": {
+     "DEC": {
+      "actual_when_winner_right": 503,
+      "argmax_hits": 405,
+      "argmax_picks": 722,
+      "auc_conditional": 0.6641,
+      "max_predicted": 0.8402,
+      "mean_predicted": 0.494,
+      "observed_rate": 0.4956,
+      "quintiles": [
+       {
+        "mean_pred": 0.3039,
+        "n": 203,
+        "observed": 0.33
+       },
+       {
+        "mean_pred": 0.4166,
+        "n": 203,
+        "observed": 0.3645
+       },
+       {
+        "mean_pred": 0.4948,
+        "n": 203,
+        "observed": 0.5123
+       },
+       {
+        "mean_pred": 0.5674,
+        "n": 203,
+        "observed": 0.5616
+       },
+       {
+        "mean_pred": 0.6873,
+        "n": 203,
+        "observed": 0.7094
+       }
+      ],
+      "ranked_first": 405,
+      "ranked_last": 6,
+      "ranked_second": 92,
+      "share_fights_where_largest": 0.7113
+     },
+     "KO": {
+      "actual_when_winner_right": 333,
+      "argmax_hits": 135,
+      "argmax_picks": 254,
+      "auc_conditional": 0.7138,
+      "max_predicted": 0.8416,
+      "mean_predicted": 0.3303,
+      "observed_rate": 0.3281,
+      "quintiles": [
+       {
+        "mean_pred": 0.1493,
+        "n": 203,
+        "observed": 0.0887
+       },
+       {
+        "mean_pred": 0.2394,
+        "n": 203,
+        "observed": 0.2069
+       },
+       {
+        "mean_pred": 0.3177,
+        "n": 203,
+        "observed": 0.3645
+       },
+       {
+        "mean_pred": 0.4025,
+        "n": 203,
+        "observed": 0.4236
+       },
+       {
+        "mean_pred": 0.5425,
+        "n": 203,
+        "observed": 0.5567
+       }
+      ],
+      "ranked_first": 135,
+      "ranked_last": 25,
+      "ranked_second": 173,
+      "share_fights_where_largest": 0.2502
+     },
+     "SUB": {
+      "actual_when_winner_right": 179,
+      "argmax_hits": 19,
+      "argmax_picks": 39,
+      "auc_conditional": 0.71,
+      "max_predicted": 0.6989,
+      "mean_predicted": 0.1757,
+      "observed_rate": 0.1764,
+      "quintiles": [
+       {
+        "mean_pred": 0.0751,
+        "n": 203,
+        "observed": 0.064
+       },
+       {
+        "mean_pred": 0.1191,
+        "n": 203,
+        "observed": 0.0887
+       },
+       {
+        "mean_pred": 0.1574,
+        "n": 203,
+        "observed": 0.1626
+       },
+       {
+        "mean_pred": 0.2037,
+        "n": 203,
+        "observed": 0.2266
+       },
+       {
+        "mean_pred": 0.3235,
+        "n": 203,
+        "observed": 0.3399
+       }
+      ],
+      "ranked_first": 19,
+      "ranked_last": 105,
+      "ranked_second": 55,
+      "share_fights_where_largest": 0.0384
+     },
+     "fights": 1562,
+     "winner_correct": 1015
+    },
+    "v1": {
+     "DEC": {
+      "actual_when_winner_right": 492,
+      "argmax_hits": 366,
+      "argmax_picks": 613,
+      "auc_conditional": 0.651,
+      "max_predicted": 0.9729,
+      "mean_predicted": 0.491,
+      "observed_rate": 0.4985,
+      "quintiles": [
+       {
+        "mean_pred": 0.2481,
+        "n": 198,
+        "observed": 0.3434
+       },
+       {
+        "mean_pred": 0.385,
+        "n": 197,
+        "observed": 0.3655
+       },
+       {
+        "mean_pred": 0.4804,
+        "n": 197,
+        "observed": 0.5381
+       },
+       {
+        "mean_pred": 0.5875,
+        "n": 197,
+        "observed": 0.5533
+       },
+       {
+        "mean_pred": 0.754,
+        "n": 198,
+        "observed": 0.6919
+       }
+      ],
+      "ranked_first": 366,
+      "ranked_last": 16,
+      "ranked_second": 110,
+      "share_fights_where_largest": 0.6211
+     },
+     "KO": {
+      "actual_when_winner_right": 331,
+      "argmax_hits": 168,
+      "argmax_picks": 314,
+      "auc_conditional": 0.7045,
+      "max_predicted": 0.8898,
+      "mean_predicted": 0.338,
+      "observed_rate": 0.3354,
+      "quintiles": [
+       {
+        "mean_pred": 0.1218,
+        "n": 198,
+        "observed": 0.1364
+       },
+       {
+        "mean_pred": 0.2248,
+        "n": 197,
+        "observed": 0.2234
+       },
+       {
+        "mean_pred": 0.32,
+        "n": 197,
+        "observed": 0.3096
+       },
+       {
+        "mean_pred": 0.4304,
+        "n": 197,
+        "observed": 0.4162
+       },
+       {
+        "mean_pred": 0.5926,
+        "n": 198,
+        "observed": 0.5909
+       }
+      ],
+      "ranked_first": 168,
+      "ranked_last": 25,
+      "ranked_second": 138,
+      "share_fights_where_largest": 0.3181
+     },
+     "SUB": {
+      "actual_when_winner_right": 164,
+      "argmax_hits": 28,
+      "argmax_picks": 60,
+      "auc_conditional": 0.6951,
+      "max_predicted": 0.9611,
+      "mean_predicted": 0.171,
+      "observed_rate": 0.1662,
+      "quintiles": [
+       {
+        "mean_pred": 0.0447,
+        "n": 198,
+        "observed": 0.0505
+       },
+       {
+        "mean_pred": 0.0927,
+        "n": 197,
+        "observed": 0.1015
+       },
+       {
+        "mean_pred": 0.1408,
+        "n": 197,
+        "observed": 0.1523
+       },
+       {
+        "mean_pred": 0.2045,
+        "n": 197,
+        "observed": 0.203
+       },
+       {
+        "mean_pred": 0.3719,
+        "n": 198,
+        "observed": 0.3232
+       }
+      ],
+      "ranked_first": 28,
+      "ranked_last": 93,
+      "ranked_second": 43,
+      "share_fights_where_largest": 0.0608
+     },
+     "fights": 1562,
+     "winner_correct": 987
+    }
+   },
+   "2025_26": {
+    "boost_1144": {
+     "DEC": {
+      "actual_when_winner_right": 321,
+      "argmax_hits": 245,
+      "argmax_picks": 447,
+      "auc_conditional": 0.6663,
+      "max_predicted": 0.8535,
+      "mean_predicted": 0.4862,
+      "observed_rate": 0.4707,
+      "quintiles": [
+       {
+        "mean_pred": 0.2924,
+        "n": 137,
+        "observed": 0.2847
+       },
+       {
+        "mean_pred": 0.3928,
+        "n": 136,
+        "observed": 0.3529
+       },
+       {
+        "mean_pred": 0.4781,
+        "n": 136,
+        "observed": 0.4779
+       },
+       {
+        "mean_pred": 0.5722,
+        "n": 136,
+        "observed": 0.5588
+       },
+       {
+        "mean_pred": 0.6955,
+        "n": 137,
+        "observed": 0.6788
+       }
+      ],
+      "ranked_first": 245,
+      "ranked_last": 5,
+      "ranked_second": 71,
+      "share_fights_where_largest": 0.6554
+     },
+     "KO": {
+      "actual_when_winner_right": 250,
+      "argmax_hits": 111,
+      "argmax_picks": 202,
+      "auc_conditional": 0.7063,
+      "max_predicted": 0.7628,
+      "mean_predicted": 0.3403,
+      "observed_rate": 0.3666,
+      "quintiles": [
+       {
+        "mean_pred": 0.1525,
+        "n": 137,
+        "observed": 0.1241
+       },
+       {
+        "mean_pred": 0.2394,
+        "n": 136,
+        "observed": 0.2721
+       },
+       {
+        "mean_pred": 0.3224,
+        "n": 136,
+        "observed": 0.3529
+       },
+       {
+        "mean_pred": 0.4154,
+        "n": 136,
+        "observed": 0.5074
+       },
+       {
+        "mean_pred": 0.5713,
+        "n": 137,
+        "observed": 0.5766
+       }
+      ],
+      "ranked_first": 111,
+      "ranked_last": 28,
+      "ranked_second": 111,
+      "share_fights_where_largest": 0.2962
+     },
+     "SUB": {
+      "actual_when_winner_right": 111,
+      "argmax_hits": 16,
+      "argmax_picks": 33,
+      "auc_conditional": 0.692,
+      "max_predicted": 0.6078,
+      "mean_predicted": 0.1735,
+      "observed_rate": 0.1628,
+      "quintiles": [
+       {
+        "mean_pred": 0.0619,
+        "n": 137,
+        "observed": 0.0584
+       },
+       {
+        "mean_pred": 0.1017,
+        "n": 136,
+        "observed": 0.0956
+       },
+       {
+        "mean_pred": 0.1457,
+        "n": 136,
+        "observed": 0.1544
+       },
+       {
+        "mean_pred": 0.2103,
+        "n": 136,
+        "observed": 0.1985
+       },
+       {
+        "mean_pred": 0.3475,
+        "n": 137,
+        "observed": 0.3066
+       }
+      ],
+      "ranked_first": 16,
+      "ranked_last": 65,
+      "ranked_second": 30,
+      "share_fights_where_largest": 0.0484
+     },
+     "fights": 1051,
+     "winner_correct": 682
+    },
+    "boost_158": {
+     "DEC": {
+      "actual_when_winner_right": 302,
+      "argmax_hits": 228,
+      "argmax_picks": 421,
+      "auc_conditional": 0.6645,
+      "max_predicted": 0.8516,
+      "mean_predicted": 0.4821,
+      "observed_rate": 0.4555,
+      "quintiles": [
+       {
+        "mean_pred": 0.285,
+        "n": 133,
+        "observed": 0.2707
+       },
+       {
+        "mean_pred": 0.3839,
+        "n": 132,
+        "observed": 0.3409
+       },
+       {
+        "mean_pred": 0.4742,
+        "n": 133,
+        "observed": 0.4586
+       },
+       {
+        "mean_pred": 0.5698,
+        "n": 132,
+        "observed": 0.5227
+       },
+       {
+        "mean_pred": 0.6977,
+        "n": 133,
+        "observed": 0.6842
+       }
+      ],
+      "ranked_first": 228,
+      "ranked_last": 10,
+      "ranked_second": 64,
+      "share_fights_where_largest": 0.635
+     },
+     "KO": {
+      "actual_when_winner_right": 252,
+      "argmax_hits": 117,
+      "argmax_picks": 205,
+      "auc_conditional": 0.7163,
+      "max_predicted": 0.767,
+      "mean_predicted": 0.3438,
+      "observed_rate": 0.3801,
+      "quintiles": [
+       {
+        "mean_pred": 0.1555,
+        "n": 133,
+        "observed": 0.1128
+       },
+       {
+        "mean_pred": 0.2445,
+        "n": 132,
+        "observed": 0.2879
+       },
+       {
+        "mean_pred": 0.3304,
+        "n": 133,
+        "observed": 0.3985
+       },
+       {
+        "mean_pred": 0.4164,
+        "n": 132,
+        "observed": 0.4697
+       },
+       {
+        "mean_pred": 0.572,
+        "n": 133,
+        "observed": 0.6316
+       }
+      ],
+      "ranked_first": 117,
+      "ranked_last": 22,
+      "ranked_second": 113,
+      "share_fights_where_largest": 0.3092
+     },
+     "SUB": {
+      "actual_when_winner_right": 109,
+      "argmax_hits": 19,
+      "argmax_picks": 37,
+      "auc_conditional": 0.7111,
+      "max_predicted": 0.525,
+      "mean_predicted": 0.1741,
+      "observed_rate": 0.1644,
+      "quintiles": [
+       {
+        "mean_pred": 0.0594,
+        "n": 133,
+        "observed": 0.0451
+       },
+       {
+        "mean_pred": 0.1004,
+        "n": 132,
+        "observed": 0.0985
+       },
+       {
+        "mean_pred": 0.1455,
+        "n": 133,
+        "observed": 0.1203
+       },
+       {
+        "mean_pred": 0.2211,
+        "n": 132,
+        "observed": 0.2424
+       },
+       {
+        "mean_pred": 0.3436,
+        "n": 133,
+        "observed": 0.3158
+       }
+      ],
+      "ranked_first": 19,
+      "ranked_last": 62,
+      "ranked_second": 28,
+      "share_fights_where_largest": 0.0558
+     },
+     "fights": 1051,
+     "winner_correct": 663
+    },
+    "direct_1144": {
+     "DEC": {
+      "actual_when_winner_right": 326,
+      "argmax_hits": 250,
+      "argmax_picks": 476,
+      "auc_conditional": 0.6478,
+      "max_predicted": 0.9064,
+      "mean_predicted": 0.4954,
+      "observed_rate": 0.4704,
+      "quintiles": [
+       {
+        "mean_pred": 0.2838,
+        "n": 139,
+        "observed": 0.3094
+       },
+       {
+        "mean_pred": 0.415,
+        "n": 138,
+        "observed": 0.3913
+       },
+       {
+        "mean_pred": 0.4941,
+        "n": 139,
+        "observed": 0.4317
+       },
+       {
+        "mean_pred": 0.5736,
+        "n": 138,
+        "observed": 0.529
+       },
+       {
+        "mean_pred": 0.7104,
+        "n": 139,
+        "observed": 0.6906
+       }
+      ],
+      "ranked_first": 250,
+      "ranked_last": 4,
+      "ranked_second": 72,
+      "share_fights_where_largest": 0.6869
+     },
+     "KO": {
+      "actual_when_winner_right": 249,
+      "argmax_hits": 102,
+      "argmax_picks": 194,
+      "auc_conditional": 0.7019,
+      "max_predicted": 0.8371,
+      "mean_predicted": 0.3353,
+      "observed_rate": 0.3593,
+      "quintiles": [
+       {
+        "mean_pred": 0.1347,
+        "n": 139,
+        "observed": 0.1295
+       },
+       {
+        "mean_pred": 0.2324,
+        "n": 138,
+        "observed": 0.2319
+       },
+       {
+        "mean_pred": 0.3201,
+        "n": 139,
+        "observed": 0.4101
+       },
+       {
+        "mean_pred": 0.4155,
+        "n": 138,
+        "observed": 0.4638
+       },
+       {
+        "mean_pred": 0.574,
+        "n": 139,
+        "observed": 0.5612
+       }
+      ],
+      "ranked_first": 102,
+      "ranked_last": 26,
+      "ranked_second": 121,
+      "share_fights_where_largest": 0.2799
+     },
+     "SUB": {
+      "actual_when_winner_right": 118,
+      "argmax_hits": 12,
+      "argmax_picks": 23,
+      "auc_conditional": 0.6895,
+      "max_predicted": 0.6699,
+      "mean_predicted": 0.1693,
+      "observed_rate": 0.1703,
+      "quintiles": [
+       {
+        "mean_pred": 0.0655,
+        "n": 139,
+        "observed": 0.0719
+       },
+       {
+        "mean_pred": 0.1104,
+        "n": 138,
+        "observed": 0.1014
+       },
+       {
+        "mean_pred": 0.1536,
+        "n": 139,
+        "observed": 0.1511
+       },
+       {
+        "mean_pred": 0.2002,
+        "n": 138,
+        "observed": 0.2101
+       },
+       {
+        "mean_pred": 0.3165,
+        "n": 139,
+        "observed": 0.3165
+       }
+      ],
+      "ranked_first": 12,
+      "ranked_last": 68,
+      "ranked_second": 38,
+      "share_fights_where_largest": 0.0332
+     },
+     "fights": 1051,
+     "winner_correct": 693
+    },
+    "elastic_1144": {
+     "DEC": {
+      "actual_when_winner_right": 315,
+      "argmax_hits": 245,
+      "argmax_picks": 468,
+      "auc_conditional": 0.6651,
+      "max_predicted": 0.8828,
+      "mean_predicted": 0.4928,
+      "observed_rate": 0.4667,
+      "quintiles": [
+       {
+        "mean_pred": 0.2965,
+        "n": 135,
+        "observed": 0.2741
+       },
+       {
+        "mean_pred": 0.412,
+        "n": 135,
+        "observed": 0.4148
+       },
+       {
+        "mean_pred": 0.4863,
+        "n": 135,
+        "observed": 0.4
+       },
+       {
+        "mean_pred": 0.5751,
+        "n": 135,
+        "observed": 0.5778
+       },
+       {
+        "mean_pred": 0.6941,
+        "n": 135,
+        "observed": 0.6667
+       }
+      ],
+      "ranked_first": 245,
+      "ranked_last": 3,
+      "ranked_second": 67,
+      "share_fights_where_largest": 0.6933
+     },
+     "KO": {
+      "actual_when_winner_right": 242,
+      "argmax_hits": 98,
+      "argmax_picks": 184,
+      "auc_conditional": 0.7109,
+      "max_predicted": 0.784,
+      "mean_predicted": 0.3382,
+      "observed_rate": 0.3585,
+      "quintiles": [
+       {
+        "mean_pred": 0.154,
+        "n": 135,
+        "observed": 0.0815
+       },
+       {
+        "mean_pred": 0.241,
+        "n": 135,
+        "observed": 0.2519
+       },
+       {
+        "mean_pred": 0.3259,
+        "n": 135,
+        "observed": 0.4593
+       },
+       {
+        "mean_pred": 0.4145,
+        "n": 135,
+        "observed": 0.3852
+       },
+       {
+        "mean_pred": 0.5555,
+        "n": 135,
+        "observed": 0.6148
+       }
+      ],
+      "ranked_first": 98,
+      "ranked_last": 18,
+      "ranked_second": 126,
+      "share_fights_where_largest": 0.2726
+     },
+     "SUB": {
+      "actual_when_winner_right": 118,
+      "argmax_hits": 12,
+      "argmax_picks": 23,
+      "auc_conditional": 0.6989,
+      "max_predicted": 0.5684,
+      "mean_predicted": 0.169,
+      "observed_rate": 0.1748,
+      "quintiles": [
+       {
+        "mean_pred": 0.0661,
+        "n": 135,
+        "observed": 0.0519
+       },
+       {
+        "mean_pred": 0.1077,
+        "n": 135,
+        "observed": 0.1185
+       },
+       {
+        "mean_pred": 0.1505,
+        "n": 135,
+        "observed": 0.1333
+       },
+       {
+        "mean_pred": 0.1986,
+        "n": 135,
+        "observed": 0.237
+       },
+       {
+        "mean_pred": 0.3223,
+        "n": 135,
+        "observed": 0.3333
+       }
+      ],
+      "ranked_first": 12,
+      "ranked_last": 71,
+      "ranked_second": 35,
+      "share_fights_where_largest": 0.0341
+     },
+     "fights": 1051,
+     "winner_correct": 675
+    },
+    "equal_joint": {
+     "DEC": {
+      "actual_when_winner_right": 319,
+      "argmax_hits": 250,
+      "argmax_picks": 465,
+      "auc_conditional": 0.6668,
+      "max_predicted": 0.8307,
+      "mean_predicted": 0.4911,
+      "observed_rate": 0.4671,
+      "quintiles": [
+       {
+        "mean_pred": 0.298,
+        "n": 137,
+        "observed": 0.2774
+       },
+       {
+        "mean_pred": 0.409,
+        "n": 136,
+        "observed": 0.3676
+       },
+       {
+        "mean_pred": 0.4869,
+        "n": 137,
+        "observed": 0.4526
+       },
+       {
+        "mean_pred": 0.5686,
+        "n": 136,
+        "observed": 0.5515
+       },
+       {
+        "mean_pred": 0.6928,
+        "n": 137,
+        "observed": 0.6861
+       }
+      ],
+      "ranked_first": 250,
+      "ranked_last": 3,
+      "ranked_second": 66,
+      "share_fights_where_largest": 0.6808
+     },
+     "KO": {
+      "actual_when_winner_right": 242,
+      "argmax_hits": 108,
+      "argmax_picks": 192,
+      "auc_conditional": 0.7198,
+      "max_predicted": 0.7968,
+      "mean_predicted": 0.3371,
+      "observed_rate": 0.3543,
+      "quintiles": [
+       {
+        "mean_pred": 0.1471,
+        "n": 137,
+        "observed": 0.0949
+       },
+       {
+        "mean_pred": 0.2398,
+        "n": 136,
+        "observed": 0.2353
+       },
+       {
+        "mean_pred": 0.3229,
+        "n": 137,
+        "observed": 0.4234
+       },
+       {
+        "mean_pred": 0.4176,
+        "n": 136,
+        "observed": 0.4191
+       },
+       {
+        "mean_pred": 0.5578,
+        "n": 137,
+        "observed": 0.5985
+       }
+      ],
+      "ranked_first": 108,
+      "ranked_last": 20,
+      "ranked_second": 114,
+      "share_fights_where_largest": 0.2811
+     },
+     "SUB": {
+      "actual_when_winner_right": 122,
+      "argmax_hits": 15,
+      "argmax_picks": 26,
+      "auc_conditional": 0.7123,
+      "max_predicted": 0.6011,
+      "mean_predicted": 0.1719,
+      "observed_rate": 0.1786,
+      "quintiles": [
+       {
+        "mean_pred": 0.0662,
+        "n": 137,
+        "observed": 0.073
+       },
+       {
+        "mean_pred": 0.111,
+        "n": 136,
+        "observed": 0.0956
+       },
+       {
+        "mean_pred": 0.1537,
+        "n": 137,
+        "observed": 0.1022
+       },
+       {
+        "mean_pred": 0.206,
+        "n": 136,
+        "observed": 0.2574
+       },
+       {
+        "mean_pred": 0.3222,
+        "n": 137,
+        "observed": 0.365
+       }
+      ],
+      "ranked_first": 15,
+      "ranked_last": 69,
+      "ranked_second": 38,
+      "share_fights_where_largest": 0.0381
+     },
+     "fights": 1051,
+     "winner_correct": 683
+    },
+    "expanded_tuned": {
+     "DEC": {
+      "actual_when_winner_right": 329,
+      "argmax_hits": 242,
+      "argmax_picks": 447,
+      "auc_conditional": 0.6427,
+      "max_predicted": 0.883,
+      "mean_predicted": 0.4922,
+      "observed_rate": 0.4713,
+      "quintiles": [
+       {
+        "mean_pred": 0.2525,
+        "n": 140,
+        "observed": 0.3214
+       },
+       {
+        "mean_pred": 0.3876,
+        "n": 139,
+        "observed": 0.3813
+       },
+       {
+        "mean_pred": 0.4909,
+        "n": 140,
+        "observed": 0.4571
+       },
+       {
+        "mean_pred": 0.593,
+        "n": 139,
+        "observed": 0.5324
+       },
+       {
+        "mean_pred": 0.7372,
+        "n": 140,
+        "observed": 0.6643
+       }
+      ],
+      "ranked_first": 242,
+      "ranked_last": 10,
+      "ranked_second": 77,
+      "share_fights_where_largest": 0.6404
+     },
+     "KO": {
+      "actual_when_winner_right": 242,
+      "argmax_hits": 113,
+      "argmax_picks": 213,
+      "auc_conditional": 0.7011,
+      "max_predicted": 0.9122,
+      "mean_predicted": 0.3349,
+      "observed_rate": 0.3467,
+      "quintiles": [
+       {
+        "mean_pred": 0.1122,
+        "n": 140,
+        "observed": 0.0714
+       },
+       {
+        "mean_pred": 0.2186,
+        "n": 139,
+        "observed": 0.3094
+       },
+       {
+        "mean_pred": 0.3133,
+        "n": 140,
+        "observed": 0.35
+       },
+       {
+        "mean_pred": 0.427,
+        "n": 139,
+        "observed": 0.4388
+       },
+       {
+        "mean_pred": 0.6029,
+        "n": 140,
+        "observed": 0.5643
+       }
+      ],
+      "ranked_first": 113,
+      "ranked_last": 22,
+      "ranked_second": 107,
+      "share_fights_where_largest": 0.3052
+     },
+     "SUB": {
+      "actual_when_winner_right": 127,
+      "argmax_hits": 18,
+      "argmax_picks": 38,
+      "auc_conditional": 0.6905,
+      "max_predicted": 0.7445,
+      "mean_predicted": 0.1729,
+      "observed_rate": 0.1819,
+      "quintiles": [
+       {
+        "mean_pred": 0.0507,
+        "n": 140,
+        "observed": 0.0714
+       },
+       {
+        "mean_pred": 0.099,
+        "n": 139,
+        "observed": 0.1079
+       },
+       {
+        "mean_pred": 0.147,
+        "n": 140,
+        "observed": 0.1571
+       },
+       {
+        "mean_pred": 0.2054,
+        "n": 139,
+        "observed": 0.2302
+       },
+       {
+        "mean_pred": 0.3621,
+        "n": 140,
+        "observed": 0.3429
+       }
+      ],
+      "ranked_first": 18,
+      "ranked_last": 66,
+      "ranked_second": 43,
+      "share_fights_where_largest": 0.0544
+     },
+     "fights": 1051,
+     "winner_correct": 698
+    },
+    "factorized_1144": {
+     "DEC": {
+      "actual_when_winner_right": 321,
+      "argmax_hits": 251,
+      "argmax_picks": 490,
+      "auc_conditional": 0.6536,
+      "max_predicted": 0.878,
+      "mean_predicted": 0.4915,
+      "observed_rate": 0.4659,
+      "quintiles": [
+       {
+        "mean_pred": 0.3086,
+        "n": 138,
+        "observed": 0.3043
+       },
+       {
+        "mean_pred": 0.4195,
+        "n": 138,
+        "observed": 0.3623
+       },
+       {
+        "mean_pred": 0.4857,
+        "n": 137,
+        "observed": 0.4453
+       },
+       {
+        "mean_pred": 0.5617,
+        "n": 138,
+        "observed": 0.5362
+       },
+       {
+        "mean_pred": 0.682,
+        "n": 138,
+        "observed": 0.6812
+       }
+      ],
+      "ranked_first": 251,
+      "ranked_last": 0,
+      "ranked_second": 70,
+      "share_fights_where_largest": 0.7112
+     },
+     "KO": {
+      "actual_when_winner_right": 243,
+      "argmax_hits": 96,
+      "argmax_picks": 184,
+      "auc_conditional": 0.7011,
+      "max_predicted": 0.768,
+      "mean_predicted": 0.3346,
+      "observed_rate": 0.3527,
+      "quintiles": [
+       {
+        "mean_pred": 0.1518,
+        "n": 138,
+        "observed": 0.1087
+       },
+       {
+        "mean_pred": 0.2458,
+        "n": 138,
+        "observed": 0.2464
+       },
+       {
+        "mean_pred": 0.3218,
+        "n": 137,
+        "observed": 0.4161
+       },
+       {
+        "mean_pred": 0.4085,
+        "n": 138,
+        "observed": 0.4275
+       },
+       {
+        "mean_pred": 0.5451,
+        "n": 138,
+        "observed": 0.5652
+       }
+      ],
+      "ranked_first": 96,
+      "ranked_last": 21,
+      "ranked_second": 126,
+      "share_fights_where_largest": 0.2671
+     },
+     "SUB": {
+      "actual_when_winner_right": 125,
+      "argmax_hits": 10,
+      "argmax_picks": 15,
+      "auc_conditional": 0.6932,
+      "max_predicted": 0.6438,
+      "mean_predicted": 0.1739,
+      "observed_rate": 0.1814,
+      "quintiles": [
+       {
+        "mean_pred": 0.0764,
+        "n": 138,
+        "observed": 0.0725
+       },
+       {
+        "mean_pred": 0.1209,
+        "n": 138,
+        "observed": 0.1087
+       },
+       {
+        "mean_pred": 0.1608,
+        "n": 137,
+        "observed": 0.1387
+       },
+       {
+        "mean_pred": 0.2049,
+        "n": 138,
+        "observed": 0.2464
+       },
+       {
+        "mean_pred": 0.3063,
+        "n": 138,
+        "observed": 0.3406
+       }
+      ],
+      "ranked_first": 10,
+      "ranked_last": 74,
+      "ranked_second": 41,
+      "share_fights_where_largest": 0.0218
+     },
+     "fights": 1051,
+     "winner_correct": 689
+    },
+    "family_equal_joint": {
+     "DEC": {
+      "actual_when_winner_right": 319,
+      "argmax_hits": 252,
+      "argmax_picks": 471,
+      "auc_conditional": 0.6679,
+      "max_predicted": 0.8283,
+      "mean_predicted": 0.4905,
+      "observed_rate": 0.4623,
+      "quintiles": [
+       {
+        "mean_pred": 0.2991,
+        "n": 138,
+        "observed": 0.2826
+       },
+       {
+        "mean_pred": 0.4101,
+        "n": 138,
+        "observed": 0.3623
+       },
+       {
+        "mean_pred": 0.4853,
+        "n": 138,
+        "observed": 0.4275
+       },
+       {
+        "mean_pred": 0.5666,
+        "n": 138,
+        "observed": 0.5652
+       },
+       {
+        "mean_pred": 0.6912,
+        "n": 138,
+        "observed": 0.6739
+       }
+      ],
+      "ranked_first": 252,
+      "ranked_last": 2,
+      "ranked_second": 65,
+      "share_fights_where_largest": 0.6826
+     },
+     "KO": {
+      "actual_when_winner_right": 249,
+      "argmax_hits": 109,
+      "argmax_picks": 197,
+      "auc_conditional": 0.7161,
+      "max_predicted": 0.7871,
+      "mean_predicted": 0.3383,
+      "observed_rate": 0.3609,
+      "quintiles": [
+       {
+        "mean_pred": 0.1494,
+        "n": 138,
+        "observed": 0.1014
+       },
+       {
+        "mean_pred": 0.241,
+        "n": 138,
+        "observed": 0.2246
+       },
+       {
+        "mean_pred": 0.3245,
+        "n": 138,
+        "observed": 0.4565
+       },
+       {
+        "mean_pred": 0.4175,
+        "n": 138,
+        "observed": 0.413
+       },
+       {
+        "mean_pred": 0.5592,
+        "n": 138,
+        "observed": 0.6087
+       }
+      ],
+      "ranked_first": 109,
+      "ranked_last": 20,
+      "ranked_second": 120,
+      "share_fights_where_largest": 0.2855
+     },
+     "SUB": {
+      "actual_when_winner_right": 122,
+      "argmax_hits": 15,
+      "argmax_picks": 22,
+      "auc_conditional": 0.7126,
+      "max_predicted": 0.5898,
+      "mean_predicted": 0.1713,
+      "observed_rate": 0.1768,
+      "quintiles": [
+       {
+        "mean_pred": 0.0662,
+        "n": 138,
+        "observed": 0.0652
+       },
+       {
+        "mean_pred": 0.1108,
+        "n": 138,
+        "observed": 0.0942
+       },
+       {
+        "mean_pred": 0.154,
+        "n": 138,
+        "observed": 0.1232
+       },
+       {
+        "mean_pred": 0.2055,
+        "n": 138,
+        "observed": 0.2391
+       },
+       {
+        "mean_pred": 0.3198,
+        "n": 138,
+        "observed": 0.3623
+       }
+      ],
+      "ranked_first": 15,
+      "ranked_last": 69,
+      "ranked_second": 38,
+      "share_fights_where_largest": 0.0319
+     },
+     "fights": 1051,
+     "winner_correct": 690
+    },
+    "hier_finish_first": {
+     "DEC": {
+      "actual_when_winner_right": 321,
+      "argmax_hits": 250,
+      "argmax_picks": 479,
+      "auc_conditional": 0.6512,
+      "max_predicted": 0.8386,
+      "mean_predicted": 0.4938,
+      "observed_rate": 0.4666,
+      "quintiles": [
+       {
+        "mean_pred": 0.3051,
+        "n": 138,
+        "observed": 0.3043
+       },
+       {
+        "mean_pred": 0.4161,
+        "n": 137,
+        "observed": 0.3869
+       },
+       {
+        "mean_pred": 0.4893,
+        "n": 138,
+        "observed": 0.413
+       },
+       {
+        "mean_pred": 0.5677,
+        "n": 137,
+        "observed": 0.5766
+       },
+       {
+        "mean_pred": 0.6904,
+        "n": 138,
+        "observed": 0.6522
+       }
+      ],
+      "ranked_first": 250,
+      "ranked_last": 4,
+      "ranked_second": 67,
+      "share_fights_where_largest": 0.6962
+     },
+     "KO": {
+      "actual_when_winner_right": 242,
+      "argmax_hits": 98,
+      "argmax_picks": 192,
+      "auc_conditional": 0.6984,
+      "max_predicted": 0.7622,
+      "mean_predicted": 0.3327,
+      "observed_rate": 0.3517,
+      "quintiles": [
+       {
+        "mean_pred": 0.1418,
+        "n": 138,
+        "observed": 0.1159
+       },
+       {
+        "mean_pred": 0.2463,
+        "n": 137,
+        "observed": 0.2336
+       },
+       {
+        "mean_pred": 0.3249,
+        "n": 138,
+        "observed": 0.4203
+       },
+       {
+        "mean_pred": 0.4114,
+        "n": 137,
+        "observed": 0.4307
+       },
+       {
+        "mean_pred": 0.5391,
+        "n": 138,
+        "observed": 0.558
+       }
+      ],
+      "ranked_first": 98,
+      "ranked_last": 25,
+      "ranked_second": 119,
+      "share_fights_where_largest": 0.2791
+     },
+     "SUB": {
+      "actual_when_winner_right": 125,
+      "argmax_hits": 11,
+      "argmax_picks": 17,
+      "auc_conditional": 0.6886,
+      "max_predicted": 0.6411,
+      "mean_predicted": 0.1735,
+      "observed_rate": 0.1817,
+      "quintiles": [
+       {
+        "mean_pred": 0.0656,
+        "n": 138,
+        "observed": 0.0725
+       },
+       {
+        "mean_pred": 0.1164,
+        "n": 137,
+        "observed": 0.1095
+       },
+       {
+        "mean_pred": 0.1599,
+        "n": 138,
+        "observed": 0.1377
+       },
+       {
+        "mean_pred": 0.209,
+        "n": 137,
+        "observed": 0.2628
+       },
+       {
+        "mean_pred": 0.3166,
+        "n": 138,
+        "observed": 0.3261
+       }
+      ],
+      "ranked_first": 11,
+      "ranked_last": 71,
+      "ranked_second": 43,
+      "share_fights_where_largest": 0.0247
+     },
+     "fights": 1051,
+     "winner_correct": 688
+    },
+    "hier_submission_first": {
+     "DEC": {
+      "actual_when_winner_right": 321,
+      "argmax_hits": 249,
+      "argmax_picks": 481,
+      "auc_conditional": 0.6501,
+      "max_predicted": 0.8081,
+      "mean_predicted": 0.4907,
+      "observed_rate": 0.4659,
+      "quintiles": [
+       {
+        "mean_pred": 0.3085,
+        "n": 138,
+        "observed": 0.3188
+       },
+       {
+        "mean_pred": 0.4195,
+        "n": 138,
+        "observed": 0.3623
+       },
+       {
+        "mean_pred": 0.4887,
+        "n": 137,
+        "observed": 0.4234
+       },
+       {
+        "mean_pred": 0.5623,
+        "n": 138,
+        "observed": 0.587
+       },
+       {
+        "mean_pred": 0.6747,
+        "n": 138,
+        "observed": 0.6377
+       }
+      ],
+      "ranked_first": 249,
+      "ranked_last": 4,
+      "ranked_second": 68,
+      "share_fights_where_largest": 0.6981
+     },
+     "KO": {
+      "actual_when_winner_right": 243,
+      "argmax_hits": 97,
+      "argmax_picks": 182,
+      "auc_conditional": 0.7032,
+      "max_predicted": 0.7484,
+      "mean_predicted": 0.3334,
+      "observed_rate": 0.3527,
+      "quintiles": [
+       {
+        "mean_pred": 0.1475,
+        "n": 138,
+        "observed": 0.1159
+       },
+       {
+        "mean_pred": 0.2432,
+        "n": 138,
+        "observed": 0.2174
+       },
+       {
+        "mean_pred": 0.321,
+        "n": 137,
+        "observed": 0.4161
+       },
+       {
+        "mean_pred": 0.4097,
+        "n": 138,
+        "observed": 0.442
+       },
+       {
+        "mean_pred": 0.5455,
+        "n": 138,
+        "observed": 0.5725
+       }
+      ],
+      "ranked_first": 97,
+      "ranked_last": 27,
+      "ranked_second": 119,
+      "share_fights_where_largest": 0.2642
+     },
+     "SUB": {
+      "actual_when_winner_right": 125,
+      "argmax_hits": 13,
+      "argmax_picks": 26,
+      "auc_conditional": 0.6866,
+      "max_predicted": 0.7311,
+      "mean_predicted": 0.1758,
+      "observed_rate": 0.1814,
+      "quintiles": [
+       {
+        "mean_pred": 0.0637,
+        "n": 138,
+        "observed": 0.0797
+       },
+       {
+        "mean_pred": 0.1136,
+        "n": 138,
+        "observed": 0.1014
+       },
+       {
+        "mean_pred": 0.1575,
+        "n": 137,
+        "observed": 0.1606
+       },
+       {
+        "mean_pred": 0.2096,
+        "n": 138,
+        "observed": 0.2174
+       },
+       {
+        "mean_pred": 0.3347,
+        "n": 138,
+        "observed": 0.3478
+       }
+      ],
+      "ranked_first": 13,
+      "ranked_last": 71,
+      "ranked_second": 41,
+      "share_fights_where_largest": 0.0377
+     },
+     "fights": 1051,
+     "winner_correct": 689
+    },
+    "learned_joint": {
+     "DEC": {
+      "actual_when_winner_right": 322,
+      "argmax_hits": 254,
+      "argmax_picks": 465,
+      "auc_conditional": 0.6711,
+      "max_predicted": 0.8342,
+      "mean_predicted": 0.4908,
+      "observed_rate": 0.468,
+      "quintiles": [
+       {
+        "mean_pred": 0.2963,
+        "n": 138,
+        "observed": 0.2536
+       },
+       {
+        "mean_pred": 0.4061,
+        "n": 137,
+        "observed": 0.3869
+       },
+       {
+        "mean_pred": 0.4857,
+        "n": 138,
+        "observed": 0.471
+       },
+       {
+        "mean_pred": 0.5711,
+        "n": 137,
+        "observed": 0.5109
+       },
+       {
+        "mean_pred": 0.6949,
+        "n": 138,
+        "observed": 0.7174
+       }
+      ],
+      "ranked_first": 254,
+      "ranked_last": 3,
+      "ranked_second": 65,
+      "share_fights_where_largest": 0.6759
+     },
+     "KO": {
+      "actual_when_winner_right": 248,
+      "argmax_hits": 112,
+      "argmax_picks": 201,
+      "auc_conditional": 0.7184,
+      "max_predicted": 0.7907,
+      "mean_predicted": 0.3395,
+      "observed_rate": 0.3605,
+      "quintiles": [
+       {
+        "mean_pred": 0.1505,
+        "n": 138,
+        "observed": 0.1014
+       },
+       {
+        "mean_pred": 0.2407,
+        "n": 137,
+        "observed": 0.2409
+       },
+       {
+        "mean_pred": 0.3238,
+        "n": 138,
+        "observed": 0.4203
+       },
+       {
+        "mean_pred": 0.419,
+        "n": 137,
+        "observed": 0.4234
+       },
+       {
+        "mean_pred": 0.5633,
+        "n": 138,
+        "observed": 0.6159
+       }
+      ],
+      "ranked_first": 112,
+      "ranked_last": 18,
+      "ranked_second": 118,
+      "share_fights_where_largest": 0.2922
+     },
+     "SUB": {
+      "actual_when_winner_right": 118,
+      "argmax_hits": 14,
+      "argmax_picks": 22,
+      "auc_conditional": 0.7091,
+      "max_predicted": 0.5776,
+      "mean_predicted": 0.1697,
+      "observed_rate": 0.1715,
+      "quintiles": [
+       {
+        "mean_pred": 0.0645,
+        "n": 138,
+        "observed": 0.058
+       },
+       {
+        "mean_pred": 0.1071,
+        "n": 137,
+        "observed": 0.1022
+       },
+       {
+        "mean_pred": 0.1507,
+        "n": 138,
+        "observed": 0.1159
+       },
+       {
+        "mean_pred": 0.2043,
+        "n": 137,
+        "observed": 0.2482
+       },
+       {
+        "mean_pred": 0.3215,
+        "n": 138,
+        "observed": 0.3333
+       }
+      ],
+      "ranked_first": 14,
+      "ranked_last": 67,
+      "ranked_second": 37,
+      "share_fights_where_largest": 0.032
+     },
+     "fights": 1051,
+     "winner_correct": 688
+    },
+    "learned_separate": {
+     "DEC": {
+      "actual_when_winner_right": 322,
+      "argmax_hits": 254,
+      "argmax_picks": 467,
+      "auc_conditional": 0.666,
+      "max_predicted": 0.8324,
+      "mean_predicted": 0.4877,
+      "observed_rate": 0.4626,
+      "quintiles": [
+       {
+        "mean_pred": 0.299,
+        "n": 140,
+        "observed": 0.2571
+       },
+       {
+        "mean_pred": 0.4031,
+        "n": 139,
+        "observed": 0.3669
+       },
+       {
+        "mean_pred": 0.4812,
+        "n": 139,
+        "observed": 0.482
+       },
+       {
+        "mean_pred": 0.5681,
+        "n": 139,
+        "observed": 0.5324
+       },
+       {
+        "mean_pred": 0.6885,
+        "n": 139,
+        "observed": 0.6763
+       }
+      ],
+      "ranked_first": 254,
+      "ranked_last": 2,
+      "ranked_second": 66,
+      "share_fights_where_largest": 0.671
+     },
+     "KO": {
+      "actual_when_winner_right": 249,
+      "argmax_hits": 114,
+      "argmax_picks": 205,
+      "auc_conditional": 0.7175,
+      "max_predicted": 0.7772,
+      "mean_predicted": 0.3409,
+      "observed_rate": 0.3578,
+      "quintiles": [
+       {
+        "mean_pred": 0.1538,
+        "n": 140,
+        "observed": 0.1
+       },
+       {
+        "mean_pred": 0.2421,
+        "n": 139,
+        "observed": 0.259
+       },
+       {
+        "mean_pred": 0.3281,
+        "n": 139,
+        "observed": 0.3885
+       },
+       {
+        "mean_pred": 0.4195,
+        "n": 139,
+        "observed": 0.4317
+       },
+       {
+        "mean_pred": 0.5623,
+        "n": 139,
+        "observed": 0.6115
+       }
+      ],
+      "ranked_first": 114,
+      "ranked_last": 18,
+      "ranked_second": 117,
+      "share_fights_where_largest": 0.2945
+     },
+     "SUB": {
+      "actual_when_winner_right": 125,
+      "argmax_hits": 16,
+      "argmax_picks": 24,
+      "auc_conditional": 0.7036,
+      "max_predicted": 0.5553,
+      "mean_predicted": 0.1714,
+      "observed_rate": 0.1796,
+      "quintiles": [
+       {
+        "mean_pred": 0.0664,
+        "n": 140,
+        "observed": 0.0714
+       },
+       {
+        "mean_pred": 0.1079,
+        "n": 139,
+        "observed": 0.1079
+       },
+       {
+        "mean_pred": 0.1512,
+        "n": 139,
+        "observed": 0.1223
+       },
+       {
+        "mean_pred": 0.2074,
+        "n": 139,
+        "observed": 0.2518
+       },
+       {
+        "mean_pred": 0.3247,
+        "n": 139,
+        "observed": 0.3453
+       }
+      ],
+      "ranked_first": 16,
+      "ranked_last": 70,
+      "ranked_second": 39,
+      "share_fights_where_largest": 0.0345
+     },
+     "fights": 1051,
+     "winner_correct": 696
+    },
+    "narrow_1037": {
+     "DEC": {
+      "actual_when_winner_right": 324,
+      "argmax_hits": 254,
+      "argmax_picks": 480,
+      "auc_conditional": 0.6524,
+      "max_predicted": 0.8402,
+      "mean_predicted": 0.495,
+      "observed_rate": 0.4689,
+      "quintiles": [
+       {
+        "mean_pred": 0.295,
+        "n": 139,
+        "observed": 0.3022
+       },
+       {
+        "mean_pred": 0.413,
+        "n": 138,
+        "observed": 0.3768
+       },
+       {
+        "mean_pred": 0.493,
+        "n": 138,
+        "observed": 0.4565
+       },
+       {
+        "mean_pred": 0.5757,
+        "n": 138,
+        "observed": 0.558
+       },
+       {
+        "mean_pred": 0.6999,
+        "n": 138,
+        "observed": 0.6522
+       }
+      ],
+      "ranked_first": 254,
+      "ranked_last": 2,
+      "ranked_second": 68,
+      "share_fights_where_largest": 0.6946
+     },
+     "KO": {
+      "actual_when_winner_right": 239,
+      "argmax_hits": 98,
+      "argmax_picks": 186,
+      "auc_conditional": 0.7069,
+      "max_predicted": 0.8416,
+      "mean_predicted": 0.3319,
+      "observed_rate": 0.3459,
+      "quintiles": [
+       {
+        "mean_pred": 0.1389,
+        "n": 139,
+        "observed": 0.0863
+       },
+       {
+        "mean_pred": 0.2352,
+        "n": 138,
+        "observed": 0.2609
+       },
+       {
+        "mean_pred": 0.3173,
+        "n": 138,
+        "observed": 0.3768
+       },
+       {
+        "mean_pred": 0.4106,
+        "n": 138,
+        "observed": 0.4493
+       },
+       {
+        "mean_pred": 0.5587,
+        "n": 138,
+        "observed": 0.558
+       }
+      ],
+      "ranked_first": 98,
+      "ranked_last": 19,
+      "ranked_second": 122,
+      "share_fights_where_largest": 0.2692
+     },
+     "SUB": {
+      "actual_when_winner_right": 128,
+      "argmax_hits": 14,
+      "argmax_picks": 25,
+      "auc_conditional": 0.7098,
+      "max_predicted": 0.6989,
+      "mean_predicted": 0.1731,
+      "observed_rate": 0.1852,
+      "quintiles": [
+       {
+        "mean_pred": 0.0684,
+        "n": 139,
+        "observed": 0.0647
+       },
+       {
+        "mean_pred": 0.1132,
+        "n": 138,
+        "observed": 0.1159
+       },
+       {
+        "mean_pred": 0.155,
+        "n": 138,
+        "observed": 0.1377
+       },
+       {
+        "mean_pred": 0.2043,
+        "n": 138,
+        "observed": 0.2464
+       },
+       {
+        "mean_pred": 0.3256,
+        "n": 138,
+        "observed": 0.3623
+       }
+      ],
+      "ranked_first": 14,
+      "ranked_last": 71,
+      "ranked_second": 43,
+      "share_fights_where_largest": 0.0362
+     },
+     "fights": 1051,
+     "winner_correct": 691
+    },
+    "v1": {
+     "DEC": {
+      "actual_when_winner_right": 310,
+      "argmax_hits": 229,
+      "argmax_picks": 411,
+      "auc_conditional": 0.6429,
+      "max_predicted": 0.9729,
+      "mean_predicted": 0.4905,
+      "observed_rate": 0.4599,
+      "quintiles": [
+       {
+        "mean_pred": 0.2475,
+        "n": 135,
+        "observed": 0.3333
+       },
+       {
+        "mean_pred": 0.3791,
+        "n": 135,
+        "observed": 0.3185
+       },
+       {
+        "mean_pred": 0.4736,
+        "n": 134,
+        "observed": 0.4776
+       },
+       {
+        "mean_pred": 0.5864,
+        "n": 135,
+        "observed": 0.5185
+       },
+       {
+        "mean_pred": 0.766,
+        "n": 135,
+        "observed": 0.6519
+       }
+      ],
+      "ranked_first": 229,
+      "ranked_last": 12,
+      "ranked_second": 69,
+      "share_fights_where_largest": 0.6098
+     },
+     "KO": {
+      "actual_when_winner_right": 248,
+      "argmax_hits": 126,
+      "argmax_picks": 225,
+      "auc_conditional": 0.7013,
+      "max_predicted": 0.8483,
+      "mean_predicted": 0.3418,
+      "observed_rate": 0.368,
+      "quintiles": [
+       {
+        "mean_pred": 0.1204,
+        "n": 135,
+        "observed": 0.163
+       },
+       {
+        "mean_pred": 0.2266,
+        "n": 135,
+        "observed": 0.2741
+       },
+       {
+        "mean_pred": 0.3255,
+        "n": 134,
+        "observed": 0.2985
+       },
+       {
+        "mean_pred": 0.4363,
+        "n": 135,
+        "observed": 0.4519
+       },
+       {
+        "mean_pred": 0.6,
+        "n": 135,
+        "observed": 0.6519
+       }
+      ],
+      "ranked_first": 126,
+      "ranked_last": 19,
+      "ranked_second": 103,
+      "share_fights_where_largest": 0.3338
+     },
+     "SUB": {
+      "actual_when_winner_right": 116,
+      "argmax_hits": 18,
+      "argmax_picks": 38,
+      "auc_conditional": 0.6909,
+      "max_predicted": 0.9611,
+      "mean_predicted": 0.1677,
+      "observed_rate": 0.1721,
+      "quintiles": [
+       {
+        "mean_pred": 0.0446,
+        "n": 135,
+        "observed": 0.0444
+       },
+       {
+        "mean_pred": 0.0925,
+        "n": 135,
+        "observed": 0.1111
+       },
+       {
+        "mean_pred": 0.1376,
+        "n": 134,
+        "observed": 0.1791
+       },
+       {
+        "mean_pred": 0.2024,
+        "n": 135,
+        "observed": 0.2074
+       },
+       {
+        "mean_pred": 0.3609,
+        "n": 135,
+        "observed": 0.3185
+       }
+      ],
+      "ranked_first": 18,
+      "ranked_last": 70,
+      "ranked_second": 28,
+      "share_fights_where_largest": 0.0564
+     },
+     "fights": 1051,
+     "winner_correct": 674
+    }
+   }
+  },
+  "production_changes": false,
+  "prospective_credit": 0,
+  "schema": "WSHLX_SUB_DISCRIMINATION_AUDIT_V1",
+  "scope": "Descriptive. Archived rolling OOF. Conditional method given the archived winner-first side, restricted to fights where that side won. No fitting, tuning or selection change.",
+  "source_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e"
+ },
+ "production_changes": false,
+ "prospective_credit": 0
+}
