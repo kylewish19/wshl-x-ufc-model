@@ -1,0 +1,482 @@
+{
+ "schema": "WSHLX_SUBMISSION_TECHNIQUE_HISTORY_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "registration": {
+  "config": "research/config/2027_submission_technique_history_v1.json",
+  "config_sha256": "cfe31f5f8d009c2602f5f298808075defb69b32bec2bfb5ab9f15d41be7e7760",
+  "registered_commits": [
+   "7e4307e (protocol, 17:53:08 -05:00)",
+   "87348a2 (identity addendum, 17:53:43 -05:00)"
+  ],
+  "note": "Both registration commits precede the first fit. Local commits; not yet pushed (GitHub App not installed)."
+ },
+ "executor": "Claude, local pinned environment (Python 3.11.18, numpy 2.4.6, pandas 3.1.2, scikit-learn 1.9.1, scipy 1.17.1), single thread. Not a GitHub Actions run.",
+ "tool": "tools/benchmark_2027_submission_technique_history.py",
+ "tool_sha256": "a4490f842fbbcf8a707ed47d8e3c2b93f9f9128f110735f202f993ee8f64fa43",
+ "inputs": {
+  "dataset_archive": 16932507896,
+  "dataset_archive_sha256": "b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0",
+  "matrix_archive": 17180650448,
+  "matrix_archive_sha256": "a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db",
+  "refit_archive": 17282987287,
+  "refit_archive_sha256": "3bbacfac2f4516837ff7a7667a2810a5d9c50d5200441bc13267cd1884f86a2d",
+  "ensemble_archive": 17181833688,
+  "ensemble_archive_sha256": "66ea68d4a3c2e47ebe2a3a261c49fcec37f2d7e61176960d4b247d224a43d557"
+ },
+ "outputs": {
+  "manifest_sha256": "e39233a2d3d57de3f4e0ab7b173dad2b4c2ff7a71baeb5970b3778bd5e8d6a3e",
+  "sth_features_sha256": "0e3334ceeebee8d22adaed98141acda0a13dfd1b8abdb0de1458d1988e5c3230",
+  "repeat_run_identical": true
+ },
+ "process_note": "First execution stopped at the registered leakage gate: the same-day scramble test permuted 60 dates at once, so earlier sampled dates legitimately changed history for later sampled dates. Diagnosed with a single-date scramble (0 same-day changes, later rows only). Test corrected to scramble one date at a time (12 dates); no feature, model or metric code changed. No results were produced by the stopped run.",
+ "reproduces": "v1_base 861/2570 exact matches the archived V1 linear result (2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json).",
+ "coverage": {
+  "dated_bouts": 9039,
+  "undated_rows_excluded": 27,
+  "ambiguous_names": [
+   "anthony figueroa",
+   "anthony romero",
+   "bruno silva",
+   "jean silva",
+   "joey gomez",
+   "michael mcdonald",
+   "mike davis",
+   "tony johnson",
+   "victor valenzuela"
+  ],
+  "ambiguous_decisive_bouts_withheld": 29,
+  "submission_family_counts": {
+   "back": 727,
+   "front": 358,
+   "top": 293,
+   "bottom": 217,
+   "other": 90,
+   "leg": 58
+  },
+  "perspective_rows": 17196,
+  "nonzero_rows": 8459
+ },
+ "leakage": {
+  "truncation_60_dates": true,
+  "target_scramble_same_day_12_dates": true,
+  "scramble_changes_later_rows_only": true
+ },
+ "primary_summary": {
+  "n": 2570,
+  "v1_base": {
+   "exact": 861,
+   "winner": 1604,
+   "dc": 1343,
+   "sub": 38,
+   "ko": 245,
+   "dec": 578,
+   "logloss": 1.6374105502793843,
+   "brier": 0.7763521033621138,
+   "conditional_method_logloss": 0.9829870261327123,
+   "conditional_sub_auc": 0.6728957903526869
+  },
+  "v1_plus_sth": {
+   "exact": 852,
+   "winner": 1604,
+   "dc": 1338,
+   "sub": 44,
+   "ko": 238,
+   "dec": 570,
+   "logloss": 1.6391756894507998,
+   "brier": 0.7770092900105765,
+   "conditional_method_logloss": 0.9847521653041281,
+   "conditional_sub_auc": 0.6739467694927465
+  },
+  "exact_delta_ci": [
+   -0.009309813432554777,
+   0.0023428577093908627
+  ],
+  "conditional_logloss_delta_ci": [
+   -0.001765203471267918,
+   0.005334412836196844
+  ],
+  "checks": {
+   "exact_gain": false,
+   "paired_lower": false,
+   "logloss": false,
+   "brier": false,
+   "winner": true,
+   "winner_logloss": true,
+   "sub_recall": true,
+   "dc": true
+  },
+  "passed_8": false,
+  "advance": false
+ },
+ "secondary_summary": {
+  "unchanged": {
+   "exact": 384,
+   "sub": 16,
+   "logloss": 1.5585246931461347,
+   "brier": 0.7546419079300684
+  },
+  "sth_sub": {
+   "exact": 383,
+   "sub": 17,
+   "logloss": 1.5593369862105821,
+   "brier": 0.7544065418010335
+  },
+  "sth_both": {
+   "exact": 381,
+   "sub": 16,
+   "logloss": 1.5633375987741012,
+   "brier": 0.7554926638944794
+  },
+  "comparisons": {
+   "sth_sub": {
+    "ci": [
+     -0.007752125955834254,
+     0.006597705084203225
+    ],
+    "checks": {
+     "exact_gain": false,
+     "paired_lower": false,
+     "logloss": false,
+     "brier": true,
+     "winner": true,
+     "winner_logloss": true,
+     "sub_recall": true,
+     "dc": true
+    },
+    "passed": false
+   },
+   "sth_both": {
+    "ci": [
+     -0.014164305949008499,
+     0.0085798042847059
+    ],
+    "checks": {
+     "exact_gain": false,
+     "paired_lower": false,
+     "logloss": false,
+     "brier": false,
+     "winner": true,
+     "winner_logloss": true,
+     "sub_recall": true,
+     "dc": true
+    },
+    "passed": false
+   }
+  }
+ },
+ "decision": "REJECT. Not advanced to the full-library comparison. Submission technique/position history added 6 exact SUB hits (38 to 44 of 464) on 2022-26 but lost 7 KO and 8 DEC exact hits (861 to 852 overall), worsened joint log loss and Brier, and conditional method log loss did not improve (95% interval -0.0018 to +0.0053). Secondary offsets on archived learned_separate 2025-26 also failed (sth_sub 383, sth_both 381 vs 384). Coarse technique family history adds no reliable information beyond the existing submission counts and rates. Keep all operational views unchanged.",
+ "lessons": [
+  "Finish-detail history is now tested and rejected; do not repeat with relabeled families.",
+  "Remaining SUB avenues: in-fight positional sequences are not available pre-fight; next registered direction is cause-specific finish hazards by round (handoff section 9 item 4)."
+ ],
+ "full_result": {
+  "schema": "WSHLX_SUBMISSION_TECHNIQUE_HISTORY_RESULT_V1",
+  "config_sha256": "cfe31f5f8d009c2602f5f298808075defb69b32bec2bfb5ab9f15d41be7e7760",
+  "coverage": {
+   "dated_bouts": 9039,
+   "undated_rows_excluded": 27,
+   "ambiguous_names": [
+    "anthony figueroa",
+    "anthony romero",
+    "bruno silva",
+    "jean silva",
+    "joey gomez",
+    "michael mcdonald",
+    "mike davis",
+    "tony johnson",
+    "victor valenzuela"
+   ],
+   "ambiguous_decisive_bouts_withheld": 29,
+   "submission_family_counts": {
+    "back": 727,
+    "front": 358,
+    "top": 293,
+    "bottom": 217,
+    "other": 90,
+    "leg": 58
+   },
+   "perspective_rows": 17196,
+   "nonzero_rows": 8459
+  },
+  "leakage": {
+   "truncation_60_dates": true,
+   "target_scramble_same_day_12_dates": true,
+   "scramble_changes_later_rows_only": true
+  },
+  "primary": {
+   "n": 2570,
+   "arms": {
+    "v1_base": {
+     "n": 2570,
+     "exact_hits": 861,
+     "accuracy": 0.33501945525291826,
+     "logloss": 1.6374105502793843,
+     "brier": 0.7763521033621138,
+     "winner_hits": 1604,
+     "winner_logloss": 0.6544235241466722,
+     "dc_hits": 1343,
+     "method_hits": 1325,
+     "methods": {
+      "KO_TKO": {
+       "actual": 859,
+       "predicted": 645,
+       "recall": 0.36437718277066355,
+       "precision": 0.48527131782945737,
+       "exact_hits": 245,
+       "exact_recall": 0.2852153667054715
+      },
+      "SUB": {
+       "actual": 464,
+       "predicted": 59,
+       "recall": 0.034482758620689655,
+       "precision": 0.2711864406779661,
+       "exact_hits": 38,
+       "exact_recall": 0.08189655172413793
+      },
+      "DEC": {
+       "actual": 1247,
+       "predicted": 1866,
+       "recall": 0.7987169206094628,
+       "precision": 0.5337620578778135,
+       "exact_hits": 578,
+       "exact_recall": 0.46351242983159585
+      }
+     },
+     "conditional_method_logloss": 0.9829870261327123,
+     "conditional_sub_auc": 0.6728957903526869,
+     "yearly_exact": {
+      "2022": 151,
+      "2023": 148,
+      "2024": 190,
+      "2025": 189,
+      "2026": 183
+     }
+    },
+    "v1_plus_sth": {
+     "n": 2570,
+     "exact_hits": 852,
+     "accuracy": 0.33151750972762645,
+     "logloss": 1.6391756894507998,
+     "brier": 0.7770092900105765,
+     "winner_hits": 1604,
+     "winner_logloss": 0.6544235241466722,
+     "dc_hits": 1338,
+     "method_hits": 1321,
+     "methods": {
+      "KO_TKO": {
+       "actual": 859,
+       "predicted": 637,
+       "recall": 0.359720605355064,
+       "precision": 0.4850863422291994,
+       "exact_hits": 238,
+       "exact_recall": 0.2770663562281723
+      },
+      "SUB": {
+       "actual": 464,
+       "predicted": 70,
+       "recall": 0.04525862068965517,
+       "precision": 0.3,
+       "exact_hits": 44,
+       "exact_recall": 0.09482758620689655
+      },
+      "DEC": {
+       "actual": 1247,
+       "predicted": 1863,
+       "recall": 0.7947072975140337,
+       "precision": 0.5319377348362856,
+       "exact_hits": 570,
+       "exact_recall": 0.4570970328789094
+      }
+     },
+     "conditional_method_logloss": 0.9847521653041281,
+     "conditional_sub_auc": 0.6739467694927465,
+     "yearly_exact": {
+      "2022": 158,
+      "2023": 147,
+      "2024": 187,
+      "2025": 182,
+      "2026": 178
+     }
+    }
+   },
+   "exact_ci": [
+    -0.009309813432554777,
+    0.0023428577093908627
+   ],
+   "conditional_logloss_delta_ci": [
+    -0.001765203471267918,
+    0.005334412836196844
+   ],
+   "checks": {
+    "exact_gain": false,
+    "paired_lower": false,
+    "logloss": false,
+    "brier": false,
+    "winner": true,
+    "winner_logloss": true,
+    "sub_recall": true,
+    "dc": true
+   },
+   "passed_8": false,
+   "advance": false
+  },
+  "secondary": {
+   "n": 1051,
+   "arms": {
+    "unchanged": {
+     "n": 1051,
+     "exact_hits": 384,
+     "accuracy": 0.3653663177925785,
+     "logloss": 1.5585246931461347,
+     "brier": 0.7546419079300684,
+     "winner_hits": 696,
+     "winner_logloss": 0.6302606480855996,
+     "dc_hits": 606,
+     "method_hits": 547,
+     "methods": {
+      "KO_TKO": {
+       "actual": 382,
+       "predicted": 248,
+       "recall": 0.35340314136125656,
+       "precision": 0.5443548387096774,
+       "exact_hits": 114,
+       "exact_recall": 0.29842931937172773
+      },
+      "SUB": {
+       "actual": 181,
+       "predicted": 10,
+       "recall": 0.027624309392265192,
+       "precision": 0.5,
+       "exact_hits": 16,
+       "exact_recall": 0.08839779005524862
+      },
+      "DEC": {
+       "actual": 488,
+       "predicted": 793,
+       "recall": 0.8340163934426229,
+       "precision": 0.5132408575031526,
+       "exact_hits": 254,
+       "exact_recall": 0.5204918032786885
+      }
+     }
+    },
+    "sth_sub": {
+     "n": 1051,
+     "exact_hits": 383,
+     "accuracy": 0.3644148430066603,
+     "logloss": 1.5593369862105821,
+     "brier": 0.7544065418010335,
+     "winner_hits": 696,
+     "winner_logloss": 0.6302606480855996,
+     "dc_hits": 603,
+     "method_hits": 551,
+     "methods": {
+      "KO_TKO": {
+       "actual": 382,
+       "predicted": 246,
+       "recall": 0.3507853403141361,
+       "precision": 0.5447154471544715,
+       "exact_hits": 112,
+       "exact_recall": 0.2931937172774869
+      },
+      "SUB": {
+       "actual": 181,
+       "predicted": 12,
+       "recall": 0.04419889502762431,
+       "precision": 0.6666666666666666,
+       "exact_hits": 17,
+       "exact_recall": 0.09392265193370165
+      },
+      "DEC": {
+       "actual": 488,
+       "predicted": 793,
+       "recall": 0.8381147540983607,
+       "precision": 0.5157629255989912,
+       "exact_hits": 254,
+       "exact_recall": 0.5204918032786885
+      }
+     }
+    },
+    "sth_both": {
+     "n": 1051,
+     "exact_hits": 381,
+     "accuracy": 0.362511893434824,
+     "logloss": 1.5633375987741012,
+     "brier": 0.7554926638944794,
+     "winner_hits": 696,
+     "winner_logloss": 0.6302606480855996,
+     "dc_hits": 605,
+     "method_hits": 545,
+     "methods": {
+      "KO_TKO": {
+       "actual": 382,
+       "predicted": 216,
+       "recall": 0.31413612565445026,
+       "precision": 0.5555555555555556,
+       "exact_hits": 105,
+       "exact_recall": 0.27486910994764396
+      },
+      "SUB": {
+       "actual": 181,
+       "predicted": 9,
+       "recall": 0.03314917127071823,
+       "precision": 0.6666666666666666,
+       "exact_hits": 16,
+       "exact_recall": 0.08839779005524862
+      },
+      "DEC": {
+       "actual": 488,
+       "predicted": 826,
+       "recall": 0.8586065573770492,
+       "precision": 0.5072639225181598,
+       "exact_hits": 260,
+       "exact_recall": 0.5327868852459017
+      }
+     }
+    }
+   },
+   "comparisons": {
+    "sth_sub": {
+     "ci": [
+      -0.007752125955834254,
+      0.006597705084203225
+     ],
+     "checks": {
+      "exact_gain": false,
+      "paired_lower": false,
+      "logloss": false,
+      "brier": true,
+      "winner": true,
+      "winner_logloss": true,
+      "sub_recall": true,
+      "dc": true
+     },
+     "passed": false
+    },
+    "sth_both": {
+     "ci": [
+      -0.014164305949008499,
+      0.0085798042847059
+     ],
+     "checks": {
+      "exact_gain": false,
+      "paired_lower": false,
+      "logloss": false,
+      "brier": false,
+      "winner": true,
+      "winner_logloss": true,
+      "sub_recall": true,
+      "dc": true
+     },
+     "passed": false
+    }
+   }
+  },
+  "features_sha256": "0e3334ceeebee8d22adaed98141acda0a13dfd1b8abdb0de1458d1988e5c3230",
+  "production_changes": false,
+  "prospective_credit": 0
+ },
+ "production_changes": false,
+ "prospective_credit": 0
+}
