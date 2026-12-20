@@ -16,7 +16,13 @@
   },
   "families": {
     "rule": "METHOD starting 'Submission'; lowercase DETAILS; first matching family in this order; otherwise 'other' (not a feature).",
-    "order": ["leg", "back", "bottom", "front", "top"],
+    "order": [
+      "leg",
+      "back",
+      "bottom",
+      "front",
+      "top"
+    ],
     "patterns": {
       "leg": "heel hook|kneebar|knee bar|toe hold|ankle lock|calf slicer|leg lock|achilles|banana split",
       "back": "rear naked|back",
@@ -34,7 +40,10 @@
   },
   "primary_screen": {
     "design": "Mirror tools/benchmark_offseason_grappling_count_ablation.py. Fights 2001+ with KO_TKO/SUB/DEC labels. Outer years 2022-2026; train strictly before 1 January of the outer year. One shared winner model on the 158 V1 static inputs (fit helper, C 0.2). Method heads on winner rows only, same helper and C 0.2 in both arms. No tuning.",
-    "arms": {"v1_base": "158 V1 static inputs", "v1_plus_sth": "158 V1 + 22 sth inputs"},
+    "arms": {
+      "v1_base": "158 V1 static inputs",
+      "v1_plus_sth": "158 V1 + 22 sth inputs"
+    },
     "metrics": "Registered 8 checks (exact gain >=1pp, paired lower bound >0, joint log loss and Brier nonworse, winner loss <=1pp, winner log loss delta <=0.005, exact SUB recall loss <=1pp, DC loss <=1pp). Also conditional method log loss given the actual winner, conditional SUB AUC, KO/SUB/DEC exact hits, yearly and 3R/5R breakdown. Paired event bootstrap stratified by year, 2000 draws, seed 20271215.",
     "advance_rule": "Advance to a full-library (1,144-input) comparison only if conditional method log loss improves with the paired 95% interval entirely below zero AND SUB exact hits do not fall AND joint log loss and Brier are nonworse. Exact-gain gates are reported but a 1pp exact gain is not expected from one block on a 158-input base. Advancement is not promotion."
   },
@@ -48,5 +57,9 @@
     "Fighter reversal: A-side features equal B-side opponent features."
   ],
   "production_changes": false,
-  "prospective_credit": 0
+  "prospective_credit": 0,
+  "identity_addendum": {
+    "registered": "2026-12-20, before any fit",
+    "rule": "Names in AMBIGUOUS never contribute history and receive zero sth history: 'bruno silva' (existing repo convention, strike_position_style.AMBIGUOUS) plus every name with more than one ufc_fighter_tott URL in the registered dataset (8 names at registration). Bouts are still scored; only their history contribution is withheld. Count reported."
+  }
 }
