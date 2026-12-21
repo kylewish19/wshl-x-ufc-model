@@ -1,0 +1,220 @@
+{
+ "schema": "WSHLX_MARKET_BENCHMARK_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "registration": {
+  "config": "research/config/2027_market_benchmark_v1.json",
+  "protocol_commit": "ff08e99 (before join)",
+  "amendment": "data_quality_amendment, committed after the first run, disclosed below"
+ },
+ "executor": "Claude, local pinned environment, Python 3.11.18. Not a GitHub Actions run.",
+ "tool": "tools/benchmark_2027_market.py",
+ "tool_sha256": "0f243242c905426c9b28cd239c7edee497142ace033d93ffccef33c87c18dbbf",
+ "market_source": {
+  "repo": "github.com/shortlikeafox/ultimate_ufc_dataset",
+  "commit": "31d2941509506c9f20e02a5f1de9c253c5289f9c",
+  "license": "Apache-2.0",
+  "file_sha256": "b8aa6604539d5981bba561cb65da26133567732145ca48efbec2d9423b081937",
+  "limits": "Not FanDuel; bookmaker and capture time undocumented; some rows appear to mix books (overround below 1). No timing-prop prices."
+ },
+ "first_run_invalid": {
+  "reason": "Winner+method units +389.4 on 918 picks (+42% ROI) were impossible. Source method prices are broken in 2025 (30% of fights) and 2026 (45%), e.g. a -405 favorite listed +2500 to win by KO. Moneyline rows with overround <1 also present.",
+  "action": "Price-consistency rules only (no outcomes): see config amendment. First-run numbers must not be used."
+ },
+ "output_manifest_sha256": "d874bfca2e9199c2cc3e222b5b701fac85f6c1882a61e0bd40f421396e8f5b75",
+ "repeat_run_identical": true,
+ "summary_learned_separate": {
+  "winner": {
+   "fights": 968,
+   "ours": 640,
+   "market": 673,
+   "ours_logloss": 0.6276359874079158,
+   "market_logloss": 0.5824657987727815,
+   "logloss_delta_ci": [
+    0.02636007780346019,
+    0.06377886865985141
+   ],
+   "disagreements": 213,
+   "disagreements_we_won": 90
+  },
+  "moneyline_units": {
+   "all": {
+    "bets": 968,
+    "wins": 640,
+    "losses": 328,
+    "units": 34.8726,
+    "roi": 0.036,
+    "unpriced": 0
+   },
+   "edge>0.0": {
+    "bets": 426,
+    "wins": 230,
+    "losses": 196,
+    "units": 34.6513,
+    "roi": 0.0813,
+    "unpriced": 0
+   },
+   "edge>0.03": {
+    "bets": 370,
+    "wins": 186,
+    "losses": 184,
+    "units": 22.8312,
+    "roi": 0.0617,
+    "unpriced": 0
+   },
+   "edge>0.05": {
+    "bets": 324,
+    "wins": 161,
+    "losses": 163,
+    "units": 29.4654,
+    "roi": 0.0909,
+    "unpriced": 0
+   },
+   "edge>0.1": {
+    "bets": 231,
+    "wins": 107,
+    "losses": 124,
+    "units": 31.4236,
+    "roi": 0.136,
+    "unpriced": 0
+   }
+  },
+  "moneyline_units_by_pick_type": {
+   "our_pick_market_favorite": {
+    "bets": 759,
+    "wins": 553,
+    "losses": 206,
+    "units": 10.0729,
+    "roi": 0.0133,
+    "unpriced": 0
+   },
+   "our_pick_market_underdog": {
+    "bets": 209,
+    "wins": 87,
+    "losses": 122,
+    "units": 24.7997,
+    "roi": 0.1187,
+    "unpriced": 0
+   }
+  },
+  "moneyline_roi_event_bootstrap_ci95": {
+   "all": [
+    -0.015,
+    0.0866
+   ],
+   "underdog_picks": [
+    -0.0818,
+    0.3005
+   ],
+   "favorite_picks": [
+    -0.0279,
+    0.0531
+   ]
+  },
+  "winner_method_2024": {
+   "fights": 327,
+   "ours_exact": 130,
+   "market_exact": 136,
+   "ours_dc": 187,
+   "market_dc": 203,
+   "by_method": {
+    "KO": {
+     "actual": 102,
+     "ours": 36,
+     "market": 42
+    },
+    "SUB": {
+     "actual": 47,
+     "ours": 5,
+     "market": 10
+    },
+    "DEC": {
+     "actual": 178,
+     "ours": 89,
+     "market": 84
+    }
+   },
+   "units": {
+    "all": {
+     "bets": 327,
+     "wins": 130,
+     "losses": 197,
+     "units": -0.4074,
+     "roi": -0.0012,
+     "unpriced": 0
+    },
+    "edge>0.0": {
+     "bets": 186,
+     "wins": 61,
+     "losses": 125,
+     "units": -2.1871,
+     "roi": -0.0118,
+     "unpriced": 0
+    },
+    "edge>0.03": {
+     "bets": 150,
+     "wins": 46,
+     "losses": 104,
+     "units": -0.7515,
+     "roi": -0.005,
+     "unpriced": 0
+    },
+    "edge>0.05": {
+     "bets": 118,
+     "wins": 35,
+     "losses": 83,
+     "units": -0.1167,
+     "roi": -0.001,
+     "unpriced": 0
+    },
+    "edge>0.1": {
+     "bets": 69,
+     "wins": 12,
+     "losses": 57,
+     "units": -24.25,
+     "roi": -0.3514,
+     "unpriced": 0
+    }
+   }
+  }
+ },
+ "summary_v1": {
+  "winner": {
+   "ours": 621,
+   "market": 673
+  },
+  "moneyline_all": {
+   "bets": 968,
+   "wins": 621,
+   "losses": 347,
+   "units": 3.5844,
+   "roi": 0.0037,
+   "unpriced": 0
+  },
+  "winner_method_2024": {
+   "ours_exact": 124,
+   "units_all": {
+    "bets": 327,
+    "wins": 124,
+    "losses": 203,
+    "units": 25.1363,
+    "roi": 0.0769,
+    "unpriced": 0
+   }
+  }
+ },
+ "findings": [
+  "The market picks more winners than our leading ensemble (673 vs 640 of 968, 69.5% vs 66.1%) with clearly better probabilities (log loss 0.5825 vs 0.6276; paired interval excludes zero). Market favorites win about as often as their prices imply.",
+  "When our model disagrees with the market (we pick the underdog, 213 fights) we win 90 (42%). Flat 1u on every moneyline pick: +34.9u on 968 (+3.6%); underdog picks +24.8u on 209 (+11.9%); favorite picks +10.1u on 759 (+1.3%). Every interval includes zero or loss (all -1.5% to +8.7%; underdogs -8.2% to +30.1%), prices may be better than FanDuel's, so no edge is established.",
+  "Winner+method on clean 2024 prices only (327 fights): 130 exact vs market 136; DC 187 vs 203; flat 1u on our exact pick -0.4u (break-even). The market found 10 of 47 submissions, we found 5.",
+  "Thresholding by edge did not improve results consistently (moneyline +6.2% to +13.6%, winner+method -35% to -0.1%); no threshold should be chosen from this table."
+ ],
+ "implications": [
+  "Stage A stays odds-blind as the user intends; the market is a yardstick, not an input.",
+  "2027 Stage B should log the FanDuel price at pick time and the closing price for every pick so real, FanDuel-specific evidence accumulates.",
+  "A trustworthy winner+method and timing-prop benchmark needs real FanDuel method and round prices; this public source cannot supply them after 2024."
+ ],
+ "production_changes": false,
+ "prospective_credit": 0,
+ "odds_used_in_forecasts": false
+}

@@ -1,0 +1,36 @@
+name: UFC missing stats canonical recovery quarantine
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-missing-stats-canonical-recovery.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c271417d3b8842a60aa0610cd3e3a4d61c29b67e
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: missing-paired-stats-inventory
+          run-id: '48171195420'
+          github-token: ${{ github.token }}
+          path: /tmp/inventory
+      - run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-12-06-1926/canon.db
+          echo '3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff  /tmp/canon.db' | sha256sum -c -
+      - run: python tools/audit_missing_stats_canonical_recovery.py --db /tmp/canon.db --inventory /tmp/inventory/missing_paired_stats_inventory.json --output /tmp/recovery/recovery.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: missing-stats-canonical-quarantine
+          path: /tmp/recovery/recovery.json
+          if-no-files-found: error

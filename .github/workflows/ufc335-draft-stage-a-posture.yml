@@ -1,0 +1,40 @@
+name: UFC 335 draft Stage A posture
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-draft-stage-a-posture.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1bd01d6e21c95daf12acfd8160f0c5504ed73273
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-legacy
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/original
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-physical-sensitivity-legacy
+          run-id: '48439500841'
+          github-token: ${{ github.token }}
+          path: /tmp/physical
+      - run: python tools/assemble_ufc335_stage_a_draft.py --original /tmp/original/report.json --physical /tmp/physical/report.json --output /tmp/draft/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-stage-a-draft-posture
+          path: /tmp/draft/report.json
+          if-no-files-found: error
+          overwrite: false

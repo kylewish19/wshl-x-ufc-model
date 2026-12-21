@@ -1,0 +1,79 @@
+name: UFC 335 preliminary Stage A models
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-preliminary-stage-a.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [core, style, legacy]
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a38e72db0729f04d5ea7517b7db3115a46eec747
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "scikit-learn==1.9.1"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-stage-a-input-audit
+          run-id: '48437042570'
+          github-token: ${{ github.token }}
+          path: /tmp/audit
+      - if: matrix.mode == 'core'
+        uses: actions/download-artifact@v4
+        with:
+          name: dec05-reference-research-heads
+          run-id: '47937027112'
+          github-token: ${{ github.token }}
+          path: /tmp/reference
+      - if: matrix.mode == 'core'
+        uses: actions/download-artifact@v4
+        with:
+          name: dec05-historical-research-heads
+          run-id: '47937027112'
+          github-token: ${{ github.token }}
+          path: /tmp/historical
+      - if: matrix.mode == 'core'
+        uses: actions/download-artifact@v4
+        with:
+          name: dec05-reference-method-offsets
+          run-id: '47937781527'
+          github-token: ${{ github.token }}
+          path: /tmp/offsets
+      - if: matrix.mode == 'style'
+        uses: actions/download-artifact@v4
+        with:
+          name: strike-style-dec05-research-heads
+          run-id: '48423462703'
+          github-token: ${{ github.token }}
+          path: /tmp/heads
+      - run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-12-06-1926/canon.db
+          echo '3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff  /tmp/canon.db' | sha256sum -c -
+      - run: python tools/run_ufc335_preliminary_stage_a.py --mode ${{ matrix.mode }} --dataset /tmp/history --db /tmp/canon.db --audit /tmp/audit/report.json --reference /tmp/reference --historical /tmp/historical --offsets /tmp/offsets --heads /tmp/heads --output /tmp/preview/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-preliminary-${{ matrix.mode }}
+          path: /tmp/preview/report.json
+          if-no-files-found: error
+          overwrite: false

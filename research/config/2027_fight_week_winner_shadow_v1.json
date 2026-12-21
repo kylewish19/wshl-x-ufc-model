@@ -1,0 +1,16 @@
+{
+  "schema": "WSHLX_2027_FIGHT_WEEK_WINNER_SHADOW_V1",
+  "registered_date": "2026-12-20",
+  "authorization": "User decision in chat on 2026-12-20 ('both'): track the fight-week winner variant as a separate 2027 shadow column even though it did not meet the registered advance rule (reports/model_health/2026-12-20_FIGHT_WEEK_NOT_ADVANCED.json).",
+  "status": "shadow only; hypothetical until the comprehensive shadow's live inputs and fresh history are certified",
+  "model": {
+    "winner": "fit helper (median impute + missing indicators, scale, L2 logistic C 0.2, seed 23) on the 158 V1 static inputs plus the 14 fight-week inputs of research/config/2027_fight_week_v1.json, both mirrored perspectives, all fights 2001-01-01 through 2026-12-12.",
+    "method": "Unchanged V1 design: fit helper on the 158 V1 static inputs, winner rows only, same period.",
+    "joint": "P(A wins) from averaged mirrored winner forecasts; six-state joint = side probability x that side's conditional method. Winner-first selection and double chance as the existing scorer.",
+    "frozen": "One fitted version for the whole 2027 season. Any refit is a new version tracked separately."
+  },
+  "inference_inputs": "V1 static inputs from the comprehensive shadow's assemble() for the card. Fight-week facts from the operator-confirmed review fight_week block (src/wshlx_ufc/fight_week.py). Weight-class change from the fighter's previous UFC bout class in the inference history versus this bout's class. Missing fight-week block or weigh-ins not complete -> those inputs missing (imputed as in training), never guessed.",
+  "use": "Separate named column (fight_week_winner_shadow_v1). Never the official pick, never changes Stage A, Stage B selection, official gate or stakes. Graded with forecast_accuracy alongside the operational views. Prospective evidence counts only for this fixed version; at least 300 matched decisive fights before any promotion review.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

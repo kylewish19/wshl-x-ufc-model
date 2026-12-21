@@ -1,0 +1,34 @@
+name: UFC strike style selective research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-strike-style-selective.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 611ca10890585e75a69c90d164cd88588a8ba312
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: strike-style-joint-research
+          run-id: '48422335858'
+          github-token: ${{ github.token }}
+          path: /tmp/forecasts
+      - run: python tools/benchmark_strike_style_selective.py --source /tmp/forecasts --output /tmp/selection/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strike-style-selective-research
+          path: /tmp/selection/report.json
+          if-no-files-found: error
+          overwrite: false

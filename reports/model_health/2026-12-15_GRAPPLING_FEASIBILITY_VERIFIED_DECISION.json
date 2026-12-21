@@ -1,0 +1,346 @@
+{
+  "schema": "WSHLX_GRAPPLING_FEASIBILITY_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49668663531,
+  "job_id": 152986558459,
+  "artifact_id": 16939692623,
+  "archive_sha256": "f42fb24d7a2d26ea6b8d5d6912dd8d6c68b6efbbd97d9141683aa88eccd0386a",
+  "report": {
+    "schema": "WSHLX_OPPONENT_GRAPPLING_FEASIBILITY_V1",
+    "source_coverage": {
+      "unmeasured_bouts": 4,
+      "measured_bouts": 8768
+    },
+    "groups": {
+      "all_modern": {
+        "perspectives": 17196,
+        "fights": 8598,
+        "nonmissing": {
+          "gr_td_attempt_rate15": 14648,
+          "gr_opp_td_attempt_rate15": 14648,
+          "gr_td_allowed_rate15": 14648,
+          "gr_opp_td_allowed_rate15": 14648,
+          "gr_td_accuracy": 13219,
+          "gr_opp_td_accuracy": 13219,
+          "gr_td_allowed_fraction": 13517,
+          "gr_opp_td_allowed_fraction": 13517,
+          "gr_td_offense_residual": 13219,
+          "gr_opp_td_offense_residual": 13219,
+          "gr_td_defense_residual": 13517,
+          "gr_opp_td_defense_residual": 13517,
+          "gr_sub_attempt_rate15": 14648,
+          "gr_opp_sub_attempt_rate15": 14648,
+          "gr_sub_attempts_faced_rate15": 14648,
+          "gr_opp_sub_attempts_faced_rate15": 14648,
+          "gr_sub_offense_residual15": 14648,
+          "gr_opp_sub_offense_residual15": 14648,
+          "gr_sub_defense_residual15": 14648,
+          "gr_opp_sub_defense_residual15": 14648,
+          "gr_sub_win_rate_per_bout": 14602,
+          "gr_opp_sub_win_rate_per_bout": 14602,
+          "gr_sub_loss_rate_per_bout": 14602,
+          "gr_opp_sub_loss_rate_per_bout": 14602,
+          "gr_control_share": 14648,
+          "gr_opp_control_share": 14648,
+          "gr_opponent_control_share": 14648,
+          "gr_opp_opponent_control_share": 14648,
+          "gr_sub_attempts_per_control_minute_proxy": 14287,
+          "gr_opp_sub_attempts_per_control_minute_proxy": 14287,
+          "gr_measured_minutes": 17196,
+          "gr_opp_measured_minutes": 17196,
+          "gr_measured_bouts": 17196,
+          "gr_opp_measured_bouts": 17196,
+          "gr_result_bouts": 17196,
+          "gr_opp_result_bouts": 17196,
+          "gr_td_matchup_residual": 11052,
+          "gr_sub_matchup_residual15": 13042,
+          "gr_sub_attempt_vulnerability": 13042
+        },
+        "both_measured": 13042
+      },
+      "2022_plus": {
+        "perspectives": 5140,
+        "fights": 2570,
+        "nonmissing": {
+          "gr_td_attempt_rate15": 4578,
+          "gr_opp_td_attempt_rate15": 4578,
+          "gr_td_allowed_rate15": 4578,
+          "gr_opp_td_allowed_rate15": 4578,
+          "gr_td_accuracy": 4168,
+          "gr_opp_td_accuracy": 4168,
+          "gr_td_allowed_fraction": 4294,
+          "gr_opp_td_allowed_fraction": 4294,
+          "gr_td_offense_residual": 4168,
+          "gr_opp_td_offense_residual": 4168,
+          "gr_td_defense_residual": 4294,
+          "gr_opp_td_defense_residual": 4294,
+          "gr_sub_attempt_rate15": 4578,
+          "gr_opp_sub_attempt_rate15": 4578,
+          "gr_sub_attempts_faced_rate15": 4578,
+          "gr_opp_sub_attempts_faced_rate15": 4578,
+          "gr_sub_offense_residual15": 4578,
+          "gr_opp_sub_offense_residual15": 4578,
+          "gr_sub_defense_residual15": 4578,
+          "gr_opp_sub_defense_residual15": 4578,
+          "gr_sub_win_rate_per_bout": 4573,
+          "gr_opp_sub_win_rate_per_bout": 4573,
+          "gr_sub_loss_rate_per_bout": 4573,
+          "gr_opp_sub_loss_rate_per_bout": 4573,
+          "gr_control_share": 4578,
+          "gr_opp_control_share": 4578,
+          "gr_opponent_control_share": 4578,
+          "gr_opp_opponent_control_share": 4578,
+          "gr_sub_attempts_per_control_minute_proxy": 4489,
+          "gr_opp_sub_attempts_per_control_minute_proxy": 4489,
+          "gr_measured_minutes": 5140,
+          "gr_opp_measured_minutes": 5140,
+          "gr_measured_bouts": 5140,
+          "gr_opp_measured_bouts": 5140,
+          "gr_result_bouts": 5140,
+          "gr_opp_result_bouts": 5140,
+          "gr_td_matchup_residual": 3615,
+          "gr_sub_matchup_residual15": 4158,
+          "gr_sub_attempt_vulnerability": 4158
+        },
+        "both_measured": 4158
+      },
+      "2022_plus_both_measured": {
+        "perspectives": 4158,
+        "fights": 2079,
+        "nonmissing": {
+          "gr_td_attempt_rate15": 4158,
+          "gr_opp_td_attempt_rate15": 4158,
+          "gr_td_allowed_rate15": 4158,
+          "gr_opp_td_allowed_rate15": 4158,
+          "gr_td_accuracy": 3810,
+          "gr_opp_td_accuracy": 3810,
+          "gr_td_allowed_fraction": 3924,
+          "gr_opp_td_allowed_fraction": 3924,
+          "gr_td_offense_residual": 3810,
+          "gr_opp_td_offense_residual": 3810,
+          "gr_td_defense_residual": 3924,
+          "gr_opp_td_defense_residual": 3924,
+          "gr_sub_attempt_rate15": 4158,
+          "gr_opp_sub_attempt_rate15": 4158,
+          "gr_sub_attempts_faced_rate15": 4158,
+          "gr_opp_sub_attempts_faced_rate15": 4158,
+          "gr_sub_offense_residual15": 4158,
+          "gr_opp_sub_offense_residual15": 4158,
+          "gr_sub_defense_residual15": 4158,
+          "gr_opp_sub_defense_residual15": 4158,
+          "gr_sub_win_rate_per_bout": 4156,
+          "gr_opp_sub_win_rate_per_bout": 4156,
+          "gr_sub_loss_rate_per_bout": 4156,
+          "gr_opp_sub_loss_rate_per_bout": 4156,
+          "gr_control_share": 4158,
+          "gr_opp_control_share": 4158,
+          "gr_opponent_control_share": 4158,
+          "gr_opp_opponent_control_share": 4158,
+          "gr_sub_attempts_per_control_minute_proxy": 4092,
+          "gr_opp_sub_attempts_per_control_minute_proxy": 4092,
+          "gr_measured_minutes": 4158,
+          "gr_opp_measured_minutes": 4158,
+          "gr_measured_bouts": 4158,
+          "gr_opp_measured_bouts": 4158,
+          "gr_result_bouts": 4158,
+          "gr_opp_result_bouts": 4158,
+          "gr_td_matchup_residual": 3615,
+          "gr_sub_matchup_residual15": 4158,
+          "gr_sub_attempt_vulnerability": 4158
+        },
+        "both_measured": 4158
+      }
+    },
+    "feature_names": [
+      "gr_td_attempt_rate15",
+      "gr_opp_td_attempt_rate15",
+      "gr_td_allowed_rate15",
+      "gr_opp_td_allowed_rate15",
+      "gr_td_accuracy",
+      "gr_opp_td_accuracy",
+      "gr_td_allowed_fraction",
+      "gr_opp_td_allowed_fraction",
+      "gr_td_offense_residual",
+      "gr_opp_td_offense_residual",
+      "gr_td_defense_residual",
+      "gr_opp_td_defense_residual",
+      "gr_sub_attempt_rate15",
+      "gr_opp_sub_attempt_rate15",
+      "gr_sub_attempts_faced_rate15",
+      "gr_opp_sub_attempts_faced_rate15",
+      "gr_sub_offense_residual15",
+      "gr_opp_sub_offense_residual15",
+      "gr_sub_defense_residual15",
+      "gr_opp_sub_defense_residual15",
+      "gr_sub_win_rate_per_bout",
+      "gr_opp_sub_win_rate_per_bout",
+      "gr_sub_loss_rate_per_bout",
+      "gr_opp_sub_loss_rate_per_bout",
+      "gr_control_share",
+      "gr_opp_control_share",
+      "gr_opponent_control_share",
+      "gr_opp_opponent_control_share",
+      "gr_sub_attempts_per_control_minute_proxy",
+      "gr_opp_sub_attempts_per_control_minute_proxy",
+      "gr_measured_minutes",
+      "gr_opp_measured_minutes",
+      "gr_measured_bouts",
+      "gr_opp_measured_bouts",
+      "gr_result_bouts",
+      "gr_opp_result_bouts",
+      "gr_td_matchup_residual",
+      "gr_sub_matchup_residual15",
+      "gr_sub_attempt_vulnerability"
+    ],
+    "synthetic_no_same_day_dependency": true,
+    "synthetic_next_day_update": true,
+    "synthetic_order_invariant": true,
+    "prior_report_review_inventory_count": 65,
+    "limits": "Measured complete paired TD/sub/control exposure only, 2001+; no inferred position/causal conversions. Fixed shrinkage defaults, no training or predictive comparison. Potential overlap must be reviewed before preregistration.",
+    "training_changes": 0,
+    "production_migrated": false,
+    "prospective_credit": 0
+  },
+  "overlap": {
+    "reports": [
+      {
+        "path": "reports/model_health/2026-12-04_HYBRID_AI_BLEND_SENSITIVITY.json",
+        "decision": ""
+      },
+      {
+        "path": "reports/model_health/2026-12-04_HYBRID_AI_DIAGNOSTIC_INPUT_AUDIT.json",
+        "decision": ""
+      },
+      {
+        "path": "reports/model_health/2026-12-05_HYBRID_AI_V01_DIAGNOSTIC_DECISION.json",
+        "decision": "Retain v0.1 as research-only unchanged comparator; reject immediate deployment; no weight optimization on January cohort."
+      },
+      {
+        "path": "reports/model_health/2026-12-05_HYBRID_AI_V02_DIAGNOSTIC_DECISION.json",
+        "decision": "Retain v0.1 and v0.2 as research-only comparators. Registered March screen passed for v0.2 but only one additional exact correct pick; same pick-count improvement as v0.1. No deployment or weight tuning."
+      },
+      {
+        "path": "reports/model_health/2026-12-05_HYBRID_AI_V03_DIAGNOSTIC_DECISION.json",
+        "decision": "Failed registered research screen. Preserve v0.3 as an unchanged research comparator. No prompt or weight tuning on April. Proceed only to training-compute feasibility pilot, not deployment."
+      },
+      {
+        "path": "reports/model_health/2026-12-05_HYBRID_LORA_V04_DECISION.json",
+        "decision": "Failed preregistered screen. Retain v0.4 only as research comparator. Do not deploy or fit to this validation sample."
+      },
+      {
+        "path": "reports/model_health/2026-12-08_MISSING_PAIRED_STATS_VERIFIED.json",
+        "decision": "Prioritize 24 recent decisive fights, explicitly results-only in original November refit. Existing provisional round tables omit submission attempts and ground strikes, so cannot use them as full records. Quarantine complete canonical UFCStats-derived rounds and compare against archived secondary rounds/results. 21 older bouts have raw rows but no usable fighter names; investigate by original source ID. No repairs or model promotion."
+      },
+      {
+        "path": "reports/model_health/2026-12-08_SUBMISSION_EXPOSURE_AUDIT_VERIFIED.json",
+        "decision": "Test a distinct past-only terminal/nonterminal exposure block as an addition to Round86 and hierarchical Round86. No production change. The observed terminal attempt rate is conditioned on completed fights and informative stopping, not an estimate of future submission probability."
+      },
+      {
+        "path": "reports/model_health/2026-12-08_SUBMISSION_EXPOSURE_CHALLENGER_VERIFIED_DECISION.json",
+        "decision": "Reject both Exposure118 extensions for promotion: 503 vs 507 and 502 vs 504 exact; exact submission totals unchanged at 36 and 34 respectively. Preserve features for research only and unchanged official model configurations."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_HYBRID_LORA_V05_TRAIN_VERIFIED.json",
+        "decision": "Reuse registered trained v0.5 adapter, no repeat training or changes to registered validation. Conditional on observed winner only; promotion not authorized."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_HYBRID_LORA_V05_VERIFIED_DECISION.json",
+        "decision": "FAIL registered research screen; do not promote or use for official predictions. Weighted training gives marginal proper-score improvement over v0.4 but no hard accuracy gain, no SUB predictions, and underperforms constant training prior. Preserve trained adapters, locked predictions and validation cohort as research records; no tuning on the evaluated slice."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_SHALLOW_TREE_JOINT_VERIFIED_DECISION.json",
+        "decision": "Reject promotion. Fixed nonlinear head loses 47 exact winner-method outcomes, winner accuracy and proper scores versus matched linear head; exact submissions +3 is insufficient. Preserve diagnostic only. Do not tune tree parameters on this previously inspected cohort."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_STRIKE_OPPONENT_RESIDUAL_VERIFIED_DECISION.json",
+        "decision": "Reject promotion and prospective registration of opponent residual extension. 1/4 fixed research checks passed; exact accuracy and submission recognition declined. Keep registered Strike Style v1 unchanged. Do not tune on reused evaluation cohort."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_STRIKE_STYLE_CONTRACT_VERIFIED.json",
+        "decision": "Fixed matched Strike Style and linear sidecar passes synthetic inference, identity, grading and cumulative contracts. Eligible for registered future research only. No real publication or independent predictive evidence; no production change."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_STRIKE_STYLE_JOINT_VERIFIED_DECISION.json",
+        "decision": "Passed registered retrospective screen 4/4. Retain fixed strike-style extension as research candidate for independent prospective evaluation, not production promotion. No parameter search or retrospective winner selection."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_STRIKE_STYLE_QUERY_VERIFIED.json",
+        "decision": "Fixed paired heads and future-only query helpers pass synthetic inference. Separate grader and cumulative scorer require verification. No real forecast publication, independent accuracy validation, production migration or authorization."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_STRIKE_STYLE_REFIT_VERIFIED.json",
+        "decision": "Register fixed research heads for matched future inference only after loading and query contract verified. No production promotion or prospective credit."
+      },
+      {
+        "path": "reports/model_health/2026-12-09_STRIKE_STYLE_SELECTIVE_VERIFIED_DECISION.json",
+        "decision": "Retain Strike Style v1 for prospective research; ranking improves top-2, top-3, top-5 historical descriptive accuracy, but no model qualifies under predeclared 60% lower-bound strict gate. No mandatory picks or authorized wagers. Do not tune thresholds on reused evaluation sample."
+      },
+      {
+        "path": "reports/model_health/2026-12-12_CONDITIONAL_METHOD_TIMING_VERIFIED_DECISION.json",
+        "decision": "Reject learned conditional method timing for promotion: no configuration passes all four fixed checks; exact submission calls regress materially versus winner-aligned baselines. Conditional-only and conditional-timing Unified top-two ranking are descriptive research signals (176/370 each), not validated selective gates. Preserve all official and registered configurations, UFC335 lock unchanged."
+      },
+      {
+        "path": "reports/model_health/2026-12-15_SUBMISSION_PRESERVING_TIMING_VERIFIED_DECISION.json",
+        "decision": "REJECT_FOR_PROMOTION"
+      },
+      {
+        "path": "reports/model_health/2026-12-15_UFC335_HISTORICAL_AND_OFFSETS_VERIFIED.json",
+        "decision": "Accept for isolated compatibility testing only; no production migration, no prospective credit. Calibration improves conditional method hits but degrades logloss versus baseline; residual worsens both proper scores. Historical method underselects submissions."
+      }
+    ],
+    "files": [
+      "src/wshlx_ufc/ensemble_eligibility.py",
+      "src/wshlx_ufc/finish_conversion_v9.py",
+      "src/wshlx_ufc/hybrid_ai_v01.py",
+      "src/wshlx_ufc/hybrid_ai_v02.py",
+      "src/wshlx_ufc/hybrid_ai_v03.py",
+      "src/wshlx_ufc/method_residual_v027.py",
+      "src/wshlx_ufc/opponent_adjusted_method_v11.py",
+      "src/wshlx_ufc/post_event_stats_audit.py",
+      "src/wshlx_ufc/prefight_finish_resistance.py",
+      "src/wshlx_ufc/reversal_method_research.py",
+      "src/wshlx_ufc/round_method_v10.py",
+      "src/wshlx_ufc/strike_opponent_residuals.py",
+      "src/wshlx_ufc/strike_style_cumulative.py",
+      "src/wshlx_ufc/strike_style_grade.py",
+      "src/wshlx_ufc/submission_round_exposure.py",
+      "src/wshlx_ufc/winner_recent_form_v3.py",
+      "tools/analyze_hybrid_ai_v01_paired_errors.py",
+      "tools/audit_finish_v1_submission_ranking.py",
+      "tools/audit_riyadh_grappling_archive.py",
+      "tools/audit_submission_round_exposure.py",
+      "tools/benchmark_opponent_adjusted_method_v11.py",
+      "tools/benchmark_opponent_matchup_method_v6.py",
+      "tools/benchmark_strike_opponent_residual.py",
+      "tools/benchmark_strike_style_joint.py",
+      "tools/benchmark_strike_style_selective.py",
+      "tools/benchmark_submission_preserving_timing.py",
+      "tools/benchmark_submission_round_exposure.py",
+      "tools/benchmark_winner_interactions_v034.py",
+      "tools/diagnose_contextual_unified.py",
+      "tools/diagnose_method_submission_access_edmonton.py",
+      "tools/prepare_hybrid_ai_supervised_method_data.py",
+      "tools/prepare_hybrid_ai_v01_diagnostic.py",
+      "tools/prepare_hybrid_ai_v02_cohort.py",
+      "tools/prepare_hybrid_ai_v03_cohort.py",
+      "tools/reconcile_recovered_recent_stats.py",
+      "tools/recover_hybrid_ai_v01_sharded.py",
+      "tools/refit_strike_style_dec05.py",
+      "tools/run_hybrid_ai_v01_diagnostic.py",
+      "tools/run_hybrid_ai_v02_benchmark.py",
+      "tools/run_hybrid_ai_v03_benchmark.py",
+      "tools/run_strike_style_research.py",
+      "tools/smoke_strike_style_contract.py",
+      "tools/smoke_strike_style_query.py",
+      "tools/train_hybrid_ai_lora_pilot.py",
+      "tools/train_hybrid_ai_lora_v04.py",
+      "tools/train_hybrid_ai_lora_v05.py",
+      "tools/validate_hybrid_ai_lora_v04.py",
+      "tools/validate_hybrid_ai_lora_v05.py"
+    ]
+  },
+  "decision": "Accept feature feasibility only. Distinct count-residual ablation registered, with raw-exposure control; V11 binary event residuals and terminal/nonterminal exposure already exist. Prior report V11 results unavailable at expected path; no claim of full review completion.",
+  "verification": "Successful logs and artifact metadata; archive bytes not independently retrieved.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

@@ -1,0 +1,27 @@
+name: UFC selective exact unanimity research
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-selective-exact-unanimity.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8cc057380a43829b1f2c9145e8e7b21b50dd6416
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_exact_unanimity_method_gate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selective-exact-unanimity
+          path: selective_exact_unanimity.json
+          if-no-files-found: error
+          overwrite: false

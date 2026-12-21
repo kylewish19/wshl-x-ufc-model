@@ -1,0 +1,35 @@
+{
+  "schema": "WSHLX_NESTED_HIERARCHICAL_METHOD_V1",
+  "registered_date": "2026-12-17",
+  "source_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "career_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "nested_receipt": "reports/model_health/2026-12-17_NESTED_REGULARIZATION_VERIFIED.json",
+  "architecture_receipt": "reports/model_health/2026-12-17_NESTED_ARCHITECTURE_VERIFIED.json",
+  "outer_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "grid": [
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01
+  ],
+  "arms": {
+    "v1": "Frozen 158-input linear",
+    "expanded_tuned": "Frozen 1037-input L2",
+    "factorized_1144": "Frozen full factorized L2",
+    "hier_finish_first": "Same 1144 inputs; same winner probabilities as factorized_1144; binary finish vs decision among actual training winners, binary SUB vs KO among finishing training winners",
+    "hier_submission_first": "Same 1144 inputs and winner; binary SUB vs non-SUB among training winners, binary KO vs DEC among non-SUB winners"
+  },
+  "selection": "For each binary method head choose C independently by previous-year conditional binary logloss on actual winners in eligible subset; train strictly before validation year and refit before outer year. Tie by smaller C. Outer winner probabilities taken from archived matched factorized_1144 forecasts, no fitting to outer labels. Multiply conditional probabilities to coherent method simplex then joint six states. Record all trial losses and counts, prior-year and outer hashes, exact SUB, KO and DEC hits and conditional probability diagnostics. Same 2065 outer fights and winner-first picks.",
+  "primary": "hier_finish_first vs frozen factorized_1144, submission-first vs finish-first prespecified secondary; both vs frozen V1 using eight existing screening requirements. No promotion. Compare identical winner marginals and inputs, isolate method decomposition. No forced SUB balancing or post-hoc pick threshold.",
+  "limits": "Fixed modest grid selected before run, no external validation; historical cohort repeatedly examined. Regional block excluded due restricted coverage. Specialization may not improve SUB predictions; evaluate probability quality and accuracy separately. No production change or prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

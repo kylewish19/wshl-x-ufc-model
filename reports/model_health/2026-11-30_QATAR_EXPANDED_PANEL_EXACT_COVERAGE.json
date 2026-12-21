@@ -1,0 +1,145 @@
+{
+  "schema": "WSHLX_EXACT_COVERAGE_DIAGNOSTIC_V1",
+  "research_only": true,
+  "source": {
+    "path": "data/grades/ufcqatar_2026_11_21_all_frozen_models_and_public_card_grade.json",
+    "git_blob_sha1": "ebfbc123dd7aa11b8d500e28d00472e2686bf836"
+  },
+  "core_models": [
+    "reference",
+    "historical",
+    "unified"
+  ],
+  "challengers": [
+    "direct_six_v7_primary",
+    "method_v5_primary",
+    "winner_v3_primary",
+    "winner_v4_primary"
+  ],
+  "coherent_postprocessors_excluded": true,
+  "counts": {
+    "n": 12,
+    "core_any": 6,
+    "newer_any": 7,
+    "expanded_any": 9,
+    "incremental": 3,
+    "none": 3
+  },
+  "rows": [
+    {
+      "fight_no": 1,
+      "core": [
+        "reference",
+        "historical",
+        "unified"
+      ],
+      "challengers": [
+        "direct_six_v7_primary"
+      ],
+      "actual_method": "KO"
+    },
+    {
+      "fight_no": 2,
+      "core": [],
+      "challengers": [
+        "method_v5_primary"
+      ],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 3,
+      "core": [],
+      "challengers": [],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 4,
+      "core": [],
+      "challengers": [],
+      "actual_method": "SUB"
+    },
+    {
+      "fight_no": 5,
+      "core": [],
+      "challengers": [],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 6,
+      "core": [],
+      "challengers": [
+        "direct_six_v7_primary",
+        "winner_v4_primary"
+      ],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 7,
+      "core": [],
+      "challengers": [
+        "direct_six_v7_primary",
+        "method_v5_primary",
+        "winner_v3_primary",
+        "winner_v4_primary"
+      ],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 8,
+      "core": [
+        "reference"
+      ],
+      "challengers": [],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 9,
+      "core": [
+        "historical"
+      ],
+      "challengers": [
+        "method_v5_primary"
+      ],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 10,
+      "core": [
+        "historical"
+      ],
+      "challengers": [],
+      "actual_method": "DEC"
+    },
+    {
+      "fight_no": 11,
+      "core": [
+        "reference",
+        "historical",
+        "unified"
+      ],
+      "challengers": [
+        "direct_six_v7_primary",
+        "method_v5_primary",
+        "winner_v3_primary",
+        "winner_v4_primary"
+      ],
+      "actual_method": "KO"
+    },
+    {
+      "fight_no": 12,
+      "core": [
+        "reference",
+        "historical",
+        "unified"
+      ],
+      "challengers": [
+        "direct_six_v7_primary",
+        "method_v5_primary",
+        "winner_v3_primary",
+        "winner_v4_primary"
+      ],
+      "actual_method": "KO"
+    }
+  ],
+  "limitations": "One previously graded event only. Hindsight union of existing calls, not an executable selection or new prospective sample. No promotion."
+}

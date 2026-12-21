@@ -1,0 +1,2821 @@
+{
+  "schema": "WSHLX_CHRONOLOGICAL_CALIBRATION_VERIFIED_V1",
+  "date": "2026-12-17",
+  "run_id": 50198163572,
+  "job_id": 154812409345,
+  "artifacts": [
+    {
+      "id": 17183191782,
+      "name": "offseason-chronological-calibration-v1",
+      "size_in_bytes": 3857744,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17183191782",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17183191782/zip",
+      "expired": false,
+      "created_at": "2026-12-18T01:06:10Z",
+      "expires_at": "2027-03-18T01:05:35Z",
+      "updated_at": "2026-12-18T01:06:10Z",
+      "digest": "sha256:0ebca9024ea22b79c5968211f92cd5037de80400a725c2967e320a62ed9ab90f",
+      "workflow_run": {
+        "id": 50198163572,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "05da52fa92beabdf0eacac97524d5a7f8b143040"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_CHRONOLOGICAL_PROBABILITY_CALIBRATION_RESULT_V1",
+    "config_sha256": "4d56b06fb14c2f4e69f1ce22b5d72f74d7f9f2dd5cf9f04447e08a9b1422367e",
+    "source_forecasts_sha256": {
+      "nested": "ee19152592b9e9d2eee38b763ebd5293ad67d811dbbee8223890aadc700c7c02",
+      "architecture": "c62ac62114afb36a1a10735f9b105f4f44d80de10c08300f8db1e7c73e2bb9c0",
+      "elastic": "d0779b4ec50b1ee318b60cd992f0eb3aad9169ddad82081acbdc831eb0eafdaf",
+      "boost": "17acabf4ab39f0ffa2a85f00af696f287b7408a276f0ed60434c4d7ce539cc92"
+    },
+    "n": 1562,
+    "summary": {
+      "expanded_tuned": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 562,
+          "accuracy": 0.35979513444302175,
+          "logloss": 1.5711666954755048,
+          "brier": 0.7585327487663073,
+          "winner_hits": 1017,
+          "winner_logloss": 0.6325332394699621,
+          "dc_hits": 878,
+          "method_hits": 814,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 354,
+              "recall": 0.32136105860113423,
+              "precision": 0.480225988700565,
+              "exact_hits": 156,
+              "exact_recall": 0.2948960302457467
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 40,
+              "recall": 0.056818181818181816,
+              "precision": 0.375,
+              "exact_hits": 30,
+              "exact_recall": 0.11363636363636363
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1168,
+              "recall": 0.8179453836150845,
+              "precision": 0.538527397260274,
+              "exact_hits": 376,
+              "exact_recall": 0.4889466840052016
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 125,
+              "perfect_cards": 35
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 178,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 264,
+              "perfect_cards": 0
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9386334560055426,
+            "conditional_brier": 0.5694340986749402,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3195157199294471,
+              0.1739519435455434,
+              0.5065323365250095
+            ],
+            "method_brier": 0.5770791755750165
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 562,
+          "accuracy": 0.35979513444302175,
+          "logloss": 1.5726864569827603,
+          "brier": 0.7584031225759588,
+          "winner_hits": 1017,
+          "winner_logloss": 0.6326092251574817,
+          "dc_hits": 878,
+          "method_hits": 817,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 353,
+              "recall": 0.32325141776937616,
+              "precision": 0.48441926345609065,
+              "exact_hits": 156,
+              "exact_recall": 0.2948960302457467
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 38,
+              "recall": 0.056818181818181816,
+              "precision": 0.39473684210526316,
+              "exact_hits": 30,
+              "exact_recall": 0.11363636363636363
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1171,
+              "recall": 0.8205461638491548,
+              "precision": 0.5388556789069172,
+              "exact_hits": 376,
+              "exact_recall": 0.4889466840052016
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 124,
+              "perfect_cards": 35
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 177,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 264,
+              "perfect_cards": 0
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9400772318252786,
+            "conditional_brier": 0.5687689562852943,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.32503516089596024,
+              0.19612147977109531,
+              0.47884335933294436
+            ],
+            "method_brier": 0.5782112163057748
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 554,
+          "accuracy": 0.3546734955185659,
+          "logloss": 1.5737534078601678,
+          "brier": 0.7588685786990366,
+          "winner_hits": 1017,
+          "winner_logloss": 0.6326092251574817,
+          "dc_hits": 881,
+          "method_hits": 812,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 240,
+              "recall": 0.23251417769376181,
+              "precision": 0.5125,
+              "exact_hits": 120,
+              "exact_recall": 0.22684310018903592
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 22,
+              "recall": 0.03787878787878788,
+              "precision": 0.45454545454545453,
+              "exact_hits": 20,
+              "exact_recall": 0.07575757575757576
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1300,
+              "recall": 0.88296488946684,
+              "precision": 0.5223076923076924,
+              "exact_hits": 414,
+              "exact_recall": 0.5383615084525357
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 130,
+              "perfect_cards": 41
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 177,
+              "perfect_cards": 15
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 260,
+              "perfect_cards": 0
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9411441827026863,
+            "conditional_brier": 0.5697570255707564,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.30668716294714976,
+              0.18491382394964323,
+              0.5083990131032069
+            ],
+            "method_brier": 0.5793153210492533
+          }
+        }
+      },
+      "v1": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 562,
+          "accuracy": 0.35979513444302175,
+          "logloss": 1.5968726774891813,
+          "brier": 0.7634732693238291,
+          "winner_hits": 987,
+          "winner_logloss": 0.6390609169353874,
+          "dc_hits": 853,
+          "method_hits": 823,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 397,
+              "recall": 0.3780718336483932,
+              "precision": 0.5037783375314862,
+              "exact_hits": 168,
+              "exact_recall": 0.31758034026465026
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 39,
+              "recall": 0.03409090909090909,
+              "precision": 0.23076923076923078,
+              "exact_hits": 28,
+              "exact_recall": 0.10606060606060606
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1126,
+              "recall": 0.7984395318595578,
+              "precision": 0.5452930728241563,
+              "exact_hits": 366,
+              "exact_recall": 0.4759427828348505
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 116,
+              "perfect_cards": 27
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 164,
+              "perfect_cards": 14
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 253,
+              "perfect_cards": 2
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9578117605537939,
+            "conditional_brier": 0.5713881113725493,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3276011912423126,
+              0.16828690132938617,
+              0.5041119074283013
+            ],
+            "method_brier": 0.578326464380004
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 562,
+          "accuracy": 0.35979513444302175,
+          "logloss": 1.5944273044585708,
+          "brier": 0.764495022689204,
+          "winner_hits": 987,
+          "winner_logloss": 0.639545304121494,
+          "dc_hits": 853,
+          "method_hits": 825,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 394,
+              "recall": 0.3761814744801512,
+              "precision": 0.5050761421319797,
+              "exact_hits": 168,
+              "exact_recall": 0.31758034026465026
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 35,
+              "recall": 0.03409090909090909,
+              "precision": 0.2571428571428571,
+              "exact_hits": 28,
+              "exact_recall": 0.10606060606060606
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1133,
+              "recall": 0.8023407022106632,
+              "precision": 0.5445719329214475,
+              "exact_hits": 366,
+              "exact_recall": 0.4759427828348505
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 116,
+              "perfect_cards": 27
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 165,
+              "perfect_cards": 14
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 255,
+              "perfect_cards": 2
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9548820003370769,
+            "conditional_brier": 0.5724495118801496,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3327879802707173,
+              0.1954523572868023,
+              0.4717596624424804
+            ],
+            "method_brier": 0.5816658096775097
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 533,
+          "accuracy": 0.3412291933418694,
+          "logloss": 1.5939868557781827,
+          "brier": 0.7649698245509305,
+          "winner_hits": 987,
+          "winner_logloss": 0.639545304121494,
+          "dc_hits": 853,
+          "method_hits": 822,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 225,
+              "recall": 0.24007561436672967,
+              "precision": 0.5644444444444444,
+              "exact_hits": 106,
+              "exact_recall": 0.2003780718336484
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 17,
+              "recall": 0.015151515151515152,
+              "precision": 0.23529411764705882,
+              "exact_hits": 15,
+              "exact_recall": 0.056818181818181816
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1320,
+              "recall": 0.8985695708712613,
+              "precision": 0.5234848484848484,
+              "exact_hits": 412,
+              "exact_recall": 0.5357607282184655
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 116,
+              "perfect_cards": 27
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 165,
+              "perfect_cards": 13
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 253,
+              "perfect_cards": 2
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9544415516566883,
+            "conditional_brier": 0.5733018402295862,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3072939965776627,
+              0.18399728821162234,
+              0.5087087152107149
+            ],
+            "method_brier": 0.5828628545988155
+          }
+        }
+      },
+      "narrow_1037": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 559,
+          "accuracy": 0.3578745198463508,
+          "logloss": 1.5626976759785713,
+          "brier": 0.7545634885044972,
+          "winner_hits": 1015,
+          "winner_logloss": 0.6338671111453222,
+          "dc_hits": 879,
+          "method_hits": 829,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 303,
+              "recall": 0.29678638941398866,
+              "precision": 0.5181518151815182,
+              "exact_hits": 135,
+              "exact_recall": 0.2551984877126654
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 15,
+              "recall": 0.030303030303030304,
+              "precision": 0.5333333333333333,
+              "exact_hits": 19,
+              "exact_recall": 0.07196969696969698
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1244,
+              "recall": 0.8634590377113134,
+              "precision": 0.5337620578778135,
+              "exact_hits": 405,
+              "exact_recall": 0.5266579973992198
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 130,
+              "perfect_cards": 36
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 188,
+              "perfect_cards": 19
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 280,
+              "perfect_cards": 5
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9288305648332491,
+            "conditional_brier": 0.5614701165027453,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.32132524229454457,
+              0.17317601861893256,
+              0.5054987390865229
+            ],
+            "method_brier": 0.5739554514448925
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 559,
+          "accuracy": 0.3578745198463508,
+          "logloss": 1.5669920433881386,
+          "brier": 0.7553910469304872,
+          "winner_hits": 1015,
+          "winner_logloss": 0.6331093755999637,
+          "dc_hits": 879,
+          "method_hits": 829,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 311,
+              "recall": 0.30434782608695654,
+              "precision": 0.5176848874598071,
+              "exact_hits": 135,
+              "exact_recall": 0.2551984877126654
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 17,
+              "recall": 0.03409090909090909,
+              "precision": 0.5294117647058824,
+              "exact_hits": 19,
+              "exact_recall": 0.07196969696969698
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1234,
+              "recall": 0.8569570871261378,
+              "precision": 0.534035656401945,
+              "exact_hits": 405,
+              "exact_recall": 0.5266579973992198
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 127,
+              "perfect_cards": 35
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 184,
+              "perfect_cards": 20
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 280,
+              "perfect_cards": 5
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9338826677881751,
+            "conditional_brier": 0.5646500802209221,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.32318838551563445,
+              0.17853814071191992,
+              0.49827347377244563
+            ],
+            "method_brier": 0.5763418311333185
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 552,
+          "accuracy": 0.353393085787452,
+          "logloss": 1.568235359495963,
+          "brier": 0.7558080513730838,
+          "winner_hits": 1015,
+          "winner_logloss": 0.6331093755999637,
+          "dc_hits": 875,
+          "method_hits": 820,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 254,
+              "recall": 0.2514177693761815,
+              "precision": 0.5236220472440944,
+              "exact_hits": 120,
+              "exact_recall": 0.22684310018903592
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 19,
+              "recall": 0.03409090909090909,
+              "precision": 0.47368421052631576,
+              "exact_hits": 19,
+              "exact_recall": 0.07196969696969698
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1289,
+              "recall": 0.881664499349805,
+              "precision": 0.525989138867339,
+              "exact_hits": 413,
+              "exact_recall": 0.5370611183355006
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 133,
+              "perfect_cards": 40
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 185,
+              "perfect_cards": 20
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 277,
+              "perfect_cards": 7
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9351259838959994,
+            "conditional_brier": 0.5654001626464004,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3082285898431312,
+              0.18384089897477543,
+              0.5079305111820933
+            ],
+            "method_brier": 0.5771907301393734
+          }
+        }
+      },
+      "factorized_1144": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 552,
+          "accuracy": 0.353393085787452,
+          "logloss": 1.5660170128923896,
+          "brier": 0.7553364137758304,
+          "winner_hits": 1017,
+          "winner_logloss": 0.6343593945836735,
+          "dc_hits": 877,
+          "method_hits": 825,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 314,
+              "recall": 0.30623818525519847,
+              "precision": 0.5159235668789809,
+              "exact_hits": 135,
+              "exact_recall": 0.2551984877126654
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 12,
+              "recall": 0.01893939393939394,
+              "precision": 0.4166666666666667,
+              "exact_hits": 18,
+              "exact_recall": 0.06818181818181818
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1236,
+              "recall": 0.8556566970091027,
+              "precision": 0.5323624595469255,
+              "exact_hits": 399,
+              "exact_recall": 0.5188556566970091
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 121,
+              "perfect_cards": 31
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 179,
+              "perfect_cards": 21
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 277,
+              "perfect_cards": 7
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9316576183087162,
+            "conditional_brier": 0.5619679352457385,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.32421611180189075,
+              0.17364779949659334,
+              0.5021360887015159
+            ],
+            "method_brier": 0.574834405014007
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 552,
+          "accuracy": 0.353393085787452,
+          "logloss": 1.5679377545692421,
+          "brier": 0.7552595745969684,
+          "winner_hits": 1017,
+          "winner_logloss": 0.6335569774389244,
+          "dc_hits": 877,
+          "method_hits": 830,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 315,
+              "recall": 0.31190926275992437,
+              "precision": 0.5238095238095238,
+              "exact_hits": 135,
+              "exact_recall": 0.2551984877126654
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 14,
+              "recall": 0.026515151515151516,
+              "precision": 0.5,
+              "exact_hits": 18,
+              "exact_recall": 0.06818181818181818
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1233,
+              "recall": 0.8556566970091027,
+              "precision": 0.5336577453365775,
+              "exact_hits": 399,
+              "exact_recall": 0.5188556566970091
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 126,
+              "perfect_cards": 35
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 178,
+              "perfect_cards": 20
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 274,
+              "perfect_cards": 7
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9343807771303178,
+            "conditional_brier": 0.5638300474965288,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3247979515229896,
+              0.17256082386789875,
+              0.5026412246091116
+            ],
+            "method_brier": 0.575942819514574
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 556,
+          "accuracy": 0.3559539052496799,
+          "logloss": 1.5686086575930462,
+          "brier": 0.7553641868049236,
+          "winner_hits": 1017,
+          "winner_logloss": 0.6335569774389244,
+          "dc_hits": 874,
+          "method_hits": 827,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 294,
+              "recall": 0.29300567107750475,
+              "precision": 0.5272108843537415,
+              "exact_hits": 127,
+              "exact_recall": 0.24007561436672967
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 27,
+              "recall": 0.041666666666666664,
+              "precision": 0.4074074074074074,
+              "exact_hits": 25,
+              "exact_recall": 0.0946969696969697
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1241,
+              "recall": 0.8595578673602081,
+              "precision": 0.532634971796938,
+              "exact_hits": 404,
+              "exact_recall": 0.5253576072821846
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 123,
+              "perfect_cards": 33
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 180,
+              "perfect_cards": 20
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 277,
+              "perfect_cards": 6
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.935051680154122,
+            "conditional_brier": 0.5641478386676577,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.31096495408591074,
+              0.1844140250724906,
+              0.5046210208415987
+            ],
+            "method_brier": 0.5766470028838289
+          }
+        }
+      },
+      "direct_1144": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 554,
+          "accuracy": 0.3546734955185659,
+          "logloss": 1.565538451069298,
+          "brier": 0.7560908796591267,
+          "winner_hits": 1015,
+          "winner_logloss": 0.6339965992485997,
+          "dc_hits": 872,
+          "method_hits": 834,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 359,
+              "recall": 0.3440453686200378,
+              "precision": 0.5069637883008357,
+              "exact_hits": 146,
+              "exact_recall": 0.27599243856332706
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 25,
+              "recall": 0.041666666666666664,
+              "precision": 0.44,
+              "exact_hits": 24,
+              "exact_recall": 0.09090909090909091
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1178,
+              "recall": 0.8335500650195059,
+              "precision": 0.5441426146010186,
+              "exact_hits": 384,
+              "exact_recall": 0.49934980494148246
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 120,
+              "perfect_cards": 32
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 176,
+              "perfect_cards": 14
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 267,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9315418518206985,
+            "conditional_brier": 0.5630718350448308,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3244435591403279,
+              0.17536436928558458,
+              0.5001920715740875
+            ],
+            "method_brier": 0.5746048554520188
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 554,
+          "accuracy": 0.3546734955185659,
+          "logloss": 1.5663823086553321,
+          "brier": 0.756117995271354,
+          "winner_hits": 1015,
+          "winner_logloss": 0.6333148645391182,
+          "dc_hits": 872,
+          "method_hits": 839,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 359,
+              "recall": 0.3516068052930057,
+              "precision": 0.5181058495821727,
+              "exact_hits": 146,
+              "exact_recall": 0.27599243856332706
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 29,
+              "recall": 0.041666666666666664,
+              "precision": 0.3793103448275862,
+              "exact_hits": 24,
+              "exact_recall": 0.09090909090909091
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1174,
+              "recall": 0.834850455136541,
+              "precision": 0.5468483816013628,
+              "exact_hits": 384,
+              "exact_recall": 0.49934980494148246
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 123,
+              "perfect_cards": 35
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 176,
+              "perfect_cards": 13
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 267,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.933067444116214,
+            "conditional_brier": 0.563998422618285,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.325496720684099,
+              0.1758374112089579,
+              0.49866586810694313
+            ],
+            "method_brier": 0.5750977375077972
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 555,
+          "accuracy": 0.3553137003841229,
+          "logloss": 1.5686271973298929,
+          "brier": 0.7569256673881872,
+          "winner_hits": 1015,
+          "winner_logloss": 0.6333148645391182,
+          "dc_hits": 873,
+          "method_hits": 839,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 326,
+              "recall": 0.33081285444234404,
+              "precision": 0.5368098159509203,
+              "exact_hits": 136,
+              "exact_recall": 0.2570888468809074
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 44,
+              "recall": 0.06060606060606061,
+              "precision": 0.36363636363636365,
+              "exact_hits": 26,
+              "exact_recall": 0.09848484848484848
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1192,
+              "recall": 0.8426527958387516,
+              "precision": 0.5436241610738255,
+              "exact_hits": 393,
+              "exact_recall": 0.5110533159947984
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 127,
+              "perfect_cards": 36
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 178,
+              "perfect_cards": 14
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 269,
+              "perfect_cards": 4
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9353123327907749,
+            "conditional_brier": 0.5655066611286774,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.31094503733197615,
+              0.18408931330289208,
+              0.5049656493651318
+            ],
+            "method_brier": 0.5766937812950937
+          }
+        }
+      },
+      "elastic_1144": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 544,
+          "accuracy": 0.34827144686299616,
+          "logloss": 1.5581565783972908,
+          "brier": 0.7543341637149262,
+          "winner_hits": 1000,
+          "winner_logloss": 0.634223630938028,
+          "dc_hits": 865,
+          "method_hits": 830,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 340,
+              "recall": 0.3270321361058601,
+              "precision": 0.5088235294117647,
+              "exact_hits": 139,
+              "exact_recall": 0.2627599243856333
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 28,
+              "recall": 0.045454545454545456,
+              "precision": 0.42857142857142855,
+              "exact_hits": 23,
+              "exact_recall": 0.08712121212121213
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1194,
+              "recall": 0.8387516254876463,
+              "precision": 0.5402010050251256,
+              "exact_hits": 382,
+              "exact_recall": 0.4967490247074122
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 125,
+              "perfect_cards": 34
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 176,
+              "perfect_cards": 18
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 263,
+              "perfect_cards": 1
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9239329474592629,
+            "conditional_brier": 0.5585684786915043,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.32647533829296976,
+              0.1725363970334802,
+              0.5009882646735501
+            ],
+            "method_brier": 0.5724615732219082
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 544,
+          "accuracy": 0.34827144686299616,
+          "logloss": 1.561875685698682,
+          "brier": 0.7555363329203745,
+          "winner_hits": 1000,
+          "winner_logloss": 0.634254233999114,
+          "dc_hits": 865,
+          "method_hits": 829,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 341,
+              "recall": 0.3270321361058601,
+              "precision": 0.5073313782991202,
+              "exact_hits": 139,
+              "exact_recall": 0.2627599243856333
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 28,
+              "recall": 0.045454545454545456,
+              "precision": 0.42857142857142855,
+              "exact_hits": 23,
+              "exact_recall": 0.08712121212121213
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1193,
+              "recall": 0.8374512353706112,
+              "precision": 0.539815590947192,
+              "exact_hits": 382,
+              "exact_recall": 0.4967490247074122
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 126,
+              "perfect_cards": 35
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 177,
+              "perfect_cards": 19
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 265,
+              "perfect_cards": 2
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.927621451699568,
+            "conditional_brier": 0.5606672379371012,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3277520958815871,
+              0.177725442597445,
+              0.49452246152096796
+            ],
+            "method_brier": 0.5746471876400756
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 546,
+          "accuracy": 0.3495518565941101,
+          "logloss": 1.5638554127732263,
+          "brier": 0.756270596953918,
+          "winner_hits": 1000,
+          "winner_logloss": 0.634254233999114,
+          "dc_hits": 864,
+          "method_hits": 825,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 267,
+              "recall": 0.2684310018903592,
+              "precision": 0.5318352059925093,
+              "exact_hits": 120,
+              "exact_recall": 0.22684310018903592
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 32,
+              "recall": 0.05303030303030303,
+              "precision": 0.4375,
+              "exact_hits": 24,
+              "exact_recall": 0.09090909090909091
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1263,
+              "recall": 0.8699609882964889,
+              "precision": 0.5296912114014252,
+              "exact_hits": 402,
+              "exact_recall": 0.5227568270481144
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 125,
+              "perfect_cards": 36
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 172,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 261,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9296011787741122,
+            "conditional_brier": 0.5620008385754366,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3098495993055589,
+              0.18333944607673897,
+              0.5068109546177022
+            ],
+            "method_brier": 0.5760671996902312
+          }
+        }
+      },
+      "boost_1144": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 550,
+          "accuracy": 0.352112676056338,
+          "logloss": 1.5757846192661626,
+          "brier": 0.7597812089464829,
+          "winner_hits": 992,
+          "winner_logloss": 0.655712074831452,
+          "dc_hits": 856,
+          "method_hits": 825,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 370,
+              "recall": 0.34593572778827975,
+              "precision": 0.4945945945945946,
+              "exact_hits": 147,
+              "exact_recall": 0.277882797731569
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 39,
+              "recall": 0.04924242424242424,
+              "precision": 0.3333333333333333,
+              "exact_hits": 26,
+              "exact_recall": 0.09848484848484848
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1153,
+              "recall": 0.8179453836150845,
+              "precision": 0.5455333911535126,
+              "exact_hits": 377,
+              "exact_recall": 0.49024707412223667
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 112,
+              "perfect_cards": 31
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 170,
+              "perfect_cards": 15
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 261,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9200725444347106,
+            "conditional_brier": 0.556763784548533,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.331499344982879,
+              0.17156659979468175,
+              0.4969340552224393
+            ],
+            "method_brier": 0.5723827118687066
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 550,
+          "accuracy": 0.352112676056338,
+          "logloss": 1.5796899981497095,
+          "brier": 0.7606863970647263,
+          "winner_hits": 992,
+          "winner_logloss": 0.6568575414998596,
+          "dc_hits": 856,
+          "method_hits": 824,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 371,
+              "recall": 0.34593572778827975,
+              "precision": 0.49326145552560646,
+              "exact_hits": 147,
+              "exact_recall": 0.277882797731569
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 39,
+              "recall": 0.04924242424242424,
+              "precision": 0.3333333333333333,
+              "exact_hits": 26,
+              "exact_recall": 0.09848484848484848
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1152,
+              "recall": 0.8166449934980494,
+              "precision": 0.5451388888888888,
+              "exact_hits": 377,
+              "exact_recall": 0.49024707412223667
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 111,
+              "perfect_cards": 31
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 169,
+              "perfect_cards": 14
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 255,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9228324566498498,
+            "conditional_brier": 0.5581770617551938,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3329386340496815,
+              0.17665086372822097,
+              0.4904105022220975
+            ],
+            "method_brier": 0.5739458234298978
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 543,
+          "accuracy": 0.34763124199743917,
+          "logloss": 1.5822984646360803,
+          "brier": 0.7619795113134261,
+          "winner_hits": 992,
+          "winner_logloss": 0.6568575414998596,
+          "dc_hits": 856,
+          "method_hits": 817,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 228,
+              "recall": 0.23251417769376181,
+              "precision": 0.5394736842105263,
+              "exact_hits": 112,
+              "exact_recall": 0.21172022684310018
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 21,
+              "recall": 0.026515151515151516,
+              "precision": 0.3333333333333333,
+              "exact_hits": 22,
+              "exact_recall": 0.08333333333333333
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1313,
+              "recall": 0.893368010403121,
+              "precision": 0.5232292460015232,
+              "exact_hits": 409,
+              "exact_recall": 0.5318595578673602
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 120,
+              "perfect_cards": 36
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 174,
+              "perfect_cards": 19
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 254,
+              "perfect_cards": 1
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9254409231362204,
+            "conditional_brier": 0.5600827185853025,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.30241843063547363,
+              0.17689576946334326,
+              0.5206857999011831
+            ],
+            "method_brier": 0.576066077126762
+          }
+        }
+      },
+      "boost_158": {
+        "raw": {
+          "n": 1562,
+          "exact_hits": 556,
+          "accuracy": 0.3559539052496799,
+          "logloss": 1.5893077507034674,
+          "brier": 0.7631994846179692,
+          "winner_hits": 985,
+          "winner_logloss": 0.6667476605208003,
+          "dc_hits": 852,
+          "method_hits": 842,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 426,
+              "recall": 0.41398865784499056,
+              "precision": 0.5140845070422535,
+              "exact_hits": 163,
+              "exact_recall": 0.30812854442344045
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 19,
+              "recall": 0.026515151515151516,
+              "precision": 0.3684210526315789,
+              "exact_hits": 30,
+              "exact_recall": 0.11363636363636363
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1117,
+              "recall": 0.8010403120936281,
+              "precision": 0.5514771709937332,
+              "exact_hits": 363,
+              "exact_recall": 0.4720416124837451
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 111,
+              "perfect_cards": 29
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 162,
+              "perfect_cards": 16
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 250,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9225600901826672,
+            "conditional_brier": 0.5577548228253151,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.3377106694714052,
+              0.1691029625175778,
+              0.49318636801101695
+            ],
+            "method_brier": 0.5723010919024573
+          }
+        },
+        "temperature": {
+          "n": 1562,
+          "exact_hits": 556,
+          "accuracy": 0.3559539052496799,
+          "logloss": 1.5943251422196663,
+          "brier": 0.7645057351984288,
+          "winner_hits": 985,
+          "winner_logloss": 0.6671535513231031,
+          "dc_hits": 852,
+          "method_hits": 843,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 427,
+              "recall": 0.4158790170132325,
+              "precision": 0.5152224824355972,
+              "exact_hits": 163,
+              "exact_recall": 0.30812854442344045
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 19,
+              "recall": 0.026515151515151516,
+              "precision": 0.3684210526315789,
+              "exact_hits": 30,
+              "exact_recall": 0.11363636363636363
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1116,
+              "recall": 0.8010403120936281,
+              "precision": 0.5519713261648745,
+              "exact_hits": 363,
+              "exact_recall": 0.4720416124837451
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 111,
+              "perfect_cards": 29
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 164,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 250,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9271715908965632,
+            "conditional_brier": 0.5599464740731439,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.33954675355527036,
+              0.17954413506623335,
+              0.48090911137849635
+            ],
+            "method_brier": 0.5747419315722018
+          }
+        },
+        "temperature_bias": {
+          "n": 1562,
+          "exact_hits": 549,
+          "accuracy": 0.35147247119078107,
+          "logloss": 1.5961539951084336,
+          "brier": 0.7653758236794136,
+          "winner_hits": 985,
+          "winner_logloss": 0.6671535513231031,
+          "dc_hits": 852,
+          "method_hits": 821,
+          "methods": {
+            "KO_TKO": {
+              "actual": 529,
+              "predicted": 322,
+              "recall": 0.31190926275992437,
+              "precision": 0.5124223602484472,
+              "exact_hits": 135,
+              "exact_recall": 0.2551984877126654
+            },
+            "SUB": {
+              "actual": 264,
+              "predicted": 17,
+              "recall": 0.030303030303030304,
+              "precision": 0.47058823529411764,
+              "exact_hits": 30,
+              "exact_recall": 0.11363636363636363
+            },
+            "DEC": {
+              "actual": 769,
+              "predicted": 1223,
+              "recall": 0.8426527958387516,
+              "precision": 0.5298446443172526,
+              "exact_hits": 384,
+              "exact_recall": 0.49934980494148246
+            }
+          },
+          "top": {
+            "2": {
+              "cards": 121,
+              "picks": 242,
+              "hits": 108,
+              "perfect_cards": 30
+            },
+            "3": {
+              "cards": 121,
+              "picks": 363,
+              "hits": 165,
+              "perfect_cards": 17
+            },
+            "5": {
+              "cards": 121,
+              "picks": 605,
+              "hits": 244,
+              "perfect_cards": 3
+            }
+          },
+          "diagnostics": {
+            "conditional_logloss": 0.9290004437853303,
+            "conditional_brier": 0.5612826633173674,
+            "actual_method_rate": [
+              0.3386683738796415,
+              0.16901408450704225,
+              0.49231754161331626
+            ],
+            "predicted_method_rate": [
+              0.31449607431973076,
+              0.18692068874078777,
+              0.4985832369394814
+            ],
+            "method_brier": 0.5761978484976483
+          }
+        }
+      }
+    },
+    "comparisons": {
+      "expanded_tuned": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.0015197615072555237,
+          "brier_delta": -0.00012962619034850853,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": true,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": -0.005121638924455829,
+          "paired_ci95": [
+            -0.01725294806620348,
+            0.0064144711110525575
+          ],
+          "logloss_delta": 0.0025867123846630147,
+          "brier_delta": 0.0003358299327292924,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": false,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "v1": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": -0.0024453730306104315,
+          "brier_delta": 0.0010217533653749111,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": true,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": -0.01856594110115234,
+          "paired_ci95": [
+            -0.030789956013995434,
+            -0.006447453255963894
+          ],
+          "logloss_delta": -0.002885821710998604,
+          "brier_delta": 0.0014965552271014593,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": true,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": false,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "narrow_1037": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.004294367409567235,
+          "brier_delta": 0.000827558425990027,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": -0.004481434058898837,
+          "paired_ci95": [
+            -0.011509504367159225,
+            0.0025318464938718093
+          ],
+          "logloss_delta": 0.0055376835173917005,
+          "brier_delta": 0.0012445628685866517,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "factorized_1144": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.001920741676852522,
+          "brier_delta": -0.00007683917886203151,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": true,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": 0.0025608194622279146,
+          "paired_ci95": [
+            -0.003824152749053732,
+            0.009026871885605183
+          ],
+          "logloss_delta": 0.002591644700656648,
+          "brier_delta": 0.000027773029093181023,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "direct_1144": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.0008438575860341135,
+          "brier_delta": 0.000027115612227346375,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": 0.0006402048655569925,
+          "paired_ci95": [
+            -0.0057583418277323585,
+            0.0075998670766741225
+          ],
+          "logloss_delta": 0.0030887462605948546,
+          "brier_delta": 0.0008347877290605377,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "elastic_1144": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.0037191073013911335,
+          "brier_delta": 0.0012021692054482447,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": 0.0012804097311139295,
+          "paired_ci95": [
+            -0.007020007299106369,
+            0.009707588619203966
+          ],
+          "logloss_delta": 0.005698834375935435,
+          "brier_delta": 0.0019364332389917305,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "boost_1144": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.003905378883546806,
+          "brier_delta": 0.0009051881182433608,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": -0.004481434058898837,
+          "paired_ci95": [
+            -0.014003819223424571,
+            0.0051120665322168255
+          ],
+          "logloss_delta": 0.006513845369917615,
+          "brier_delta": 0.0021983023669431834,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": false,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      },
+      "boost_158": {
+        "temperature": {
+          "exact_gain": 0,
+          "paired_ci95": [
+            0,
+            0
+          ],
+          "logloss_delta": 0.005017391516198844,
+          "brier_delta": 0.0013062505804596336,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        },
+        "temperature_bias": {
+          "exact_gain": -0.004481434058898837,
+          "paired_ci95": [
+            -0.014129736673089274,
+            0.005118362124120281
+          ],
+          "logloss_delta": 0.006846244404966173,
+          "brier_delta": 0.0021763390614444322,
+          "checks": {
+            "exact_gain": false,
+            "paired_lower": false,
+            "logloss": false,
+            "brier": false,
+            "winner_accuracy": true,
+            "winner_logloss": true,
+            "sub_recall": true,
+            "double_chance": true
+          },
+          "passed": false
+        }
+      }
+    },
+    "calibration_parameters": {
+      "expanded_tuned": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 1.0285390066714244,
+              "method_T": 1.413585491430806,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6476050543920665,
+              "method_objective": 1.0026387272231103
+            },
+            "temperature_bias": {
+              "winner_T": 1.0285390066714244,
+              "method_T": 1.5383674019279188,
+              "method_bias": [
+                -0.037619068117903914,
+                -0.06311120285933385,
+                0.10073027097723776
+              ],
+              "winner_objective": 0.6476050543920665,
+              "method_objective": 1.0006249828455054
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9814363561147331,
+              "method_T": 1.1799430374940227,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6421228160519645,
+              "method_objective": 0.9591534877016613
+            },
+            "temperature_bias": {
+              "winner_T": 0.9814363561147331,
+              "method_T": 1.322676308331487,
+              "method_bias": [
+                -0.05054020392742802,
+                -0.09752590373006687,
+                0.1480661076574949
+              ],
+              "winner_objective": 0.6421228160519645,
+              "method_objective": 0.9549647408036903
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9762310571555372,
+              "method_T": 1.1721455411909498,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6384981379939074,
+              "method_objective": 0.9555927719214397
+            },
+            "temperature_bias": {
+              "winner_T": 0.9762310571555372,
+              "method_T": 1.2814124756902625,
+              "method_bias": [
+                -0.028648321051421254,
+                -0.08402265035143268,
+                0.11267097140285393
+              ],
+              "winner_objective": 0.6384981379939074,
+              "method_objective": 0.9532589908023383
+            }
+          }
+        }
+      },
+      "v1": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 1.1726790426595912,
+              "method_T": 1.5278656526411878,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6613594473387714,
+              "method_objective": 1.0123696786264451
+            },
+            "temperature_bias": {
+              "winner_T": 1.1726790426595912,
+              "method_T": 1.7059374071817144,
+              "method_bias": [
+                -0.04956343123921673,
+                -0.07946323873285423,
+                0.12902666997207096
+              ],
+              "winner_objective": 0.6613594473387714,
+              "method_objective": 1.0089654410517443
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 1.0780082219847238,
+              "method_T": 1.2434665929930717,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.654498687154702,
+              "method_objective": 0.9669717591589821
+            },
+            "temperature_bias": {
+              "winner_T": 1.0780082219847238,
+              "method_T": 1.4143288422762623,
+              "method_bias": [
+                -0.07155793272906957,
+                -0.09832208053307456,
+                0.16988001326214414
+              ],
+              "winner_objective": 0.654498687154702,
+              "method_objective": 0.9611705442289897
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 1.0394963807645716,
+              "method_T": 1.2300906758684498,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6490017974268101,
+              "method_objective": 0.9627248512775616
+            },
+            "temperature_bias": {
+              "winner_T": 1.0394963807645716,
+              "method_T": 1.3625724266119987,
+              "method_bias": [
+                -0.048662267622138225,
+                -0.08466268996298339,
+                0.1333249575851216
+              ],
+              "winner_objective": 0.6490017974268101,
+              "method_objective": 0.9592936689940209
+            }
+          }
+        }
+      },
+      "narrow_1037": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.7435264731988162,
+              "method_T": 1.2158256941252,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6444528970531922,
+              "method_objective": 0.9956958718361482
+            },
+            "temperature_bias": {
+              "winner_T": 0.7435264731988162,
+              "method_T": 1.2363537643625109,
+              "method_bias": [
+                -0.04413663455115058,
+                0.01176083809490828,
+                0.03237579645624229
+              ],
+              "winner_objective": 0.6444528970531922,
+              "method_objective": 0.9951759588997379
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.77951744793861,
+              "method_T": 0.9679099160664287,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6389785426759822,
+              "method_objective": 0.953443955328478
+            },
+            "temperature_bias": {
+              "winner_T": 0.77951744793861,
+              "method_T": 0.9801973998058262,
+              "method_bias": [
+                -0.06937799786709689,
+                0.03369180098997266,
+                0.03568619687712423
+              ],
+              "winner_objective": 0.6389785426759822,
+              "method_objective": 0.9523565234325937
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.8086011038065455,
+              "method_T": 0.9743933614462502,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.635823619290983,
+              "method_objective": 0.947621060595185
+            },
+            "temperature_bias": {
+              "winner_T": 0.8086011038065455,
+              "method_T": 0.9599304183345798,
+              "method_bias": [
+                -0.043118649384674065,
+                0.04401330275618875,
+                -0.0008946533715146805
+              ],
+              "winner_objective": 0.635823619290983,
+              "method_objective": 0.9472251257865427
+            }
+          }
+        }
+      },
+      "factorized_1144": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.7726765758832183,
+              "method_T": 1.1042342727986407,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6453893351213782,
+              "method_objective": 0.9957847592026697
+            },
+            "temperature_bias": {
+              "winner_T": 0.7726765758832183,
+              "method_T": 1.0192403380340038,
+              "method_bias": [
+                -0.056464746685676886,
+                0.10292500456364435,
+                -0.04646025787796747
+              ],
+              "winner_objective": 0.6453893351213782,
+              "method_objective": 0.9946477662884032
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.7279293138649016,
+              "method_T": 0.9142338019599291,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6389050457837188,
+              "method_objective": 0.9502918633769838
+            },
+            "temperature_bias": {
+              "winner_T": 0.7279293138649016,
+              "method_T": 0.8700559943093545,
+              "method_bias": [
+                -0.07907625562315217,
+                0.10130452468701809,
+                -0.022228269063865932
+              ],
+              "winner_objective": 0.6389050457837188,
+              "method_objective": 0.9488489241474284
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.7857275235819925,
+              "method_T": 0.9545633461400724,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.63560527771646,
+              "method_objective": 0.9478655987905378
+            },
+            "temperature_bias": {
+              "winner_T": 0.7857275235819925,
+              "method_T": 0.9181145268724665,
+              "method_bias": [
+                -0.048479504697199624,
+                0.071489064240761,
+                -0.023009559543561372
+              ],
+              "winner_objective": 0.63560527771646,
+              "method_objective": 0.9472457526869374
+            }
+          }
+        }
+      },
+      "direct_1144": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.6964075494527715,
+              "method_T": 1.0846288453758441,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6438328031125664,
+              "method_objective": 0.9941059280718552
+            },
+            "temperature_bias": {
+              "winner_T": 0.6964075494527715,
+              "method_T": 0.9909767813915142,
+              "method_bias": [
+                -0.058046610263918344,
+                0.11291433783872512,
+                -0.054867727574806784
+              ],
+              "winner_objective": 0.6438328031125664,
+              "method_objective": 0.9927954352179909
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.7505056882287863,
+              "method_T": 0.9584709407970828,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6378299050342873,
+              "method_objective": 0.948963591383951
+            },
+            "temperature_bias": {
+              "winner_T": 0.7505056882287863,
+              "method_T": 0.972422529381662,
+              "method_bias": [
+                -0.06978270190154698,
+                0.031632948292133055,
+                0.038149753609413924
+              ],
+              "winner_objective": 0.6378299050342873,
+              "method_objective": 0.9478503310327416
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.7850830988454017,
+              "method_T": 0.9823060856753241,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6352790502121799,
+              "method_objective": 0.9476214007066546
+            },
+            "temperature_bias": {
+              "winner_T": 0.7850830988454017,
+              "method_T": 0.9838147614138911,
+              "method_bias": [
+                -0.04164950191064771,
+                0.02596574108810325,
+                0.015683760822544458
+              ],
+              "winner_objective": 0.6352790502121799,
+              "method_objective": 0.9472488164155396
+            }
+          }
+        }
+      },
+      "elastic_1144": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 1.0333864729319855,
+              "method_T": 1.1951641708328438,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6541700915456221,
+              "method_objective": 0.9916438841951528
+            },
+            "temperature_bias": {
+              "winner_T": 1.0333864729319855,
+              "method_T": 1.1839968864826729,
+              "method_bias": [
+                -0.056395232780213876,
+                0.04334567511601561,
+                0.013049557664198264
+              ],
+              "winner_objective": 0.6541700915456221,
+              "method_objective": 0.9909441738885808
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9697493746222219,
+              "method_T": 0.9917942342457288,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6480456799938407,
+              "method_objective": 0.9472247027164972
+            },
+            "temperature_bias": {
+              "winner_T": 0.9697493746222219,
+              "method_T": 1.0293533711053682,
+              "method_bias": [
+                -0.07505629601832947,
+                0.009986264649517466,
+                0.06507003136881201
+              ],
+              "winner_objective": 0.6480456799938407,
+              "method_objective": 0.9456112438562988
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9490937413614734,
+              "method_T": 0.9848329166071657,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6412200646829461,
+              "method_objective": 0.9419260072693996
+            },
+            "temperature_bias": {
+              "winner_T": 0.9490937413614734,
+              "method_T": 0.9846690420253019,
+              "method_bias": [
+                -0.04970605064187879,
+                0.03339096807738523,
+                0.01631508256449356
+              ],
+              "winner_objective": 0.6412200646829461,
+              "method_objective": 0.9414036350361095
+            }
+          }
+        }
+      },
+      "boost_1144": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9938518994187243,
+              "method_T": 1.170119189505792,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6536312781999589,
+              "method_objective": 0.9873990501533291
+            },
+            "temperature_bias": {
+              "winner_T": 0.9938518994187243,
+              "method_T": 1.2318441460103817,
+              "method_bias": [
+                -0.09681010061859402,
+                -0.012212237570994917,
+                0.10902233818958894
+              ],
+              "winner_objective": 0.6536312781999589,
+              "method_objective": 0.9836477870757306
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9130246965437032,
+              "method_T": 0.999343289208949,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6515529512249559,
+              "method_objective": 0.9417126514674138
+            },
+            "temperature_bias": {
+              "winner_T": 0.9130246965437032,
+              "method_T": 1.0629639825659856,
+              "method_bias": [
+                -0.09580348737096853,
+                -0.015493282619288808,
+                0.11129676999025732
+              ],
+              "winner_objective": 0.6515529512249559,
+              "method_objective": 0.93814065457599
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9479194373300547,
+              "method_T": 0.9918813673718235,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6482431428800183,
+              "method_objective": 0.9374914340207963
+            },
+            "temperature_bias": {
+              "winner_T": 0.9479194373300547,
+              "method_T": 1.027661955547909,
+              "method_bias": [
+                -0.07294811212546717,
+                0.001991282431101057,
+                0.07095682969436612
+              ],
+              "winner_objective": 0.6482431428800183,
+              "method_objective": 0.9357590974764423
+            }
+          }
+        }
+      },
+      "boost_158": {
+        "2024": {
+          "calibration_fights": 503,
+          "evaluation_fights": 511,
+          "parameters": {
+            "temperature": {
+              "winner_T": 1.0035980947319196,
+              "method_T": 1.2641706730742237,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6590813354290785,
+              "method_objective": 0.9901061673368458
+            },
+            "temperature_bias": {
+              "winner_T": 1.0035980947319196,
+              "method_T": 1.2577455223676073,
+              "method_bias": [
+                -0.07529611964018965,
+                0.04927380045073374,
+                0.0260223191894559
+              ],
+              "winner_objective": 0.6590813354290785,
+              "method_objective": 0.9888389561427678
+            }
+          }
+        },
+        "2025": {
+          "calibration_fights": 1014,
+          "evaluation_fights": 513,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9374777180644328,
+              "method_T": 1.0478919352630578,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6534144691756875,
+              "method_objective": 0.9464808652180291
+            },
+            "temperature_bias": {
+              "winner_T": 0.9374777180644328,
+              "method_T": 1.081517594269656,
+              "method_bias": [
+                -0.10028326081238623,
+                0.028010312269435594,
+                0.07227294854295062
+              ],
+              "winner_objective": 0.6534144691756875,
+              "method_objective": 0.9438606175008237
+            }
+          }
+        },
+        "2026": {
+          "calibration_fights": 1527,
+          "evaluation_fights": 538,
+          "parameters": {
+            "temperature": {
+              "winner_T": 0.9952715452232822,
+              "method_T": 1.0233586068084206,
+              "method_bias": [
+                0,
+                0,
+                0
+              ],
+              "winner_objective": 0.6538627711671815,
+              "method_objective": 0.9397294454099376
+            },
+            "temperature_bias": {
+              "winner_T": 0.9952715452232822,
+              "method_T": 1.0301215444902438,
+              "method_bias": [
+                -0.07194083184983306,
+                0.038589593301109754,
+                0.033351238548723315
+              ],
+              "winner_objective": 0.6538627711671815,
+              "method_objective": 0.9385790833261836
+            }
+          }
+        }
+      }
+    },
+    "forecast_sha256": "43336cd874430ac1fa81052c950ef6c6db8a75db36ea3d81bac95c20dff6e2b8",
+    "screen_passed": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "Calibration learns historical probability reliability, not underlying predictive signal; does not guarantee improved SUB recall. Fixed bounds and penalty research choices, repeated outer cohort not independent. Hierarchical source intentionally excluded until successful artifact verification. No regional inputs or timing forecasts. No prospective credit."
+  },
+  "decision": "No calibrated configuration passed. Temperature preserves winner-first exact and DC choices; class offsets modestly improve some arms but no robust improvement. Primary expanded temperature_bias loses 8 exact hits and worsens proper scores. Preserve forecasts; use raw OOF components for first ensemble test.",
+  "verification": "Successful job logs and artifact metadata verified; downstream consumer must verify bytes and forecast hash.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

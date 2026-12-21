@@ -1,0 +1,47 @@
+name: UFC 2027 future feature smoke V1
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-future-feature-smoke.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 46c3f8c96943cb3f3846e775cfabf49af9d791d2
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable input archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          get matrix 17180650448 a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db
+          get refit 17282987287 3bbacfac2f4516837ff7a7667a2810a5d9c50d5200441bc13267cd1884f86a2d
+      - run: python tools/smoke_2027_future_comprehensive_features.py --dataset /tmp/dataset --matrix /tmp/matrix --refit /tmp/refit --output /tmp/future-feature-smoke
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-future-feature-smoke-v1
+          path: /tmp/future-feature-smoke/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,45 @@
+name: UFC hybrid AI historical diagnostic cohort
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-ai-diagnostic-cohort.yml"]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ce37e8a78b38d8ee28b567c6e21ea29ada950732
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py
+      - name: Retrieve and verify pinned identity database
+        run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          echo 'e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db' | sha256sum -c -
+      - run: python tools/prepare_hybrid_ai_v01_diagnostic.py --output /tmp/hybrid-diagnostic
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-inputs
+          path: |
+            /tmp/hybrid-diagnostic/inputs.json
+            /tmp/hybrid-diagnostic/manifest.json
+          if-no-files-found: error
+          overwrite: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hybrid-ai-v01-diagnostic-labels
+          path: /tmp/hybrid-diagnostic/labels.json
+          if-no-files-found: error
+          overwrite: false

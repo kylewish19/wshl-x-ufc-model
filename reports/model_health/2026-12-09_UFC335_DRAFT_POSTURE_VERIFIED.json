@@ -1,0 +1,304 @@
+{
+  "schema": "WSHLX_UFC335_DRAFT_POSTURE_VERIFIED_V1",
+  "run_id": 48440225714,
+  "job_id": 148789647761,
+  "artifact": {
+    "id": 16352696001,
+    "name": "ufc335-stage-a-draft-posture",
+    "size_in_bytes": 30119,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16352696001",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16352696001/zip",
+    "expired": false,
+    "created_at": "2026-12-10T00:30:16Z",
+    "expires_at": "2027-03-10T00:29:48Z",
+    "updated_at": "2026-12-10T00:30:16Z",
+    "digest": "sha256:5c3ee8a813fed1aa6a3b1e53d9677dd2aa07cbda69dd992704209c36cb792b0c",
+    "workflow_run": {
+      "id": 48440225714,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "ef754c38fa9151195d32b52e9b871d9a8d3d7899"
+    }
+  },
+  "runner_commit": "1bd01d6e21c95daf12acfd8160f0c5504ed73273",
+  "workflow_commit": "ef754c38fa9151195d32b52e9b871d9a8d3d7899",
+  "verification": "Successful log summaries and artifact metadata verified; archive bytes not independently inspected.",
+  "report": {
+    "original": [
+      {
+        "fight_no": 1,
+        "pick": "Roque Conceicao",
+        "p": 0.5933396138725466,
+        "confidence": 5.933396138725467,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "sparse_ufc_sample",
+          "layoff_evidence_missing"
+        ]
+      },
+      {
+        "fight_no": 2,
+        "pick": "Shanelle Dyer",
+        "p": 0.8690488035944275,
+        "confidence": 8,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 3,
+        "pick": "John Yannis",
+        "p": 0.527098883573584,
+        "confidence": 5.2709888357358405,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      },
+      {
+        "fight_no": 4,
+        "pick": "Jacqueline Cavalcanti",
+        "p": 0.5747015720407029,
+        "confidence": 5.747015720407029,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 5,
+        "pick": "Cody Haddon",
+        "p": 0.612773938945053,
+        "confidence": 6.1277393894505305,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 6,
+        "pick": "Chase Hooper",
+        "p": 0.5484703113703503,
+        "confidence": 5.484703113703503,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      },
+      {
+        "fight_no": 7,
+        "pick": "Ethyn Ewing",
+        "p": 0.7297141848156692,
+        "confidence": 7.297141848156691,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 8,
+        "pick": "Quentin Pasley",
+        "p": 0.5694738447006715,
+        "confidence": 5.694738447006715,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "model_winner_disagreement",
+          "sparse_ufc_sample",
+          "layoff_evidence_missing"
+        ]
+      },
+      {
+        "fight_no": 9,
+        "pick": "Damian Pinas",
+        "p": 0.8400008965975538,
+        "confidence": 7.5,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "sparse_ufc_sample",
+          "layoff_evidence_missing"
+        ]
+      },
+      {
+        "fight_no": 10,
+        "pick": "King Green",
+        "p": 0.5694685098484864,
+        "confidence": 5.6946850984848645,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 11,
+        "pick": "Brandon Moreno",
+        "p": 0.5721147258891427,
+        "confidence": 5.721147258891427,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 12,
+        "pick": "Sergei Pavlovich",
+        "p": 0.549221628592432,
+        "confidence": 5.49221628592432,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      },
+      {
+        "fight_no": 13,
+        "pick": "Diego Lopes",
+        "p": 0.5020039536821823,
+        "confidence": 5.020039536821823,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      }
+    ],
+    "physical": [
+      {
+        "fight_no": 1,
+        "pick": "Roque Conceicao",
+        "p": 0.9669012494919984,
+        "confidence": 7.5,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "sparse_ufc_sample",
+          "layoff_evidence_missing"
+        ]
+      },
+      {
+        "fight_no": 2,
+        "pick": "Shanelle Dyer",
+        "p": 0.8690488035944275,
+        "confidence": 8,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 3,
+        "pick": "John Yannis",
+        "p": 0.527098883573584,
+        "confidence": 5.2709888357358405,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      },
+      {
+        "fight_no": 4,
+        "pick": "Jacqueline Cavalcanti",
+        "p": 0.5747015720407029,
+        "confidence": 5.747015720407029,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 5,
+        "pick": "Cody Haddon",
+        "p": 0.6127739389450528,
+        "confidence": 6.127739389450529,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 6,
+        "pick": "Chase Hooper",
+        "p": 0.5484703113703502,
+        "confidence": 5.484703113703501,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      },
+      {
+        "fight_no": 7,
+        "pick": "Ethyn Ewing",
+        "p": 0.6327355045681136,
+        "confidence": 6.327355045681136,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 8,
+        "pick": "Quentin Pasley",
+        "p": 0.76132183473699,
+        "confidence": 7.5,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "model_winner_disagreement",
+          "sparse_ufc_sample",
+          "layoff_evidence_missing"
+        ]
+      },
+      {
+        "fight_no": 9,
+        "pick": "Damian Pinas",
+        "p": 0.8400008965975537,
+        "confidence": 7.5,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "sparse_ufc_sample",
+          "layoff_evidence_missing"
+        ]
+      },
+      {
+        "fight_no": 10,
+        "pick": "King Green",
+        "p": 0.5694685098484864,
+        "confidence": 5.6946850984848645,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 11,
+        "pick": "Brandon Moreno",
+        "p": 0.5721147258891427,
+        "confidence": 5.721147258891427,
+        "posture": "LEAN",
+        "tier": "C",
+        "reasons": []
+      },
+      {
+        "fight_no": 12,
+        "pick": "Sergei Pavlovich",
+        "p": 0.5492216285924321,
+        "confidence": 5.492216285924321,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      },
+      {
+        "fight_no": 13,
+        "pick": "Diego Lopes",
+        "p": 0.5020039536821823,
+        "confidence": 5.020039536821823,
+        "posture": "PASS",
+        "tier": "PASS",
+        "reasons": [
+          "reference_probability_below_56pct"
+        ]
+      }
+    ]
+  },
+  "decision": "Both archived variants produce 6 LEAN and 7 PASS, no SIDE. Official physical inputs may improve measurement coverage but do not overcome sparse-evidence rules. Neither variant is an official freeze. Preserve both; no wager approval."
+}

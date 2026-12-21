@@ -1,0 +1,31 @@
+name: UFC strike opponent residual ablation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-strike-opponent-residual.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 47736ac751beb0adbe62e2d5e1cb4e549a403530
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_strike_position_style.py tests/test_strike_opponent_residuals.py
+      - run: python tools/benchmark_strike_opponent_residual.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: strike-opponent-residual-research
+          path: strike_opponent_residual_research/
+          if-no-files-found: error

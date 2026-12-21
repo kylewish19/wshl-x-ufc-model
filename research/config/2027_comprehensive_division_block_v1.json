@@ -1,0 +1,30 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_DIVISION_BLOCK_V1",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_CAREER_PROGRESSION_MATRIX_VERIFIED.json",
+  "hypothesis": "Current-division experience and past performance may be more useful than pooled career rates for fighters changing divisions. Division-specific slopes may allow physical and style differences to behave differently across classes.",
+  "classes": [
+    "men_fly",
+    "men_bantam",
+    "men_feather",
+    "men_light",
+    "men_welter",
+    "men_middle",
+    "men_lightheavy",
+    "men_heavy",
+    "women_straw",
+    "women_fly",
+    "women_bantam",
+    "women_feather"
+  ],
+  "unknown_policy": "Strict normalized explicit weight class only; catchweight, openweight, unrecognized and blank remain unknown. Never infer contracted weight from profile or future bouts. Women and men separate. No measured weight-cut, hydration, or current cage size.",
+  "features": "Per fighter 19 same-division historical aggregates reused from career_progression_shadow.window; four history fields: other-known-division rated bouts, known-division count, latest prior known division equals current (unknown when tied across divisions), days since last same division. 46 bilateral; 13 indicators including unknown; 48 interactions (12 divisions x age_diff, reach_diff, td_per15_diff, kd_per15_diff). 107 proposed new columns.",
+  "history": "Strictly earlier calendar day, 2001 onward, same strict paired round measurement and rated outcome policies as career block. No histories updated from ambiguous Bruno Silva names. Missing current division: same-division rates/counts, days and last-division match unknown. Other-known-division count also unknown; total known-division count observed. Unknown historical classes excluded from division history.",
+  "interactions": "For each recognized division, multiply four existing core gaps by its indicator; inactive divisions exactly zero, active missing remains missing. Explicit fixed features, no label-derived class weights or selection.",
+  "validation": "Source-order, same-day outcome/weight mutation, next-day change, unknown/catchweight, sex separation, mirror, one-hot and interaction identities, source coverage and immutable prior matrix and labels. No model fit.",
+  "proposed_static_inputs": 692,
+  "proposed_total_with_rates_and_regional": 1180,
+  "production_changes": false,
+  "prospective_credit": 0,
+  "limits": "Historical class labels and current profile measurements inherit source limitations. Career histories conditional on observed UFC records; not weight-cut physiology or causal division effects. Fixed categories and interactions selected before testing; rare divisions may have insufficient data."
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "WSHLX_UFC335_INTEGRATION_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49661135214,
+  "job_id": 152959733759,
+  "artifact": {
+    "id": 16937670763,
+    "name": "ufc335-three-view-compatibility",
+    "size_in_bytes": 1199,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16937670763",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16937670763/zip",
+    "expired": false,
+    "created_at": "2026-12-15T22:18:32Z",
+    "expires_at": "2027-03-15T22:16:04Z",
+    "updated_at": "2026-12-15T22:18:32Z",
+    "digest": "sha256:49a71f7f69ca79c4d5995ebc0f575c36189060f77b546873e650d4a0b8d087a0",
+    "workflow_run": {
+      "id": 49661135214,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "89805a4b71b8ac0afbe13cb8e9c9038f30b652e6"
+    }
+  },
+  "report": {
+    "schema": "WSHLX_UFC335_THREE_VIEW_COMPATIBILITY_V1",
+    "history_through": "2026-12-12",
+    "dataset_manifest_sha256": "06ad769776a869843b7a48ad45ce88b45cab052cc8b33f80270d8f109b7664db",
+    "input_hashes": {
+      "ufc_event_details.csv": "2a1c950018f56141a487f2c27aab3108f64994a52bbb8d8e79a75bc1f5f10c1a",
+      "ufc_fight_results.csv": "1f8c19f32221186142d38096a98062f5428edc5d1940f9d88a1d2942b2c203a8",
+      "ufc_fight_stats.csv": "d3d3158949823d1b4776ab1a565c63d41f88a13daa79d1950f49159a7184ebc9",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "reference_hashes": {
+      "winner": "2986e978e2dbab3094bdd0b748983788e8e44761759d13b98066c5aaeb03af8c",
+      "method_baseline": "18282e208e79158b990b64e9e6e82f140ca50d43236728a4b8457f7c8e5ccfbe",
+      "timing_30s": "43568befc7413ae7ab52b2ffff3af81611876a92b6653f5aee080b8fffa96120"
+    },
+    "historical_hashes": {
+      "historical_winner": "a09395ecf87301e61602ea027e945c521212d1fa18fb5828e2e17492ef93bd22",
+      "historical_method": "d8e04032dcfa5863cee51ffd438f1e1133f6c21a79394b9fbe32d5771a7a6440",
+      "historical_timing": "6bb9cace7ba645172a48c73af989ef651e1f9911d92096c62dc518d8c971b3bb"
+    },
+    "offset_hashes": {
+      "method_calibrator": "f842917319ab04663de1eebbc865a2052e3816ff8c0db2f3a60284c1ba371376",
+      "method_residual": "a99eb1a1ea58d141ace30e1ee9f0d5bf8a8a4e5fbf6a993ff00454727e0045fe"
+    },
+    "weights_current": {
+      "winner": 0.3,
+      "method": 0.375,
+      "timing": 0.75
+    },
+    "weights_refitted": false,
+    "coverage": {
+      "paired": 8836,
+      "missing": 21
+    },
+    "artifact_hashes_verified": 8,
+    "hypothetical_matchups": 2,
+    "model_views_checked": 6,
+    "coherence_distributions_checked": 18,
+    "simulation_trials_per_distribution": 10000,
+    "total_simulation_trials": 180000,
+    "historical_synthetic_outcome_invariance": true,
+    "ufc335_fighter_history_checked": 24,
+    "real_card_predictions": 0,
+    "prospective_credit": 0,
+    "production_migrated": false,
+    "model_promoted": false
+  },
+  "tests": {
+    "passed": 553,
+    "failed": 0,
+    "skipped": 1,
+    "warnings": 1
+  },
+  "verification": "Successful job logs and artifact metadata verified; archive bytes not independently retrieved. Model archive and per-file hashes checked within integration workflow.",
+  "decision": "Accept as isolated research-ready baseline for offseason. No production promotion, no prospective performance credit. Do not use UFC335 as independent test after refit.",
+  "open_issues": [
+    "21 older missing paired-stat bouts",
+    "Historical submission recall and decision bias",
+    "Incomplete lifetime priced coverage and operational timing reconciliation",
+    "Prospective validation for refitted heads and new challengers"
+  ]
+}

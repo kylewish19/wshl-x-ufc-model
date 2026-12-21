@@ -1,0 +1,14 @@
+{
+  "schema": "WSHLX_2027_COMPREHENSIVE_STAGE_A_SHADOW_V1",
+  "registered_date": "2026-12-18",
+  "status": "hypothetical_only_until_live_readiness",
+  "refit_receipt": "reports/model_health/2026-12-18_COMPREHENSIVE_REFIT_VERIFIED.json",
+  "future_feature_receipt": "reports/model_health/2026-12-18_FUTURE_FEATURE_SMOKE_VERIFIED.json",
+  "matrix_receipt": "reports/model_health/2026-12-17_DIVISION_HISTORY_LABEL_REVISION_VERIFIED.json",
+  "input_contract": "Explicit hypothetical card, UTC as-of timestamp and first-fight timestamp, one calendar event date after frozen source cutoff, exact archived fighter names, unique fighters, supported 3/5 round and explicitly recognized division. No odds or unexpected fields at any level. No live card acceptance until independently verified input and fresh history ingestion are implemented.",
+  "outputs": "Per fight: ten component six-state probabilities, ensemble six-state probabilities and winner-first exact/double-chance method selections, separate method-only marginal, raw and method-anchored timing states and all analytical timing market probabilities, raw exact rank, diagnostic family-weighted agreement. No price or bet eligibility. Regional shadow explicitly unavailable for future queries. Canonical names and orientation preserved; input order does not change probabilities. Immutable output directory, canonical input and output hashes, source/model hashes and version manifest. No prospective credit or changes to original Stage A/B locks.",
+  "verification": "Synthetic card with 3/5 round fights and zero-history profiles where available. Repeat identical input to separate directory, verify output hashes and row counts. Reverse fighters, compare six-state and timing probabilities. Reject odds keys, unsupported division/format, duplicate names, unknown identities, after-start freeze, stale cutoff and overwrite. Assert no current-fight labels or odds in model output. No live picks.",
+  "limits": "Uses December 12 frozen archive; not a verified live-event freeze. Exact names only; new fighter profiles and regional source ingestion still outstanding. UTC first-fight timestamps synthetic. Timing market push/start conventions remain research definitions. Stage A/B operational certification false.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

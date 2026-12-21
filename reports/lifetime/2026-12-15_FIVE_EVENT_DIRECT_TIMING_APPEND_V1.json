@@ -1,0 +1,144 @@
+{
+  "schema": "WSHLX_FIVE_EVENT_DIRECT_TIMING_APPEND_V1",
+  "date": "2026-12-15",
+  "prior": "reports/model_health/2026-11-30_FROZEN_TIMING_PRICE_RECONSTRUCTION.json",
+  "prior_crosscheck": "reports/lifetime/2026-12-12_UFC_LIFETIME_MODEL_PROP_EXTENSION_V2.json",
+  "event_source": "reports/model_health/2026-12-15_OFFSEASON_INVENTORY_VERIFIED_V1.json",
+  "events": [
+    "ufc333_2026-10-24",
+    "ufcvegas124_2026-11-07",
+    "ufc334_2026-11-14",
+    "ufcqatar_2026-11-21",
+    "ufc335_2026-12-12"
+  ],
+  "selection_rule": "Direct stored probabilities; threshold >=0.5 YES/OVER, before price matching; exclude unresolved boundaries and NC. Prior rows independently recomputed and all 12 family totals matched lifetime V2.",
+  "models": {
+    "reference": {
+      "GTD": {
+        "n": 64,
+        "w": 43,
+        "l": 21,
+        "priced": 37,
+        "priced_w": 25,
+        "units": 3.8030051095037516,
+        "accuracy": 0.671875,
+        "roi": 0.10278392187847978
+      },
+      "totals": {
+        "n": 128,
+        "w": 92,
+        "l": 36,
+        "priced": 32,
+        "priced_w": 21,
+        "units": 4.498056701366953,
+        "accuracy": 0.71875,
+        "roi": 0.14056427191771728
+      },
+      "round_start": {
+        "n": 144,
+        "w": 104,
+        "l": 40,
+        "priced": 84,
+        "priced_w": 60,
+        "units": 4.503378121624735,
+        "accuracy": 0.7222222222222222,
+        "roi": 0.05361164430505637
+      },
+      "all": {
+        "n": 336,
+        "w": 239,
+        "l": 97,
+        "priced": 153,
+        "priced_w": 106,
+        "units": 12.804439932495441,
+        "accuracy": 0.7113095238095238,
+        "roi": 0.08368914988559112
+      }
+    },
+    "historical": {
+      "GTD": {
+        "n": 64,
+        "w": 40,
+        "l": 24,
+        "priced": 37,
+        "priced_w": 25,
+        "units": 3.202285240302266,
+        "accuracy": 0.625,
+        "roi": 0.08654824973789908
+      },
+      "totals": {
+        "n": 128,
+        "w": 82,
+        "l": 46,
+        "priced": 32,
+        "priced_w": 15,
+        "units": -5.3896422714123045,
+        "accuracy": 0.640625,
+        "roi": -0.16842632098163451
+      },
+      "round_start": {
+        "n": 144,
+        "w": 96,
+        "l": 48,
+        "priced": 84,
+        "priced_w": 54,
+        "units": -7.140335620493259,
+        "accuracy": 0.6666666666666666,
+        "roi": -0.08500399548206261
+      },
+      "all": {
+        "n": 336,
+        "w": 218,
+        "l": 118,
+        "priced": 153,
+        "priced_w": 94,
+        "units": -9.327692651603304,
+        "accuracy": 0.6488095238095238,
+        "roi": -0.060965311448387606
+      }
+    },
+    "unified": {
+      "GTD": {
+        "n": 64,
+        "w": 43,
+        "l": 21,
+        "priced": 37,
+        "priced_w": 25,
+        "units": 4.2230051095037515,
+        "accuracy": 0.671875,
+        "roi": 0.11413527322983112
+      },
+      "totals": {
+        "n": 128,
+        "w": 89,
+        "l": 39,
+        "priced": 32,
+        "priced_w": 18,
+        "units": -0.7949328406453087,
+        "accuracy": 0.6953125,
+        "roi": -0.024841651270165896
+      },
+      "round_start": {
+        "n": 144,
+        "w": 102,
+        "l": 42,
+        "priced": 84,
+        "priced_w": 58,
+        "units": -1.0362847876574457,
+        "accuracy": 0.7083333333333334,
+        "roi": -0.01233672366258864
+      },
+      "all": {
+        "n": 336,
+        "w": 234,
+        "l": 102,
+        "priced": 153,
+        "priced_w": 101,
+        "units": 2.391787481200999,
+        "accuracy": 0.6964285714285714,
+        "roi": 0.0156325979163464
+      }
+    }
+  },
+  "limitations": "Mixed-version five-event cohort, Riyadh separate, price coverage incomplete, screenshot timestamps not verified, correlated timing markets, hypothetical units not actual wagers. Historical blob SHA256 not independently reconstructed. No production changes or promotion."
+}

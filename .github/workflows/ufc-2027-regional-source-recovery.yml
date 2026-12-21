@@ -1,0 +1,40 @@
+name: UFC 2027 regional source recovery audit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-regional-source-recovery.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7ef94115fe42243b205707cc712fd515830eef10
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Inventory tracked and historical regional paths
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/regional-source-audit
+          git ls-files | grep -Ei 'regional|worldwide|fightcanon|prior_pro_history|identity_and_regional' > /tmp/regional-source-audit/tracked.txt || true
+          git log --all --format='%H %as %s' --name-only -- ':(glob)**/*regional*' ':(glob)**/*worldwide*' ':(glob)**/*fightcanon*' ':(glob)**/verified_bout_prior_pro_history.json' > /tmp/regional-source-audit/history.txt
+          git grep -n -i -E 'verified_bout_prior_pro_history|identity_and_regional_data_coverage|8185a2163b5f97071dbc4ec68667cceb43f5e321fadc38c26b5069303af4d949' -- tools src .github docs research > /tmp/regional-source-audit/references.txt || true
+          cat /tmp/regional-source-audit/tracked.txt
+          head -n 100 /tmp/regional-source-audit/history.txt
+      - name: Audit accessible artifact metadata only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --paginate repos/kylewish19/wshl-x-ufc-model/actions/artifacts?per_page=100 --jq '.artifacts[] | select(.name|test("regional|worldwide|fightcanon|opponent.method|identity.audit";"i")) | {id,name,expired,digest,size_in_bytes,created_at,run_id:.workflow_run.id}' > /tmp/regional-source-audit/artifact-candidates.jsonl
+          cat /tmp/regional-source-audit/artifact-candidates.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-regional-source-recovery-audit
+          path: /tmp/regional-source-audit/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,958 @@
+{
+  "schema": "WSHLX_UFC335_INPUT_AUDIT_VERIFIED_V1",
+  "run_id": 48437042570,
+  "job_id": 148778478071,
+  "artifact": {
+    "id": 16347859373,
+    "name": "ufc335-stage-a-input-audit",
+    "size_in_bytes": 3528,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16347859373",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16347859373/zip",
+    "expired": false,
+    "created_at": "2026-12-10T00:09:26Z",
+    "expires_at": "2027-03-10T00:08:48Z",
+    "updated_at": "2026-12-10T00:09:26Z",
+    "digest": "sha256:1b7e0f5452ebefe0fe76234abbb328a5fb0175a9ebe19d49e15cd193ed794f2c",
+    "workflow_run": {
+      "id": 48437042570,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "f571296d57fc2faefeda020a0bb4b0e94d8b1998"
+    }
+  },
+  "verification": "Successful log and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_UFC335_IDENTITY_INPUT_AUDIT_V1",
+    "draft_sha256": "a863c11b8c7e8c5d42310ff0f6d67e748216b05eb29e721f950f7e361b3928bd",
+    "history_through": "2026-12-05",
+    "dataset_hashes": {
+      "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+      "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+      "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+      "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+    },
+    "identity_db_sha256": "3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff",
+    "fighters": 26,
+    "fights": [
+      {
+        "fight_no": 1,
+        "weight_class": "Flyweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Roque Conceição",
+          "regional_candidates": [
+            129770
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "b4ebc1539a08054b",
+              "archive_names": [
+                "Roque Conceicao"
+              ]
+            }
+          ],
+          "regional_id": 129770,
+          "ufcstats_profile_id": "b4ebc1539a08054b",
+          "source_name": "Roque Conceicao",
+          "identity_source_url": "https://ufcstats.com/fighter-details/b4ebc1539a08054b",
+          "prior_ufc_record_rows": 0,
+          "prior_paired_stats_rows": 0,
+          "last_recorded_fight": null,
+          "physical_archive": {
+            "height_inches": null,
+            "reach_inches": null,
+            "dob": "1999-10-27 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Nilson Rojas",
+          "regional_candidates": [
+            121949
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "bf60dd3256801649",
+              "archive_names": [
+                "Nilson Rojas"
+              ]
+            }
+          ],
+          "regional_id": 121949,
+          "ufcstats_profile_id": "bf60dd3256801649",
+          "source_name": "Nilson Rojas",
+          "identity_source_url": "https://ufcstats.com/fighter-details/bf60dd3256801649",
+          "prior_ufc_record_rows": 1,
+          "prior_paired_stats_rows": 1,
+          "last_recorded_fight": "2026-08-29",
+          "physical_archive": {
+            "height_inches": null,
+            "reach_inches": null,
+            "dob": "1999-04-21 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 2,
+        "weight_class": "Women's Strawweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Angela Hill",
+          "regional_candidates": [
+            84191
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "f0feeb2192937424",
+              "archive_names": [
+                "Angela Hill"
+              ]
+            }
+          ],
+          "regional_id": 84191,
+          "ufcstats_profile_id": "f0feeb2192937424",
+          "source_name": "Angela Hill",
+          "identity_source_url": "https://ufcstats.com/fighter-details/f0feeb2192937424",
+          "prior_ufc_record_rows": 30,
+          "prior_paired_stats_rows": 30,
+          "last_recorded_fight": "2026-05-30",
+          "physical_archive": {
+            "height_inches": "63.0",
+            "reach_inches": "64.0",
+            "dob": "1985-01-12 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Shanelle Dyer",
+          "regional_candidates": [
+            155932
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "cfbb3edab781dfd2",
+              "archive_names": [
+                "Shanelle Dyer"
+              ]
+            }
+          ],
+          "regional_id": 155932,
+          "ufcstats_profile_id": "cfbb3edab781dfd2",
+          "source_name": "Shanelle Dyer",
+          "identity_source_url": "https://ufcstats.com/fighter-details/cfbb3edab781dfd2",
+          "prior_ufc_record_rows": 2,
+          "prior_paired_stats_rows": 2,
+          "last_recorded_fight": "2026-08-22",
+          "physical_archive": {
+            "height_inches": "66.0",
+            "reach_inches": "65.0",
+            "dob": "2001-04-23 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 3,
+        "weight_class": "Featherweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Malcolm Wellmaker",
+          "regional_candidates": [
+            150363
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "2e45d08b3f2f02c8",
+              "archive_names": [
+                "Malcolm Wellmaker"
+              ]
+            }
+          ],
+          "regional_id": 150363,
+          "ufcstats_profile_id": "2e45d08b3f2f02c8",
+          "source_name": "Malcolm Wellmaker",
+          "identity_source_url": "https://ufcstats.com/fighter-details/2e45d08b3f2f02c8",
+          "prior_ufc_record_rows": 5,
+          "prior_paired_stats_rows": 5,
+          "last_recorded_fight": "2026-10-10",
+          "physical_archive": {
+            "height_inches": "70.0",
+            "reach_inches": "71.0",
+            "dob": "1994-06-04 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "John Yannis",
+          "regional_candidates": [
+            139971
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "450bcab0968562c4",
+              "archive_names": [
+                "John Yannis"
+              ]
+            }
+          ],
+          "regional_id": 139971,
+          "ufcstats_profile_id": "450bcab0968562c4",
+          "source_name": "John Yannis",
+          "identity_source_url": "https://ufcstats.com/fighter-details/450bcab0968562c4",
+          "prior_ufc_record_rows": 3,
+          "prior_paired_stats_rows": 3,
+          "last_recorded_fight": "2026-06-06",
+          "physical_archive": {
+            "height_inches": "67.0",
+            "reach_inches": "70.0",
+            "dob": "1994-07-07 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 4,
+        "weight_class": "Women's Bantamweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Jacqueline Cavalcanti",
+          "regional_candidates": [
+            121207
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "e3964ece586e0635",
+              "archive_names": [
+                "Jacqueline Cavalcanti"
+              ]
+            }
+          ],
+          "regional_id": 121207,
+          "ufcstats_profile_id": "e3964ece586e0635",
+          "source_name": "Jacqueline Cavalcanti",
+          "identity_source_url": "https://ufcstats.com/fighter-details/e3964ece586e0635",
+          "prior_ufc_record_rows": 6,
+          "prior_paired_stats_rows": 6,
+          "last_recorded_fight": "2026-05-16",
+          "physical_archive": {
+            "height_inches": "68.0",
+            "reach_inches": "70.0",
+            "dob": "1997-08-29 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Michelle Montague",
+          "regional_candidates": [
+            147971
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "ca80d72da81d7224",
+              "archive_names": [
+                "Michelle Montague"
+              ]
+            }
+          ],
+          "regional_id": 147971,
+          "ufcstats_profile_id": "ca80d72da81d7224",
+          "source_name": "Michelle Montague",
+          "identity_source_url": "https://ufcstats.com/fighter-details/ca80d72da81d7224",
+          "prior_ufc_record_rows": 2,
+          "prior_paired_stats_rows": 2,
+          "last_recorded_fight": "2026-04-25",
+          "physical_archive": {
+            "height_inches": "69.0",
+            "reach_inches": "68.0",
+            "dob": "1993-11-25 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 5,
+        "weight_class": "Bantamweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Chris Gutierrez",
+          "regional_candidates": [
+            76224
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "45f0cc9d18f35137",
+              "archive_names": [
+                "Chris Gutierrez"
+              ]
+            }
+          ],
+          "regional_id": 76224,
+          "ufcstats_profile_id": "45f0cc9d18f35137",
+          "source_name": "Chris Gutierrez",
+          "identity_source_url": "https://ufcstats.com/fighter-details/45f0cc9d18f35137",
+          "prior_ufc_record_rows": 15,
+          "prior_paired_stats_rows": 15,
+          "last_recorded_fight": "2025-10-04",
+          "physical_archive": {
+            "height_inches": "69.0",
+            "reach_inches": "67.0",
+            "dob": "1991-04-22 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Cody Haddon",
+          "regional_candidates": [
+            138292
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "8e6654e9f0461b8f",
+              "archive_names": [
+                "Cody Haddon"
+              ]
+            }
+          ],
+          "regional_id": 138292,
+          "ufcstats_profile_id": "8e6654e9f0461b8f",
+          "source_name": "Cody Haddon",
+          "identity_source_url": "https://ufcstats.com/fighter-details/8e6654e9f0461b8f",
+          "prior_ufc_record_rows": 2,
+          "prior_paired_stats_rows": 2,
+          "last_recorded_fight": "2026-05-30",
+          "physical_archive": {
+            "height_inches": "67.0",
+            "reach_inches": "69.0",
+            "dob": "1998-09-08 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 6,
+        "weight_class": "Lightweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Chase Hooper",
+          "regional_candidates": [
+            115405
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "971246648e162f0d",
+              "archive_names": [
+                "Chase Hooper"
+              ]
+            }
+          ],
+          "regional_id": 115405,
+          "ufcstats_profile_id": "971246648e162f0d",
+          "source_name": "Chase Hooper",
+          "identity_source_url": "https://ufcstats.com/fighter-details/971246648e162f0d",
+          "prior_ufc_record_rows": 14,
+          "prior_paired_stats_rows": 14,
+          "last_recorded_fight": "2026-07-18",
+          "physical_archive": {
+            "height_inches": "73.0",
+            "reach_inches": "74.0",
+            "dob": "1999-09-13 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Chris Padilla",
+          "regional_candidates": [
+            83238
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "06626b6287e1ae1e",
+              "archive_names": [
+                "Chris Padilla"
+              ]
+            }
+          ],
+          "regional_id": 83238,
+          "ufcstats_profile_id": "06626b6287e1ae1e",
+          "source_name": "Chris Padilla",
+          "identity_source_url": "https://ufcstats.com/fighter-details/06626b6287e1ae1e",
+          "prior_ufc_record_rows": 6,
+          "prior_paired_stats_rows": 6,
+          "last_recorded_fight": "2026-08-22",
+          "physical_archive": {
+            "height_inches": "69.0",
+            "reach_inches": "74.0",
+            "dob": "1995-09-14 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 7,
+        "weight_class": "Bantamweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Kyler Phillips",
+          "regional_candidates": [
+            100686
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "60425d07ef4b91a7",
+              "archive_names": [
+                "Kyler Phillips"
+              ]
+            }
+          ],
+          "regional_id": 100686,
+          "ufcstats_profile_id": "60425d07ef4b91a7",
+          "source_name": "Kyler Phillips",
+          "identity_source_url": "https://ufcstats.com/fighter-details/60425d07ef4b91a7",
+          "prior_ufc_record_rows": 10,
+          "prior_paired_stats_rows": 10,
+          "last_recorded_fight": "2026-04-18",
+          "physical_archive": {
+            "height_inches": "68.0",
+            "reach_inches": "72.0",
+            "dob": "1995-06-12 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Ethyn Ewing",
+          "regional_candidates": [
+            138627
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "d776b5814f2400b4",
+              "archive_names": [
+                "Ethyn Ewing"
+              ]
+            }
+          ],
+          "regional_id": 138627,
+          "ufcstats_profile_id": "d776b5814f2400b4",
+          "source_name": "Ethyn Ewing",
+          "identity_source_url": "https://ufcstats.com/fighter-details/d776b5814f2400b4",
+          "prior_ufc_record_rows": 2,
+          "prior_paired_stats_rows": 2,
+          "last_recorded_fight": "2026-04-04",
+          "physical_archive": {
+            "height_inches": null,
+            "reach_inches": null,
+            "dob": "1998-02-16 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 8,
+        "weight_class": "Light Heavyweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Quentin Pasley",
+          "regional_candidates": [
+            160966
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "15b1f83a90302adf",
+              "archive_names": [
+                "Quentin Pasley"
+              ]
+            }
+          ],
+          "regional_id": 160966,
+          "ufcstats_profile_id": "15b1f83a90302adf",
+          "source_name": "Quentin Pasley",
+          "identity_source_url": "https://ufcstats.com/fighter-details/15b1f83a90302adf",
+          "prior_ufc_record_rows": 0,
+          "prior_paired_stats_rows": 0,
+          "last_recorded_fight": null,
+          "physical_archive": {
+            "height_inches": null,
+            "reach_inches": null,
+            "dob": null
+          }
+        },
+        "b": {
+          "name": "Junior Tafa",
+          "regional_candidates": [
+            150838
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "c15fa95b9a12fde4",
+              "archive_names": [
+                "Junior Tafa"
+              ]
+            }
+          ],
+          "regional_id": 150838,
+          "ufcstats_profile_id": "c15fa95b9a12fde4",
+          "source_name": "Junior Tafa",
+          "identity_source_url": "https://ufcstats.com/fighter-details/c15fa95b9a12fde4",
+          "prior_ufc_record_rows": 9,
+          "prior_paired_stats_rows": 9,
+          "last_recorded_fight": "2026-06-06",
+          "physical_archive": {
+            "height_inches": "75.0",
+            "reach_inches": "75.0",
+            "dob": "1996-09-21 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 9,
+        "weight_class": "Light Heavyweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Damian Pinas",
+          "regional_candidates": [
+            151428
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "fdd22e895a70e4a8",
+              "archive_names": [
+                "Damian Pinas"
+              ]
+            }
+          ],
+          "regional_id": 151428,
+          "ufcstats_profile_id": "fdd22e895a70e4a8",
+          "source_name": "Damian Pinas",
+          "identity_source_url": "https://ufcstats.com/fighter-details/fdd22e895a70e4a8",
+          "prior_ufc_record_rows": 3,
+          "prior_paired_stats_rows": 3,
+          "last_recorded_fight": "2026-10-03",
+          "physical_archive": {
+            "height_inches": "73.0",
+            "reach_inches": "79.0",
+            "dob": "2002-03-12 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Chris Ewert",
+          "regional_candidates": [
+            154635
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "54c2576b7f2f1f57",
+              "archive_names": [
+                "Chris Ewert"
+              ]
+            }
+          ],
+          "regional_id": 154635,
+          "ufcstats_profile_id": "54c2576b7f2f1f57",
+          "source_name": "Chris Ewert",
+          "identity_source_url": "https://ufcstats.com/fighter-details/54c2576b7f2f1f57",
+          "prior_ufc_record_rows": 0,
+          "prior_paired_stats_rows": 0,
+          "last_recorded_fight": null,
+          "physical_archive": {
+            "height_inches": "72.0",
+            "reach_inches": "75.0",
+            "dob": "1993-09-06 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 10,
+        "weight_class": "Catchweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "King Green",
+          "regional_candidates": [
+            33952
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "887961364be5ceb3",
+              "archive_names": [
+                "King Green"
+              ]
+            }
+          ],
+          "regional_id": 33952,
+          "ufcstats_profile_id": "887961364be5ceb3",
+          "source_name": "King Green",
+          "identity_source_url": "https://ufcstats.com/fighter-details/887961364be5ceb3",
+          "prior_ufc_record_rows": 31,
+          "prior_paired_stats_rows": 31,
+          "last_recorded_fight": "2026-10-03",
+          "physical_archive": {
+            "height_inches": "70.0",
+            "reach_inches": "71.0",
+            "dob": "1986-09-09 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Jared Gordon",
+          "regional_candidates": [
+            55075
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "7026eca45f65377b",
+              "archive_names": [
+                "Jared Gordon"
+              ]
+            }
+          ],
+          "regional_id": 55075,
+          "ufcstats_profile_id": "7026eca45f65377b",
+          "source_name": "Jared Gordon",
+          "identity_source_url": "https://ufcstats.com/fighter-details/7026eca45f65377b",
+          "prior_ufc_record_rows": 18,
+          "prior_paired_stats_rows": 18,
+          "last_recorded_fight": "2026-11-14",
+          "physical_archive": {
+            "height_inches": "69.0",
+            "reach_inches": "68.0",
+            "dob": "1988-09-06 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 11,
+        "weight_class": "Flyweight Bout",
+        "scheduled_rounds": 3,
+        "a": {
+          "name": "Brandon Moreno",
+          "regional_candidates": [
+            56931
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "792be9a24df82ed6",
+              "archive_names": [
+                "Brandon Moreno"
+              ]
+            }
+          ],
+          "regional_id": 56931,
+          "ufcstats_profile_id": "792be9a24df82ed6",
+          "source_name": "Brandon Moreno",
+          "identity_source_url": "https://ufcstats.com/fighter-details/792be9a24df82ed6",
+          "prior_ufc_record_rows": 21,
+          "prior_paired_stats_rows": 21,
+          "last_recorded_fight": "2026-09-12",
+          "physical_archive": {
+            "height_inches": "67.0",
+            "reach_inches": "70.0",
+            "dob": "1993-12-07 00:00:00+00:00"
+          }
+        },
+        "b": {
+          "name": "Charles Johnson",
+          "regional_candidates": [
+            103174
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "814e5233e2acf2ee",
+              "archive_names": [
+                "Charles Johnson"
+              ]
+            }
+          ],
+          "regional_id": 103174,
+          "ufcstats_profile_id": "814e5233e2acf2ee",
+          "source_name": "Charles Johnson",
+          "identity_source_url": "https://ufcstats.com/fighter-details/814e5233e2acf2ee",
+          "prior_ufc_record_rows": 16,
+          "prior_paired_stats_rows": 16,
+          "last_recorded_fight": "2026-08-15",
+          "physical_archive": {
+            "height_inches": "69.0",
+            "reach_inches": "70.0",
+            "dob": "1991-01-10 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 12,
+        "weight_class": "Heavyweight Bout",
+        "scheduled_rounds": 5,
+        "a": {
+          "name": "Alex Pereira",
+          "regional_candidates": [
+            36591,
+            97511,
+            162032
+          ],
+          "status": "REVIEW_REQUIRED",
+          "profile_candidates": []
+        },
+        "b": {
+          "name": "Sergei Pavlovich",
+          "regional_candidates": [
+            90303
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "f14cf73e51b29254",
+              "archive_names": [
+                "Sergei Pavlovich"
+              ]
+            }
+          ],
+          "regional_id": 90303,
+          "ufcstats_profile_id": "f14cf73e51b29254",
+          "source_name": "Sergei Pavlovich",
+          "identity_source_url": "https://ufcstats.com/fighter-details/f14cf73e51b29254",
+          "prior_ufc_record_rows": 12,
+          "prior_paired_stats_rows": 12,
+          "last_recorded_fight": "2026-05-30",
+          "physical_archive": {
+            "height_inches": "75.0",
+            "reach_inches": "84.0",
+            "dob": "1992-05-13 00:00:00+00:00"
+          }
+        }
+      },
+      {
+        "fight_no": 13,
+        "weight_class": "Lightweight Bout",
+        "scheduled_rounds": 5,
+        "a": {
+          "name": "Charles Oliveira",
+          "regional_candidates": [
+            34805,
+            73167
+          ],
+          "status": "REVIEW_REQUIRED",
+          "profile_candidates": []
+        },
+        "b": {
+          "name": "Diego Lopes",
+          "regional_candidates": [
+            68463
+          ],
+          "status": "EXACT_PROFILE_CANDIDATE",
+          "profile_candidates": [
+            {
+              "profile_id": "f166e93d04a8c274",
+              "archive_names": [
+                "Diego Lopes"
+              ]
+            }
+          ],
+          "regional_id": 68463,
+          "ufcstats_profile_id": "f166e93d04a8c274",
+          "source_name": "Diego Lopes",
+          "identity_source_url": "https://ufcstats.com/fighter-details/f166e93d04a8c274",
+          "prior_ufc_record_rows": 10,
+          "prior_paired_stats_rows": 10,
+          "last_recorded_fight": "2026-06-14",
+          "physical_archive": {
+            "height_inches": "71.0",
+            "reach_inches": "72.0",
+            "dob": "1994-12-30 00:00:00+00:00"
+          }
+        }
+      }
+    ],
+    "exact_profile_candidates": 24,
+    "both_sides_resolver_passed": 11,
+    "candidate_fights": [
+      {
+        "a": {
+          "name": "Roque Conceição",
+          "regional_id": 129770,
+          "ufcstats_profile_id": "b4ebc1539a08054b",
+          "identity_source_url": "https://ufcstats.com/fighter-details/b4ebc1539a08054b"
+        },
+        "b": {
+          "name": "Nilson Rojas",
+          "regional_id": 121949,
+          "ufcstats_profile_id": "bf60dd3256801649",
+          "identity_source_url": "https://ufcstats.com/fighter-details/bf60dd3256801649"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Flyweight Bout"
+      },
+      {
+        "a": {
+          "name": "Angela Hill",
+          "regional_id": 84191,
+          "ufcstats_profile_id": "f0feeb2192937424",
+          "identity_source_url": "https://ufcstats.com/fighter-details/f0feeb2192937424"
+        },
+        "b": {
+          "name": "Shanelle Dyer",
+          "regional_id": 155932,
+          "ufcstats_profile_id": "cfbb3edab781dfd2",
+          "identity_source_url": "https://ufcstats.com/fighter-details/cfbb3edab781dfd2"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Women's Strawweight Bout"
+      },
+      {
+        "a": {
+          "name": "Malcolm Wellmaker",
+          "regional_id": 150363,
+          "ufcstats_profile_id": "2e45d08b3f2f02c8",
+          "identity_source_url": "https://ufcstats.com/fighter-details/2e45d08b3f2f02c8"
+        },
+        "b": {
+          "name": "John Yannis",
+          "regional_id": 139971,
+          "ufcstats_profile_id": "450bcab0968562c4",
+          "identity_source_url": "https://ufcstats.com/fighter-details/450bcab0968562c4"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Featherweight Bout"
+      },
+      {
+        "a": {
+          "name": "Jacqueline Cavalcanti",
+          "regional_id": 121207,
+          "ufcstats_profile_id": "e3964ece586e0635",
+          "identity_source_url": "https://ufcstats.com/fighter-details/e3964ece586e0635"
+        },
+        "b": {
+          "name": "Michelle Montague",
+          "regional_id": 147971,
+          "ufcstats_profile_id": "ca80d72da81d7224",
+          "identity_source_url": "https://ufcstats.com/fighter-details/ca80d72da81d7224"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Women's Bantamweight Bout"
+      },
+      {
+        "a": {
+          "name": "Chris Gutierrez",
+          "regional_id": 76224,
+          "ufcstats_profile_id": "45f0cc9d18f35137",
+          "identity_source_url": "https://ufcstats.com/fighter-details/45f0cc9d18f35137"
+        },
+        "b": {
+          "name": "Cody Haddon",
+          "regional_id": 138292,
+          "ufcstats_profile_id": "8e6654e9f0461b8f",
+          "identity_source_url": "https://ufcstats.com/fighter-details/8e6654e9f0461b8f"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Bantamweight Bout"
+      },
+      {
+        "a": {
+          "name": "Chase Hooper",
+          "regional_id": 115405,
+          "ufcstats_profile_id": "971246648e162f0d",
+          "identity_source_url": "https://ufcstats.com/fighter-details/971246648e162f0d"
+        },
+        "b": {
+          "name": "Chris Padilla",
+          "regional_id": 83238,
+          "ufcstats_profile_id": "06626b6287e1ae1e",
+          "identity_source_url": "https://ufcstats.com/fighter-details/06626b6287e1ae1e"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Lightweight Bout"
+      },
+      {
+        "a": {
+          "name": "Kyler Phillips",
+          "regional_id": 100686,
+          "ufcstats_profile_id": "60425d07ef4b91a7",
+          "identity_source_url": "https://ufcstats.com/fighter-details/60425d07ef4b91a7"
+        },
+        "b": {
+          "name": "Ethyn Ewing",
+          "regional_id": 138627,
+          "ufcstats_profile_id": "d776b5814f2400b4",
+          "identity_source_url": "https://ufcstats.com/fighter-details/d776b5814f2400b4"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Bantamweight Bout"
+      },
+      {
+        "a": {
+          "name": "Quentin Pasley",
+          "regional_id": 160966,
+          "ufcstats_profile_id": "15b1f83a90302adf",
+          "identity_source_url": "https://ufcstats.com/fighter-details/15b1f83a90302adf"
+        },
+        "b": {
+          "name": "Junior Tafa",
+          "regional_id": 150838,
+          "ufcstats_profile_id": "c15fa95b9a12fde4",
+          "identity_source_url": "https://ufcstats.com/fighter-details/c15fa95b9a12fde4"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Light Heavyweight Bout"
+      },
+      {
+        "a": {
+          "name": "Damian Pinas",
+          "regional_id": 151428,
+          "ufcstats_profile_id": "fdd22e895a70e4a8",
+          "identity_source_url": "https://ufcstats.com/fighter-details/fdd22e895a70e4a8"
+        },
+        "b": {
+          "name": "Chris Ewert",
+          "regional_id": 154635,
+          "ufcstats_profile_id": "54c2576b7f2f1f57",
+          "identity_source_url": "https://ufcstats.com/fighter-details/54c2576b7f2f1f57"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Light Heavyweight Bout"
+      },
+      {
+        "a": {
+          "name": "King Green",
+          "regional_id": 33952,
+          "ufcstats_profile_id": "887961364be5ceb3",
+          "identity_source_url": "https://ufcstats.com/fighter-details/887961364be5ceb3"
+        },
+        "b": {
+          "name": "Jared Gordon",
+          "regional_id": 55075,
+          "ufcstats_profile_id": "7026eca45f65377b",
+          "identity_source_url": "https://ufcstats.com/fighter-details/7026eca45f65377b"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Catchweight Bout"
+      },
+      {
+        "a": {
+          "name": "Brandon Moreno",
+          "regional_id": 56931,
+          "ufcstats_profile_id": "792be9a24df82ed6",
+          "identity_source_url": "https://ufcstats.com/fighter-details/792be9a24df82ed6"
+        },
+        "b": {
+          "name": "Charles Johnson",
+          "regional_id": 103174,
+          "ufcstats_profile_id": "814e5233e2acf2ee",
+          "identity_source_url": "https://ufcstats.com/fighter-details/814e5233e2acf2ee"
+        },
+        "scheduled_rounds": 3,
+        "weight_class": "Flyweight Bout"
+      }
+    ],
+    "identity_verification_complete": false,
+    "stage_a_frozen": false,
+    "odds_used": false,
+    "actual_predictions": 0,
+    "limits": "Exact database aliases and profile ownership are candidates, not external fighter verification. Regional-only and ambiguity require separate source review. Legacy physical approvals and Stage A request are event-specific."
+  },
+  "decision": "24 exact source identities; 2 require source-ID disambiguation. Preliminary inference may run after exact crosswalk succeeds; official Stage A freeze not authorized by this audit."
+}

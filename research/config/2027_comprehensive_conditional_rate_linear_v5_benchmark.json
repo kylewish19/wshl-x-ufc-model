@@ -1,0 +1,21 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_CONDITIONAL_RATE_LINEAR_V5_BENCHMARK",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_OPPONENT_QUALITY_MATRIX_V4_VERIFIED.json",
+  "rate_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_CONDITIONAL_RATE_BLOCK_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "v4_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_OPPONENT_QUALITY_LINEAR_V4_VERIFIED_DECISION.json",
+  "primary": "v5_rates vs frozen V1 combined_both",
+  "arms": {
+    "v1": "Frozen V1 158",
+    "v4_all": "Frozen V4 all 471",
+    "v5_numeric": "V1 plus 288 numeric split features =446",
+    "v5_rates": "V1 plus all 456 rate inputs =614",
+    "v5_all": "All 927 nonduplicated library inputs"
+  },
+  "evaluation": "Identical 2570 bouts annual rolling origin 2022–26. Use per-row as-of encoding for training only, frozen-year encoding for evaluation only; assert row keys and all registered per-fold hashes. Fixed C=.2 logistic, train-only preprocessing, mirrored winner, conditional method fitted on training winners only; direct six-state probabilities. No Monte Carlo, no test tuning. Four previously registered duplicated exposure inputs excluded. Numeric split diagnostic predeclared; all other inputs retained in research.",
+  "criteria": "Eight existing checks for primary arm vs V1, paired event-cluster intervals, per-method and top-2/3/5 results, per-year and schedule strata; full V5 vs full V4 diagnostic. Archive all forecasts. No promotion.",
+  "limits": "Historical evaluation cohort repeatedly examined; rates are dependent derived features and can overfit; fixed smoothing and regularization unoptimized. Source identity and physical profile limitations remain. Frozen-year rate encodings only; other prior-day raw features can include earlier completed fights in the evaluation year, as previous benchmarks. Native model and fixed-version prospective comparisons still required.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

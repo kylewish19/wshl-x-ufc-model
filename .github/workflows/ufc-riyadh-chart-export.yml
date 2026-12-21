@@ -1,0 +1,49 @@
+name: UFC Riyadh frozen chart export
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-chart-export.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-prospective-research-46982426131-1
+          run-id: '46982426131'
+          github-token: ${{ github.token }}
+          path: /tmp/research
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-replacement-conditional-46996382037-1
+          run-id: '46996382037'
+          github-token: ${{ github.token }}
+          path: /tmp/replacement
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-stage-b-screenshot-research
+          run-id: '47531985219'
+          github-token: ${{ github.token }}
+          path: /tmp/stage-b
+      - run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          def load(path,sha=None):
+              b=Path(path).read_bytes()
+              if sha: assert hashlib.sha256(b).hexdigest()==sha
+              return json.loads(b)
+          r=load('/tmp/research/predictions.json','fe22946bc9363d7b75f21d66791aed66b794d1076436c39abc2ad9d1f12b9b54')
+          repl=load('/tmp/replacement/predictions.json','96e457cf23f80bbc454499c0fa7027386a849461d98cf8817d7b39ee96c8dab7')
+          b=load('/tmp/stage-b/report.json')
+          assert b['stage_sha256']=='4799df4a90711366d212bb0342f6323f5d5a051f301b3e18578e2b6a79709ba1' and b['quote_count']==384
+          for i,x in enumerate(r['fights'][:13]+[repl['research']],1):
+              o=b['overview'][i-1]
+              print("PANEL",json.dumps([i,[(k,v['winner_p_a'],v['variants']) for k,v in x['models'].items()],[(k,v['p_a'],v['six_joint']) for k,v in x['challengers'].items()]],separators=(',',':')))
+              rows=[z for z in b['rows'] if z['n']==i and 'spec' in z]
+              print("PRICE",json.dumps([i,[[z['market'],z['price'],round(z['ref']*100,2),round(z['hist']*100,2) if z['hist'] is not None else None,round(z['unified']*100,2),round(z['break_even']*100,2)] for z in rows]],separators=(',',':')))
+          PY

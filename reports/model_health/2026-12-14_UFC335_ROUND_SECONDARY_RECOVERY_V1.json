@@ -1,0 +1,96 @@
+{
+  "schema": "WSHLX_UFC335_ROUND_SECONDARY_RECOVERY_V1",
+  "event_date": "2026-12-12",
+  "status": "quarantined_pending_ufcstats_reconciliation",
+  "source": "https://rcmma.com/fight/ufc-335-oliveira-vs-lopes/diego-lopes-vs-charles-oliveira/",
+  "fields": [
+    "KD",
+    "sig_landed",
+    "sig_attempted",
+    "total_landed",
+    "total_attempted",
+    "td_landed",
+    "td_attempted",
+    "sub_attempts",
+    "reversals",
+    "control_seconds",
+    "head_landed",
+    "head_attempted",
+    "body_landed",
+    "body_attempted",
+    "leg_landed",
+    "leg_attempted",
+    "distance_landed",
+    "distance_attempted",
+    "clinch_landed",
+    "clinch_attempted",
+    "ground_landed",
+    "ground_attempted"
+  ],
+  "fights": [
+    {
+      "fight_no": 13,
+      "a": "Charles Oliveira",
+      "b": "Diego Lopes",
+      "rounds": [
+        {
+          "round": 1,
+          "elapsed_seconds": 58,
+          "a": [
+            0,
+            7,
+            13,
+            7,
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            5,
+            3,
+            3,
+            2,
+            5,
+            7,
+            13,
+            0,
+            0,
+            0,
+            0
+          ],
+          "b": [
+            1,
+            7,
+            10,
+            7,
+            10,
+            0,
+            0,
+            0,
+            0,
+            1,
+            5,
+            8,
+            0,
+            0,
+            2,
+            2,
+            5,
+            8,
+            0,
+            0,
+            2,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "fights": 1,
+    "expected_fights": 13
+  },
+  "notes": "Secondary round table agrees with archived main event aggregate counts. Other linked bouts inaccessible on attempted retrieval. No inferred zeros, no training approval. UFCStats completed-events page still returns browser challenge."
+}

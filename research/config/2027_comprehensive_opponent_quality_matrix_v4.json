@@ -1,0 +1,15 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_OPPONENT_QUALITY_MATRIX_V4",
+  "registered_date": "2026-12-15",
+  "previous_matrix": "reports/model_health/2026-12-15_COMPREHENSIVE_STRIKING_MATRIX_V3_VERIFIED.json",
+  "hypothesis": "Prior UFC opponent strength and performance relative to contemporaneous expected scores may add information beyond raw UFC win rates and opponent-adjusted striking/grappling counts.",
+  "prior_overlap": "Historical base includes career and recent win fractions, streaks, experience; opponent_adjusted_method_v11.py uses pre-day Elo weighting of binary method residuals. New block exposes Elo and opponent-quality summaries directly, no claim that all earlier research exhausted.",
+  "rating": "UFC-only Elo starting 1500, K=24, 400-point logistic scale, whole-calendar-day frozen ratings, decisive KO/SUB/DEC and draws update, NC/other excluded. Modern history from 2001; unknown prior opponents receive initial rating with explicit prior-rated-history coverage. No use of future opponent achievements or current ranks.",
+  "features": "Per fighter 22 inputs: current rating, rated history count, career/recent5 opponent means, opponent prior experience coverage, quality of wins/losses, observed-minus-expected scores, strong-opposition exposure and scores, method outcome counts and opponent ratings by finish category. Both perspectives plus rating gap =45. Preserve missing denominators, no synthetic records.",
+  "strong_opponent_definition": "Pre-day Elo >=1550 and at least 3 previously rated bouts; fixed exploratory threshold before result testing, not official rank or complete MMA skill.",
+  "tests": "Same-day outcome mutation invariance, future sensitivity, source-order invariance, equal rating sum, exact V3 cohort/label/hash preservation. No training until matrix verified.",
+  "proposed_total": 475,
+  "production_changes": false,
+  "prospective_credit": 0,
+  "limits": "UFC-only rating is relative, not verified regional experience; all starting ratings equal, selection and schedule biases remain. Threshold and rating constants are assistant-selected research settings; no optimization yet."
+}

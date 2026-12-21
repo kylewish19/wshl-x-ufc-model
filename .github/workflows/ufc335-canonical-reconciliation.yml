@@ -1,0 +1,96 @@
+name: UFC 335 canonical-source reconciliation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-canonical-reconciliation.yml"]
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fcdb9a47542d28570a13d6dcee298b30a0955547
+          persist-credentials: false
+      - name: Resolve and archive canonical release provenance
+        run: |
+          set -euo pipefail
+          mkdir /tmp/source
+          curl --fail --silent --show-error --retry 2 https://api.github.com/repos/Jadevit/fight-canon-db/releases/latest -o /tmp/source/release.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.load(open('/tmp/source/release.json'))
+          assets=[a for a in r['assets'] if a['name']=='canon.db']
+          assert len(assets)==1
+          a=assets[0]
+          assert a['browser_download_url'].startswith('https://github.com/Jadevit/fight-canon-db/releases/download/') or a['browser_download_url'].lower().startswith('https://github.com/jadevit/fight-canon-db/releases/download/')
+          Path('/tmp/source/url').write_text(a['browser_download_url'])
+          print('CANON_RELEASE',r['tag_name'],r['published_at'],a.get('digest'))
+          PY
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db "$(cat /tmp/source/url)"
+      - name: Compare source identity, outcome and individual round fields
+        run: |
+          python - <<'PY'
+          import json,sqlite3,hashlib,re
+          from pathlib import Path
+          from collections import Counter
+          from datetime import datetime,timezone
+          root=Path('/tmp/source')
+          release=json.loads((root/'release.json').read_text())
+          asset=next(x for x in release['assets'] if x['name']=='canon.db')
+          sha=hashlib.file_digest(open('/tmp/canon.db','rb'),'sha256').hexdigest()
+          assert Path('/tmp/canon.db').stat().st_size==asset['size']
+          if asset.get('digest'):assert asset['digest']=='sha256:'+sha
+          c=sqlite3.connect('file:/tmp/canon.db?mode=ro',uri=True);c.row_factory=sqlite3.Row
+          def rows(q,args=()):return [dict(x) for x in c.execute(q,args)]
+          lineup=json.load(open('research/lineups/ufc335_2026-12-12_verified_research_lineup.json'))
+          saved=json.load(open('reports/model_health/2026-12-15_UFC335_FULL_ROUND_SECONDARY_RECONCILIATION_V1.json'))
+          assert lineup['event_date']==saved['event_date']=='2026-12-12'
+          fights=rows("SELECT f.*,e.date AS event_date FROM fights f JOIN events e ON e.event_id=f.event_id WHERE substr(e.date,1,10)=? AND EXISTS(SELECT 1 FROM fight_aliases a WHERE a.fight_id=f.fight_id AND a.source='ufcstats')",('2026-12-12',))
+          fields=['knockdowns','sig_str_land','sig_str_att','total_str_land','total_str_att','td_land','td_att','sub_att','reversals','ctrl_sec','head_land','head_att','body_land','body_att','leg_land','leg_att','dist_land','dist_att','clinch_land','clinch_att','ground_land','ground_att']
+          evidence=[];issues=[];differences=[];compared=0;used=set();missing=Counter()
+          for f,l in zip(saved['fights'],lineup['fights'],strict=True):
+              n=f['fight_no'];expected=[l[s]['regional_id'] for s in 'ab']
+              assert [l[s]['name'] for s in 'ab']==[f[s] for s in 'ab']
+              candidates=[]
+              for b in fights:
+                  p=rows('SELECT * FROM fight_participants WHERE fight_id=?',(b['fight_id'],))
+                  if {x['fighter_id'] for x in p}==set(expected):candidates.append((b,p))
+              if len(candidates)!=1:
+                  issues.append(dict(n=n,issue='nonunique frozen pair',count=len(candidates)));continue
+              b,p=candidates[0];fid=b['fight_id'];assert fid not in used;used.add(fid)
+              p.sort(key=lambda x:expected.index(x['fighter_id']))
+              aliases=rows("SELECT * FROM fight_aliases WHERE fight_id=? AND source='ufcstats'",(fid,))
+              if len(aliases)!=1:issues.append(dict(n=n,issue='missing unique alias'))
+              method=str(b['method']).lower()
+              m='DEC' if method.startswith('decision') else 'KO' if method.startswith('ko/tko') else 'SUB' if 'submission' in method else 'NC' if 'no contest' in method or method=='nc' else 'OTHER'
+              t=str(b['end_time']).split(':');seconds=int(t[0])*60+int(t[1]) if len(t)==2 else None
+              if (m,b['end_round'],seconds,b['scheduled_rounds'])!=(f['method'],f['round'],f['round_seconds'],l['scheduled_rounds']):issues.append(dict(n=n,issue='outcome or timing disagreement',canonical=[m,b['end_round'],seconds,b['scheduled_rounds']]))
+              results=[x['result'] for x in p];w=f['winner_side']
+              if w is not None and results!= (['W','L'] if w=='a' else ['L','W']):issues.append(dict(n=n,issue='winner mismatch',canonical=results))
+              if w is None and ('W' in results or 'L' in results):issues.append(dict(n=n,issue='NC winner mismatch',canonical=results))
+              rr=rows("SELECT * FROM round_stats WHERE fight_id=? AND source='ufcstats'",(fid,))
+              if len(rr)!=len(f['rows']):issues.append(dict(n=n,issue='round count',canonical=len(rr),expected=len(f['rows'])))
+              for x in f['rows']:
+                  matches=[z for z in rr if z['fighter_id']==expected['ab'.index(x['side'])] and z['round']==x['round']]
+                  if len(matches)!=1:issues.append(dict(n=n,issue='round identity',side=x['side'],round=x['round']));continue
+                  z=matches[0]
+                  for k,v in zip(fields,x['values'],strict=True):
+                      if z.get(k) is None:missing[k]+=1
+                      compared+=1
+                      if z.get(k)!=v:differences.append(dict(n=n,side=x['side'],round=x['round'],field=k,canonical=z.get(k),secondary=v))
+              evidence.append(dict(n=n,ids=expected,bout=b,participants=p,aliases=aliases,rounds=rr))
+          summary=dict(schema='WSHLX_UFC335_CANONICAL_SOURCE_AUDIT_V1',tag=release['tag_name'],published_at=release['published_at'],sha256=sha,release_asset_digest=asset.get('digest'),event_date=saved['event_date'],matched_fights=len(evidence),source_fights=len(fights),round_rows=sum(len(x['rounds']) for x in evidence),fields_compared=compared,missing=dict(missing),issues=issues,differences=differences,training_eligible=False,direct_primary_verified=False)
+          summary['reconciliation_pass']=len(evidence)==13 and len(fights)==13 and summary['round_rows']==58 and compared==1276 and not issues and not differences and not missing
+          (root/'audit.json').write_text(json.dumps(dict(summary=summary,evidence=evidence),indent=2,default=str))
+          print('UFC335_CANONICAL_AUDIT',json.dumps(summary,default=str))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-canonical-source-audit
+          path: /tmp/source/
+          if-no-files-found: error
+          overwrite: false

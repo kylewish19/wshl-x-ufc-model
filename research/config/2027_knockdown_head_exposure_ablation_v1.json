@@ -1,0 +1,15 @@
+{
+  "schema": "WSHLX_OFFSEASON_KD_HEAD_ABLATION_V1",
+  "registered_date": "2026-12-15",
+  "feature_source": "tools/audit_offseason_kd_head_exposure.py",
+  "feasibility_run": 49670490819,
+  "protocol": "research/config/2027_offseason_matched_evaluation_protocol_v1.json",
+  "hypothesis": "Head-strike-normalized knockdown production and absorption adds predictive information beyond conventional features, raw exposures and all-significant-strike-normalized rates.",
+  "arms": {
+    "base_linear": "95 fixed numeric historical inputs from registered grappling experiment",
+    "raw_exposure": "Base plus mirrored counts, measured minutes, measured bouts, KD per15 and KD per100 significant strikes",
+    "head_adjusted": "Raw exposure plus four mirrored KD/head strike rates; smoothing fixed before feasibility."
+  },
+  "design": "Same 2570 fights and annual 2022-26 rolling folds, same shared baseline winner probabilities, conditional method logistic C=.2 with train-only median imputation and scaling, no test tuning. Compare head_adjusted against both controls using eight registered gates; also report exact KO recall, exact SUB recall, top 2/3/5. No replacement or prospective credit.",
+  "limitations": "Historical head-strike ratios are noncausal proxies; no attribution of knockdown to strike type. Previously examined cohort; this is feature screening not a native-model comparison. Fixed priors and estimator chosen by assistant."
+}

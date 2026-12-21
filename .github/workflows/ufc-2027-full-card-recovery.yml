@@ -1,0 +1,91 @@
+name: UFC 2027 full card, recovery and matched method checks
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-full-card-recovery.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    if: github.event.before == '81da0a31aac9e1bb7d4dc9ff95f90a670e255522' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 81da0a31aac9e1bb7d4dc9ff95f90a670e255522
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11.18"
+      - name: Verify source revision and install pinned numerical environment
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "81da0a31aac9e1bb7d4dc9ff95f90a670e255522"
+          python -m pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "joblib==1.6.0" "threadpoolctl==3.8.0"
+          mkdir /tmp/check
+          python -m pip freeze > /tmp/check/packages.txt
+          git rev-parse HEAD > /tmp/check/revision.txt
+      - name: Verify and retrieve archived inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          verify_archive() {
+            curl --fail --silent --show-error --location --retry 3 -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            mkdir "/tmp/$1"
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          verify_archive legacy 16575482907 1d1fbcf36e5d0b651e838f109accf24386105f2728a335b1274e706c7559312e
+          verify_archive dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          verify_archive matrix 17180650448 a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db
+          verify_archive ensemble 17181833688 66ea68d4a3c2e47ebe2a3a261c49fcec37f2d7e61176960d4b247d224a43d557
+          verify_archive v1 17287580199 8e0bc403b79cc353c95c922586816b03e4102438eb5a701381a2a9cef79a2a3c
+          (cd /tmp/v1 && sha256sum -c SHA256SUMS)
+      - name: Verify prior season restore and paired method comparisons
+        run: |
+          set -euo pipefail
+          python tools/season_2027.py /tmp/recovery.sqlite FIXTURE restore --head fbdcfd9ad4c5932a2aec8a19009848a40461b675dc08996433b705b855e1c078 --request /tmp/v1/journal/fixture.jsonl
+          python tools/season_2027.py /tmp/recovery.sqlite FIXTURE export --output /tmp/recovered.jsonl
+          cmp /tmp/recovered.jsonl /tmp/v1/journal/fixture.jsonl
+          python tools/benchmark_2027_group_pooling.py /tmp/ensemble /tmp/matrix /tmp/check/pooling
+      - name: Rehearse a synthetic full-size panel and interrupted season
+        if: ${{ !cancelled() }}
+        run: |
+          python tools/smoke_2027_card_recovery.py /tmp/dataset /tmp/legacy /tmp/v1 /tmp/check/rehearsal
+          git diff --exit-code HEAD --
+      - name: Verify original regional source for dedicated integration test
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-19-1934/canon.db
+          echo '8185a2163b5f97071dbc4ec68667cceb43f5e321fadc38c26b5069303af4d949  /tmp/canon.db' | sha256sum -c -
+          mv /tmp/canon.db .research_cache/fightcanon/canon.db
+      - name: Full regression and tracked-file integrity
+        if: ${{ !cancelled() }}
+        run: |
+          set -euo pipefail
+          python -m pytest -q -ra --junitxml=/tmp/check/tests.xml | tee /tmp/check/tests.log
+          git diff --exit-code HEAD --
+      - name: Hash verification outputs
+        if: ${{ !cancelled() }}
+        run: |
+          cd /tmp/check
+          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: offseason-2027-recovery-check-v2
+          path: /tmp/check/
+          if-no-files-found: error
+          retention-days: 90

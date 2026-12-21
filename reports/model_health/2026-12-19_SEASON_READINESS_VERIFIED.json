@@ -1,0 +1,204 @@
+{
+  "schema": "WSHLX_2027_SEASON_READINESS_REVIEW_V1",
+  "date": "2026-12-19",
+  "branch": "feature/historical-conditional-rates",
+  "handoff": "07e62e8bfa77d4de7e508ecfd67299cb181ff704",
+  "recovered_run": 50432816059,
+  "original_verification": "reports/model_health/2026-12-19_SEASON_LEDGER_AND_RESEARCH_VERIFIED.json",
+  "partial_run": 50498593131,
+  "partial_review": "reports/model_health/2026-12-19_FULL_CARD_RECOVERY_AND_GROUP_POOLING_VERIFIED.json",
+  "run_id": 50499327858,
+  "job_id": 155818932309,
+  "workflow_conclusion": "success",
+  "source_commit": "724e4287ad3188a95853d9e3bd90c6e1034615eb",
+  "historical_benchmark_run": 50499327775,
+  "artifacts": [
+    {
+      "id": 17314780888,
+      "name": "offseason-2027-archive-verification-v3",
+      "size_in_bytes": 310917,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17314780888",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17314780888/zip",
+      "expired": false,
+      "created_at": "2026-12-19T14:34:52Z",
+      "expires_at": "2027-03-19T14:31:58Z",
+      "updated_at": "2026-12-19T14:34:52Z",
+      "digest": "sha256:5e3d2c01fdcdf2234acdff32d907811fd80db0adcc9b3afbbd1dea845ba5fb88",
+      "workflow_run": {
+        "id": 50499327858,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "914efd81c7fff445656e8edff4f2a2591c6ab762"
+      }
+    }
+  ],
+  "tests": {
+    "passed": 582,
+    "failed": 0,
+    "skipped": 1,
+    "warnings": 1,
+    "subtests": 16,
+    "skip": [
+      "test_round_and_regional_panel_with_actual_archive_hypothetical_fixture"
+    ],
+    "details": "Original November 19 raw database returned HTTP 404. Keep its exact-hash legacy test separate. The remaining warning is the earlier pandas fillna warning in benchmark_audit.py:55."
+  },
+  "sha256sums": "8f5ccad7bec059a5380cf26ec8ea5cf35ce76bebc39c226166026828f9222ad5",
+  "checked_files": 11,
+  "report": {
+    "rehearsal": {
+      "schema": "WSHLX_FULL_CARD_RECOVERY_V1",
+      "scope": "FIXTURE",
+      "native_files": {
+        "stage_a_model_raw_three_view.json": "4a4b95fbfc7e0e0cc23b847a7547d599fd2d0f0a7f328f97b6d46e78f2cfb5cf",
+        "stage_a_final_selection.json": "07583402968d63df4993843c244e5ac537c7d14e1283bcf75e928966761b6257",
+        "inputs.json": "9d2d801897454d2ff16ae9bdad52d07fbd6f7fcb9b88d5c8319a70775c30f537"
+      },
+      "native_models": [
+        "Reference",
+        "Historical",
+        "Unified"
+      ],
+      "native_views": 39,
+      "shadow_components": 130,
+      "legacy_model_files": 9,
+      "label_invariance": true,
+      "fixture_rejected_live": true,
+      "locked_slots": 39,
+      "exact_selected_totals": 5,
+      "distance": 4,
+      "round_start": 4,
+      "no_board_unavailable": 13,
+      "no_board_unpriced": 26,
+      "canceled_slots": 3,
+      "settled_fixture_risk": "36",
+      "duplicate_ignored": true,
+      "recovered_before_and_after": true,
+      "before": "9e31b2b7c42cc1eeb8dc90d2c980c99d6760036709a501d4c4821940a844c1d2",
+      "after": "29925954473e758529551ea0bd12b4ea71b3567385ac0e782e2a3388da3418fd",
+      "original_unchanged": true,
+      "files": {
+        "fixture.sqlite": "9e9d595e58a5bc018afc618a1d55cbf9c932cb480e394aa653a9268f9e4232d5",
+        "pregame.jsonl": "87c57c1a2a8b98021ec02c11bf84c6ff60c228626cb666f9f761640c001c71ee",
+        "report.json": "3459b7fc3869d518d1dd744be0435adf78173e5a1118560bc6ebcb8ae3f5a045",
+        "resumed.sqlite": "8232a5eb27f6da9a80961a4f9a95c0ae6dde5b3cc7eadbe76250fe5d6ee88f9d",
+        "graded.jsonl": "200fef15935c1132c56f1db6d91fd8d101710d2c7b1414cb0723d6efba5c79af"
+      },
+      "official_plays": 0,
+      "actual_tickets": 0,
+      "live_certified": false,
+      "production_changes": false,
+      "prospective_credit": 0
+    },
+    "regional_archive_replay": {
+      "schema": "WSHLX_REGIONAL_ARCHIVE_REPLAY_V1",
+      "source_rows": 3016,
+      "coverage": {
+        "outside_source_window": 5583,
+        "verified": 2518,
+        "prior_ufc_count_mismatch": 467,
+        "not_in_verified_source": 30
+      },
+      "matched_feature_cells": 161152,
+      "withheld_rows": 12160,
+      "verified_pairs": {
+        "compact_control": {
+          "rows": 5036,
+          "width": 158,
+          "paired_bouts": 2518,
+          "reversal_passed": true,
+          "six_state_sha256": "4edce8c9471d5597df9af1ea5c7ec5fce1d95028158264de6f93eb40c477d5ae"
+        },
+        "compact_regional": {
+          "rows": 5036,
+          "width": 190,
+          "paired_bouts": 2518,
+          "reversal_passed": true,
+          "six_state_sha256": "abbb390731a32ae29daf229def95f9798420794ff685eb40387a6fe62a9dc3dd"
+        }
+      },
+      "original_database_recovered": false,
+      "original_integration_test_replaced": false,
+      "source_rows_sha256": "41c9bcc9bfe49fff6277e881a0a4292dd88511ce8a436df2463d9be37548c4e9",
+      "features_sha256": "f727c9a99822530ff7b95ec5a8413aec9fe67e85e98a9656f7718a4925db1955",
+      "model_sha256": "c6f0957658df1d63b5c6ee1ec8dcc3fe2c484fe2b3aafaaa0d2037d514fbab5b",
+      "future_coverage_verified": false,
+      "model_fit": false,
+      "performance_scored": false,
+      "production_changes": false,
+      "prospective_credit": 0
+    },
+    "method_rank_diagnostic": {
+      "scope": "Descriptive audit of the unchanged 2025-26 rolling historical arm. Method ranks only when the winner was correct. No selection or tuning.",
+      "source_sha256": "3de28bceb7b685d467aa68d4e9190ddaf66e46418fed47a7314a7af76aecf878",
+      "counts": {
+        "KO": {
+          "observed": 382,
+          "side_correct": 249,
+          "chosen_DEC": 131,
+          "second": 117,
+          "wrong_side": 133,
+          "chosen_KO": 114,
+          "first": 114,
+          "missed_with_conditional_gap_below_5pp": 20,
+          "third": 18,
+          "chosen_SUB": 4
+        },
+        "SUB": {
+          "observed": 181,
+          "wrong_side": 56,
+          "side_correct": 125,
+          "chosen_DEC": 82,
+          "second": 39,
+          "chosen_SUB": 16,
+          "first": 16,
+          "third": 70,
+          "chosen_KO": 27,
+          "missed_with_conditional_gap_below_5pp": 4
+        },
+        "DEC": {
+          "observed": 488,
+          "side_correct": 322,
+          "chosen_DEC": 254,
+          "first": 254,
+          "wrong_side": 166,
+          "chosen_KO": 64,
+          "second": 66,
+          "missed_with_conditional_gap_below_5pp": 14,
+          "third": 2,
+          "chosen_SUB": 4
+        }
+      },
+      "prospective_credit": 0
+    }
+  },
+  "verification": "All job steps succeeded. Downloaded and verified the archive, internal checksums and JUnit skip. Reconstructed both SQLite journals from the pinned exports, compared reports, and verified byte identity of pregame.jsonl, graded.jsonl and report.json with the previous run. The native model names, picks, old files and historical grades have not changed.",
+  "decision": "Accept the original three-view to 39-slot fixture rehearsal and exact board matching. Keep only the verified historical regional subset. No regional input inferred for a future event. Keep existing operational choices after the negative paired studies. No hypothetical rows in the live journal.",
+  "rule_reference": {
+    "jurisdiction": "VA",
+    "checked": "2026-12-19",
+    "url": "https://policies.fanduel.com/SB/VA/2026-10-15T12-42-58.html",
+    "scope": "MMA method of victory, totals, referee signal, distance, draw and NC, substitutions and round-format changes. Recheck applicable rules and evidence at settlement."
+  },
+  "procedures": "research/2027_manual_card_runbook.md",
+  "proposed_reporting_only": "Flat 1 unit for hypothetical comparisons, offered-line probability then expected value as tiebreaker. No actual stakes inferred. Existing official gate remains separate.",
+  "recovery": {
+    "artifact_count": 31,
+    "member_count": 124,
+    "manifest_sha256": "7dc574228929dcbf853eef735ad3d570af67d6ff46279ed44c794b4f53db51ee",
+    "package_sha256": "5e70f76fe02e7c98624ef884bbb57d30ff4cfe478dee071bb898eeb6adf6d1ec",
+    "note": "Private time-limited artifact recovery package. No raw November 19 database or live tracking data included."
+  },
+  "next_research": "Investigate finish hazards conditional on round and method. In the descriptive unchanged 1051-fight cohort 125 actual submission winners were selected correctly, but SUB ranked last 70 times. A close-call tiebreaker affects very few misses. Register comparisons before fitting. Never multiply independent method and timing marginals to claim a specific finish round.",
+  "outstanding": [
+    "Externally verify a real card, profiles, new history and a one-shot odds-blind GitHub publication before start. No event-specific publication workflow has been activated.",
+    "Verify real FanDuel captures and prices, later book settlements and any actual tickets. No live-event certification from the rehearsal.",
+    "Legacy raw database test remains skipped. The archived subset does not establish fresh regional data.",
+    "Require at least 300 matched pre-event decisive bouts per fixed challenger version and the existing guardrails."
+  ],
+  "live_certified": false,
+  "real_card_predictions": 0,
+  "production_changes": false,
+  "prospective_credit": 0
+}

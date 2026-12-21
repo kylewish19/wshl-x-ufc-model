@@ -1,0 +1,103 @@
+{
+  "schema": "WSHLX_USER_APPROVED_PROVISIONAL_PHYSICAL_INPUTS_V1",
+  "event_date": "2026-12-05",
+  "decision_date": "2026-11-30",
+  "user_authorized": true,
+  "source_path": "research/lineups/ufcriyadh_2026-12-05_physical_candidate_recheck_2026-11-30.json",
+  "source_git_blob_sha1": "3bb1de3a2b98876fb8835d4d8613e776fa798ad1",
+  "units": "inches",
+  "fighters": [
+    {
+      "name": "Anvarbek Daniyalbekov",
+      "regional_id": 117690,
+      "height_in": 70,
+      "reach_in": 73,
+      "height_source": "https://848combat.com/fighters/anvarbek-daniyalbekov",
+      "reach_source": "https://848combat.com/fighters/anvarbek-daniyalbekov",
+      "height_candidates": [
+        70,
+        70.86614173228347
+      ],
+      "reach_candidates": [
+        72.83464566929133,
+        73
+      ],
+      "source_status": "HEIGHT_CONFLICT_REACH_SECONDARY",
+      "selection_reason": "Same secondary profile supplies both measurements; other heights differ by under one inch."
+    },
+    {
+      "name": "Abdul Hussein",
+      "regional_id": 107541,
+      "height_in": 65,
+      "reach_in": 67,
+      "height_source": "https://www.ufc.com/athlete/abdul-hussein",
+      "reach_source": "https://cagealmanac.com/fighters/abdul-hussein-0e6bc8",
+      "height_candidates": [
+        65,
+        67
+      ],
+      "reach_candidates": [
+        67
+      ],
+      "source_status": "OFFICIAL_HEIGHT_REACH_SECONDARY_POSSIBLY_SHARED_PROVENANCE",
+      "selection_reason": "Prefer official indexed height; secondary reach."
+    },
+    {
+      "name": "Ivan Gnizditskiy",
+      "regional_id": 121393,
+      "height_in": 73,
+      "reach_in": 72.83464566929133,
+      "height_source": "https://www.sherdog.com/fighter/Ivan-Gnizditskiy-291329",
+      "reach_source": "https://www.sofascore.com/mma/fighter/ivan-gnizditskiy/1079519",
+      "height_candidates": [
+        73
+      ],
+      "reach_candidates": [
+        72.83464566929133
+      ],
+      "source_status": "SECONDARY_ONLY_REACH_SINGLE_SOURCE",
+      "selection_reason": "Sherdog height; Sofascore reach of 185 cm; division metadata discrepancy remains."
+    },
+    {
+      "name": "Magomed Tuchalov",
+      "regional_id": 166491,
+      "height_in": 77,
+      "reach_in": 78,
+      "height_source": "https://www.ufc.com/athlete/magomed-tuchalov",
+      "reach_source": "https://848combat.com/fighters/magomed-tuchalov",
+      "height_candidates": [
+        75,
+        77
+      ],
+      "reach_candidates": [
+        78,
+        78.5
+      ],
+      "source_status": "OFFICIAL_HEIGHT_REACH_SECONDARY_CONFLICT",
+      "selection_reason": "Prefer official height; 78-inch reach repeated by two secondary listings, other listing 78.5."
+    },
+    {
+      "name": "Akbar Abdullaev",
+      "regional_id": 138491,
+      "height_in": 69,
+      "reach_in": 70,
+      "height_source": "https://www.sherdog.com/fighter/Akbar-Abdullaev-377895",
+      "reach_source": "https://thefightlife.com/athletes/akbar-abdullaev/",
+      "height_candidates": [
+        67,
+        69,
+        70
+      ],
+      "reach_candidates": [
+        70
+      ],
+      "source_status": "HEIGHT_CONFLICT_REACH_SECONDARY",
+      "selection_reason": "Sherdog height over conflicting secondary heights; secondary reach also listed by CageStank."
+    }
+  ],
+  "policy": "Use selected sourced measurements for event-specific pre-fight feature preparation, filling missing fields only. Preserve existing authoritative measured fields and all original data/model artifacts. Distinguish provisional secondary measurements from official verification. Preserve registered official-only comparison separately; do not silently change its frozen definition. Requires separate validated runner integration before any actual forecasts.",
+  "source_measurements_verified_as_official": false,
+  "model_input_application_completed": false,
+  "actual_forecasts": 0,
+  "odds_used": false
+}

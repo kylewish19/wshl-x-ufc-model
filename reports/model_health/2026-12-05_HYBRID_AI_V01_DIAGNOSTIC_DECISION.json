@@ -1,0 +1,85 @@
+{
+  "schema": "WSHLX_HYBRID_V01_DIAGNOSTIC_DECISION_V1",
+  "run_id": 47483574744,
+  "original_cancelled_run_id": 47478109816,
+  "grade_artifact_id": 15918266876,
+  "grade_archive_sha256": "ad13b717372be3e07092fbf9c86320f8538a336b0a2b37d87dceac2b79162b96",
+  "predictions_artifact_id": 15918635373,
+  "predictions_sha256": "ad476090db3e40ef6f633ac09d86e638ec4e1d16dacea74e771673df4384d5b7",
+  "evidence": "Completed GitHub job logs and published artifact metadata; no independent archive download in this review",
+  "n": 24,
+  "events": 2,
+  "tests_passed": 13,
+  "baseline": {
+    "winner": 17,
+    "winner_method": 7,
+    "exact_argmax": 5,
+    "log_loss": 1.6513003432260802,
+    "brier": 0.7832580943341103
+  },
+  "ai": {
+    "winner": 14,
+    "winner_method": 5,
+    "exact_argmax": 6,
+    "log_loss": 1.8107135832681476,
+    "brier": 0.8398110592790927
+  },
+  "hybrid": {
+    "winner": 17,
+    "winner_method": 7,
+    "exact_argmax": 5,
+    "log_loss": 1.6410961626020955,
+    "brier": 0.7814468067007199
+  },
+  "hybrid_paired": {
+    "winner": {
+      "changed": 0,
+      "corrected": 0,
+      "regressed": 0
+    },
+    "winner_method": {
+      "changed": 2,
+      "corrected": 0,
+      "regressed": 0
+    },
+    "joint_argmax": {
+      "changed": 3,
+      "corrected": 0,
+      "regressed": 0
+    }
+  },
+  "submission": {
+    "actual": 3,
+    "predicted": {
+      "baseline": 3,
+      "ai": 0,
+      "hybrid": 2
+    },
+    "exact_correct": {
+      "baseline": 0,
+      "ai": 0,
+      "hybrid": 0
+    }
+  },
+  "mean_orientation_tv": 0.5819827234566523,
+  "mean_label_mass": 0.605509614571929,
+  "sparse_hybrid_log_loss_delta": -0.03837090252450337,
+  "established_hybrid_log_loss_delta": 0.003879180326274545,
+  "decision": "Retain v0.1 as research-only unchanged comparator; reject immediate deployment; no weight optimization on January cohort.",
+  "next_experiment": {
+    "status": "proposed_not_executed",
+    "goal": "Test fixed method-only challenger and unchanged v0.1 on disjoint chronological development and evaluation cohorts; keep January solely diagnostic",
+    "constraints": [
+      "Preserve baseline winner marginal for method-only arm",
+      "Define separate training/calibration and untouched evaluation windows before scoring",
+      "Compare six-outcome log loss and conditional method accuracy, submission sensitivity and paired corrected/regressed counts",
+      "Check statistical exposure, regional opponent quality and missingness without post-fight leakage",
+      "No promotion without registered prospective gate (minimum 300 decisive bouts and 10 events)"
+    ]
+  },
+  "limitations": [
+    "Two events; small retrospective sample; pretrained memorization possible",
+    "Reference-style refit not exact production Reference",
+    "No betting performance tested; no official predictions changed"
+  ]
+}

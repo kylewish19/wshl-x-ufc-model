@@ -1,0 +1,114 @@
+{
+  "schema": "WSHLX_KD_HEAD_EXPOSURE_VERIFIED_DECISION_V1",
+  "date": "2026-12-15",
+  "run_id": 49670490819,
+  "job_id": 152992977984,
+  "artifact_id": 16940939070,
+  "archive_sha256": "21f1bd73adc18554795a957ac3a31f673b12bcac573f6e0cbd0c709114d9477e",
+  "report": {
+    "schema": "WSHLX_KD_HEAD_EXPOSURE_FEASIBILITY_RESULT_V1",
+    "coverage": {
+      "nonstandard_bouts": 3,
+      "measured_pairs": 8768,
+      "fighter_bouts_with_kd": 3312,
+      "zero_head_with_kd": 0,
+      "zero_sig_with_kd": 0,
+      "missing_pairs": 1
+    },
+    "groups": {
+      "modern": {
+        "fights": 8598,
+        "perspectives": 17196,
+        "both_prior_measured": 13042,
+        "prior_zero_head": 129,
+        "nonmissing": {
+          "kd_for": 17196,
+          "kd_against": 17196,
+          "kd_per100_head": 14648,
+          "kd_absorbed_per100_head": 14648,
+          "kd_per100_sig": 14648,
+          "kd_absorbed_per100_sig": 14648,
+          "kd_per15": 14648,
+          "kd_absorbed_per15": 14648
+        },
+        "correlation_head_vs_minute": {
+          "kd_per100_head": {
+            "kd_per100_head": 1,
+            "kd_per15": 0.3057724663401104,
+            "kd_absorbed_per100_head": 0.08146644947260259,
+            "kd_absorbed_per15": 0.0008082488854101635
+          },
+          "kd_per15": {
+            "kd_per100_head": 0.3057724663401104,
+            "kd_per15": 1,
+            "kd_absorbed_per100_head": 0.016143017706896804,
+            "kd_absorbed_per15": -0.0069501052184996505
+          },
+          "kd_absorbed_per100_head": {
+            "kd_per100_head": 0.08146644947260259,
+            "kd_per15": 0.016143017706896804,
+            "kd_absorbed_per100_head": 1,
+            "kd_absorbed_per15": 0.383228772293044
+          },
+          "kd_absorbed_per15": {
+            "kd_per100_head": 0.0008082488854101635,
+            "kd_per15": -0.0069501052184996505,
+            "kd_absorbed_per100_head": 0.383228772293044,
+            "kd_absorbed_per15": 1
+          }
+        }
+      },
+      "2022_plus": {
+        "fights": 2570,
+        "perspectives": 5140,
+        "both_prior_measured": 4158,
+        "prior_zero_head": 21,
+        "nonmissing": {
+          "kd_for": 5140,
+          "kd_against": 5140,
+          "kd_per100_head": 4578,
+          "kd_absorbed_per100_head": 4578,
+          "kd_per100_sig": 4578,
+          "kd_absorbed_per100_sig": 4578,
+          "kd_per15": 4578,
+          "kd_absorbed_per15": 4578
+        },
+        "correlation_head_vs_minute": {
+          "kd_per100_head": {
+            "kd_per100_head": 1,
+            "kd_per15": 0.3405004647717016,
+            "kd_absorbed_per100_head": 0.14233919279335222,
+            "kd_absorbed_per15": 0.027015341208216834
+          },
+          "kd_per15": {
+            "kd_per100_head": 0.3405004647717016,
+            "kd_per15": 1,
+            "kd_absorbed_per100_head": 0.04126490173205165,
+            "kd_absorbed_per15": 0.01172544294371139
+          },
+          "kd_absorbed_per100_head": {
+            "kd_per100_head": 0.14233919279335222,
+            "kd_per15": 0.04126490173205165,
+            "kd_absorbed_per100_head": 1,
+            "kd_absorbed_per15": 0.42498764220959573
+          },
+          "kd_absorbed_per15": {
+            "kd_per100_head": 0.027015341208216834,
+            "kd_per15": 0.01172544294371139,
+            "kd_absorbed_per100_head": 0.42498764220959573,
+            "kd_absorbed_per15": 1
+          }
+        }
+      }
+    },
+    "synthetic_same_day_invariance": true,
+    "model_fit": false,
+    "production_migrated": false,
+    "prospective_credit": 0,
+    "limits": "Aggregate descriptive ratio, not causal strike-to-KD conversion. Prior identity ambiguity excluded from measured updates. Zero exposure retained; smoothed ratios not observed rates. No performance test."
+  },
+  "decision": "Accept feasibility for a fixed matched ablation only. Moderate correlation does not establish incremental predictive value. Head-strike exposure is not a causal knockdown attribution.",
+  "verification": "Successful logs and artifact metadata checked; archive bytes not independently retrieved.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

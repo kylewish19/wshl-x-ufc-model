@@ -1,0 +1,62 @@
+name: UFC December 5 historical dataset extension
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-dec05-history-extension.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b2e85047a68394c999afd2f63cbb73ba217dc2e7
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-dec06-canonical-source-quarantine
+          run-id: '47934959356'
+          github-token: ${{ github.token }}
+          path: /tmp/raw
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-reconciled-ufcstats-rounds
+          run-id: '47935629121'
+          github-token: ${{ github.token }}
+          path: /tmp/rounds
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-legacy-stage-a-46980347906-1
+          run-id: '46980347906'
+          github-token: ${{ github.token }}
+          path: /tmp/original
+      - uses: actions/download-artifact@v4
+        with:
+          name: riyadh-replacement-conditional-46996382037-1
+          run-id: '46996382037'
+          github-token: ${{ github.token }}
+          path: /tmp/replacement
+      - name: Retrieve unchanged November 24 identity database
+        run: |
+          mkdir -p .research_cache/fightcanon
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o .research_cache/fightcanon/new.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-11-24-2118/canon.db
+          echo 'e7e0a53ff47d336ed961b228e31a1ef98c77129fa9104e82496637e69f3ade29  .research_cache/fightcanon/new.db' | sha256sum -c -
+      - run: python tools/extend_identity_safe_history_dec05.py --raw /tmp/raw/raw.json --rounds /tmp/rounds/rounds.json --official /tmp/original/stage_a_model_raw_three_view.json --replacement /tmp/replacement/predictions.json --output /tmp/history-dec05
+      - uses: actions/upload-artifact@v4
+        with:
+          name: identity-safe-history-through-dec05
+          path: /tmp/history-dec05/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

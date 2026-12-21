@@ -1,0 +1,99 @@
+{
+  "schema": "WSHLX_SPATIAL_PRESSURE_RESEARCH_PROTOCOL_V1",
+  "created_date": "2026-12-12",
+  "source_commit": "4f203608f30a63629aab1364ca8b08519998373f",
+  "status": "DESIGN_ONLY_NO_SPATIAL_DATA_INGESTED",
+  "goal": "Measure actual standing initiative, cage geography, and pressure resistance separately from striking volume and grappling control; assess incremental predictive value.",
+  "existing_features": [
+    "src/wshlx_ufc/strike_position_style.py: distance/clinch/ground strike attempts and accuracy by own and opponent, career history",
+    "tools/benchmark_winner_interactions_v034.py: pace, damage pressure, control/access proxies"
+  ],
+  "sources": [
+    {
+      "url": "https://www.mmafighting.com/2015/8/16/9161835/heat-maps-and-the-next-frontier-in-fight-data",
+      "role": "Historical FightMetric spatial tracking demonstration; no bulk data access established"
+    },
+    {
+      "url": "https://github.com/Maximilianb1/mma-fight-analyzer",
+      "role": "External prototype video phase/pressure recognition; no validation or license audit performed"
+    },
+    {
+      "url": "https://www.ufcalendar.com/developers/ufc-fight-log-api",
+      "role": "Potential licensed positional and timeline data; no verified XY coordinates or center occupancy"
+    },
+    {
+      "url": "https://www.abcboxing.com/unified-rules/",
+      "role": "Scoring context; effective fighting takes priority over spatial control"
+    }
+  ],
+  "measurement": {
+    "unit": "timestamped standing intervals with calibrated floor-plane coordinates in units of cage apothem; use licensed or authorized footage only",
+    "raw_fields": [
+      "bout_id",
+      "event_date",
+      "round",
+      "start_seconds",
+      "end_seconds",
+      "fighter_a_id",
+      "fighter_b_id",
+      "phase",
+      "a_x",
+      "a_y",
+      "b_x",
+      "b_y",
+      "a_x_next",
+      "a_y_next",
+      "b_x_next",
+      "b_y_next",
+      "tracking_quality",
+      "camera_cut",
+      "pressure_initiator_label",
+      "a_effective_attack_count",
+      "b_effective_attack_count"
+    ],
+    "eligibility": "Both fighters visible, standing, no camera cut/replay, floor projection calibrated; exclude unobservable intervals and report coverage, do not impute as neutral.",
+    "pilot_thresholds": {
+      "center_radius_normalized": 0.45,
+      "fence_distance_normalized": 0.15,
+      "window_seconds": 1,
+      "minimum_standing_coverage": 0.8,
+      "notes": "Design defaults only; lock before pilot, sensitivity analysis not outcome-tuned."
+    },
+    "features": [
+      "center occupancy seconds / eligible standing seconds",
+      "exclusive center occupancy differential",
+      "forward velocity projected onto opponent direction; distinguish mutual closing and unforced circling",
+      "opponent retreat coupled with own advancement; separate from passive retreat",
+      "fence proximity and opponent fence pressure time; conditional on initiative",
+      "center recovery transitions per retreat episode",
+      "effective offense during advance and retreat where annotation permits",
+      "round-specific pressure persistence and pressure resistance",
+      "prior career and recent three bouts, opponent adjusted, weight-class and cage-size strata",
+      "coverage and missingness"
+    ],
+    "do_not_equate": [
+      "strike volume with forward pressure",
+      "UFCStats CTRL with center occupation",
+      "center occupation with winning a round",
+      "raw screen pixel movement with cage-plane displacement"
+    ]
+  },
+  "validation": {
+    "pilot": "Preselect 30 historical bouts by era, weight class and scheduled rounds before annotation; two reviewers blinded to official labels where practical; report agreement and coverage. No claims of predictive accuracy until data acquired.",
+    "benchmark": "Existing unchanged baseline vs baseline plus pace/control proxies vs baseline plus measured spatial features, identical matched chronological rows. Past-only fighter histories and same-day exclusion; train earlier years, assess later years; prospective registration before future events; no results-derived feature imputation.",
+    "metrics": [
+      "winner logloss and Brier",
+      "winner accuracy",
+      "six-state logloss and exact accuracy",
+      "method recall and SUB safeguard",
+      "decision accuracy",
+      "paired event-cluster uncertainty"
+    ],
+    "promotion": "No promotion until existing prospective requirements and calibration gates pass; no changes to UFC335 or historic locks."
+  },
+  "limitations": [
+    "No actual spatial observations available to this audit; no fighter rankings generated.",
+    "External source coverage, terms and direct coordinate availability not established.",
+    "Thresholds and pilot size are proposed by assistant, not empirically validated."
+  ]
+}

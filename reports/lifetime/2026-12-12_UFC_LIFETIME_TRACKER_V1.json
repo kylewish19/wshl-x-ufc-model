@@ -1,0 +1,1690 @@
+{
+  "schema": "WSHLX_LIFETIME_UFC_TRACKER_V1",
+  "snapshot_date": "2026-12-12",
+  "source_commit": "414eb071e0dfb5500ba18f81d0521c43e0dfb5d8",
+  "scope": "Initial inventory of recovered events; not exhaustive. Pre-brand separate. Missing metric absent, not zero. No model edits or retroactive picks.",
+  "events": [
+    {
+      "date": "2026-04-11",
+      "name": "UFC 327: Procházka vs Ulberg",
+      "era": "PRE_BRAND",
+      "evidence": "EVENT_WORK_DOCUMENTED_FINAL_GRADES_UNAVAILABLE",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)"
+    },
+    {
+      "date": "2026-04-25",
+      "name": "Sterling vs Zalal",
+      "era": "PRE_BRAND",
+      "evidence": "EVENT_WORK_DOCUMENTED_FINAL_GRADES_UNAVAILABLE",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)"
+    },
+    {
+      "date": "2026-05-09",
+      "name": "UFC 328: Chimaev vs Strickland",
+      "era": "PRE_BRAND",
+      "evidence": "EVENT_WORK_DOCUMENTED_FINAL_GRADES_UNAVAILABLE",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)"
+    },
+    {
+      "date": "2026-06-20",
+      "name": "Kape vs Horiguchi",
+      "era": "PRE_BRAND",
+      "evidence": "EVENT_WORK_DOCUMENTED_FINAL_GRADES_UNAVAILABLE",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)"
+    },
+    {
+      "date": "2026-07-11",
+      "name": "UFC 329: McGregor vs Holloway 2",
+      "era": "EARLY_BRAND",
+      "evidence": "RECOVERED_WINNER_LIST_RECONCILED",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)",
+      "result_url": "https://www.mmafighting.com/ufc/498335/ufc-329-results-mcgregor-vs-holloway-2",
+      "winner": {
+        "hits": 10,
+        "n": 14
+      },
+      "original_reported_alternatives": [
+        "11-3 original grading",
+        "9-5 extra reevaluation"
+      ],
+      "fight_rows": [
+        {
+          "pick": "Alessandro Costa",
+          "actual_winner": "Alessandro Costa",
+          "actual_method": "SUB",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Ryan Gandra",
+          "actual_winner": "Ryan Gandra",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Farid Basharat",
+          "actual_winner": "Farid Basharat",
+          "actual_method": "DEC",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Damian Pinas",
+          "actual_winner": "Damian Pinas",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Tracy Cortez",
+          "actual_winner": "Wang Cong",
+          "actual_method": "DEC",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Luke Riley",
+          "actual_winner": "Luke Riley",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Adrian Yanez",
+          "actual_winner": "Adrian Yanez",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Gable Steveson",
+          "actual_winner": "Gable Steveson",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Robert Whittaker",
+          "actual_winner": "Robert Whittaker",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Terrance McKinney",
+          "actual_winner": "King Green",
+          "actual_method": "KO",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Lone’er Kavanagh",
+          "actual_winner": "Brandon Royval",
+          "actual_method": "SUB",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Cory Sandhagen",
+          "actual_winner": "Mario Bautista",
+          "actual_method": "DEC",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Paddy Pimblett",
+          "actual_winner": "Paddy Pimblett",
+          "actual_method": "SUB",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Max Holloway",
+          "actual_winner": "Max Holloway",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        }
+      ],
+      "notes": "Exact preserved winner list grades 10-4 including Holloway official injury TKO; alternative card versions absent. No original method list."
+    },
+    {
+      "date": "2026-07-18",
+      "name": "Du Plessis vs Usman (Oklahoma City)",
+      "era": "EARLY_BRAND",
+      "evidence": "HISTORICAL_AGGREGATE_ONLY",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)",
+      "winner": {
+        "hits": 7,
+        "n": 11
+      },
+      "strong_confidence": {
+        "hits": 4,
+        "n": 4
+      },
+      "side_only": {
+        "hits": 4,
+        "n": 5
+      },
+      "official_method": {
+        "hits": 3,
+        "n": 6
+      }
+    },
+    {
+      "date": "2026-07-25",
+      "name": "Ankalaev vs Guskov (Abu Dhabi)",
+      "era": "EARLY_BRAND",
+      "evidence": "HISTORICAL_AGGREGATE_ONLY",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)",
+      "winner": {
+        "hits": 10,
+        "n": 12,
+        "void": 1
+      },
+      "side_only": {
+        "hits": 6,
+        "n": 6
+      },
+      "confidence_7_plus": {
+        "hits": 4,
+        "n": 4,
+        "void": 1
+      },
+      "official_method": {
+        "hits": 2,
+        "n": 6,
+        "void": 1
+      }
+    },
+    {
+      "date": "2026-08-01",
+      "name": "Medić vs Rodriguez (Belgrade)",
+      "era": "EARLY_BRAND",
+      "evidence": "RECOVERED_WINNER_LIST_RECONCILED",
+      "source": "UFC_chat_history_export_2026-08-02.txt (Library; retrospective best-effort export, not raw timestamped original locks)",
+      "result_url": "https://www.mmafighting.com/ufc/502360/ufc-belgrade-results-medic-vs-rodriguez",
+      "winner": {
+        "hits": 10,
+        "n": 14
+      },
+      "side_only": {
+        "hits": 10,
+        "n": 13
+      },
+      "confidence_7_plus": {
+        "hits": 6,
+        "n": 7
+      },
+      "official_method": {
+        "hits": 0,
+        "n": 1
+      },
+      "exact": {
+        "hits": 4,
+        "n": 14,
+        "qualification": "Four named exact hits and 14-fight roster; export literal '4-14' inconsistent as W-L; 4/14 derived, not full original method list."
+      },
+      "fight_rows": [
+        {
+          "pick": "Stephanie Luciano",
+          "actual_winner": "Stephanie Luciano",
+          "actual_method": "SUB",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Jovan Leka",
+          "actual_winner": "Jovan Leka",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Nina Milošević",
+          "actual_winner": "Nina Milošević",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Mateusz Rębecki",
+          "actual_winner": "Mateusz Rębecki",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Bogdan Grad",
+          "actual_winner": "Bogdan Grad",
+          "actual_method": "SUB",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Borislav Nikolić",
+          "actual_winner": "Borislav Nikolić",
+          "actual_method": "DEC",
+          "winner_correct": true,
+          "original_method": "DEC"
+        },
+        {
+          "pick": "Michael Oliveira",
+          "actual_winner": "Michael Oliveira",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": "KO"
+        },
+        {
+          "pick": "Ludovít Klein",
+          "actual_winner": "Tofiq Musayev",
+          "actual_method": "KO",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Miloš Janičić",
+          "actual_winner": "Noah Gugnon",
+          "actual_method": "SUB",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Vlasto Čepo",
+          "actual_winner": "Gilbert Urbina",
+          "actual_method": "KO",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Duško Todorović",
+          "actual_winner": "Robert Valentin",
+          "actual_method": "SUB",
+          "winner_correct": false,
+          "original_method": null
+        },
+        {
+          "pick": "Aleksandar Rakić",
+          "actual_winner": "Aleksandar Rakić",
+          "actual_method": "DEC",
+          "winner_correct": true,
+          "original_method": "DEC"
+        },
+        {
+          "pick": "Navajo Stirling",
+          "actual_winner": "Navajo Stirling",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": null
+        },
+        {
+          "pick": "Uroš Medić",
+          "actual_winner": "Uroš Medić",
+          "actual_method": "KO",
+          "winner_correct": true,
+          "original_method": "KO"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-08",
+      "name": "UFC Vegas 120",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "RECONSTRUCTED_GRADE_ONLY",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": null,
+      "winner": {
+        "hits": 9,
+        "n": 12
+      },
+      "method_class": {
+        "hits": 4,
+        "n": 12
+      },
+      "exact": {
+        "hits": 3,
+        "n": 12
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 5,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 5
+        },
+        "KO": {
+          "actual": 4,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 7
+        },
+        "SUB": {
+          "actual": 3,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 0
+        }
+      },
+      "notes": "Includes late Canuto–Foro in reconstructed ledger; not strict verified original lock."
+    },
+    {
+      "date": "2026-08-15",
+      "name": "Makhachev vs Garry",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "RECONSTRUCTED_GRADE_ONLY",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": null,
+      "winner": {
+        "hits": 6,
+        "n": 12
+      },
+      "method_class": {
+        "hits": 3,
+        "n": 12
+      },
+      "exact": {
+        "hits": 1,
+        "n": 12
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 4,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 8
+        },
+        "KO": {
+          "actual": 5,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 3
+        },
+        "SUB": {
+          "actual": 3,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 1
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-08-22",
+      "name": "Hernandez vs Rodrigues",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "RECONSTRUCTED_GRADE_ONLY",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": null,
+      "winner": {
+        "hits": 6,
+        "n": 13
+      },
+      "method_class": {
+        "hits": 6,
+        "n": 13
+      },
+      "exact": {
+        "hits": 3,
+        "n": 13
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 3,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 5
+        },
+        "KO": {
+          "actual": 8,
+          "class_true_positive": 5,
+          "exact_selected_fighter_true_positive": 3,
+          "predicted": 7
+        },
+        "SUB": {
+          "actual": 2,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 1
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-08-29",
+      "name": "Shanghai",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "RECONSTRUCTED_GRADE_ONLY",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": null,
+      "winner": {
+        "hits": 9,
+        "n": 13
+      },
+      "method_class": {
+        "hits": 6,
+        "n": 13
+      },
+      "exact": {
+        "hits": 5,
+        "n": 13
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 3,
+          "class_true_positive": 3,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 10
+        },
+        "KO": {
+          "actual": 8,
+          "class_true_positive": 3,
+          "exact_selected_fighter_true_positive": 3,
+          "predicted": 3
+        },
+        "SUB": {
+          "actual": 2,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 0
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-09-05",
+      "name": "Paris",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "RECONSTRUCTED_GRADE_ONLY",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": null,
+      "winner": {
+        "hits": 6,
+        "n": 14
+      },
+      "method_class": {
+        "hits": 9,
+        "n": 14
+      },
+      "exact": {
+        "hits": 3,
+        "n": 14
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 6,
+          "class_true_positive": 5,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 9
+        },
+        "KO": {
+          "actual": 6,
+          "class_true_positive": 4,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 5
+        },
+        "SUB": {
+          "actual": 2,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 0
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-09-19",
+      "name": "UFC 331: Van vs Pantoja 2",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_NO_FULL_TIMESTAMP_PROOF",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-09-19",
+        "excluded_from_clean_grade": 0,
+        "gradeable_bouts": 12,
+        "has_pre_fight_timestamp_evidence": false,
+        "kind": "picks",
+        "matched_reference_winner_picks": 12,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufc331_2026-09-19/stage_a_official_selection_card.json",
+        "source_bouts": 12,
+        "timestamped_final_sha_checked": false
+      },
+      "winner": {
+        "hits": 8,
+        "n": 12
+      },
+      "method_class": {
+        "hits": 4,
+        "n": 12
+      },
+      "exact": {
+        "hits": 3,
+        "n": 12
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 5,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 6
+        },
+        "KO": {
+          "actual": 6,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 5
+        },
+        "SUB": {
+          "actual": 1,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 1
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-09-26",
+      "name": "Rosas Jr. vs Barcelos",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_NO_FULL_TIMESTAMP_PROOF",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-09-26",
+        "excluded_from_clean_grade": 1,
+        "gradeable_bouts": 11,
+        "has_pre_fight_timestamp_evidence": false,
+        "kind": "picks",
+        "matched_reference_winner_picks": 11,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufcvegas121_2026-09-26/stage_a_official_selection_card.json",
+        "source_bouts": 12,
+        "timestamped_final_sha_checked": false
+      },
+      "winner": {
+        "hits": 9,
+        "n": 11
+      },
+      "method_class": {
+        "hits": 5,
+        "n": 11
+      },
+      "exact": {
+        "hits": 4,
+        "n": 11
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 3,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 5
+        },
+        "KO": {
+          "actual": 6,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 3
+        },
+        "SUB": {
+          "actual": 2,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 3
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-10-03",
+      "name": "UFC 332: Silva vs Wang",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_NO_FULL_TIMESTAMP_PROOF",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-10-03",
+        "excluded_from_clean_grade": 0,
+        "gradeable_bouts": 14,
+        "has_pre_fight_timestamp_evidence": false,
+        "kind": "picks",
+        "matched_reference_winner_picks": 14,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufc332_2026-10-03/stage_a_official_selection_card.json",
+        "source_bouts": 14,
+        "timestamped_final_sha_checked": false
+      },
+      "winner": {
+        "hits": 13,
+        "n": 14
+      },
+      "method_class": {
+        "hits": 10,
+        "n": 14
+      },
+      "exact": {
+        "hits": 9,
+        "n": 14
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 3,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 3
+        },
+        "KO": {
+          "actual": 11,
+          "class_true_positive": 9,
+          "exact_selected_fighter_true_positive": 8,
+          "predicted": 11
+        },
+        "SUB": {
+          "actual": 0,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 0
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-10-10",
+      "name": "Allen vs Duncan",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_NO_FULL_TIMESTAMP_PROOF",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-10-10",
+        "excluded_from_clean_grade": 1,
+        "gradeable_bouts": 11,
+        "has_pre_fight_timestamp_evidence": false,
+        "kind": "picks",
+        "matched_reference_winner_picks": 11,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufcvegas122_2026-10-10/stage_a_official_selection_card.json",
+        "source_bouts": 12,
+        "timestamped_final_sha_checked": false
+      },
+      "winner": {
+        "hits": 6,
+        "n": 11
+      },
+      "method_class": {
+        "hits": 8,
+        "n": 11
+      },
+      "exact": {
+        "hits": 6,
+        "n": 11
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 2,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 1
+        },
+        "KO": {
+          "actual": 7,
+          "class_true_positive": 7,
+          "exact_selected_fighter_true_positive": 5,
+          "predicted": 10
+        },
+        "SUB": {
+          "actual": 2,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 0
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-10-17",
+      "name": "Buckley vs Malott",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_WITH_TIMESTAMP_EVIDENCE",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-10-17",
+        "excluded_from_clean_grade": 0,
+        "gradeable_bouts": 13,
+        "has_pre_fight_timestamp_evidence": true,
+        "kind": "wrapped_raw",
+        "matched_reference_winner_picks": 13,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufcedmonton_2026-10-17/stage_a_model_raw_v033.json",
+        "source_bouts": 13,
+        "timestamped_final_sha_checked": false
+      },
+      "winner": {
+        "hits": 3,
+        "n": 13
+      },
+      "method_class": {
+        "hits": 9,
+        "n": 13
+      },
+      "exact": {
+        "hits": 3,
+        "n": 13
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 1,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 2
+        },
+        "KO": {
+          "actual": 7,
+          "class_true_positive": 7,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 10
+        },
+        "SUB": {
+          "actual": 5,
+          "class_true_positive": 1,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 1
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-10-24",
+      "name": "UFC 333: Volkanovski vs Evloev",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_WITH_TIMESTAMP_EVIDENCE",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-10-24",
+        "excluded_from_clean_grade": 0,
+        "gradeable_bouts": 14,
+        "has_pre_fight_timestamp_evidence": true,
+        "kind": "final",
+        "matched_reference_winner_picks": 14,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufc333_2026-10-24/stage_a_final_selection.json",
+        "source_bouts": 14,
+        "timestamped_final_sha_checked": true
+      },
+      "winner": {
+        "hits": 8,
+        "n": 14
+      },
+      "method_class": {
+        "hits": 6,
+        "n": 14
+      },
+      "exact": {
+        "hits": 3,
+        "n": 14
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 7,
+          "class_true_positive": 3,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 4
+        },
+        "KO": {
+          "actual": 6,
+          "class_true_positive": 3,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 8
+        },
+        "SUB": {
+          "actual": 1,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 2
+        }
+      },
+      "notes": "Displayed method legacy grade 3/14 exact; separate six-way joint argmax grade 2/14."
+    },
+    {
+      "date": "2026-11-07",
+      "name": "Cortes Acosta vs Walker",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "MATCHED_ORIGINAL_WITH_TIMESTAMP_EVIDENCE",
+      "source": "reports/model_health/2026-11-17_FULL_HISTORY_BASELINE_AUDIT.json",
+      "fight_ledger": "data/results/clean_ufc_153_2026-11-07.csv",
+      "lock": {
+        "date": "2026-11-07",
+        "excluded_from_clean_grade": 0,
+        "gradeable_bouts": 14,
+        "has_pre_fight_timestamp_evidence": true,
+        "kind": "final",
+        "matched_reference_winner_picks": 14,
+        "odds_blind_flag": true,
+        "source": "data/locks/ufcvegas124_2026-11-07/stage_a_final_selection.json",
+        "source_bouts": 14,
+        "timestamped_final_sha_checked": true
+      },
+      "winner": {
+        "hits": 9,
+        "n": 14
+      },
+      "method_class": {
+        "hits": 9,
+        "n": 14
+      },
+      "exact": {
+        "hits": 5,
+        "n": 14
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 7,
+          "class_true_positive": 3,
+          "exact_selected_fighter_true_positive": 3,
+          "predicted": 3
+        },
+        "KO": {
+          "actual": 6,
+          "class_true_positive": 6,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 10
+        },
+        "SUB": {
+          "actual": 1,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 1
+        }
+      },
+      "notes": null
+    },
+    {
+      "date": "2026-11-14",
+      "name": "UFC 334",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "ARCHIVED_ORIGINAL_GRADE",
+      "source": "reports/ufc334_2026-11-14/STAGE_A_B_POST_EVENT_GRADE.md",
+      "winner": {
+        "hits": 8,
+        "n": 12,
+        "draw": 1
+      },
+      "method_class": {
+        "hits": 3,
+        "n": 12
+      },
+      "exact": {
+        "hits": 1,
+        "n": 12
+      },
+      "timing": {
+        "hits": 9,
+        "n": 13
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 7,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 0
+        },
+        "KO": {
+          "actual": 3,
+          "class_true_positive": 3,
+          "exact_selected_fighter_true_positive": 1,
+          "predicted": 11
+        },
+        "SUB": {
+          "actual": 2,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 1
+        }
+      },
+      "other_models": {
+        "historical": {
+          "winner": 6,
+          "exact": 3,
+          "n": 12
+        },
+        "unified": {
+          "winner": 7,
+          "exact": 3,
+          "n": 12
+        }
+      },
+      "approved_wagers": 0
+    },
+    {
+      "date": "2026-11-21",
+      "name": "Qatar: Procházka vs Stirling",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "ARCHIVED_FROZEN_GRADE",
+      "source": "data/grades/ufcqatar_2026_11_21_all_frozen_models_and_public_card_grade.json",
+      "winner": {
+        "hits": 11,
+        "n": 12
+      },
+      "method_class": {
+        "hits": 4,
+        "n": 12
+      },
+      "exact": {
+        "hits": 4,
+        "n": 12
+      },
+      "timing": {
+        "hits": 10,
+        "n": 12
+      },
+      "other_models": {
+        "coherent_historical_aligned": {
+          "conditional_method_when_winner_correct": 0.5,
+          "correct_winner_wrong_method": 5,
+          "exact_accuracy": 0.4166666666666667,
+          "exact_hits": 5,
+          "method_class_hits": 6,
+          "original_11_excluding_provisional_exact": 4,
+          "original_11_excluding_provisional_winner": 9,
+          "round_proper_scores_included": true,
+          "six_brier": 0.6692979811802804,
+          "six_logloss": 1.3286280410288043,
+          "winner_accuracy": 0.8333333333333334,
+          "winner_brier": 0.1527678124219131,
+          "winner_hits": 10
+        },
+        "coherent_reference_aligned": {
+          "conditional_method_when_winner_correct": 0.6363636363636364,
+          "correct_winner_wrong_method": 4,
+          "exact_accuracy": 0.5833333333333334,
+          "exact_hits": 7,
+          "method_class_hits": 8,
+          "original_11_excluding_provisional_exact": 6,
+          "original_11_excluding_provisional_winner": 10,
+          "round_proper_scores_included": true,
+          "six_brier": 0.6313981884493691,
+          "six_logloss": 1.2490232445312506,
+          "winner_accuracy": 0.9166666666666666,
+          "winner_brier": 0.14308058966847495,
+          "winner_hits": 11
+        },
+        "coherent_unified_aligned": {
+          "conditional_method_when_winner_correct": 0.6363636363636364,
+          "correct_winner_wrong_method": 4,
+          "exact_accuracy": 0.5833333333333334,
+          "exact_hits": 7,
+          "method_class_hits": 8,
+          "original_11_excluding_provisional_exact": 6,
+          "original_11_excluding_provisional_winner": 10,
+          "round_proper_scores_included": true,
+          "six_brier": 0.6283732476027687,
+          "six_logloss": 1.2420242851335017,
+          "winner_accuracy": 0.9166666666666666,
+          "winner_brier": 0.13876469914418804,
+          "winner_hits": 11
+        },
+        "direct_six_v7_primary": {
+          "conditional_method_when_winner_correct": 0.625,
+          "correct_winner_wrong_method": 3,
+          "exact_accuracy": 0.4166666666666667,
+          "exact_hits": 5,
+          "method_class_hits": 7,
+          "original_11_excluding_provisional_exact": 4,
+          "original_11_excluding_provisional_winner": 7,
+          "round_proper_scores_included": true,
+          "six_brier": 0.678484982280256,
+          "six_logloss": 1.3888999998551854,
+          "winner_accuracy": 0.6666666666666666,
+          "winner_brier": 0.19282386321069378,
+          "winner_hits": 8
+        },
+        "historical": {
+          "conditional_method_when_winner_correct": 0.5,
+          "correct_winner_wrong_method": 5,
+          "exact_accuracy": 0.4166666666666667,
+          "exact_hits": 5,
+          "method_class_hits": 6,
+          "original_11_excluding_provisional_exact": 4,
+          "original_11_excluding_provisional_winner": 9,
+          "round_proper_scores_included": false,
+          "winner_accuracy": 0.8333333333333334,
+          "winner_hits": 10
+        },
+        "method_v5_primary": {
+          "conditional_method_when_winner_correct": 0.625,
+          "correct_winner_wrong_method": 3,
+          "exact_accuracy": 0.4166666666666667,
+          "exact_hits": 5,
+          "method_class_hits": 7,
+          "original_11_excluding_provisional_exact": 4,
+          "original_11_excluding_provisional_winner": 7,
+          "round_proper_scores_included": true,
+          "six_brier": 0.7125006449324074,
+          "six_logloss": 1.4245091930036384,
+          "winner_accuracy": 0.6666666666666666,
+          "winner_brier": 0.21495632318187582,
+          "winner_hits": 8
+        },
+        "reference": {
+          "conditional_method_when_winner_correct": 0.36363636363636365,
+          "correct_winner_wrong_method": 7,
+          "exact_accuracy": 0.3333333333333333,
+          "exact_hits": 4,
+          "method_class_hits": 4,
+          "original_11_excluding_provisional_exact": 3,
+          "original_11_excluding_provisional_winner": 10,
+          "round_proper_scores_included": false,
+          "winner_accuracy": 0.9166666666666666,
+          "winner_hits": 11
+        },
+        "unified": {
+          "conditional_method_when_winner_correct": 0.2727272727272727,
+          "correct_winner_wrong_method": 8,
+          "exact_accuracy": 0.25,
+          "exact_hits": 3,
+          "method_class_hits": 4,
+          "original_11_excluding_provisional_exact": 2,
+          "original_11_excluding_provisional_winner": 10,
+          "round_proper_scores_included": false,
+          "winner_accuracy": 0.9166666666666666,
+          "winner_hits": 11
+        },
+        "winner_v3_primary": {
+          "conditional_method_when_winner_correct": 0.375,
+          "correct_winner_wrong_method": 5,
+          "exact_accuracy": 0.25,
+          "exact_hits": 3,
+          "method_class_hits": 5,
+          "original_11_excluding_provisional_exact": 2,
+          "original_11_excluding_provisional_winner": 7,
+          "round_proper_scores_included": true,
+          "six_brier": 0.7505342310173903,
+          "six_logloss": 1.5005627518358733,
+          "winner_accuracy": 0.6666666666666666,
+          "winner_brier": 0.21495632318187585,
+          "winner_hits": 8
+        },
+        "winner_v4_primary": {
+          "conditional_method_when_winner_correct": 0.4444444444444444,
+          "correct_winner_wrong_method": 5,
+          "exact_accuracy": 0.3333333333333333,
+          "exact_hits": 4,
+          "method_class_hits": 5,
+          "original_11_excluding_provisional_exact": 3,
+          "original_11_excluding_provisional_winner": 8,
+          "round_proper_scores_included": true,
+          "six_brier": 0.749046815022785,
+          "six_logloss": 1.4917410230101558,
+          "winner_accuracy": 0.75,
+          "winner_brier": 0.20935958515255912,
+          "winner_hits": 9
+        }
+      },
+      "public_card": {
+        "accuracy": 0.5,
+        "bets_not_verified_no_ROI_claim": true,
+        "correct": 6,
+        "distinct_public_card_vs_preregistered_original": true,
+        "original_11_excluding_provisional": 5,
+        "total": 12
+      },
+      "notes": "Includes one provisional bout; strict original 11 reference 10 winner, 3 exact. Public card separate."
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Riyadh: Adesanya vs Kopylov",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "STRICT_ORIGINAL_13_ARCHIVED_GRADE",
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "winner": {
+        "hits": 9,
+        "n": 13
+      },
+      "method_class": {
+        "hits": 4,
+        "n": 13
+      },
+      "exact": {
+        "hits": 4,
+        "n": 13
+      },
+      "double_chance": {
+        "hits": 9,
+        "n": 13
+      },
+      "timing": {
+        "hits": 9,
+        "n": 13
+      },
+      "other_models": {
+        "Reference": {
+          "n": 13,
+          "winner": 9,
+          "exact": 4,
+          "method_only": 4,
+          "double_chance": 9,
+          "ml_units": 4.687118550004107,
+          "method_units": 5.6,
+          "dc_units": 6.869230769230771
+        },
+        "Historical": {
+          "n": 13,
+          "winner": 12,
+          "exact": 3,
+          "method_only": 3,
+          "double_chance": 11,
+          "ml_units": 9.889220047880254,
+          "method_units": 1.6999999999999997,
+          "dc_units": 11.717184265010353
+        },
+        "Unified": {
+          "n": 13,
+          "winner": 11,
+          "exact": 5,
+          "method_only": 5,
+          "double_chance": 11,
+          "ml_units": 8.095569254229458,
+          "method_units": 11.2,
+          "dc_units": 12.08385093167702
+        },
+        "Refreshed Reference": {
+          "n": 13,
+          "winner": 6,
+          "exact": 1,
+          "method_only": 3
+        },
+        "Refreshed Historical": {
+          "n": 13,
+          "winner": 11,
+          "exact": 4,
+          "method_only": 4
+        },
+        "Refreshed Unified": {
+          "n": 13,
+          "winner": 11,
+          "exact": 6,
+          "method_only": 6
+        },
+        "Legacy": {
+          "n": 13,
+          "winner": 10,
+          "exact": 3,
+          "method_only": 4
+        },
+        "Strict": {
+          "n": 13,
+          "winner": 10,
+          "exact": 3,
+          "method_only": 4
+        },
+        "Round86": {
+          "n": 13,
+          "winner": 10,
+          "exact": 5,
+          "method_only": 6
+        },
+        "Regional V5": {
+          "n": 13,
+          "winner": 10,
+          "exact": 5,
+          "method_only": 6
+        }
+      },
+      "approved_wagers": 0,
+      "notes": "Conditional replacement main event excluded."
+    },
+    {
+      "date": "2026-12-12",
+      "name": "UFC 335: Oliveira vs Lopes",
+      "era": "CODED_REFERENCE_HISTORY",
+      "evidence": "PRE_EVENT_FROZEN_UNGRADED",
+      "planned_bouts": 13,
+      "stage_a_run": 48888982823,
+      "receipt_run": 48889366190,
+      "stage_b_run": 48892785623,
+      "source": "reports/model_health/2026-12-11_UFC335_STAGE_B_VERIFIED_DECISION.json",
+      "approved_wagers": 0,
+      "quotes": 357,
+      "modeled_quotes": 331
+    }
+  ],
+  "totals": {
+    "documented_event_entries": 24,
+    "pre_brand": 4,
+    "early_brand": 4,
+    "coded_graded_events": 15,
+    "pending_event_count": 1,
+    "early_brand_reported_winner": {
+      "hits": 37,
+      "n": 51
+    },
+    "coded_mixed_vintage_winner": {
+      "hits": 120,
+      "n": 190
+    },
+    "coded_mixed_vintage_method_class": {
+      "hits": 90,
+      "n": 190
+    },
+    "coded_mixed_vintage_exact": {
+      "hits": 57,
+      "n": 190
+    },
+    "first64": {
+      "actual_methods": {
+        "DEC": 21,
+        "KO": 31,
+        "SUB": 12
+      },
+      "displayed_methods": {
+        "DEC": 37,
+        "KO": 25,
+        "SUB": 2
+      },
+      "exact_fighter_and_method": 15,
+      "exact_pct": 0.234375,
+      "fighter_pick_and_DEC_exact": 10,
+      "fighter_pick_and_KO_exact": 20,
+      "fighter_pick_and_SUB_exact": 6,
+      "fights": 64,
+      "method_class_correct": 28,
+      "method_class_pct": 0.4375,
+      "method_confusion_predicted_by_actual": {
+        "DEC": {
+          "DEC": 13,
+          "KO": 16,
+          "SUB": 8
+        },
+        "KO": {
+          "DEC": 6,
+          "KO": 15,
+          "SUB": 4
+        },
+        "SUB": {
+          "DEC": 2,
+          "KO": 0,
+          "SUB": 0
+        }
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 21,
+          "class_true_positive": 13,
+          "exact_selected_fighter_true_positive": 6,
+          "predicted": 37
+        },
+        "KO": {
+          "actual": 31,
+          "class_true_positive": 15,
+          "exact_selected_fighter_true_positive": 9,
+          "predicted": 25
+        },
+        "SUB": {
+          "actual": 12,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 2
+        }
+      },
+      "winner_correct": 36,
+      "winner_pct": 0.5625
+    },
+    "next89": {
+      "actual_methods": {
+        "DEC": 28,
+        "KO": 49,
+        "SUB": 12
+      },
+      "displayed_methods": {
+        "DEC": 24,
+        "KO": 57,
+        "SUB": 8
+      },
+      "exact_fighter_and_method": 33,
+      "exact_pct": 0.3707865168539326,
+      "fighter_pick_and_DEC_exact": 20,
+      "fighter_pick_and_KO_exact": 30,
+      "fighter_pick_and_SUB_exact": 6,
+      "fights": 89,
+      "method_class_correct": 51,
+      "method_class_pct": 0.5730337078651685,
+      "method_confusion_predicted_by_actual": {
+        "DEC": {
+          "DEC": 13,
+          "KO": 9,
+          "SUB": 2
+        },
+        "KO": {
+          "DEC": 13,
+          "KO": 36,
+          "SUB": 8
+        },
+        "SUB": {
+          "DEC": 2,
+          "KO": 4,
+          "SUB": 2
+        }
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 28,
+          "class_true_positive": 13,
+          "exact_selected_fighter_true_positive": 10,
+          "predicted": 24
+        },
+        "KO": {
+          "actual": 49,
+          "class_true_positive": 36,
+          "exact_selected_fighter_true_positive": 21,
+          "predicted": 57
+        },
+        "SUB": {
+          "actual": 12,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 8
+        }
+      },
+      "winner_correct": 56,
+      "winner_pct": 0.6292134831460674
+    },
+    "through_nov14": {
+      "decisive_fights": 165,
+      "exact_fighter_and_method": 49,
+      "method_class_correct": 82,
+      "winner_correct": 100
+    }
+  },
+  "stage_b": {
+    "recorded_strategy_through_oct17": {
+      "actual_user_bankroll_or_bets_verified": false,
+      "market_beating_proven": false,
+      "missing_or_zero_approved_events": [
+        {
+          "event_date": "2026-10-24",
+          "status": "NO_FROZEN_STAGE_B_OFFICIAL_CARD_FOUND"
+        },
+        {
+          "event_date": "2026-11-07",
+          "status": "ZERO_APPROVED_WAGERS"
+        },
+        {
+          "event_date": "2026-11-14",
+          "status": "ZERO_APPROVED_WAGERS_ONLY_RESEARCH_VIRTUAL_UNITS"
+        }
+      ],
+      "not_cumulative_research_virtual_unit_pnl": true,
+      "only_recorded_strategy_wagers_included": true,
+      "original_sep19_frozen_scenario": {
+        "losses": 10,
+        "net_units": 0.6739475594182304,
+        "picks_with_stated_strategy_outcomes": 20,
+        "risked_units": 14.5,
+        "roi": 0.04647914202884347,
+        "strategy_events": 5,
+        "wins": 10
+      },
+      "post_recheck_actionable_scenario": {
+        "losses": 10,
+        "net_units": -0.1660524405817695,
+        "picks_with_stated_strategy_outcomes": 19,
+        "risked_units": 14,
+        "roi": -0.011860888612983535,
+        "strategy_events": 5,
+        "wins": 9
+      },
+      "source_events": [
+        {
+          "chosen_ledger": "POST_RECHECK_ACTIONABLE",
+          "event_date": "2026-09-19",
+          "initial_frozen_alternative": {
+            "net_units": -0.300977,
+            "record": "3-3",
+            "risked_units": 4.5
+          },
+          "net_units": -1.140977,
+          "record": "2-3",
+          "risked_units": 4,
+          "source": "reports/ufc331_2026-09-19/post_event_grade.json"
+        },
+        {
+          "chosen_ledger": "POST_EVENT_GRADED_STAGE_B",
+          "event_date": "2026-09-26",
+          "net_units": 2.8189370334307045,
+          "record": "4-0",
+          "risked_units": 3,
+          "source": "reports/ufcvegas121_2026-09-26/post_event_grade.json"
+        },
+        {
+          "chosen_ledger": "POST_EVENT_GRADED_STAGE_B",
+          "event_date": "2026-10-03",
+          "net_units": -0.7432432432432432,
+          "record": "1-2",
+          "risked_units": 2,
+          "source": "reports/ufc332_2026-10-03/post_event_grade.json"
+        },
+        {
+          "chosen_ledger": "POST_EVENT_GRADED_STAGE_B",
+          "event_date": "2026-10-10",
+          "net_units": -1.9807692307692308,
+          "record": "1-4",
+          "risked_units": 3.75,
+          "source": "reports/ufcvegas122_2026-10-10/post_event_grade.json"
+        },
+        {
+          "chosen_ledger": "POST_EVENT_GRADED_STAGE_B",
+          "event_date": "2026-10-17",
+          "net_units": 0.88,
+          "record": "1-1",
+          "risked_units": 1.25,
+          "source": "reports/ufcedmonton_2026-10-17/post_event_grade.json"
+        }
+      ]
+    },
+    "official_timing_through_oct10": {
+      "record": "0-5",
+      "wins": 0,
+      "losses": 5,
+      "risked_units": 3,
+      "pnl_units": -3,
+      "roi": -1
+    },
+    "research_top5_nov7_nov14": {
+      "top_5_best_bets": {
+        "w": 5,
+        "l": 5,
+        "units": 1.329672,
+        "risk": 10,
+        "roi": 0.1329672
+      },
+      "top_5_longshots": {
+        "w": 1,
+        "l": 9,
+        "units": -6.15,
+        "risk": 10,
+        "roi": -0.615
+      }
+    },
+    "riyadh_reconstructed_research": {
+      "top_5_best_bets": {
+        "wins": 5,
+        "losses": 0,
+        "units": 7.85,
+        "rows": [
+          {
+            "fight": 13,
+            "market": "Round 5 starts NO",
+            "odds": 186,
+            "hit": true,
+            "units": 1.86
+          },
+          {
+            "fight": 11,
+            "market": "Levan Chokheli ML",
+            "odds": 138,
+            "hit": true,
+            "units": 1.38
+          },
+          {
+            "fight": 3,
+            "market": "Pavel Andrusca SUB/DEC",
+            "odds": 175,
+            "hit": true,
+            "units": 1.75
+          },
+          {
+            "fight": 1,
+            "market": "GTD YES",
+            "odds": 172,
+            "hit": true,
+            "units": 1.72
+          },
+          {
+            "fight": 5,
+            "market": "Round 2 starts YES",
+            "odds": 114,
+            "hit": true,
+            "units": 1.14
+          }
+        ]
+      },
+      "top_5_longshots": {
+        "wins": 2,
+        "losses": 3,
+        "units": 10,
+        "rows": [
+          {
+            "fight": 3,
+            "market": "Pavel Andrusca SUB",
+            "odds": 2000,
+            "hit": false,
+            "units": -1
+          },
+          {
+            "fight": 10,
+            "market": "Mairon Santos KO_TKO/SUB",
+            "odds": 500,
+            "hit": true,
+            "units": 5
+          },
+          {
+            "fight": 13,
+            "market": "Round 2 starts NO",
+            "odds": 740,
+            "hit": false,
+            "units": -1
+          },
+          {
+            "fight": 11,
+            "market": "Levan Chokheli DEC",
+            "odds": 800,
+            "hit": true,
+            "units": 8
+          },
+          {
+            "fight": 5,
+            "market": "Modestino Rodrigues SUB",
+            "odds": 1700,
+            "hit": false,
+            "units": -1
+          }
+        ]
+      }
+    },
+    "notes": "Alternative Sep19 ledgers not additive; research hypothetical, personal wagers unverified."
+  },
+  "other_model_sources": [
+    {
+      "date": "2026-11-07",
+      "source": "data/results/ufcvegas124_2026-11-07_all_models_grading.json",
+      "scoreboards": {
+        "historical": {
+          "actual_submission_method_recall_class_only": 1,
+          "exact_winner_method_rate": 0.5,
+          "mean_joint_method_six_class_brier": 0.6940063335739847,
+          "mean_joint_method_six_class_logloss": 1.4675055922682716,
+          "mean_winner_logloss": 0.5855592488735674,
+          "mean_winner_multiclass_brier": 0.39319459339564145,
+          "method_given_correct_winner_L": 4,
+          "method_given_correct_winner_W": 7,
+          "method_given_correct_winner_rate": 0.6363636363636364,
+          "own_fighter_and_method_L": 7,
+          "own_fighter_and_method_W": 7,
+          "reference_side_method_class_only_matches": 10,
+          "reference_side_method_class_only_total": 14,
+          "winner_L": 3,
+          "winner_W": 11,
+          "winner_rate": 0.7857142857142857
+        },
+        "reference": {
+          "actual_submission_method_recall_class_only": 0,
+          "exact_winner_method_rate": 0.35714285714285715,
+          "mean_joint_method_six_class_brier": 0.7512997455752078,
+          "mean_joint_method_six_class_logloss": 1.466432398270331,
+          "mean_winner_logloss": 0.649532730726133,
+          "mean_winner_multiclass_brier": 0.45911726256470553,
+          "method_given_correct_winner_L": 4,
+          "method_given_correct_winner_W": 5,
+          "method_given_correct_winner_rate": 0.5555555555555556,
+          "own_fighter_and_method_L": 9,
+          "own_fighter_and_method_W": 5,
+          "reference_side_method_class_only_matches": 9,
+          "reference_side_method_class_only_total": 14,
+          "winner_L": 5,
+          "winner_W": 9,
+          "winner_rate": 0.6428571428571429
+        },
+        "unified": {
+          "actual_submission_method_recall_class_only": 1,
+          "exact_winner_method_rate": 0.5714285714285714,
+          "mean_joint_method_six_class_brier": 0.6980823819806451,
+          "mean_joint_method_six_class_logloss": 1.4379236256041008,
+          "mean_winner_logloss": 0.5973099837105088,
+          "mean_winner_multiclass_brier": 0.4050945549684771,
+          "method_given_correct_winner_L": 3,
+          "method_given_correct_winner_W": 8,
+          "method_given_correct_winner_rate": 0.7272727272727273,
+          "own_fighter_and_method_L": 6,
+          "own_fighter_and_method_W": 8,
+          "reference_side_method_class_only_matches": 10,
+          "reference_side_method_class_only_total": 14,
+          "winner_L": 3,
+          "winner_W": 11,
+          "winner_rate": 0.7857142857142857
+        }
+      },
+      "timing": {
+        "L": 4,
+        "W": 10,
+        "accuracy": 0.7142857142857143,
+        "status": "POST_PRICE_PRE_FIGHT_RESEARCH_NOT_ORIGINAL_STAGE_A"
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "source": "data/grades/ufcqatar_2026_11_21_all_frozen_models_and_public_card_grade.json"
+    },
+    {
+      "date": "2026-12-05",
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json"
+    }
+  ],
+  "limitations": [
+    "Pre-brand final records unavailable.",
+    "UFC329 alternatives 11-3 and 9-5 unresolved; preserved winner list 10-4.",
+    "July18 and July25 aggregate only. Early official winners include injury TKO; not pooled with clean modeled cohort.",
+    "First 64 reconstructed only; later 89 matched original picks, earliest four later locks lack full timestamp proof.",
+    "Qatar includes provisional bout; Riyadh strict13 excludes replacement. Mixed vintage not fixed-model prospective track record.",
+    "Historical DC/timing/odds/units incomplete; never impute. No UFC335 result inspected."
+  ]
+}

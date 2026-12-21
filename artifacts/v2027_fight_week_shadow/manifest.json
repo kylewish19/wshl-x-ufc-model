@@ -1,0 +1,36 @@
+{
+ "schema": "WSHLX_FIGHT_WEEK_SHADOW_ARTIFACT_V1",
+ "name": "fight_week_winner_shadow_v1",
+ "config_sha256": "8a840159d592d3ce55491854e1d4430981eb25c5a98b3ce8fe7d9b74fe5b941e",
+ "model_sha256": "e2e247d0cb2247d22d8de738a1bb1d05e049c7a9662cea4d49eba7f2c1290700",
+ "training_fights": 8598,
+ "training_rows": 17196,
+ "training_from": "2001-02-23",
+ "training_through": "2026-12-12",
+ "joined_sha256": "2420cabc5e54a6bac373c81b7263c541e83f5a4e54fcb6c76d08ba9c4357f15c",
+ "features_sha256": "4a95260040fda74e1793c4e0ae171fa5d63a270f0069eda42540166740f4079d",
+ "v1_columns": 158,
+ "block": [
+  "fw_replacement_in",
+  "fw_short_notice_14",
+  "fw_short_notice_28",
+  "fw_missed_weight",
+  "fw_lbs_over",
+  "fw_catchweight",
+  "fw_class_change_lbs",
+  "fw_altitude",
+  "opp_fw_replacement_in",
+  "opp_fw_short_notice_14",
+  "opp_fw_short_notice_28",
+  "opp_fw_missed_weight",
+  "opp_fw_lbs_over",
+  "opp_fw_catchweight"
+ ],
+ "method_classes": [
+  "DEC",
+  "KO_TKO",
+  "SUB"
+ ],
+ "production_changes": false,
+ "prospective_credit": 0
+}

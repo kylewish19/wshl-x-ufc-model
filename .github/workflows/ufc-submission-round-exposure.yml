@@ -1,0 +1,27 @@
+name: UFC submission round exposure audit
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-submission-round-exposure.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c1046a2091b24b13987e3a0d1c69a68765eacc67
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/audit_submission_round_exposure.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: submission-round-exposure-audit
+          path: submission_round_exposure_audit.json
+          if-no-files-found: error
+          overwrite: false

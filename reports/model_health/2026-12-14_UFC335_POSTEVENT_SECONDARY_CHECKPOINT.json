@@ -1,0 +1,1109 @@
+{
+  "schema": "WSHLX_UFC335_POSTEVENT_SECONDARY_CHECKPOINT_V1",
+  "event_date": "2026-12-12",
+  "collected_date": "2026-12-14",
+  "event": "UFC 335: Oliveira vs Lopes",
+  "source_results": [
+    "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-results",
+    "https://www.ufc.com/news/ufc-335-oliveira-vs-lopes-prelim-results",
+    "https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes"
+  ],
+  "source_weigh_ins": "https://www.ufc.com/news/official-weigh-in-results-ufc-335-oliveira-vs-lopes",
+  "source_frozen_report": "reports/model_health/2026-12-11_UFC335_STAGE_B_VERIFIED_DECISION.json",
+  "frozen_receipt": {
+    "schema": "WSHLX_UFC335_FINAL_VERIFIED_RECEIPT_V1",
+    "source_run_id": 48888982823,
+    "artifact_id": 16575482907,
+    "archive_sha256": "1d1fbcf36e5d0b651e838f109accf24386105f2728a335b1274e706c7559312e",
+    "stage_a_sha256": "d7dd314a56c43fda3654a0f79bfd4d9d33c0afda30bbe2653501684b9cf2e583",
+    "raw_sha256": "d789de2454773d360752b04907f2992756d016928a311032284c84a40fc01013",
+    "runner_commit": "f5d6ea6cabddd8115626542b5c9d6b85cdabdbef",
+    "publication_commit": "8d1b12506796c1be8d57a0b8627173a2b00c79db",
+    "frozen_at_utc": "2026-12-11T22:26:56.122023+00:00",
+    "published_at_utc": "2026-12-11T22:26:57+00:00",
+    "completed_at_utc": "2026-12-11T22:27:00+00:00",
+    "first_fight_utc": "2026-12-12T22:00:00+00:00",
+    "retrieved_at_utc": "2026-12-11T22:51:47.347894+00:00",
+    "evidence_url": "https://github.com/kylewish19/wshl-x-ufc-model/actions/runs/48888982823",
+    "externally_verified_by_caller": true,
+    "external_publication_verified": true,
+    "stage_a_frozen": true,
+    "posture_counts": {
+      "PASS": 7,
+      "LEAN": 6
+    },
+    "fights": 13,
+    "odds_used": false,
+    "bet_authorized": false
+  },
+  "provenance": {
+    "status": "secondary_quarantine_pending_canonical_round_reconciliation",
+    "ufcstats_direct": "browser challenge; not verified",
+    "missing": "Unreported submission attempts stored null, not zero; round-level stats, strike target attempts, position splits, reversals and canonical IDs pending. Not training approved.",
+    "grading": "Reference, historical and unified calculated from pre-event report overview. NC excluded from all diagnostic pick metrics; sportsbook settlement not inferred. Full panel and quote grading pending."
+  },
+  "summary": {
+    "totals": {
+      "reference": {
+        "winner": 7,
+        "method_alone": 5,
+        "winner_method": 3,
+        "n": 12
+      },
+      "historical": {
+        "winner": 8,
+        "method_alone": 7,
+        "winner_method": 5,
+        "n": 12
+      },
+      "unified": {
+        "winner": 7,
+        "method_alone": 7,
+        "winner_method": 4,
+        "n": 12
+      }
+    },
+    "timing": {
+      "hit": 9,
+      "n": 12
+    },
+    "official_approved_wagers": 0,
+    "official_units": 0,
+    "method_distribution": {
+      "DEC": 6,
+      "KO": 4,
+      "SUB": 2,
+      "NC": 1
+    }
+  },
+  "fights": [
+    {
+      "n": 1,
+      "a": "Roque Conceição",
+      "b": "Nilson Rojas",
+      "winner_side": "a",
+      "method": "DEC",
+      "round": 3,
+      "round_seconds": 300,
+      "elapsed_seconds": 900,
+      "scorecards_winner_first": [
+        [
+          30,
+          27
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          29,
+          27
+        ]
+      ],
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/roque-conceicao-vs-nilson-rojas",
+      "a_stats": {
+        "knockdowns": 1,
+        "sig_landed": 84,
+        "sig_attempted": 177,
+        "total_landed": 175,
+        "total_attempted": 304,
+        "td_landed": 2,
+        "td_attempted": 4,
+        "control_seconds": 454,
+        "submission_attempts": null,
+        "head_landed": 70,
+        "body_landed": 10,
+        "leg_landed": 4
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 53,
+        "sig_attempted": 104,
+        "total_landed": 77,
+        "total_attempted": 129,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 22,
+        "submission_attempts": null,
+        "head_landed": 20,
+        "body_landed": 20,
+        "leg_landed": 13
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "a",
+          "method": "SUB",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 2,
+      "a": "Angela Hill",
+      "b": "Shanelle Dyer",
+      "winner_side": "a",
+      "method": "DEC",
+      "round": 3,
+      "round_seconds": 300,
+      "elapsed_seconds": 900,
+      "scorecards_winner_first": [
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          28
+        ]
+      ],
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/angela-hill-vs-shanelle-dyer",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 97,
+        "sig_attempted": 189,
+        "total_landed": 116,
+        "total_attempted": 211,
+        "td_landed": 1,
+        "td_attempted": 2,
+        "control_seconds": 169,
+        "submission_attempts": null,
+        "head_landed": 78,
+        "body_landed": 19,
+        "leg_landed": 0
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 121,
+        "sig_attempted": 261,
+        "total_landed": 176,
+        "total_attempted": 316,
+        "td_landed": 0,
+        "td_attempted": 3,
+        "control_seconds": 57,
+        "submission_attempts": null,
+        "head_landed": 73,
+        "body_landed": 33,
+        "leg_landed": 15
+      },
+      "picks": {
+        "reference": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "DEC",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "b",
+          "method": "DEC",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 3,
+      "a": "Malcolm Wellmaker",
+      "b": "John Yannis",
+      "winner_side": "b",
+      "method": "DEC",
+      "round": 3,
+      "round_seconds": 300,
+      "elapsed_seconds": 900,
+      "scorecards_winner_first": [
+        [
+          29,
+          28
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          29,
+          28
+        ]
+      ],
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/malcolm-wellmaker-vs-john-yannis",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 83,
+        "sig_attempted": 167,
+        "total_landed": 83,
+        "total_attempted": 167,
+        "td_landed": 0,
+        "td_attempted": 1,
+        "control_seconds": 15,
+        "submission_attempts": null,
+        "head_landed": 36,
+        "body_landed": 37,
+        "leg_landed": 10
+      },
+      "b_stats": {
+        "knockdowns": 2,
+        "sig_landed": 103,
+        "sig_attempted": 188,
+        "total_landed": 109,
+        "total_attempted": 195,
+        "td_landed": 1,
+        "td_attempted": 1,
+        "control_seconds": 24,
+        "submission_attempts": null,
+        "head_landed": 65,
+        "body_landed": 16,
+        "leg_landed": 22
+      },
+      "picks": {
+        "reference": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 4,
+      "a": "Jacqueline Cavalcanti",
+      "b": "Michelle Montague",
+      "winner_side": "b",
+      "method": "SUB",
+      "round": 2,
+      "round_seconds": 140,
+      "elapsed_seconds": 440,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/jacqueline-cavalcanti-vs-michelle-montague",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 37,
+        "sig_attempted": 113,
+        "total_landed": 37,
+        "total_attempted": 113,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 0,
+        "submission_attempts": 0,
+        "head_landed": 22,
+        "body_landed": 5,
+        "leg_landed": 10
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 16,
+        "sig_attempted": 68,
+        "total_landed": 16,
+        "total_attempted": 68,
+        "td_landed": 1,
+        "td_attempted": 1,
+        "control_seconds": 42,
+        "submission_attempts": 1,
+        "head_landed": 16,
+        "body_landed": 0,
+        "leg_landed": 0
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "DEC",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "a",
+          "method": "DEC",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "a",
+          "method": "DEC",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": false
+      },
+      "notes": "Technical submission (kimura)"
+    },
+    {
+      "n": 5,
+      "a": "Chris Gutierrez",
+      "b": "Cody Haddon",
+      "winner_side": "b",
+      "method": "SUB",
+      "round": 2,
+      "round_seconds": 96,
+      "elapsed_seconds": 396,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/chris-gutierrez-vs-cody-haddon",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 10,
+        "sig_attempted": 27,
+        "total_landed": 13,
+        "total_attempted": 30,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 0,
+        "submission_attempts": 1,
+        "head_landed": 2,
+        "body_landed": 0,
+        "leg_landed": 8
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 12,
+        "sig_attempted": 24,
+        "total_landed": 60,
+        "total_attempted": 78,
+        "td_landed": 4,
+        "td_attempted": 5,
+        "control_seconds": 270,
+        "submission_attempts": 1,
+        "head_landed": 8,
+        "body_landed": 0,
+        "leg_landed": 4
+      },
+      "picks": {
+        "reference": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "b",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": false
+      },
+      "notes": "Rear-naked choke"
+    },
+    {
+      "n": 6,
+      "a": "Chase Hooper",
+      "b": "Chris Padilla",
+      "winner_side": null,
+      "method": "NC",
+      "round": 2,
+      "round_seconds": 88,
+      "elapsed_seconds": 388,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/chase-hooper-vs-chris-padilla",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 23,
+        "sig_attempted": 42,
+        "total_landed": 33,
+        "total_attempted": 55,
+        "td_landed": 1,
+        "td_attempted": 4,
+        "control_seconds": 68,
+        "submission_attempts": null,
+        "head_landed": 13,
+        "body_landed": 8,
+        "leg_landed": 2
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 15,
+        "sig_attempted": 30,
+        "total_landed": 20,
+        "total_attempted": 36,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 30,
+        "submission_attempts": null,
+        "head_landed": 5,
+        "body_landed": 0,
+        "leg_landed": 10
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "KO",
+          "grade": null
+        },
+        "historical": {
+          "side": "a",
+          "method": "SUB",
+          "grade": null
+        },
+        "unified": {
+          "side": "a",
+          "method": "SUB",
+          "grade": null
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": null
+      },
+      "notes": "Accidental low blow; NC round 2 per UFC, conflicting MMA Fighting round 1. Exclude from categorical model grades."
+    },
+    {
+      "n": 7,
+      "a": "Kyler Phillips",
+      "b": "Ethyn Ewing",
+      "winner_side": "b",
+      "method": "DEC",
+      "round": 3,
+      "round_seconds": 300,
+      "elapsed_seconds": 900,
+      "scorecards_winner_first": [
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          30,
+          27
+        ]
+      ],
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/kyler-phillips-vs-ethyn-ewing",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 82,
+        "sig_attempted": 252,
+        "total_landed": 82,
+        "total_attempted": 252,
+        "td_landed": 0,
+        "td_attempted": 7,
+        "control_seconds": 10,
+        "submission_attempts": null,
+        "head_landed": 53,
+        "body_landed": 28,
+        "leg_landed": 1
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 129,
+        "sig_attempted": 254,
+        "total_landed": 134,
+        "total_attempted": 259,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 7,
+        "submission_attempts": null,
+        "head_landed": 94,
+        "body_landed": 29,
+        "leg_landed": 6
+      },
+      "picks": {
+        "reference": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "unified": {
+          "side": "b",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 8,
+      "a": "Quentin Pasley",
+      "b": "Junior Tafa",
+      "winner_side": "b",
+      "method": "KO",
+      "round": 1,
+      "round_seconds": 234,
+      "elapsed_seconds": 234,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/quentin-pasley-vs-junior-tafa",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 21,
+        "sig_attempted": 36,
+        "total_landed": 22,
+        "total_attempted": 37,
+        "td_landed": 2,
+        "td_attempted": 3,
+        "control_seconds": 42,
+        "submission_attempts": null,
+        "head_landed": 5,
+        "body_landed": 2,
+        "leg_landed": 14
+      },
+      "b_stats": {
+        "knockdowns": 1,
+        "sig_landed": 13,
+        "sig_attempted": 28,
+        "total_landed": 14,
+        "total_attempted": 29,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 3,
+        "submission_attempts": null,
+        "head_landed": 9,
+        "body_landed": 0,
+        "leg_landed": 4
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "unified": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "GTD_NO",
+        "hit": true
+      },
+      "notes": "222 lb catchweight: Pasley 214.5, Tafa 221.5; preserve Friday context."
+    },
+    {
+      "n": 9,
+      "a": "Damian Pinas",
+      "b": "Chris Ewert",
+      "winner_side": "a",
+      "method": "KO",
+      "round": 1,
+      "round_seconds": 151,
+      "elapsed_seconds": 151,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/damian-pinas-vs-christopher-ewert",
+      "a_stats": {
+        "knockdowns": 1,
+        "sig_landed": 27,
+        "sig_attempted": 40,
+        "total_landed": 27,
+        "total_attempted": 40,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 2,
+        "submission_attempts": null,
+        "head_landed": 14,
+        "body_landed": 6,
+        "leg_landed": 7
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 19,
+        "sig_attempted": 45,
+        "total_landed": 19,
+        "total_attempted": 45,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 0,
+        "submission_attempts": null,
+        "head_landed": 10,
+        "body_landed": 0,
+        "leg_landed": 9
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "historical": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "unified": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "GTD_NO",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 10,
+      "a": "King Green",
+      "b": "Jared Gordon",
+      "winner_side": "b",
+      "method": "DEC",
+      "round": 3,
+      "round_seconds": 300,
+      "elapsed_seconds": 900,
+      "scorecards_winner_first": [
+        [
+          29,
+          27
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          29,
+          27
+        ]
+      ],
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/king-green-vs-jared-gordon",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 47,
+        "sig_attempted": 97,
+        "total_landed": 62,
+        "total_attempted": 117,
+        "td_landed": 1,
+        "td_attempted": 3,
+        "control_seconds": 123,
+        "submission_attempts": null,
+        "head_landed": 24,
+        "body_landed": 19,
+        "leg_landed": 4
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 40,
+        "sig_attempted": 91,
+        "total_landed": 101,
+        "total_attempted": 167,
+        "td_landed": 3,
+        "td_attempted": 5,
+        "control_seconds": 341,
+        "submission_attempts": null,
+        "head_landed": 24,
+        "body_landed": 9,
+        "leg_landed": 7
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "a",
+          "method": "SUB",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "a",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": false,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": true
+      },
+      "notes": "Green deducted one point in round 1."
+    },
+    {
+      "n": 11,
+      "a": "Brandon Moreno",
+      "b": "Charles Johnson",
+      "winner_side": "a",
+      "method": "DEC",
+      "round": 3,
+      "round_seconds": 300,
+      "elapsed_seconds": 900,
+      "scorecards_winner_first": [
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          28
+        ],
+        [
+          29,
+          28
+        ]
+      ],
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/brandon-moreno-vs-charles-johnson",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 99,
+        "sig_attempted": 212,
+        "total_landed": 105,
+        "total_attempted": 218,
+        "td_landed": 3,
+        "td_attempted": 5,
+        "control_seconds": 130,
+        "submission_attempts": null,
+        "head_landed": 67,
+        "body_landed": 24,
+        "leg_landed": 8
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 56,
+        "sig_attempted": 112,
+        "total_landed": 81,
+        "total_attempted": 139,
+        "td_landed": 1,
+        "td_attempted": 1,
+        "control_seconds": 33,
+        "submission_attempts": null,
+        "head_landed": 35,
+        "body_landed": 10,
+        "leg_landed": 11
+      },
+      "picks": {
+        "reference": {
+          "side": "a",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "historical": {
+          "side": "a",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "unified": {
+          "side": "a",
+          "method": "DEC",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 12,
+      "a": "Alex Pereira",
+      "b": "Sergei Pavlovich",
+      "winner_side": "a",
+      "method": "KO",
+      "round": 2,
+      "round_seconds": 148,
+      "elapsed_seconds": 448,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/alex-pereira-vs-sergei-pavlovich",
+      "a_stats": {
+        "knockdowns": 1,
+        "sig_landed": 28,
+        "sig_attempted": 69,
+        "total_landed": 31,
+        "total_attempted": 72,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 1,
+        "submission_attempts": null,
+        "head_landed": 13,
+        "body_landed": 3,
+        "leg_landed": 12
+      },
+      "b_stats": {
+        "knockdowns": 0,
+        "sig_landed": 25,
+        "sig_attempted": 66,
+        "total_landed": 31,
+        "total_attempted": 73,
+        "td_landed": 0,
+        "td_attempted": 2,
+        "control_seconds": 63,
+        "submission_attempts": null,
+        "head_landed": 21,
+        "body_landed": 1,
+        "leg_landed": 3
+      },
+      "picks": {
+        "reference": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        },
+        "unified": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": false,
+            "method_alone": true,
+            "winner_method": false
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "GTD_NO",
+        "hit": true
+      },
+      "notes": null
+    },
+    {
+      "n": 13,
+      "a": "Charles Oliveira",
+      "b": "Diego Lopes",
+      "winner_side": "b",
+      "method": "KO",
+      "round": 1,
+      "round_seconds": 58,
+      "elapsed_seconds": 58,
+      "scorecards_winner_first": null,
+      "stats_source": "https://www.ufcalendar.com/events/ufc-335-2026-12-13/charles-oliveira-vs-diego-lopes",
+      "a_stats": {
+        "knockdowns": 0,
+        "sig_landed": 7,
+        "sig_attempted": 13,
+        "total_landed": 7,
+        "total_attempted": 13,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 0,
+        "submission_attempts": 0,
+        "head_landed": 2,
+        "body_landed": 3,
+        "leg_landed": 2
+      },
+      "b_stats": {
+        "knockdowns": 1,
+        "sig_landed": 7,
+        "sig_attempted": 10,
+        "total_landed": 7,
+        "total_attempted": 10,
+        "td_landed": 0,
+        "td_attempted": 0,
+        "control_seconds": 1,
+        "submission_attempts": 0,
+        "head_landed": 5,
+        "body_landed": 0,
+        "leg_landed": 2
+      },
+      "picks": {
+        "reference": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "historical": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        },
+        "unified": {
+          "side": "b",
+          "method": "KO",
+          "grade": {
+            "winner": true,
+            "method_alone": true,
+            "winner_method": true
+          }
+        }
+      },
+      "primary_timing": {
+        "market": "OVER_1.5",
+        "hit": false
+      },
+      "notes": null
+    }
+  ]
+}

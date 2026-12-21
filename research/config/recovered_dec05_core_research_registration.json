@@ -1,0 +1,85 @@
+{
+  "schema": "WSHLX_RECOVERED_CORE_RESEARCH_REGISTRATION_V1",
+  "history_through": "2026-12-05",
+  "dataset_hashes": {
+    "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+    "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+    "ufc_fight_stats.csv": "6698de25c6d2456c5434d91ca5740e8a2562899ad1921a6e60177c73085b72e5",
+    "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+  },
+  "training_dataset_hashes": {
+    "ufc_event_details.csv": "4248b1c2540c4753e727a9a65f922bfb54da5295086bdfd6b6bb57456eb28849",
+    "ufc_fight_results.csv": "32112f8dfc8c34d37f34adac349a87f92010ee6ed069462639b9f7c2c3504ed1",
+    "ufc_fight_stats.csv": "6ae972b2515dfc83b48e0dbec6f2f3ec6d9cb0c5576741c55589380dce45334a",
+    "ufc_fighter_tott.csv": "6c29c85c9aafe7245145d2c863066d14663a598061299e8756d4c4257b625bff"
+  },
+  "coverage": {
+    "paired": 8824,
+    "missing": 21
+  },
+  "weights": {
+    "winner": 0.3,
+    "method": 0.375,
+    "timing": 0.75
+  },
+  "reference_hashes": {
+    "winner": "884d580503aaa75b4669754a660dd80d7722fc5f20dd57549906920533c5bd68",
+    "method_baseline": "48b30db33d9a50f786540cc3056ddd56a322396005039f540d563eca4f4b03ae",
+    "timing_30s": "3e684d79aeb40ab6ce16b126680a5ffcd9b5ed3df6907ef24cfe7cd1f55863bd"
+  },
+  "offset_hashes": {
+    "method_calibrator": "1d40aebf37b90f36c1bd0bad2ddd1f65fe388700376427b53cf9d49274ed7511",
+    "method_residual": "c180ea7040d794defccf606ab064cd4e973e3e36c8fe6172639c0f20ea74d392"
+  },
+  "historical_hashes": {
+    "historical_winner": "a777da379421772cdceb1b7f4ba99b5f3ea6f9878ea38bbbbc491c4b7e430d42",
+    "historical_method": "07b6f0212bfa4cb3b968458d996953b2d3c74daac01706eaa687a35fc7b1f5a5",
+    "historical_timing": "7f4b1dc3f53caa57516ac35431106c2a7c59f5437d52af0272acc4f81905d340"
+  },
+  "evidence": [
+    {
+      "path": "reports/model_health/2026-12-09_RECOVERED_DATASET_VERIFIED_DECISION.json",
+      "run_id": 48404297325,
+      "artifact_id": 16333772880,
+      "artifact_sha256": "sha256:aef430e99da054f5e6d04aa8b3c9f3ba1f37fb285c0171f51eb829b1a269d3bc"
+    },
+    {
+      "path": "reports/model_health/2026-12-09_RECOVERED_TRAINING_PARITY_VERIFIED_DECISION.json",
+      "run_id": 48404849137,
+      "artifact_id": 16336531023,
+      "artifact_sha256": "sha256:bbf1eb68527da9ea4b23c3f456ca75a3f681426f71d7af296c8fa9f0f7a42845"
+    },
+    {
+      "path": "reports/model_health/2026-12-09_RECOVERED_INTEGRATION_VERIFIED_DECISION.json",
+      "run_id": 48412678890,
+      "artifact_id": 16337823229,
+      "artifact_sha256": "sha256:0cb16b5e231a23f64d6c4bd97ad2439140375bd337211b8efbfa177130f044a9"
+    }
+  ],
+  "dataset": {
+    "run_id": 48404297325,
+    "artifact_name": "dec05-recovered-stats-history"
+  },
+  "model_artifacts": {
+    "reference": {
+      "run_id": 47937027112,
+      "name": "dec05-reference-research-heads"
+    },
+    "historical": {
+      "run_id": 47937027112,
+      "name": "dec05-historical-research-heads"
+    },
+    "offsets": {
+      "run_id": 47937781527,
+      "name": "dec05-reference-method-offsets"
+    }
+  },
+  "identity_db": {
+    "tag": "db-2026-12-06-1926",
+    "sha256": "3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff"
+  },
+  "scope": "Three-view research sidecar only; not a replacement for ten-configuration panel or official Stage A/B. No automatic publication. New completed event requires refreshed registration. Unresolved identities abstain (no name-only fallback).",
+  "research_only": true,
+  "production_migrated": false,
+  "prospective_accuracy_validated": false
+}

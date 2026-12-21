@@ -1,0 +1,525 @@
+{
+  "schema": "WSHLX_STAGE_A_V2_INPUT_DRAFT_NOT_AUTHORIZATION",
+  "event": "UFC Fight Night: Adesanya vs Magomedov",
+  "event_date": "2026-12-05",
+  "first_fight_utc_candidate": "2026-12-05T15:00:00Z",
+  "source_preparation_git_blob_sha1": "3c3698eec508f5a20c37be48cccf25e3eb714101",
+  "source_lineup_path": "research/lineups/ufcriyadh_2026-12-05_user_screenshot_preparation_2026-11-30.json",
+  "lineup_source_url": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+  "lineup_verified_by_caller": false,
+  "identity_verification_complete": false,
+  "UFC_history_current_through_last_completed_event_verified": false,
+  "verified_at_utc": null,
+  "physical_approval_git_blob_sha1": "660bcff3f0453b09ad4c6d93b76cc4049aa832f7",
+  "feature_policy": "LEGACY_QATAR_BINARIES_CORRECTED_NOV21_USER_PHYSICAL_V2",
+  "authorize_stage_a_freeze": false,
+  "fights": [
+    {
+      "fight_no": 1,
+      "a": {
+        "name": "Anvarbek Daniyalbekov",
+        "regional_id": 117690,
+        "ufcstats_profile_id": "859e0dafd04fe1ca",
+        "identity_source_url": "https://ufcstats.com/fighter-details/859e0dafd04fe1ca"
+      },
+      "b": {
+        "name": "Robert Bryczek",
+        "regional_id": 59865,
+        "ufcstats_profile_id": "f96856f9d69fd7e4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f96856f9d69fd7e4"
+      },
+      "weight_class": "Middleweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 2,
+      "a": {
+        "name": "Marco Tulio",
+        "regional_id": 112513,
+        "ufcstats_profile_id": "9384e71bca6c409d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/9384e71bca6c409d"
+      },
+      "b": {
+        "name": "JunYong Park",
+        "regional_id": 81159,
+        "ufcstats_profile_id": "285ae0b4a68221f4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/285ae0b4a68221f4"
+      },
+      "weight_class": "Middleweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 3,
+      "a": {
+        "name": "Pavel Andrusca",
+        "regional_id": 140692,
+        "ufcstats_profile_id": "93f9c19ae41d2a97",
+        "identity_source_url": "https://ufcstats.com/fighter-details/93f9c19ae41d2a97"
+      },
+      "b": {
+        "name": "Mahammadali Osmanli",
+        "regional_id": 133556,
+        "ufcstats_profile_id": "2bbdbc925f4323ac",
+        "identity_source_url": "https://ufcstats.com/fighter-details/2bbdbc925f4323ac"
+      },
+      "weight_class": "Bantamweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 4,
+      "a": {
+        "name": "Bruno Silva",
+        "regional_id": 55096,
+        "ufcstats_profile_id": "294aa73dbf37d281",
+        "identity_source_url": "https://ufcstats.com/fighter-details/294aa73dbf37d281"
+      },
+      "b": {
+        "name": "Jafel Filho",
+        "regional_id": 67025,
+        "ufcstats_profile_id": "65adf3856c4d9256",
+        "identity_source_url": "https://ufcstats.com/fighter-details/65adf3856c4d9256"
+      },
+      "weight_class": "Flyweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 5,
+      "a": {
+        "name": "Modestino Rodrigues",
+        "regional_id": 146940,
+        "ufcstats_profile_id": "48e43b65f7838878",
+        "identity_source_url": "https://ufcstats.com/fighter-details/48e43b65f7838878"
+      },
+      "b": {
+        "name": "Matthieu Duclos",
+        "regional_id": 133359,
+        "ufcstats_profile_id": "ec322adbabbfa6e7",
+        "identity_source_url": "https://ufcstats.com/fighter-details/ec322adbabbfa6e7"
+      },
+      "weight_class": "Middleweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 6,
+      "a": {
+        "name": "Mateusz Rębecki",
+        "regional_id": 83722,
+        "ufcstats_profile_id": "849c5d9979df5357",
+        "identity_source_url": "https://ufcstats.com/fighter-details/849c5d9979df5357"
+      },
+      "b": {
+        "name": "Elves Brener",
+        "regional_id": 102396,
+        "ufcstats_profile_id": "48a9a128784d53d1",
+        "identity_source_url": "https://ufcstats.com/fighter-details/48a9a128784d53d1"
+      },
+      "weight_class": "Lightweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 7,
+      "a": {
+        "name": "Abdul Hussein",
+        "regional_id": 107541,
+        "ufcstats_profile_id": "0e6bc8d1d6c0ad90",
+        "identity_source_url": "https://ufcstats.com/fighter-details/0e6bc8d1d6c0ad90"
+      },
+      "b": {
+        "name": "Hecher Sosa",
+        "regional_id": 136096,
+        "ufcstats_profile_id": "ec3bd30378d63dd1",
+        "identity_source_url": "https://ufcstats.com/fighter-details/ec3bd30378d63dd1"
+      },
+      "weight_class": "Bantamweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 8,
+      "a": {
+        "name": "Uran Satybaldiev",
+        "regional_id": 136337,
+        "ufcstats_profile_id": "02f484417a6fa69d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/02f484417a6fa69d"
+      },
+      "b": {
+        "name": "Ivan Gnizditskiy",
+        "regional_id": 121393,
+        "ufcstats_profile_id": "057a241e4ba90c4d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/057a241e4ba90c4d"
+      },
+      "weight_class": "Light Heavyweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 9,
+      "a": {
+        "name": "Magomed Tuchalov",
+        "regional_id": 166491,
+        "ufcstats_profile_id": "bc5a51159ec2fdf2",
+        "identity_source_url": "https://ufcstats.com/fighter-details/bc5a51159ec2fdf2"
+      },
+      "b": {
+        "name": "Ion Cutelaba",
+        "regional_id": 64455,
+        "ufcstats_profile_id": "cd13728ae1151f46",
+        "identity_source_url": "https://ufcstats.com/fighter-details/cd13728ae1151f46"
+      },
+      "weight_class": "Light Heavyweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 10,
+      "a": {
+        "name": "Mairon Santos",
+        "regional_id": 127793,
+        "ufcstats_profile_id": "480779d7f9a424d3",
+        "identity_source_url": "https://ufcstats.com/fighter-details/480779d7f9a424d3"
+      },
+      "b": {
+        "name": "Akbar Abdullaev",
+        "regional_id": 138491,
+        "ufcstats_profile_id": "24cb8f04de1310cb",
+        "identity_source_url": "https://ufcstats.com/fighter-details/24cb8f04de1310cb"
+      },
+      "weight_class": "Lightweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 11,
+      "a": {
+        "name": "Levan Chokheli",
+        "regional_id": 101614,
+        "ufcstats_profile_id": "a69a7120cf26669d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/a69a7120cf26669d"
+      },
+      "b": {
+        "name": "Islam Dulatov",
+        "regional_id": 132393,
+        "ufcstats_profile_id": "e803242fb2e41112",
+        "identity_source_url": "https://ufcstats.com/fighter-details/e803242fb2e41112"
+      },
+      "weight_class": "Welterweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 12,
+      "a": {
+        "name": "Luke Riley",
+        "regional_id": 144783,
+        "ufcstats_profile_id": "b1de86d835638319",
+        "identity_source_url": "https://ufcstats.com/fighter-details/b1de86d835638319"
+      },
+      "b": {
+        "name": "Gabriel Santos",
+        "regional_id": 87596,
+        "ufcstats_profile_id": "f2f140ce7532e327",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f2f140ce7532e327"
+      },
+      "weight_class": "Featherweight Bout",
+      "scheduled_rounds_candidate": 3,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 13,
+      "a": {
+        "name": "Ian Machado Garry",
+        "regional_id": 126956,
+        "ufcstats_profile_id": "442c9011034ae1fd",
+        "identity_source_url": "https://ufcstats.com/fighter-details/442c9011034ae1fd"
+      },
+      "b": {
+        "name": "Yaroslav Amosov",
+        "regional_id": 66342,
+        "ufcstats_profile_id": "f139d6836efd43dd",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f139d6836efd43dd"
+      },
+      "weight_class": "Welterweight Bout",
+      "scheduled_rounds_candidate": 5,
+      "rounds_verified": false
+    },
+    {
+      "fight_no": 14,
+      "a": {
+        "name": "Israel Adesanya",
+        "regional_id": 64102,
+        "ufcstats_profile_id": "1338e2c7480bdf9e",
+        "identity_source_url": "https://ufcstats.com/fighter-details/1338e2c7480bdf9e"
+      },
+      "b": {
+        "name": "Shara Magomedov",
+        "regional_id": 117117,
+        "ufcstats_profile_id": "06734ca9d88dec3a",
+        "identity_source_url": "https://ufcstats.com/fighter-details/06734ca9d88dec3a"
+      },
+      "weight_class": "Middleweight Bout",
+      "scheduled_rounds_candidate": 5,
+      "rounds_verified": false
+    }
+  ],
+  "matchup_evidence": [
+    {
+      "regional_ids": [
+        117690,
+        59865
+      ],
+      "written_review": "Written historical research only; no visual tape review. Daniyalbekov three consecutive wins after 2025 DQ: Marcus Atila R1 TKO Jan30, Valmir da Silva R2 doctor stoppage May6, Sergey Martynov unanimous DEC Aug27 2026. Only career loss DQ illegal elbows vs Abdurakhman Alimagomedov Nov15 2025. Career history also includes TKO of Andrey Pulyaev Mar17 2023. | Bryczek 1–3 UFC: Potieria DEC loss, Tavares R3 TKO win, Rowston and Vieira unanimous DEC losses. Last two 30–27 on all three cards.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_daniyalbekov_bryczek_evidence_2026-11-30.json",
+        "https://www.sherdog.com/fighter/Anvarbek-Daniyalbekov-274397",
+        "https://www.fightmatrix.com/fighter-profile/Anvarbek%20Daniyalbekov/184489/",
+        "https://www.ufc.com/athlete/robert-bryczek",
+        "https://www.ufc.com/news/ufc-fight-night-della-maddalena-vs-prates-results-highlights-prelims-winners-interviews-perth",
+        "https://jp.ufc.com/index.php/news/ufc-fight-night-rosas-jr-vs-barcelos-official-scorecards"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        112513,
+        81159
+      ],
+      "written_review": "Written historical research only; no visual tape review. Tulio stopped Ihor Potieria and Tresean Gore, then lost R2 KO to Christian Leroy Duncan Nov8 2025 and unanimous DEC to Roman Kopylov May9 2026. | Park beat Ismail Naurdiev by unanimous DEC June21 2025, then lost all three scorecards 30-27 to Ikram Aliskerov Oct25 2025; no subsequent UFC bouts in pinned source. | Park recorded three consecutive rear-naked choke wins over Joseph Holmes, Denis Tiuliulin and Albert Duraev in 2022–23.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "https://www.ufc.com/news/fight-fight-preview-ufc-fight-night-bonfim-vs-brown-vegas-111",
+        "https://www.ufc.com/athlete/marco-tulio",
+        "https://www.ufc.com/athlete/jun-yong-park",
+        "https://www.ufc.com/news/official-judges-scorecards-ufc-321-aspinall-vs-gane",
+        "https://www.ufc.com/news/fighters-rise-ufc-fight-night-song-vs-gutierrez"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        140692,
+        133556
+      ],
+      "written_review": "Written historical research only; no visual tape review. Andrusca: Recovered after being dropped in R2 and returned to grappling, won third; UFC report says five days notice. Prior wrestling background and one UFC bout. Osmanli: pinned pro 11–2, alternate record unresolved; TUF exhibitions separate. Andrusca's repeated takedown attempts may create opportunities for Osmanli's demonstrated submission threats; investigate positional control, escapes and entry defense. Andrusca's documented recovery and late-round grappling in one bout are evidence, not established durability or cardio ratings. Andrusca's debut was 146lb featherweight, Riyadh listed bantamweight; verify weigh-in and do not assume same performance at lower weight. DQ loss does not establish KO vulnerability or meaningful full-round cardio evidence; preserve short observed fight and separate exhibition grappling evidence.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_andrusca_osmanli_evidence_2026-11-25.json",
+        "https://www.sherdog.com/fighter/Mehemmedali-Osmanli-390629",
+        "https://www.fightmatrix.com/fighter-profile/Mehemmedali%20Osmanli/244125/",
+        "https://rcmma.com/mehemmedeli-osmanli/",
+        "https://mmma.co.kr/en/fighter/mehemmedeli-osmanli-382346",
+        "https://www.ufc.com/athlete/mahammadali-osmanli",
+        "https://www.ufc.com/athlete/pavel-andrusca",
+        "https://www.ufc.com/index.php/news/ufc-paris-prelim-results-hooker-vs-parnasse",
+        "https://www.ufc.com/news/ufc-fight-night-paris-official-weigh-in-results-hooker-parnasse",
+        "https://cagenightly.com/fights/nathaniel-wood-vs-pavel-andrusca-ufc-2026-09-05"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        55096,
+        67025
+      ],
+      "written_review": "Written historical research only; no visual tape review. Silva lost by R1 rear-naked choke to Edgar Chairez on June 6 2026, following split-decision loss to Charles Johnson March 14. | Silva submitted Hyun Sung Park by R3 rear-naked choke Oct18 2025. | Filho submitted Clayton Carpenter via R1 kimura Oct11 2025 and lost unanimous DEC to Cody Durden Apr25 2026. | Filho also has stoppage wins over Daniel Barez and Ode Osbourne; Osbourne finished by R1 rear-naked choke.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "https://us.ufcespanol.com/athlete/bruno-silva",
+        "https://www.sherdog.com/fighter/Bruno-Silva-118601",
+        "https://www.ufc.com/athlete/hyunsung-park?page=1",
+        "https://www.ufc.com/athlete/jafel-filho",
+        "https://www.ufc.com/athlete/jafel-filho?page=1",
+        "https://www.ufc.com/news/fight-by-fight-preview-oliveira-gamrot-rio"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        146940,
+        133359
+      ],
+      "written_review": "Written historical research only; no visual tape review. Rodrigues won DWCS by 15-second TKO over Holmes; not a sustained full-round sample. | UFC discussion acknowledged criticism about stoppage timing. Do not assume controversy invalidates official outcome. | Rodrigues had been active in K-1 between MMA bouts; UFC preview describes 14-month MMA absence before DWCS. | Duclos stopped Luis Felipe Dias at 4:35 of round one with a left hook, per official event report.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+        "https://www.ufc.com/news/dana-whites-contender-series-season-10-week-4-results",
+        "https://jp.ufc.com/news/dana-white-contender-series-season-10-week-4-adam-darby-silvestre-sanchez-gabriel-lorenco",
+        "https://www.ufc.com/index.php/news/week-4-preview-dana-whites-contender-series-season-10",
+        "https://www.ufc.com/index.php/news/ufc-paris-prelim-results-hooker-vs-parnasse"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        83722,
+        102396
+      ],
+      "written_review": "Written historical research only; no visual tape review. Rębecki lost to Grant Dawson by R3 rear-naked choke May9 2026 after hurting Dawson in round two, then stopped Kyle Prepolec R1 Aug1 2026, ending a three-fight losing streak. | Brener previously lost DEC to Orolbai, R3 TKO to Joel Alvarez and DEC to Esteban Ribovics, then stopped Josiah Harrell R1 Sep26 2026. | UFC Ribovics recap describes Brener being pressured and kept in range by combination striking; evidence from that matchup only.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "https://www.ufc.com/news/ufc-328-chimaev-vs-strickland-results-highlights-prelims-winners-interviews-newark",
+        "https://www.ufc.com/news/ufc-328-official-scorecards-chimaev-vs-strickland-judges",
+        "https://www.ufc.com/news/ufc-belgrade-prelim-results",
+        "https://www.ufc.com/athlete/elves-brener",
+        "https://www.ufc.com/news/bonus-coverage-2024-performance-fight-of-the-night",
+        "https://www.ufc.com/news/official-judges-scorecards-ufc-fight-night-taira-vs-park-apex-las-vegas",
+        "https://www.ufc.com/index.php/news/ufc-fight-night-rosas-jr-vs-barcelos-official-scorecards",
+        "https://www.ufc.com/news/main-card-results-highlights-winner-interviews-ufc-fight-night-taira-vs-park-apex-las-vegas"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        107541,
+        136096
+      ],
+      "written_review": "Written historical research only; no visual tape review. Hussein submitted Cody Gibson via arm triangle R3 on July25 2026 after navigating early difficulty; UFC profile lists 5 KO and 10 SUB wins. | Sosa defeated previously unbeaten Mackson Lee by DWCS unanimous DEC Sep16 2025 (30-27,30-27,30-26); UFC report describes grappling control. | Sosa defeated Luan Lacerda by UFC unanimous DEC March14 2026 (30-27,30-27,29-28); official scorecards date supersedes athlete profile typo March7.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_05_2026-11-25.json",
+        "https://www.ufc.com/news/ufc-abu-dhabi-official-scorecards",
+        "https://www.ufc.com/index.php/news/ufc-abu-dhabi-prelim-results",
+        "https://www.ufc.com/athlete/abdul-hussein",
+        "https://www.ufc.com/news/week-6-results-scorecards-fight-recaps-contract-winners-interviews-dana-whites-contender-series-season-9",
+        "https://www.ufc.com/news/ufc-fight-night-emmett-vs-vallejos-official-scorecards",
+        "https://www.ufc.com/news/ufc-fight-night-emmett-vs-vallejos-results-prelims-highlights-winners-interviews"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        136337,
+        121393
+      ],
+      "written_review": "Written historical research only; no visual tape review. Former LFA light heavyweight champion made short-notice UFC debut at heavyweight, losing all three scorecards 29-28 to Buday. | Official weigh-in 222.5 vs 266 pounds; 43.5lb difference, a material context limitation on interpreting that loss. | Satybaldiev defeated Nurgozhay by first-round Ezekiel choke. | Gnizditskiy stopped Kevin Church and Khurshidbek Bozarboev in round one in ONE middleweight bouts. | Bozarboev stoppage result.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+        "https://www.ufc.com/news/prelim-results-highlights-winner-interviews-ufc-fight-night-emmett-vs-murphy-apex-las-vegas",
+        "https://www.ufc.com/index.php/news/official-weigh-results-ufc-fight-night-emmett-vs-murphy-vegas-105",
+        "https://www.ufc.com/index.php/news/prelim-live-results-highlights-winner-interviews-recaps-ufc-fight-night-walker-vs-zhang-shanghai",
+        "https://www.onefc.com/news/one-friday-fights-99-results-and-video-highlights-for-every-fight/",
+        "https://www.onefc.com/news/one-friday-fights-110-results-and-highlights-for-every-fight/"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        166491,
+        64455
+      ],
+      "written_review": "Written historical research only; no visual tape review. Tuchalov beat Ribeiro by unanimous 29-28 scores in all three cards July 25 2026. | Secondary UFCStats reproductions report Tuchalov 8/14 takedowns, 35/80 significant strikes, 39 absorbed and 4:20 control. These numbers are written evidence pending archive cross-check, not new model inputs. | Cutelaba submitted Oumar Sy with a guillotine in R1 on March 14 2026 and lost by R2 TKO to Navajo Stirling on June 20 2026.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+        "https://www.ufc.com/news/ufc-abu-dhabi-official-scorecards",
+        "https://aisportsmetrics.com/mma/fight.php?id=12396",
+        "https://edgeup.gg/mma/fighters/mma-bc5a51159ec2fdf2",
+        "https://www.probetrics.com/ufc/fighters/39684",
+        "https://www.ufc.com/athlete/ion-cutelaba"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        127793,
+        138491
+      ],
+      "written_review": "Written historical research only; no visual tape review. Santos stopped Muhammad Naimov early in round three, following decision wins over Marshall and Yusuff in pinned history. | Santos weighed 147.5 for scheduled featherweight fight against Naimov; confirm Riyadh division and weigh-in. | Abdullaev defeated reigning ONE champion Tang Kai by fifth-round TKO in 156.75lb non-title catchweight fight. | ONE report describes Dauev taking Abdullaev down and threatening a triangle in R1; Abdullaev escaped, defended a later shot and finished in R3. Specific evidence of adaptation, not a measured career TDD rate. | Abdullaev made 155lb for DWCS, KO win in 19 seconds. | DWCS result confirmed.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_02_2026-11-25.json",
+        "https://www.ufc.com/athlete/mairon-santos-alves",
+        "https://www.ufc.com/news/official-weigh-results-ufc-323-dvalishvili-vs-yan-2",
+        "https://www.onefc.com/news/akbar-abdullaev-stays-perfect-with-domination-of-tang-kai-in-main-event-of-one-fight-night-27/",
+        "https://www.onefc.com/news/one-fight-night-35-results-shadow-finishes-kouyate-with-spinning-backfist-ruotolo-stops-lee-in-mma-debut/",
+        "https://jp.ufc.com/news/official-weigh-in-results-dana-whites-contender-series-season-10",
+        "https://jp.ufc.com/news/dana-whites-contender-series-season-10-week-6-results"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        101614,
+        132393
+      ],
+      "written_review": "Written historical research only; no visual tape review. Chokheli defeated Leon Shahbazyan by TKO in 23 seconds on June 20 2026. | Chokheli's official profile describes his recent loss to Lorenz Larkin in September 2024; pinned history contains seven Bellator fights. | Dulatov KO'd Adam Fugitt at 4:06 R1 on July 19 2025. | UFC preview describes Dulatov's 12 straight victories after professional debut loss and all wins by finish. | DWCS R1 KO of Vanilton Antunes preceded Fugitt.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+        "https://www.ufc.com/news/ufc-fight-night-kape-vs-horiguchi-official-judges-scorecards",
+        "https://www.ufc.com/athlete/levan-chokheli",
+        "https://www.ufc.com/news/prelim-results-highlights-winner-interviews-ufc-318-holloway-vs-poirier-3-new-orleans",
+        "https://www.ufc.com/news/fight-fight-preview-ufc-abu-dhabi-ankalaev-guskov",
+        "https://www.ufc.com/news/fight-fight-preview-ufc-318-holloway-vs-poirier-3"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        144783,
+        87596
+      ],
+      "written_review": "Written historical research only; no visual tape review. Riley stopped Bogdan Grad in R2 on debut, then beat Michael Aswell Jr. by 30-27 on every card March21 2026, and stopped Kai Kamaka III R1 July11 2026. | Gabriel Santos lost split DEC to Lerone Murphy and R2 KO to David Onama; then beat Yizha by DEC and Jack Jenkins by R3 rear-naked choke Feb8 2025. Official athlete page lists five career SUB wins, all RNC. | Latest recorded Santos UFC bout Feb8 2025; roughly 22 months before Dec5. Reason for inactivity not established. | Matchup listed Dec5 on official event page; November23 reporting confirms late addition. Earlier Dec12 reports superseded; actual camp length unknown.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_04_2026-11-25.json",
+        "https://www.ufc.com/news/fighters-rise-ufc-329-mcgregor-vs-holloway-2-steveson-riley-pinas",
+        "https://www.ufc.com/news/ufc-london-official-scorecards-evloev-vs-murphy-fight-night",
+        "https://www.ufc.com/news/ufc-329-mcgregor-vs-holloway-2-prelim-results",
+        "https://www.ufc.com/athlete/gabriel-santos",
+        "https://www.ufc.com/athlete/jack-jenkins",
+        "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+        "https://talksport.com/mma/4725703/paddy-pimblett-teammate-luke-riley-ufc-qatar-israel-adesanya/"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        126956,
+        66342
+      ],
+      "written_review": "Written historical research only; no visual tape review. Garry's losses to Rakhmonov and Makhachev were both five-round unanimous decisions. | Amosov submitted Magny by anaconda in R1 and Alvarez by arm triangle in R2; official profile lists 13 career SUB wins. | Amosov's prior Bellator title experience and sole loss to Jason Jackson provide non-UFC context. | Makhachev won by decision using grappling; secondary statistical providers disagree on exact takedown totals (Sofascore 6/14; FullFightCard 7/15). Verify archive before using numerical data.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_03_2026-11-25.json",
+        "https://www.ufc.com/athlete/ian-machado-garry",
+        "https://www.ufc.com/athlete/yaroslav-amosov",
+        "https://www.ufc.com/news/fighters-rise-ufc-328-chimaev-vs-strickland",
+        "https://www.reuters.com/sports/soccer/makhachev-edges-garry-retain-ufc-welterweight-title-2026-08-16/",
+        "https://www.sofascore.com/news/ufc-330-islam-makhachev-defeats-ian-machado-garry",
+        "https://fullfightcard.com/ian-machado-garry-vs-islam-makhachev"
+      ],
+      "manual_downgrade_reason": null
+    },
+    {
+      "regional_ids": [
+        64102,
+        117117
+      ],
+      "written_review": "Written historical research only; no visual tape review. Adesanya's four consecutive defeats: Strickland five-round DEC, Du Plessis R4 SUB, Imavov R2 KO, Pyfer R2 TKO. The losses have distinct mechanisms; do not assume one shared vulnerability. | Magomedov lost a unanimous decision to Michael Page Feb1 2025, then beat Barriault and Pereira by unanimous decision July26 2025 and June27 2026. | Pereira bout scored 29-28 on all three cards. | UFC announcement lists Adesanya as former two-time champion, 16 KO wins.",
+      "source_references": [
+        "research/lineups/ufcriyadh_2026-12-05_matchup_evidence_batch_04_2026-11-25.json",
+        "https://www.ufc.com/athlete/israel-adesanya",
+        "https://www.ufc.com/index.php/news/ufc-seattle-official-scorecards-adesanya-vs-pyfer-judges-fight-night",
+        "https://www.reuters.com/sports/imavov-knocks-out-former-champ-adesanya-stake-ufc-title-claim-2025-02-01/",
+        "https://www.ufc.com/athlete/shara-magomedov",
+        "https://www.ufc.com/index.php/news/ufc-fight-night-fiziev-vs-torres-results-highlights-interviews-main-card-baku",
+        "https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov"
+      ],
+      "manual_downgrade_reason": null
+    }
+  ],
+  "round_conflict": {
+    "co_main_candidate": 5,
+    "report_5": "https://www.mmafighting.com/ufc/519978/israel-adesanya-vs-shara-magomedov-ian-machado-garry-vs-yaroslav-amosov-set-for-ufc-saudi-arabia",
+    "report_3": "https://www.legchecksports.com/ufc/",
+    "resolved": false
+  },
+  "remaining": [
+    "Reconfirm actual start time and roster near freeze",
+    "Verify scheduled rounds; co-main conflict persists",
+    "Validate identities through live pinned DB resolver",
+    "No visual tape watched; do not claim it",
+    "Do not convert draft to request until gates met"
+  ],
+  "odds_used": false,
+  "actual_forecasts": 0,
+  "stage_a_frozen": false
+}

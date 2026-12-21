@@ -1,0 +1,57 @@
+name: UFC December 5 three-view integration smoke
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-dec05-three-view-integration.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8e06a2f37af81a74df1bccc2cc572d4df1099ef7
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: identity-safe-history-through-dec05
+          run-id: '47936202141'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-reference-research-heads
+          run-id: '47937027112'
+          github-token: ${{ github.token }}
+          path: /tmp/reference
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-historical-research-heads
+          run-id: '47937027112'
+          github-token: ${{ github.token }}
+          path: /tmp/historical
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-reference-method-offsets
+          run-id: '47937781527'
+          github-token: ${{ github.token }}
+          path: /tmp/offsets
+      - run: python tools/smoke_dec05_three_view_integration.py --dataset /tmp/history --reference /tmp/reference --historical /tmp/historical --offsets /tmp/offsets --historical-registration research/config/dec05_historical_artifact_registration.json --output /tmp/integration/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dec05-three-view-integration-smoke
+          path: /tmp/integration/report.json
+          if-no-files-found: error
+          overwrite: false

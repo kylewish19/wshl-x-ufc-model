@@ -1,0 +1,1000 @@
+{
+  "schema": "WSHLX_UFC335_PRELIMINARY_CHALLENGERS_VERIFIED_V1",
+  "run_id": 48438618458,
+  "job_id": 148784014323,
+  "artifact": {
+    "id": 16351445158,
+    "name": "ufc335-preliminary-challengers",
+    "size_in_bytes": 13025,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16351445158",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16351445158/zip",
+    "expired": false,
+    "created_at": "2026-12-10T00:20:07Z",
+    "expires_at": "2027-03-10T00:19:02Z",
+    "updated_at": "2026-12-10T00:20:07Z",
+    "digest": "sha256:98f995dbd97412a6d1b70c9d2f7e29976f1415fa7c813108652eb999889eb2b7",
+    "workflow_run": {
+      "id": 48438618458,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "e177db33f37c9f695d994642063fe685894ac532"
+    }
+  },
+  "runner_commit": "94f7eceeaceb2425852fdc825d9a8df6003397ee",
+  "workflow_commit": "e177db33f37c9f695d994642063fe685894ac532",
+  "verification": "Successful execution log and artifact metadata verified; archive bytes not independently inspected.",
+  "report": {
+    "summary": [
+      {
+        "fight_no": 1,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5778842935650033,
+            "method": "KO",
+            "exact_probability": 0.35758037148105265
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5778842935650033,
+            "method": "KO",
+            "exact_probability": 0.35758037148105265
+          },
+          "round86_identity_corrected": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5778842935650033,
+            "method": "KO",
+            "exact_probability": 0.325292272068078
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Roque Conceição",
+            "winner_probability": 0.5778842935650033,
+            "method": "KO",
+            "exact_probability": 0.4041645111574505
+          }
+        }
+      },
+      {
+        "fight_no": 2,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Shanelle Dyer",
+            "winner_probability": 0.6848230480387194,
+            "method": "DEC",
+            "exact_probability": 0.5439261480288223
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Shanelle Dyer",
+            "winner_probability": 0.6848230480387194,
+            "method": "DEC",
+            "exact_probability": 0.5439261480288223
+          },
+          "round86_identity_corrected": {
+            "winner": "Shanelle Dyer",
+            "winner_probability": 0.6848230480387194,
+            "method": "DEC",
+            "exact_probability": 0.48691045764192525
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Shanelle Dyer",
+            "winner_probability": 0.6848230480387194,
+            "method": "DEC",
+            "exact_probability": 0.5487802888931569
+          }
+        }
+      },
+      {
+        "fight_no": 3,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "John Yannis",
+            "winner_probability": 0.6076378182368716,
+            "method": "KO",
+            "exact_probability": 0.3168698107786745
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "John Yannis",
+            "winner_probability": 0.6076378182368716,
+            "method": "KO",
+            "exact_probability": 0.3168698107786745
+          },
+          "round86_identity_corrected": {
+            "winner": "John Yannis",
+            "winner_probability": 0.6076378182368716,
+            "method": "KO",
+            "exact_probability": 0.3287079133367366
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "John Yannis",
+            "winner_probability": 0.6076378182368716,
+            "method": "KO",
+            "exact_probability": 0.2981708064663714
+          }
+        }
+      },
+      {
+        "fight_no": 4,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Jacqueline Cavalcanti",
+            "winner_probability": 0.5341271999110179,
+            "method": "DEC",
+            "exact_probability": 0.358962093628932
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Jacqueline Cavalcanti",
+            "winner_probability": 0.5341271999110179,
+            "method": "DEC",
+            "exact_probability": 0.358962093628932
+          },
+          "round86_identity_corrected": {
+            "winner": "Jacqueline Cavalcanti",
+            "winner_probability": 0.5341271999110179,
+            "method": "DEC",
+            "exact_probability": 0.36754386569756703
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Jacqueline Cavalcanti",
+            "winner_probability": 0.5341271999110179,
+            "method": "DEC",
+            "exact_probability": 0.34473442321033704
+          }
+        }
+      },
+      {
+        "fight_no": 5,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Cody Haddon",
+            "winner_probability": 0.6979318757421984,
+            "method": "DEC",
+            "exact_probability": 0.4530235621374127
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Cody Haddon",
+            "winner_probability": 0.6979318757421984,
+            "method": "DEC",
+            "exact_probability": 0.4530235621374127
+          },
+          "round86_identity_corrected": {
+            "winner": "Cody Haddon",
+            "winner_probability": 0.6979318757421984,
+            "method": "DEC",
+            "exact_probability": 0.4493301403848257
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Cody Haddon",
+            "winner_probability": 0.6979318757421984,
+            "method": "DEC",
+            "exact_probability": 0.39159479670160596
+          }
+        }
+      },
+      {
+        "fight_no": 6,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Chris Padilla",
+            "winner_probability": 0.6821735775951456,
+            "method": "DEC",
+            "exact_probability": 0.3515166722610577
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Chris Padilla",
+            "winner_probability": 0.6821735775951456,
+            "method": "DEC",
+            "exact_probability": 0.3515166722610577
+          },
+          "round86_identity_corrected": {
+            "winner": "Chris Padilla",
+            "winner_probability": 0.6821735775951456,
+            "method": "DEC",
+            "exact_probability": 0.3278524583855304
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Chris Padilla",
+            "winner_probability": 0.6821735775951456,
+            "method": "KO",
+            "exact_probability": 0.29891779816771125
+          }
+        }
+      },
+      {
+        "fight_no": 7,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.68200334473112,
+            "method": "DEC",
+            "exact_probability": 0.44386730251264794
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.68200334473112,
+            "method": "DEC",
+            "exact_probability": 0.44386730251264794
+          },
+          "round86_identity_corrected": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.68200334473112,
+            "method": "DEC",
+            "exact_probability": 0.49413936619783
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Ethyn Ewing",
+            "winner_probability": 0.68200334473112,
+            "method": "DEC",
+            "exact_probability": 0.41997979968806043
+          }
+        }
+      },
+      {
+        "fight_no": 8,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6149654986076915,
+            "method": "KO",
+            "exact_probability": 0.3000760271980533
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6149654986076915,
+            "method": "KO",
+            "exact_probability": 0.3000760271980533
+          },
+          "round86_identity_corrected": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6149654986076915,
+            "method": "KO",
+            "exact_probability": 0.3147516667129716
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Quentin Pasley",
+            "winner_probability": 0.6149654986076915,
+            "method": "KO",
+            "exact_probability": 0.3699164786085206
+          }
+        }
+      },
+      {
+        "fight_no": 9,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Damian Pinas",
+            "winner_probability": 0.7231032375345454,
+            "method": "KO",
+            "exact_probability": 0.43258715500178363
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Damian Pinas",
+            "winner_probability": 0.7231032375345454,
+            "method": "KO",
+            "exact_probability": 0.43258715500178363
+          },
+          "round86_identity_corrected": {
+            "winner": "Damian Pinas",
+            "winner_probability": 0.7231032375345454,
+            "method": "KO",
+            "exact_probability": 0.43956316315925514
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Damian Pinas",
+            "winner_probability": 0.7231032375345454,
+            "method": "KO",
+            "exact_probability": 0.4556795080459442
+          }
+        }
+      },
+      {
+        "fight_no": 10,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "King Green",
+            "winner_probability": 0.7350843243398572,
+            "method": "KO",
+            "exact_probability": 0.3378327241844246
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "King Green",
+            "winner_probability": 0.7350843243398572,
+            "method": "KO",
+            "exact_probability": 0.3378327241844246
+          },
+          "round86_identity_corrected": {
+            "winner": "King Green",
+            "winner_probability": 0.7350843243398572,
+            "method": "KO",
+            "exact_probability": 0.3270813176052455
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "King Green",
+            "winner_probability": 0.7350843243398572,
+            "method": "KO",
+            "exact_probability": 0.318841377429344
+          }
+        }
+      },
+      {
+        "fight_no": 11,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Brandon Moreno",
+            "winner_probability": 0.6489866054599795,
+            "method": "DEC",
+            "exact_probability": 0.3694336002759748
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Brandon Moreno",
+            "winner_probability": 0.6489866054599795,
+            "method": "DEC",
+            "exact_probability": 0.3694336002759748
+          },
+          "round86_identity_corrected": {
+            "winner": "Brandon Moreno",
+            "winner_probability": 0.6489866054599795,
+            "method": "DEC",
+            "exact_probability": 0.4097300225200499
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Brandon Moreno",
+            "winner_probability": 0.6489866054599795,
+            "method": "DEC",
+            "exact_probability": 0.30644086827235956
+          }
+        }
+      },
+      {
+        "fight_no": 12,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Alex Pereira",
+            "winner_probability": 0.6510757826590567,
+            "method": "KO",
+            "exact_probability": 0.3975413779398455
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Alex Pereira",
+            "winner_probability": 0.6510757826590567,
+            "method": "KO",
+            "exact_probability": 0.3975413779398455
+          },
+          "round86_identity_corrected": {
+            "winner": "Alex Pereira",
+            "winner_probability": 0.6510757826590567,
+            "method": "KO",
+            "exact_probability": 0.4592179147285382
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Alex Pereira",
+            "winner_probability": 0.6510757826590567,
+            "method": "KO",
+            "exact_probability": 0.4388339052403946
+          }
+        }
+      },
+      {
+        "fight_no": 13,
+        "picks": {
+          "legacy_updated_v3_identity_corrected": {
+            "winner": "Diego Lopes",
+            "winner_probability": 0.5395003486705621,
+            "method": "KO",
+            "exact_probability": 0.2864333619364469
+          },
+          "strict_updated_v3_identity_corrected": {
+            "winner": "Diego Lopes",
+            "winner_probability": 0.5395003486705621,
+            "method": "KO",
+            "exact_probability": 0.2864333619364469
+          },
+          "round86_identity_corrected": {
+            "winner": "Diego Lopes",
+            "winner_probability": 0.5395003486705621,
+            "method": "KO",
+            "exact_probability": 0.3121574426778808
+          },
+          "regional_v5_refreshed_identity_corrected": {
+            "winner": "Diego Lopes",
+            "winner_probability": 0.5395003486705621,
+            "method": "KO",
+            "exact_probability": 0.2864676600749511
+          }
+        }
+      }
+    ],
+    "training_fights": 3053,
+    "regional_audit": {
+      "source_pairs": 3075,
+      "matched_pairs": 3075,
+      "missing_pairs": 0,
+      "ambiguous_pairs": 0,
+      "eligible_historical_rows": 3075,
+      "eligible_query_bouts": 13,
+      "identity_diagnostic": {
+        "multiple_FightCanon_fighterIDs_same_UFC_normalized_name": {
+          "brunosilva": [
+            50558,
+            55096
+          ]
+        },
+        "identity_verified_with_exact_day_and_TWO_opponents": true,
+        "name_only_links": 0
+      }
+    },
+    "regional_records": [
+      {
+        "fight_no": 1,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 15,
+            "known_nonUFC_wins_prior": 12,
+            "known_nonUFC_losses_prior": 3,
+            "known_nonUFC_decisive_prior": 15,
+            "known_nonUFC_bouts_prior_365d": 2,
+            "known_pro_mma_bouts_any_org_prior": 15,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 2,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 15,
+            "known_nonUFC_KO_wins_prior": 8,
+            "known_nonUFC_KO_losses_prior": 1,
+            "known_nonUFC_SUB_wins_prior": 3,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 1,
+            "known_nonUFC_DEC_losses_prior": 2
+          },
+          {
+            "known_nonUFC_bouts_prior": 9,
+            "known_nonUFC_wins_prior": 9,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 9,
+            "known_nonUFC_bouts_prior_365d": 1,
+            "known_pro_mma_bouts_any_org_prior": 10,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 9,
+            "known_nonUFC_KO_wins_prior": 7,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 0
+          }
+        ]
+      },
+      {
+        "fight_no": 2,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 5,
+            "known_nonUFC_wins_prior": 5,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 5,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 35,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 5,
+            "known_nonUFC_KO_wins_prior": 3,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 7,
+            "known_nonUFC_wins_prior": 6,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 7,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 9,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 2,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 7,
+            "known_nonUFC_KO_wins_prior": 4,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 1
+          }
+        ]
+      },
+      {
+        "fight_no": 3,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 8,
+            "known_nonUFC_wins_prior": 8,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 8,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 13,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 8,
+            "known_nonUFC_KO_wins_prior": 4,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 2,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 12,
+            "known_nonUFC_wins_prior": 9,
+            "known_nonUFC_losses_prior": 3,
+            "known_nonUFC_decisive_prior": 12,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 15,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 12,
+            "known_nonUFC_KO_wins_prior": 5,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 1,
+            "known_nonUFC_DEC_wins_prior": 4,
+            "known_nonUFC_DEC_losses_prior": 2
+          }
+        ]
+      },
+      {
+        "fight_no": 4,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 6,
+            "known_nonUFC_wins_prior": 5,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 6,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 12,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 6,
+            "known_nonUFC_KO_wins_prior": 3,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 1
+          },
+          {
+            "known_nonUFC_bouts_prior": 6,
+            "known_nonUFC_wins_prior": 6,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 6,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 8,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 6,
+            "known_nonUFC_KO_wins_prior": 0,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 6,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 0,
+            "known_nonUFC_DEC_losses_prior": 0
+          }
+        ]
+      },
+      {
+        "fight_no": 5,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 16,
+            "known_nonUFC_wins_prior": 12,
+            "known_nonUFC_losses_prior": 3,
+            "known_nonUFC_decisive_prior": 15,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 31,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 3,
+            "known_nonUFC_method_recorded": 15,
+            "known_nonUFC_KO_wins_prior": 6,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 1,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 5,
+            "known_nonUFC_DEC_losses_prior": 3
+          },
+          {
+            "known_nonUFC_bouts_prior": 8,
+            "known_nonUFC_wins_prior": 7,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 8,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 10,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 8,
+            "known_nonUFC_KO_wins_prior": 5,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 2,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 0,
+            "known_nonUFC_DEC_losses_prior": 1
+          }
+        ]
+      },
+      {
+        "fight_no": 6,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 9,
+            "known_nonUFC_wins_prior": 8,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 8,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 23,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 8,
+            "known_nonUFC_KO_wins_prior": 2,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 4,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 19,
+            "known_nonUFC_wins_prior": 13,
+            "known_nonUFC_losses_prior": 6,
+            "known_nonUFC_decisive_prior": 19,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 25,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 19,
+            "known_nonUFC_KO_wins_prior": 7,
+            "known_nonUFC_KO_losses_prior": 1,
+            "known_nonUFC_SUB_wins_prior": 4,
+            "known_nonUFC_SUB_losses_prior": 2,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 3
+          }
+        ]
+      },
+      {
+        "fight_no": 7,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 7,
+            "known_nonUFC_wins_prior": 6,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 7,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 17,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 2,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 7,
+            "known_nonUFC_KO_wins_prior": 4,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 1,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 1,
+            "known_nonUFC_DEC_losses_prior": 1
+          },
+          {
+            "known_nonUFC_bouts_prior": 10,
+            "known_nonUFC_wins_prior": 8,
+            "known_nonUFC_losses_prior": 2,
+            "known_nonUFC_decisive_prior": 10,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 12,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 10,
+            "known_nonUFC_KO_wins_prior": 6,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 1,
+            "known_nonUFC_SUB_losses_prior": 1,
+            "known_nonUFC_DEC_wins_prior": 1,
+            "known_nonUFC_DEC_losses_prior": 1
+          }
+        ]
+      },
+      {
+        "fight_no": 8,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 4,
+            "known_nonUFC_wins_prior": 4,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 4,
+            "known_nonUFC_bouts_prior_365d": 1,
+            "known_pro_mma_bouts_any_org_prior": 4,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 4,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 4,
+            "known_nonUFC_KO_wins_prior": 4,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 0,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 4,
+            "known_nonUFC_wins_prior": 4,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 4,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 13,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 4,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 4,
+            "known_nonUFC_KO_wins_prior": 4,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 0,
+            "known_nonUFC_DEC_losses_prior": 0
+          }
+        ]
+      },
+      {
+        "fight_no": 9,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 9,
+            "known_nonUFC_wins_prior": 8,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 9,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 12,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 8,
+            "known_nonUFC_KO_wins_prior": 6,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 2,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 0,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 11,
+            "known_nonUFC_wins_prior": 9,
+            "known_nonUFC_losses_prior": 2,
+            "known_nonUFC_decisive_prior": 11,
+            "known_nonUFC_bouts_prior_365d": 3,
+            "known_pro_mma_bouts_any_org_prior": 11,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 2,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 3,
+            "known_nonUFC_method_recorded": 11,
+            "known_nonUFC_KO_wins_prior": 7,
+            "known_nonUFC_KO_losses_prior": 1,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 1
+          }
+        ]
+      },
+      {
+        "fight_no": 10,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 24,
+            "known_nonUFC_wins_prior": 19,
+            "known_nonUFC_losses_prior": 5,
+            "known_nonUFC_decisive_prior": 24,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 55,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 24,
+            "known_nonUFC_KO_wins_prior": 7,
+            "known_nonUFC_KO_losses_prior": 1,
+            "known_nonUFC_SUB_wins_prior": 8,
+            "known_nonUFC_SUB_losses_prior": 2,
+            "known_nonUFC_DEC_wins_prior": 4,
+            "known_nonUFC_DEC_losses_prior": 2
+          },
+          {
+            "known_nonUFC_bouts_prior": 13,
+            "known_nonUFC_wins_prior": 12,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 13,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 31,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 13,
+            "known_nonUFC_KO_wins_prior": 5,
+            "known_nonUFC_KO_losses_prior": 1,
+            "known_nonUFC_SUB_wins_prior": 2,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 5,
+            "known_nonUFC_DEC_losses_prior": 0
+          }
+        ]
+      },
+      {
+        "fight_no": 11,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 15,
+            "known_nonUFC_wins_prior": 12,
+            "known_nonUFC_losses_prior": 3,
+            "known_nonUFC_decisive_prior": 15,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 36,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 15,
+            "known_nonUFC_KO_wins_prior": 2,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 8,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 3
+          },
+          {
+            "known_nonUFC_bouts_prior": 13,
+            "known_nonUFC_wins_prior": 11,
+            "known_nonUFC_losses_prior": 2,
+            "known_nonUFC_decisive_prior": 13,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 29,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 4,
+            "known_nonUFC_method_recorded": 13,
+            "known_nonUFC_KO_wins_prior": 4,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 4,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 3,
+            "known_nonUFC_DEC_losses_prior": 2
+          }
+        ]
+      },
+      {
+        "fight_no": 12,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 4,
+            "known_nonUFC_wins_prior": 3,
+            "known_nonUFC_losses_prior": 1,
+            "known_nonUFC_decisive_prior": 4,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 17,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 4,
+            "known_nonUFC_recent5_wins": 3,
+            "known_nonUFC_method_recorded": 4,
+            "known_nonUFC_KO_wins_prior": 3,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 1,
+            "known_nonUFC_DEC_wins_prior": 0,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 12,
+            "known_nonUFC_wins_prior": 12,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 12,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 24,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 12,
+            "known_nonUFC_KO_wins_prior": 9,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 0,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 3,
+            "known_nonUFC_DEC_losses_prior": 0
+          }
+        ]
+      },
+      {
+        "fight_no": 13,
+        "records": [
+          {
+            "known_nonUFC_bouts_prior": 12,
+            "known_nonUFC_wins_prior": 12,
+            "known_nonUFC_losses_prior": 0,
+            "known_nonUFC_decisive_prior": 12,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 48,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 3,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 5,
+            "known_nonUFC_method_recorded": 12,
+            "known_nonUFC_KO_wins_prior": 6,
+            "known_nonUFC_KO_losses_prior": 0,
+            "known_nonUFC_SUB_wins_prior": 5,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 1,
+            "known_nonUFC_DEC_losses_prior": 0
+          },
+          {
+            "known_nonUFC_bouts_prior": 26,
+            "known_nonUFC_wins_prior": 21,
+            "known_nonUFC_losses_prior": 5,
+            "known_nonUFC_decisive_prior": 26,
+            "known_nonUFC_bouts_prior_365d": 0,
+            "known_pro_mma_bouts_any_org_prior": 36,
+            "known_nonUFC_recent3_decisive": 3,
+            "known_nonUFC_recent3_wins": 2,
+            "known_nonUFC_recent5_decisive": 5,
+            "known_nonUFC_recent5_wins": 3,
+            "known_nonUFC_method_recorded": 26,
+            "known_nonUFC_KO_wins_prior": 8,
+            "known_nonUFC_KO_losses_prior": 2,
+            "known_nonUFC_SUB_wins_prior": 11,
+            "known_nonUFC_SUB_losses_prior": 0,
+            "known_nonUFC_DEC_wins_prior": 2,
+            "known_nonUFC_DEC_losses_prior": 3
+          }
+        ]
+      }
+    ],
+    "round_audit": {
+      "parsed_round_fighter_rows": 42520,
+      "duplicate_rows_excluded": 2,
+      "bouts_with_paired_full_round_data": 6359,
+      "bouts_with_first_two_full_rounds": 4954,
+      "C": 0.005,
+      "prior_year_validation": 513,
+      "train_n": 3053
+    },
+    "report_sha256": "741344819ba4ca85469eef097c7fb44057049b1bc3150324a095874976b3c32b",
+    "official_stage_a_frozen": false
+  },
+  "decision": "All four existing challenger architectures evaluated 13 bouts using recovered source; all query regional identities eligible. No freeze or prospective credit. Legacy and strict outputs identical at displayed precision; related configurations are not independent votes."
+}

@@ -1,0 +1,147 @@
+{
+  "schema": "WSHLX_ROSTER_OBSERVATION_NOT_LOCK_V1",
+  "event": "UFC Fight Night: Adesanya vs Magomedov",
+  "event_date": "2026-12-05",
+  "first_fight_utc": "2026-12-05T15:00:00+00:00",
+  "main_card_utc": "2026-12-05T18:00:00+00:00",
+  "lineup_source_url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026",
+  "lineup_observed_date": "2026-11-30",
+  "lineup_verified_by_caller": false,
+  "listed_on_official_event_page": false,
+  "needs_fight_week_reconfirmation": true,
+  "identity_verification_complete": false,
+  "odds_not_copied_or_used": true,
+  "order": "Provisional retained November 25 sequence; new fight appended, official placement not attested",
+  "fights": [
+    {
+      "a": "Israel Adesanya",
+      "b": "Shara Magomedov",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Ian Machado Garry",
+      "b": "Yaroslav Amosov",
+      "provisional": true,
+      "weight_class": "Welterweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Levan Chokheli",
+      "b": "Islam Dulatov",
+      "provisional": true,
+      "weight_class": "Welterweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Mairon Santos",
+      "b": "Akbar Abdullaev",
+      "provisional": true,
+      "weight_class": "Lightweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Magomed Tuchalov",
+      "b": "Ion Cutelaba",
+      "provisional": true,
+      "weight_class": "Light Heavyweight Bout",
+      "card_section": "main",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Luke Riley",
+      "b": "Gabriel Santos",
+      "provisional": true,
+      "weight_class": "Featherweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Bruno Silva",
+      "b": "Jafel Filho",
+      "provisional": true,
+      "weight_class": "Flyweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Uran Satybaldiev",
+      "b": "Ivan Gnizditskiy",
+      "provisional": true,
+      "weight_class": "Light Heavyweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Marco Tulio",
+      "b": "JunYong Park",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Pavel Andrusca",
+      "b": "Mahammadali Osmanli",
+      "provisional": true,
+      "weight_class": "Bantamweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Modestino Rodrigues",
+      "b": "Matthieu Duclos",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Abdul Hussein",
+      "b": "Hecher Sosa",
+      "provisional": true,
+      "weight_class": "Bantamweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Mateusz Rębecki",
+      "b": "Elves Brener",
+      "provisional": true,
+      "weight_class": "Lightweight Bout",
+      "card_section": "prelims",
+      "scheduled_rounds": null
+    },
+    {
+      "a": "Anvarbek Daniyalbekov",
+      "b": "Robert Bryczek",
+      "provisional": true,
+      "weight_class": "Middleweight Bout",
+      "card_section": null,
+      "scheduled_rounds": null
+    }
+  ],
+  "prior_draft_match": false,
+  "official_matchup_count": null,
+  "official_card_sections": null,
+  "rounds_independently_verified": false,
+  "source_note": "MMA Junkie Nov27 reports promotion announcement; Sherdog Nov30 reports Spivac cancellation but its event page still lists that bout and the new addition. Official indexed page still includes Spivac. Retain provisional 14, not official verified; do not infer order or rounds.",
+  "reported_removed": [
+    {
+      "a": "Serghei Spivac",
+      "b": "Mario Pinto"
+    }
+  ],
+  "provisional_matchup_count": 14,
+  "sources": [
+    "https://staging-aws.sports.yahoo.com/mma/articles/ufc-saudi-arabia-gets-middleweight-164535634.html",
+    "https://www.sherdog.com/news/news/UFC-Saudi-Arabia-loses-heavyweight-clash-featuring-unbeaten-prospect-203790",
+    "https://www.sherdog.com/events/UFC-Fight-Night-295-Adesanya-vs-Magomedov-114777",
+    "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+  ]
+}

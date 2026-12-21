@@ -1,0 +1,51 @@
+name: UFC Riyadh post-event source coverage
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-riyadh-postevent-source.yml"]
+permissions:
+  contents: read
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1853f684d0821b11899b01669d54dac1f9f2244c
+          persist-credentials: false
+      - run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-12-06-1926/canon.db
+          echo '3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff  /tmp/canon.db' | sha256sum -c -
+      - run: |
+          mkdir -p /tmp/riyadh-source
+          python - <<'PY'
+          import sqlite3,json,re,unicodedata
+          from pathlib import Path
+          c=sqlite3.connect('file:/tmp/canon.db?mode=ro',uri=True);c.row_factory=sqlite3.Row
+          def rows(q,args=()): return [dict(x) for x in c.execute(q,args)]
+          def norm(s):return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',str(s)).encode('ascii','ignore').decode().lower())
+          raw=rows("SELECT f.*,e.date AS event_date,e.promotion AS event_promotion FROM fights f JOIN events e ON e.event_id=f.event_id WHERE substr(e.date,1,10)='2026-12-05' AND EXISTS(SELECT 1 FROM fight_aliases a WHERE a.fight_id=f.fight_id AND a.source='ufcstats')")
+          ids=[x['fight_id'] for x in raw]
+          tables=rows("SELECT name,sql FROM sqlite_master WHERE type='table'")
+          groups={}
+          for t in tables:
+              name=t['name']
+              if not re.fullmatch(r'[a-zA-Z0-9_]+',name):continue
+              fields=[x['name'] for x in rows(f'PRAGMA table_info("{name}")')]
+              if 'fight_id' in fields and ids:
+                  placeholders=','.join('?' for _ in ids)
+                  groups[name]=rows(f'SELECT * FROM "{name}" WHERE fight_id IN ({placeholders})',ids)
+          participants=groups.get('fight_participants',[])
+          fids=sorted({x['fighter_id'] for x in participants})
+          fighters=rows('SELECT * FROM fighters WHERE fighter_id IN ('+','.join('?' for _ in fids)+')',fids) if fids else []
+          result=dict(schema='WSHLX_RIYADH_NEW_SOURCE_COVERAGE_V1',source_tag='db-2026-12-06-1926',source_sha256='3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff',fights=raw,fighters=fighters,tables=groups,table_schema=tables,training_eligible=False,primary_source_direct_verified=False)
+          Path('/tmp/riyadh-source/raw.json').write_text(json.dumps(result,indent=2,default=str))
+          print('SOURCE_COVERAGE',json.dumps(dict(fights=len(raw),fighter_count=len(fighters),rows_by_table={k:len(v) for k,v in groups.items()},all_tables=[t['name'] for t in tables],fight_rows=raw),default=str))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: riyadh-dec06-canonical-source-quarantine
+          path: /tmp/riyadh-source/raw.json
+          if-no-files-found: error
+          overwrite: false

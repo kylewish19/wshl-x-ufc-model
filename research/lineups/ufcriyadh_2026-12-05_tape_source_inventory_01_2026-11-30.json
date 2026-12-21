@@ -1,0 +1,113 @@
+{
+  "schema": "WSHLX_TAPE_SOURCE_INVENTORY_V1",
+  "observed_date": "2026-11-30",
+  "event_date": "2026-12-05",
+  "scope": "Priority low-UFC-sample fighters; supplements existing film queues",
+  "visual_reviews_completed": 0,
+  "odds_used": false,
+  "model_inputs_changed": false,
+  "actual_predictions": 0,
+  "entries": [
+    {
+      "fighter": "Akbar Abdullaev",
+      "opponent": "Tang Kai",
+      "date": "2025-01-11",
+      "media_kind": "PROMOTION_FULL_FIGHT_LISTED",
+      "url": "https://www.onefc.com/videos/akbar-abdullaev-vs-tang-kai-one-fight-night-27-full-fight/",
+      "written_source": "https://www.onefc.com/news/akbar-abdullaev-stays-perfect-with-domination-of-tang-kai-in-main-event-of-one-fight-night-27/",
+      "written_fact": "Promotion reports sustained striking-to-takedown offense and ground strikes ending in R5 TKO; catchweight after missed weight.",
+      "review_focus": "Repeat entries, top control, pace through five rounds; do not treat catchweight result as ordinary UFC division evidence.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Ivan Gnizditskiy",
+      "opponent": "Khurshidbek Bozarboev",
+      "date": "2025-05-30",
+      "media_kind": "PROMOTION_CLIP_LISTED",
+      "url": "https://www.onefc.com/videos/chopped-and-stopped-ivan-gnizditskiy-shuts-down-khurshidbek-bozarboev-in-the-very-first-round/",
+      "review_focus": "Early finish only; no late-round inference.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Ivan Gnizditskiy",
+      "opponent": "Kevin Church",
+      "date": "2025-03-07",
+      "media_kind": "PROMOTION_EVENT_RECAP_WITH_HIGHLIGHTS",
+      "url": "https://www.onefc.com/news/one-friday-fights-99-results-and-video-highlights-for-every-fight/",
+      "written_source": "https://www.onefc.com/news/one-friday-fights-99-results-yod-iq-pushes-streak-to-six-against-morari-wuttikrai-lands-lethal-debut-ko-win/",
+      "written_fact": "Promotion reports Church landed a takedown before Gnizditskiy recovered to finish with strikes in R1, at middleweight.",
+      "review_focus": "Get-up sequence and defensive entries; not proof of high takedown defense or light heavyweight translation.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Modestino Rodrigues",
+      "opponent": "Brandon Holmes",
+      "date": "2026-09-01",
+      "media_kind": "MEDIA_HIGHLIGHT_LISTED",
+      "url": "https://www.sherdog.com/videos/highlightreels/2026-DWCS-Week-4-highlight-video-Modestino-Rodrigues-blitzes-Brandon-Holmes-23729",
+      "written_source": "https://www.ufc.com.br/news/dana-whites-contender-series-season-10-week-4-results",
+      "written_fact": "15-second R1 TKO.",
+      "review_focus": "Finish setup only; locate longer fights and loss footage.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Mahammadali Osmanli",
+      "opponent": "Ilimbek Akylbek",
+      "date": "2026-09-26",
+      "media_kind": "MEDIA_HIGHLIGHT_LISTED",
+      "url": "https://www.sherdog.com/videos/highlightreels/UFC-Vegas-121-highlight-video-Mehemmedali-Osmanli-crushes-Ilimbek-Akylbek-Uulu-with-illegal-knee-23796",
+      "written_source": "https://www.mmafighting.com/ufc/512796/ufc-vegas-121-video-mehemmedeli-osmanli-disqualified-after-brutal-illegal-knee-knocks-out-ilimbek-akylbeck-uulu",
+      "written_fact": "DQ, not a KO win or conventional finish loss.",
+      "review_focus": "Pre-stoppage positioning; do not infer ordinary durability from DQ.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Mahammadali Osmanli",
+      "opponent": "Christian Strong",
+      "media_kind": "WRITTEN_TUF_RECAP_ONLY",
+      "url": "https://www.mmafighting.com/ufc/508118/the-ultimate-insider-xavier-franklin-shares-most-memorable-moments-following-tuf-34-season-finale",
+      "written_fact": "Sep 3 2026 report describes R2 buggy choke; same report lists R1 rear-naked choke over Artem Belakh.",
+      "review_focus": "Submission threat from different positions; exhibition evidence separate from professional record, no double counting.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Pavel Andrusca",
+      "opponent": null,
+      "media_kind": "SHORT_CLIP_UNVERIFIED_BOUT_ID",
+      "url": "https://www.youtube.com/watch?v=iSAM6nVaQLU",
+      "review_focus": "Verify opponent and event independently before coding.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Anvarbek Daniyalbekov",
+      "opponent": "Valmir da Silva",
+      "media_kind": "MEDIA_CLIP_REPORT_LISTED",
+      "url": "https://www.mmafighting.com/videos/486944/missed-fists-valmir-da-silva-loses-fight-after-cauliflower-ear-explodes",
+      "written_fact": "Report describes injury-related stoppage during sustained offense, not a clean loss of consciousness.",
+      "review_focus": "Separate injury stoppage from conventional KO mechanism; preserve official result class.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    },
+    {
+      "fighter": "Anvarbek Daniyalbekov",
+      "opponent": "Sergey Martynov",
+      "media_kind": "NO_VERIFIED_PLAYABLE_SOURCE_FOUND",
+      "url": null,
+      "review_focus": "Decision bout for late-round pace; existing written dossier retained.",
+      "visual_review_status": "NOT_REVIEWED",
+      "model_feature_approved": false
+    }
+  ],
+  "limits": [
+    "Video pages and reports located, not played or visually inspected. No independent round-by-round coding.",
+    "Search returned third-party predictions and odds snippets incidentally; excluded from evidence and not used for inference.",
+    "Promotion-specific divisions and TUF exhibition status must be preserved; no model adjustment or new pick from this inventory."
+  ]
+}

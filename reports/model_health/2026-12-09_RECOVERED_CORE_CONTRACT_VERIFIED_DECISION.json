@@ -1,0 +1,61 @@
+{
+  "schema": "WSHLX_RECOVERED_CORE_CONTRACT_VERIFIED_DECISION_V1",
+  "date": "2026-12-09",
+  "run_id": 48420812175,
+  "job_id": 148721262783,
+  "artifact": {
+    "id": 16343085880,
+    "name": "recovered-core-contract-smoke",
+    "size_in_bytes": 708,
+    "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343085880",
+    "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/16343085880/zip",
+    "expired": false,
+    "created_at": "2026-12-09T22:31:41Z",
+    "expires_at": "2027-03-09T22:29:46Z",
+    "updated_at": "2026-12-09T22:31:41Z",
+    "digest": "sha256:3e6cb4edb307823aa74b9e165a578e5c8fbbb7f62bfcd26e6ef7454fc4e744ca",
+    "workflow_run": {
+      "id": 48420812175,
+      "repository_id": 1376472284,
+      "head_repository_id": 1376472284,
+      "head_branch": "feature/historical-conditional-rates",
+      "head_sha": "1693e8e64f1a4eab1e6b7c9d041c12fe032f4842"
+    }
+  },
+  "implementation_commit": "8909524e7b8b3985a5c05abd39bf473bbf446f27",
+  "workflow_commit": "1693e8e64f1a4eab1e6b7c9d041c12fe032f4842",
+  "standard_tests_run": 48420822236,
+  "historical_benchmark_run": 48420811694,
+  "verification": "Successful execution log and artifact metadata checked; archive bytes not independently inspected.",
+  "report": {
+    "schema": "WSHLX_RECOVERED_CORE_CONTRACT_SMOKE_V1",
+    "registration_sha256": "702850924b141dac64aecd36993e411773f5f1cef23c26508123d974e44f02a7",
+    "history_through": "2026-12-05",
+    "coverage": {
+      "paired": 8824,
+      "missing": 21
+    },
+    "identity_db_sha256": "3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff",
+    "available_recovered_roster": 46,
+    "resolved_fixture_fighters": 28,
+    "fictional_bouts": 14,
+    "fixture_decisive": 13,
+    "excluded_NC": 1,
+    "model_variants": 9,
+    "simulations_per_variant": 10000,
+    "late_gate_rejected": true,
+    "tampered_digest_rejected": true,
+    "late_publication_rejected": true,
+    "synthetic_lock_rejected_by_real_grader": true,
+    "synthetic_grade_rejected_by_real_cumulative": true,
+    "actual_prospective_fights": 0,
+    "actual_predictions_published": 0,
+    "production_migrated": false,
+    "limits": "Tests actual identity DB and model artifacts with fictional matchups and labels. External publication authenticity is not established by this test."
+  },
+  "decision": "Registered core sidecar runner helper, source identity and grading contract passes synthetic end-to-end test. No real publication, actual future event accuracy, official Stage A changes or promotion. Strict identity checks remain mandatory. External publication must be verified separately.",
+  "limits": [
+    "46 of 48 recovered fighter identities available under fixture candidate matching; 28 used.",
+    "Publication timestamps and outcomes were fictional; no real prospective evidence."
+  ]
+}

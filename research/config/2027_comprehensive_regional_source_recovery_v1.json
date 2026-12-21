@@ -1,0 +1,16 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_REGIONAL_SOURCE_RECOVERY_V1",
+  "registered_date": "2026-12-15",
+  "source_code": "tools/benchmark_worldwide_mma_winner_v4.py",
+  "expected_database_sha256": "8185a2163b5f97071dbc4ec68667cceb43f5e321fadc38c26b5069303af4d949",
+  "expected_paths": [
+    "reports/model_health/2026-11-19_worldwide_mma_identity_audit/identity_and_regional_data_coverage.json",
+    "reports/model_health/2026-11-19_worldwide_mma_identity_audit/verified_bout_prior_pro_history.json"
+  ],
+  "observation": "Both exact paths returned 404 on active branch; prior winner V4 source code and V11 integration are present. Prior results ZIP names recovered, not their bytes. No accessible regional archive verified in current turn.",
+  "source_audit": "Inventory tracked branch files, GitHub workflow definitions, and nonsecret artifact metadata; match existing source archive with manifest provenance and exact checksum; no automatic downloads of unverified archives, external requests to unknown sources, or fabrication.",
+  "future_adapter": "Join exact bout date, event where available, and both fighters, plus source-linked IDs and pre-bout UFC count validation. Normalize only documented aliases; unresolved rows remain missing, not zero. Reuse 16 existing regional summaries per fighter where source history is available. Mark source-vintage and coverage, do not claim 2001–2026 complete coverage; source prior study covered 2021–Nov 2026. No inferred promotion quality or regional opponent skill without fight-level data.",
+  "decision": "Blocked for comprehensive regional feature assembly until source archive verified. Continue other validated feature blocks and architecture preparation without imputing regional records.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

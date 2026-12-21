@@ -1,0 +1,75 @@
+name: UFC 2027 ledger, verified inputs and research check
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-ledger-rehearsal.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verification:
+    if: github.event.before == '8ef6b43b04266ff68a981dd145bf0bbeac561561' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8ef6b43b04266ff68a981dd145bf0bbeac561561
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11.18"
+      - name: Install archived model environment
+        run: |
+          python -m pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "joblib==1.6.0" "threadpoolctl==3.8.0"
+          git rev-parse HEAD
+          mkdir -p /tmp/verified
+          python -m pip freeze > /tmp/verified/packages.txt
+      - name: Verify six archived inputs before unpacking
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          verify_input() {
+            curl --fail --silent --show-error --location --retry 3 -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            mkdir "/tmp/$1"
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          verify_input shadow 17283183694 c6acce70ead2718ff57438ba33b203bd7beb871cbc48c0898396eab302dce9b7
+          verify_input legacy 16575482907 1d1fbcf36e5d0b651e838f109accf24386105f2728a335b1274e706c7559312e
+          verify_input dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          verify_input matrix 17180650448 a17785b001af7a5eecc36b2abfe1a54d4333a9e1e5b4afed0774d3c7a42e42db
+          verify_input refit 17282987287 3bbacfac2f4516837ff7a7667a2810a5d9c50d5200441bc13267cd1884f86a2d
+          verify_input ensemble 17181833688 66ea68d4a3c2e47ebe2a3a261c49fcec37f2d7e61176960d4b247d224a43d557
+      - name: Rehearse isolated journal on original immutable archive
+        run: |
+          python tools/smoke_2027_season.py /tmp/shadow /tmp/legacy /tmp/verified/journal
+          python tools/season_2027.py /tmp/verified/journal/fixture.sqlite FIXTURE verify
+      - name: Check the full repository including guards, exceptions and warnings
+        run: |
+          set -euo pipefail
+          python -m pytest -q -ra --junitxml=/tmp/verified/tests.xml | tee /tmp/verified/tests.log
+          git diff --exit-code HEAD --
+      - name: Exercise inference updates, identity and control pairs on synthetic card
+        run: python tools/smoke_2027_season_inputs.py /tmp/dataset /tmp/matrix /tmp/refit /tmp/legacy /tmp/verified/inputs
+      - name: Paired retrospective decision rule and matchup checks
+        run: |
+          python tools/benchmark_2027_exact_decision.py /tmp/ensemble /tmp/verified/decision.json
+          python tools/benchmark_2027_conditional_matchup.py /tmp/ensemble /tmp/matrix /tmp/verified/matchup
+          git diff --exit-code HEAD --
+          cd /tmp/verified
+          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-season-ledger-verified-v1
+          path: /tmp/verified/
+          if-no-files-found: error
+          retention-days: 90

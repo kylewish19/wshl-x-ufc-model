@@ -1,0 +1,230 @@
+{
+  "schema": "WSHLX_2027_PROSPECTIVE_FIT_PLAN_VERIFIED_V1",
+  "date": "2026-12-18",
+  "run_id": 50424254247,
+  "job_id": 155581793915,
+  "artifacts": [
+    {
+      "id": 17282672237,
+      "name": "offseason-prospective-fit-plan-v1",
+      "size_in_bytes": 2196,
+      "url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282672237",
+      "archive_download_url": "https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions/artifacts/17282672237/zip",
+      "expired": false,
+      "created_at": "2026-12-19T01:18:29Z",
+      "expires_at": "2027-03-19T01:17:57Z",
+      "updated_at": "2026-12-19T01:18:29Z",
+      "digest": "sha256:57f50b30bb6a1e70d4a213078fc13257f0436c10dc8c65230d2b73ea012e92a6",
+      "workflow_run": {
+        "id": 50424254247,
+        "repository_id": 1376472284,
+        "head_repository_id": 1376472284,
+        "head_branch": "feature/historical-conditional-rates",
+        "head_sha": "487dd2b655f078855f0ac829076a3d73b18d3ccd"
+      }
+    }
+  ],
+  "report": {
+    "schema": "WSHLX_2027_PROSPECTIVE_FIT_PLAN_V1",
+    "status": "fit_plan_only_not_inference_ready",
+    "protocol_sha256": "94c6ef9fe50d29849a41602a9cb85b0fa79458ab564aa6aea2d43a2e434b6cdd",
+    "receipt_sha256": {
+      "nested": "5e0c1b98c645307a901e73f39adae0728066a3fe5030454802a160178752708a",
+      "architecture": "3647d0e349e7e2e8ce0d07436ed40a197a10ce8c5d484231fa49bb567dec71cc",
+      "elastic": "fbeb33f8b8efefa5fdea0208d31f4530f6dd513d968478cc1a735dda670b8ada",
+      "boost": "f498edaeb6f594a519c4285a2b36fd9d39ceaad845ab41f6891c498f6d4347b7",
+      "hierarchical": "d9e8d632fd129f598bfd1d6b721625cb606f149f415922e1fbd24d99d7ec4ae1",
+      "ensemble": "dbd070ef64fc89d99af7a5a00246a620c8a0b325837cc8b2fa915253e7f74c02",
+      "timing": "cfb841da8be517aadec899c404b434ef1ed60cda1d69e45f1200a5696d67648f",
+      "regional": "4ca2a7e9c6b2c9d91851f5ee2d65d41fe43751a68f2bf66a174b9dd46dc6f8f7",
+      "coherence": "edfd1dc2e58dc213d098d2a0e8aba32dfa3340ebe22015007466b0b2fd2b9ff6",
+      "confidence": "7fb78983f611cf8dce93e069d08a4807be0f6b484248ec70b133b11ca6b0028d",
+      "incumbent": "4960e977e02d39b9de00962169e7dbae10f61d8a5b6d4083ac251677eee80491"
+    },
+    "history_through": "2026-12-12",
+    "source_forecast_sha256": {
+      "nested": "ee19152592b9e9d2eee38b763ebd5293ad67d811dbbee8223890aadc700c7c02",
+      "architecture": "c62ac62114afb36a1a10735f9b105f4f44d80de10c08300f8db1e7c73e2bb9c0",
+      "elastic": "d0779b4ec50b1ee318b60cd992f0eb3aad9169ddad82081acbdc831eb0eafdaf",
+      "boost": "17acabf4ab39f0ffa2a85f00af696f287b7408a276f0ed60434c4d7ce539cc92",
+      "hierarchical": "09c60567f37d4503a5d2f23732330b2f3b184f33fdd1ff29e676eb442ef3abc2"
+    },
+    "meta_training_fights": 2065,
+    "component_order": [
+      "v1",
+      "expanded_tuned",
+      "narrow_1037",
+      "factorized_1144",
+      "direct_1144",
+      "elastic_1144",
+      "boost_158",
+      "boost_1144",
+      "hier_finish_first",
+      "hier_submission_first"
+    ],
+    "component_parameters": {
+      "v1": {
+        "winner_C": 0.2,
+        "method_C": 0.2,
+        "validation_year": null
+      },
+      "expanded_tuned": {
+        "winner_C": 0.001,
+        "method_C": 0.001,
+        "validation_year": 2025
+      },
+      "narrow_1037": {
+        "winner_C": 0.0003,
+        "method_C": 0.0003,
+        "validation_year": 2025
+      },
+      "factorized_1144": {
+        "winner_C": 0.0003,
+        "method_C": 0.0001,
+        "validation_year": 2025
+      },
+      "direct_1144": {
+        "joint_C": 0.0003,
+        "validation_year": 2025
+      },
+      "elastic_1144": {
+        "winner_params": {
+          "C": 0.003,
+          "l1_ratio": 0.1
+        },
+        "method_params": {
+          "C": 0.01,
+          "l1_ratio": 0.5
+        },
+        "validation_year": 2025
+      },
+      "boost_158": {
+        "winner_params": {
+          "max_leaf_nodes": 15,
+          "l2_regularization": 40,
+          "min_samples_leaf": 100,
+          "max_iter": 180
+        },
+        "method_params": {
+          "max_leaf_nodes": 7,
+          "l2_regularization": 10,
+          "min_samples_leaf": 80,
+          "max_iter": 100
+        },
+        "validation_year": 2025
+      },
+      "boost_1144": {
+        "winner_params": {
+          "max_leaf_nodes": 15,
+          "l2_regularization": 40,
+          "min_samples_leaf": 100,
+          "max_iter": 180
+        },
+        "method_params": {
+          "max_leaf_nodes": 7,
+          "l2_regularization": 10,
+          "min_samples_leaf": 80,
+          "max_iter": 100
+        },
+        "validation_year": 2025
+      },
+      "hier_finish_first": {
+        "head_C": [
+          0.0003,
+          0.0003
+        ],
+        "validation_year": 2025
+      },
+      "hier_submission_first": {
+        "head_C": [
+          0.0003,
+          0.0003
+        ],
+        "validation_year": 2025
+      }
+    },
+    "family_prior": [
+      0.05,
+      0.05,
+      0.05,
+      0.05,
+      0.2,
+      0.2,
+      0.1,
+      0.1,
+      0.1,
+      0.1
+    ],
+    "winner_weights": {
+      "weights": [
+        0.14989389914330542,
+        0.13661646225821117,
+        0.060614850044104614,
+        0.04003504090819201,
+        0.21250434755229794,
+        0.2202653182775338,
+        0,
+        1.982366890614909e-18,
+        0.09003504090818769,
+        0.09003504090816732
+      ],
+      "objective": 0.6355650304446069,
+      "prior_objective": 0.6375107592504718,
+      "iterations": 20
+    },
+    "method_weights": {
+      "weights": [
+        0.1098673900206678,
+        0.03003382415804795,
+        2.5078809390185452e-18,
+        0,
+        0.16235634393239165,
+        0.21635508218460014,
+        0.2094182028893306,
+        0.27196915681496187,
+        0,
+        1.9296114589433173e-18
+      ],
+      "objective": 0.9341179360403182,
+      "prior_objective": 0.9379629070546415,
+      "iterations": 24
+    },
+    "compact_timing_C": {
+      "3": 0.001,
+      "5": 0.001
+    },
+    "early_decision": {
+      "3": {
+        "decisions": 3744,
+        "early": 9,
+        "rate": 0.0025367156208277704
+      },
+      "5": {
+        "decisions": 301,
+        "early": 1,
+        "rate": 0.004966887417218543
+      }
+    },
+    "regional_parameters": {
+      "compact_control": {
+        "winner_C": 0.1,
+        "method_C": 0.01,
+        "validation_year": 2025
+      },
+      "compact_regional": {
+        "winner_C": 0.1,
+        "method_C": 0.01,
+        "validation_year": 2025
+      }
+    },
+    "prospective_credit": 0,
+    "production_migrated": false,
+    "model_fit": false,
+    "stage_a_ready": false,
+    "stage_b_ready": false,
+    "limits": "Panel design based on repeatedly examined historical data, not proven superiority. Full fit and future feature builder not yet implemented or verified; no actual 2027 predictions. Stage A/B readiness not certified. Regional later-vintage records and source coverage limits remain. No direct spatial tracking. Manual continuation only."
+  },
+  "decision": "Accept compiled fit plan for isolated refit only. No fitted heads or future feature builder verified yet. Final weights learned from 2065 historical OOF observations, no score claimed on meta-training sample. No promotion or prospective credit.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

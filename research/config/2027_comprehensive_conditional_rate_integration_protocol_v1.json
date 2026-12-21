@@ -1,0 +1,22 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_CONDITIONAL_RATE_INTEGRATION_PROTOCOL_V1",
+  "registered_date": "2026-12-15",
+  "reuse": "Reuse all 36 numeric DEFAULT_SPLITS and review 10 categorical splits and 11 interactions from historical_rates.py. Preserve native Historical code. Separate numeric, categorical and interaction blocks; exact feature counts only after implementation and validation.",
+  "target_definition": "For every paired decisive fight use six perspective states WIN_KO_TKO, WIN_SUB, WIN_DEC, LOSS_KO_TKO, LOSS_SUB, LOSS_DEC. Sum win-state rates for win probability rather than train redundant rate targets; retain counts and missing bucket indicators. No odds or result-derived target-fight inputs.",
+  "prior_audit": "Existing _method_rate_encode_fit uses whole-training-block empirical state prevalence as smoothing prior. This is not evidence of held-out test leakage, but does not satisfy strict per-row as-of training-prior semantics. New research encoder must use neutral fixed six-state initial prior and then only strictly earlier-date global state counts for training-row smoothing, with fixed predeclared shrinkage. No modification of native model.",
+  "fold_policy": "For each annual evaluation year, fit bucket totals and priors on earlier years only, with training encodings generated strictly prior-date. Freeze encoder for the full evaluation year in primary comparison. Optional explicitly registered daily-update comparator must be reported separately; cannot quietly use held-out labels to tune parameters. Fit preprocessing and coefficients on training only.",
+  "tests": [
+    "same-day outcome mutation invariant",
+    "future training label mutation cannot alter earlier encodings",
+    "held-out outcomes never enter primary frozen encoder",
+    "source-order invariant",
+    "state rates sum to one",
+    "count and bucket support exact",
+    "unknown and missing bucket fallback",
+    "paired outcome identities",
+    "unchanged prior feature matrix"
+  ],
+  "limitations": "Existing physical profile and identity caveats; conditional rates derived from previously examined historical cohort; overlapping splits not independent evidence. Counts and smoothing choices require explicit registration before execution.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

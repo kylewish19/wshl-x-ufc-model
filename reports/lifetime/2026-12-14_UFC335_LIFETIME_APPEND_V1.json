@@ -1,0 +1,1903 @@
+{
+  "schema": "WSHLX_LIFETIME_UFC335_APPEND_V1",
+  "snapshot_date": "2026-12-14",
+  "prior_paths": [
+    "reports/lifetime/2026-12-12_UFC_LIFETIME_TRACKER_V1.json",
+    "reports/lifetime/2026-12-12_UFC_LIFETIME_MODEL_PROP_EXTENSION_V2.json",
+    "reports/lifetime/2026-12-12_REFERENCE_MONEYLINE_UNIT_RECOVERY_V1.json"
+  ],
+  "source_event": "UFC 335: Oliveira vs Lopes",
+  "source_date": "2026-12-12",
+  "source_grade_run": 49424204605,
+  "source_grade_job": 152132167595,
+  "source_grade_artifact": {
+    "id": 16826655573,
+    "digest": "sha256:40f5dff2f14072fef062fc007628c3b3efc1e202ab3986a0003743fe7c225f50"
+  },
+  "updated_reference_history": {
+    "documented_event_entries": 24,
+    "pre_brand": 4,
+    "early_brand": 4,
+    "coded_graded_events": 16,
+    "pending_event_count": 0,
+    "early_brand_reported_winner": {
+      "hits": 37,
+      "n": 51
+    },
+    "coded_mixed_vintage_winner": {
+      "hits": 127,
+      "n": 202
+    },
+    "coded_mixed_vintage_method_class": {
+      "hits": 95,
+      "n": 202
+    },
+    "coded_mixed_vintage_exact": {
+      "hits": 60,
+      "n": 202
+    },
+    "first64": {
+      "actual_methods": {
+        "DEC": 21,
+        "KO": 31,
+        "SUB": 12
+      },
+      "displayed_methods": {
+        "DEC": 37,
+        "KO": 25,
+        "SUB": 2
+      },
+      "exact_fighter_and_method": 15,
+      "exact_pct": 0.234375,
+      "fighter_pick_and_DEC_exact": 10,
+      "fighter_pick_and_KO_exact": 20,
+      "fighter_pick_and_SUB_exact": 6,
+      "fights": 64,
+      "method_class_correct": 28,
+      "method_class_pct": 0.4375,
+      "method_confusion_predicted_by_actual": {
+        "DEC": {
+          "DEC": 13,
+          "KO": 16,
+          "SUB": 8
+        },
+        "KO": {
+          "DEC": 6,
+          "KO": 15,
+          "SUB": 4
+        },
+        "SUB": {
+          "DEC": 2,
+          "KO": 0,
+          "SUB": 0
+        }
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 21,
+          "class_true_positive": 13,
+          "exact_selected_fighter_true_positive": 6,
+          "predicted": 37
+        },
+        "KO": {
+          "actual": 31,
+          "class_true_positive": 15,
+          "exact_selected_fighter_true_positive": 9,
+          "predicted": 25
+        },
+        "SUB": {
+          "actual": 12,
+          "class_true_positive": 0,
+          "exact_selected_fighter_true_positive": 0,
+          "predicted": 2
+        }
+      },
+      "winner_correct": 36,
+      "winner_pct": 0.5625
+    },
+    "next89": {
+      "actual_methods": {
+        "DEC": 28,
+        "KO": 49,
+        "SUB": 12
+      },
+      "displayed_methods": {
+        "DEC": 24,
+        "KO": 57,
+        "SUB": 8
+      },
+      "exact_fighter_and_method": 33,
+      "exact_pct": 0.3707865168539326,
+      "fighter_pick_and_DEC_exact": 20,
+      "fighter_pick_and_KO_exact": 30,
+      "fighter_pick_and_SUB_exact": 6,
+      "fights": 89,
+      "method_class_correct": 51,
+      "method_class_pct": 0.5730337078651685,
+      "method_confusion_predicted_by_actual": {
+        "DEC": {
+          "DEC": 13,
+          "KO": 9,
+          "SUB": 2
+        },
+        "KO": {
+          "DEC": 13,
+          "KO": 36,
+          "SUB": 8
+        },
+        "SUB": {
+          "DEC": 2,
+          "KO": 4,
+          "SUB": 2
+        }
+      },
+      "method_recall": {
+        "DEC": {
+          "actual": 28,
+          "class_true_positive": 13,
+          "exact_selected_fighter_true_positive": 10,
+          "predicted": 24
+        },
+        "KO": {
+          "actual": 49,
+          "class_true_positive": 36,
+          "exact_selected_fighter_true_positive": 21,
+          "predicted": 57
+        },
+        "SUB": {
+          "actual": 12,
+          "class_true_positive": 2,
+          "exact_selected_fighter_true_positive": 2,
+          "predicted": 8
+        }
+      },
+      "winner_correct": 56,
+      "winner_pct": 0.6292134831460674
+    },
+    "through_nov14": {
+      "decisive_fights": 165,
+      "exact_fighter_and_method": 49,
+      "method_class_correct": 82,
+      "winner_correct": 100
+    }
+  },
+  "matched_operational_five_events": {
+    "reference": {
+      "n": 64,
+      "winner": 43,
+      "method": 27,
+      "exact": 16
+    },
+    "historical": {
+      "n": 64,
+      "winner": 44,
+      "method": 31,
+      "exact": 23
+    },
+    "unified": {
+      "n": 64,
+      "winner": 44,
+      "method": 31,
+      "exact": 21
+    }
+  },
+  "riyadh_original_separate": {
+    "Reference": {
+      "n": 13,
+      "winner": 9,
+      "exact": 4,
+      "method_only": 4,
+      "double_chance": 9,
+      "ml_units": 4.687118550004107,
+      "method_units": 5.6,
+      "dc_units": 6.869230769230771
+    },
+    "Historical": {
+      "n": 13,
+      "winner": 12,
+      "exact": 3,
+      "method_only": 3,
+      "double_chance": 11,
+      "ml_units": 9.889220047880254,
+      "method_units": 1.6999999999999997,
+      "dc_units": 11.717184265010353
+    },
+    "Unified": {
+      "n": 13,
+      "winner": 11,
+      "exact": 5,
+      "method_only": 5,
+      "double_chance": 11,
+      "ml_units": 8.095569254229458,
+      "method_units": 11.2,
+      "dc_units": 12.08385093167702
+    },
+    "Refreshed Reference": {
+      "n": 13,
+      "winner": 6,
+      "exact": 1,
+      "method_only": 3
+    },
+    "Refreshed Historical": {
+      "n": 13,
+      "winner": 11,
+      "exact": 4,
+      "method_only": 4
+    },
+    "Refreshed Unified": {
+      "n": 13,
+      "winner": 11,
+      "exact": 6,
+      "method_only": 6
+    },
+    "Legacy": {
+      "n": 13,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 4
+    },
+    "Strict": {
+      "n": 13,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 4
+    },
+    "Round86": {
+      "n": 13,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    },
+    "Regional V5": {
+      "n": 13,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    }
+  },
+  "event_operational": {
+    "counts": {
+      "totals": {
+        "reference": {
+          "winner": 7,
+          "method_alone": 5,
+          "winner_method": 3,
+          "n": 12
+        },
+        "historical": {
+          "winner": 8,
+          "method_alone": 7,
+          "winner_method": 5,
+          "n": 12
+        },
+        "unified": {
+          "winner": 7,
+          "method_alone": 7,
+          "winner_method": 4,
+          "n": 12
+        }
+      },
+      "timing": {
+        "hit": 9,
+        "n": 12
+      },
+      "official_approved_wagers": 0,
+      "official_units": 0,
+      "method_distribution": {
+        "DEC": 6,
+        "KO": 4,
+        "SUB": 2,
+        "NC": 1
+      }
+    },
+    "ml": {
+      "reference": {
+        "n": 13,
+        "w": 7,
+        "l": 5,
+        "unresolved": 1,
+        "units": -0.9267554667554665,
+        "roi": -0.07722962222962221
+      },
+      "historical": {
+        "n": 13,
+        "w": 8,
+        "l": 4,
+        "unresolved": 1,
+        "units": 2.773244533244533,
+        "roi": 0.23110371110371108
+      },
+      "unified": {
+        "n": 13,
+        "w": 7,
+        "l": 5,
+        "unresolved": 1,
+        "units": -0.9267554667554665,
+        "roi": -0.07722962222962221
+      }
+    },
+    "exact_units": {
+      "reference": {
+        "n": 12,
+        "w": 3,
+        "l": 9,
+        "units": -4.472549019607843,
+        "rows": [
+          {
+            "n": 1,
+            "market": "Roque Conceição KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": 270,
+            "result": "L"
+          },
+          {
+            "n": 2,
+            "market": "Shanelle Dyer KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 310,
+            "result": "L"
+          },
+          {
+            "n": 3,
+            "market": "John Yannis KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 380,
+            "result": "L"
+          },
+          {
+            "n": 4,
+            "market": "Jacqueline Cavalcanti DEC",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "DEC"
+            },
+            "price": 190,
+            "result": "L"
+          },
+          {
+            "n": 5,
+            "market": "Cody Haddon KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 280,
+            "result": "L"
+          },
+          {
+            "n": 7,
+            "market": "Ethyn Ewing KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 230,
+            "result": "L"
+          },
+          {
+            "n": 8,
+            "market": "Quentin Pasley KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": 125,
+            "result": "L"
+          },
+          {
+            "n": 9,
+            "market": "Damian Pinas KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": -340,
+            "result": "W"
+          },
+          {
+            "n": 10,
+            "market": "King Green KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": 195,
+            "result": "L"
+          },
+          {
+            "n": 11,
+            "market": "Brandon Moreno DEC",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "DEC"
+            },
+            "price": -120,
+            "result": "W"
+          },
+          {
+            "n": 12,
+            "market": "Sergei Pavlovich KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": -115,
+            "result": "L"
+          },
+          {
+            "n": 13,
+            "market": "Diego Lopes KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 340,
+            "result": "W"
+          }
+        ]
+      },
+      "historical": {
+        "n": 12,
+        "w": 5,
+        "l": 7,
+        "units": 1.8774509803921569,
+        "rows": [
+          {
+            "n": 1,
+            "market": "Roque Conceição SUB",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "SUB"
+            },
+            "price": 380,
+            "result": "L"
+          },
+          {
+            "n": 2,
+            "market": "Shanelle Dyer DEC",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "DEC"
+            },
+            "price": -105,
+            "result": "L"
+          },
+          {
+            "n": 3,
+            "market": "John Yannis KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 380,
+            "result": "L"
+          },
+          {
+            "n": 4,
+            "market": "Jacqueline Cavalcanti DEC",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "DEC"
+            },
+            "price": 190,
+            "result": "L"
+          },
+          {
+            "n": 5,
+            "market": "Cody Haddon DEC",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "DEC"
+            },
+            "price": 125,
+            "result": "L"
+          },
+          {
+            "n": 7,
+            "market": "Ethyn Ewing DEC",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "DEC"
+            },
+            "price": 115,
+            "result": "W"
+          },
+          {
+            "n": 8,
+            "market": "Junior Tafa KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 320,
+            "result": "W"
+          },
+          {
+            "n": 9,
+            "market": "Damian Pinas KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": -340,
+            "result": "W"
+          },
+          {
+            "n": 10,
+            "market": "King Green SUB",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "SUB"
+            },
+            "price": 600,
+            "result": "L"
+          },
+          {
+            "n": 11,
+            "market": "Brandon Moreno DEC",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "DEC"
+            },
+            "price": -120,
+            "result": "W"
+          },
+          {
+            "n": 12,
+            "market": "Sergei Pavlovich KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": -115,
+            "result": "L"
+          },
+          {
+            "n": 13,
+            "market": "Diego Lopes KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 340,
+            "result": "W"
+          }
+        ]
+      },
+      "unified": {
+        "n": 12,
+        "w": 4,
+        "l": 8,
+        "units": -2.3225490196078433,
+        "rows": [
+          {
+            "n": 1,
+            "market": "Roque Conceição KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": 270,
+            "result": "L"
+          },
+          {
+            "n": 2,
+            "market": "Shanelle Dyer DEC",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "DEC"
+            },
+            "price": -105,
+            "result": "L"
+          },
+          {
+            "n": 3,
+            "market": "John Yannis KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 380,
+            "result": "L"
+          },
+          {
+            "n": 4,
+            "market": "Jacqueline Cavalcanti DEC",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "DEC"
+            },
+            "price": 190,
+            "result": "L"
+          },
+          {
+            "n": 5,
+            "market": "Cody Haddon DEC",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "DEC"
+            },
+            "price": 125,
+            "result": "L"
+          },
+          {
+            "n": 7,
+            "market": "Ethyn Ewing DEC",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "DEC"
+            },
+            "price": 115,
+            "result": "W"
+          },
+          {
+            "n": 8,
+            "market": "Quentin Pasley KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": 125,
+            "result": "L"
+          },
+          {
+            "n": 9,
+            "market": "Damian Pinas KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": -340,
+            "result": "W"
+          },
+          {
+            "n": 10,
+            "market": "King Green KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "KO_TKO"
+            },
+            "price": 195,
+            "result": "L"
+          },
+          {
+            "n": 11,
+            "market": "Brandon Moreno DEC",
+            "spec": {
+              "kind": "method",
+              "side": "a",
+              "method": "DEC"
+            },
+            "price": -120,
+            "result": "W"
+          },
+          {
+            "n": 12,
+            "market": "Sergei Pavlovich KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": -115,
+            "result": "L"
+          },
+          {
+            "n": 13,
+            "market": "Diego Lopes KO_TKO",
+            "spec": {
+              "kind": "method",
+              "side": "b",
+              "method": "KO_TKO"
+            },
+            "price": 340,
+            "result": "W"
+          }
+        ]
+      }
+    }
+  },
+  "reference_fanduel_recovered": {
+    "n": 74,
+    "w": 48,
+    "l": 26,
+    "units": 3.3569655437258303,
+    "missing": 128
+  },
+  "research_sidecars": {
+    "core": {
+      "models": {
+        "reference:raw": {
+          "six_log_loss": 1.674028453849098,
+          "six_brier": 0.7806404629777549,
+          "exact": 0.16666666666666666,
+          "winner_correct": 0.5,
+          "method_class_correct": 0.5,
+          "winner_brier": 0.27496430409338984,
+          "fights": 12,
+          "exact_hits": 2,
+          "winner_hits": 6,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 8,
+              "class_hits": 4,
+              "exact_hits": 1
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 0,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 4,
+              "class_hits": 2,
+              "exact_hits": 1
+            }
+          }
+        },
+        "reference:winner_aligned": {
+          "six_log_loss": 1.6740284538490984,
+          "six_brier": 0.7806404629777549,
+          "exact": 0.16666666666666666,
+          "winner_correct": 0.5,
+          "method_class_correct": 0.5,
+          "winner_brier": 0.27496430409338984,
+          "fights": 12,
+          "exact_hits": 2,
+          "winner_hits": 6,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 8,
+              "class_hits": 4,
+              "exact_hits": 1
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 0,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 4,
+              "class_hits": 2,
+              "exact_hits": 1
+            }
+          }
+        },
+        "reference:winner_and_timing_aligned": {
+          "six_log_loss": 1.6037173321973537,
+          "six_brier": 0.7509501790589183,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.5,
+          "method_class_correct": 0.6666666666666666,
+          "winner_brier": 0.27496430409338984,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 6,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 4,
+              "class_hits": 3,
+              "exact_hits": 1
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 0,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 8,
+              "class_hits": 5,
+              "exact_hits": 3
+            }
+          }
+        },
+        "historical:raw": {
+          "six_log_loss": 1.587343989410744,
+          "six_brier": 0.7629551698664466,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.6666666666666666,
+          "method_class_correct": 0.5,
+          "winner_brier": 0.23675561152436111,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 8,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 6,
+              "class_hits": 4,
+              "exact_hits": 3
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 2,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 4,
+              "class_hits": 2,
+              "exact_hits": 1
+            }
+          }
+        },
+        "historical:winner_aligned": {
+          "six_log_loss": 1.6065744563627538,
+          "six_brier": 0.7662212385162253,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.6666666666666666,
+          "method_class_correct": 0.5,
+          "winner_brier": 0.23675561152436111,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 8,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 6,
+              "class_hits": 4,
+              "exact_hits": 3
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 2,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 4,
+              "class_hits": 2,
+              "exact_hits": 1
+            }
+          }
+        },
+        "historical:winner_and_timing_aligned": {
+          "six_log_loss": 1.5627018694277004,
+          "six_brier": 0.7372178284317994,
+          "exact": 0.4166666666666667,
+          "winner_correct": 0.6666666666666666,
+          "method_class_correct": 0.6666666666666666,
+          "winner_brier": 0.23675561152436111,
+          "fights": 12,
+          "exact_hits": 5,
+          "winner_hits": 8,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 5,
+              "class_hits": 4,
+              "exact_hits": 3
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 1,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 6,
+              "class_hits": 4,
+              "exact_hits": 2
+            }
+          }
+        },
+        "unified:raw": {
+          "six_log_loss": 1.598080108553406,
+          "six_brier": 0.7605206334068452,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.6666666666666666,
+          "method_class_correct": 0.5833333333333334,
+          "winner_brier": 0.24551008594376847,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 8,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 7,
+              "class_hits": 4,
+              "exact_hits": 3
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 0,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 5,
+              "class_hits": 3,
+              "exact_hits": 1
+            }
+          }
+        },
+        "unified:winner_aligned": {
+          "six_log_loss": 1.6025069357899155,
+          "six_brier": 0.7591381498901937,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.6666666666666666,
+          "method_class_correct": 0.5833333333333334,
+          "winner_brier": 0.24551008594376847,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 8,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 7,
+              "class_hits": 4,
+              "exact_hits": 3
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 0,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 5,
+              "class_hits": 3,
+              "exact_hits": 1
+            }
+          }
+        },
+        "unified:winner_and_timing_aligned": {
+          "six_log_loss": 1.523514884994616,
+          "six_brier": 0.7276689890628836,
+          "exact": 0.5,
+          "winner_correct": 0.6666666666666666,
+          "method_class_correct": 0.75,
+          "winner_brier": 0.24551008594376847,
+          "fights": 12,
+          "exact_hits": 6,
+          "winner_hits": 8,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 5,
+              "class_hits": 4,
+              "exact_hits": 3
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 0,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 7,
+              "class_hits": 5,
+              "exact_hits": 3
+            }
+          }
+        }
+      },
+      "double_chance_accuracy": {
+        "reference:raw": {
+          "overall": {
+            "fights": 12,
+            "W": 5,
+            "L": 7,
+            "accuracy": 0.4166666666666667,
+            "winner_hits": 6,
+            "coverage_given_correct_winner": 0.8333333333333334,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 10,
+              "W": 5,
+              "L": 5,
+              "accuracy": 0.5,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 2,
+              "W": 0,
+              "L": 2,
+              "accuracy": 0,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 0,
+              "W": 0,
+              "L": 0,
+              "accuracy": null,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "reference:winner_aligned": {
+          "overall": {
+            "fights": 12,
+            "W": 5,
+            "L": 7,
+            "accuracy": 0.4166666666666667,
+            "winner_hits": 6,
+            "coverage_given_correct_winner": 0.8333333333333334,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 10,
+              "W": 5,
+              "L": 5,
+              "accuracy": 0.5,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 2,
+              "W": 0,
+              "L": 2,
+              "accuracy": 0,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 0,
+              "W": 0,
+              "L": 0,
+              "accuracy": null,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "reference:winner_and_timing_aligned": {
+          "overall": {
+            "fights": 12,
+            "W": 5,
+            "L": 7,
+            "accuracy": 0.4166666666666667,
+            "winner_hits": 6,
+            "coverage_given_correct_winner": 0.8333333333333334,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 11,
+              "W": 5,
+              "L": 6,
+              "accuracy": 0.45454545454545453,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 0,
+              "W": 0,
+              "L": 0,
+              "accuracy": null,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "historical:raw": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 8,
+            "coverage_given_correct_winner": 0.75,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 9,
+              "W": 5,
+              "L": 4,
+              "accuracy": 0.5555555555555556,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 0,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 2,
+              "W": 1,
+              "L": 1,
+              "accuracy": 0.5,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 1,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "historical:winner_aligned": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 8,
+            "coverage_given_correct_winner": 0.75,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 9,
+              "W": 5,
+              "L": 4,
+              "accuracy": 0.5555555555555556,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 0,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 2,
+              "W": 1,
+              "L": 1,
+              "accuracy": 0.5,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 1,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "historical:winner_and_timing_aligned": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 8,
+            "coverage_given_correct_winner": 0.75,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 8,
+              "W": 4,
+              "L": 4,
+              "accuracy": 0.5,
+              "winner_hits": 5,
+              "coverage_given_correct_winner": 0.8,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 2,
+              "W": 1,
+              "L": 1,
+              "accuracy": 0.5,
+              "winner_hits": 2,
+              "coverage_given_correct_winner": 0.5,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 2,
+              "W": 1,
+              "L": 1,
+              "accuracy": 0.5,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 1,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "unified:raw": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 8,
+            "coverage_given_correct_winner": 0.75,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 11,
+              "W": 6,
+              "L": 5,
+              "accuracy": 0.5454545454545454,
+              "winner_hits": 7,
+              "coverage_given_correct_winner": 0.8571428571428571,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 0,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 0,
+              "W": 0,
+              "L": 0,
+              "accuracy": null,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "unified:winner_aligned": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 8,
+            "coverage_given_correct_winner": 0.75,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 11,
+              "W": 6,
+              "L": 5,
+              "accuracy": 0.5454545454545454,
+              "winner_hits": 7,
+              "coverage_given_correct_winner": 0.8571428571428571,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 0,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 0,
+              "W": 0,
+              "L": 0,
+              "accuracy": null,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "unified:winner_and_timing_aligned": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 8,
+            "coverage_given_correct_winner": 0.75,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 11,
+              "W": 6,
+              "L": 5,
+              "accuracy": 0.5454545454545454,
+              "winner_hits": 7,
+              "coverage_given_correct_winner": 0.8571428571428571,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 0,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 0,
+              "W": 0,
+              "L": 0,
+              "accuracy": null,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        }
+      }
+    },
+    "style": {
+      "models": {
+        "linear_joint": {
+          "six_log_loss": 1.5292898786578875,
+          "six_brier": 0.7476538714776763,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.5833333333333334,
+          "method_class_correct": 0.5,
+          "winner_brier": 0.2476366892764977,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 7,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 6,
+              "class_hits": 3,
+              "exact_hits": 2
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 1,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 5,
+              "class_hits": 3,
+              "exact_hits": 2
+            }
+          }
+        },
+        "strike_style_joint": {
+          "six_log_loss": 1.516134862406675,
+          "six_brier": 0.7445383027883166,
+          "exact": 0.3333333333333333,
+          "winner_correct": 0.5833333333333334,
+          "method_class_correct": 0.5,
+          "winner_brier": 0.26156618175018637,
+          "fights": 12,
+          "exact_hits": 4,
+          "winner_hits": 7,
+          "methods": {
+            "KO_TKO": {
+              "actual": 4,
+              "predicted": 6,
+              "class_hits": 3,
+              "exact_hits": 2
+            },
+            "SUB": {
+              "actual": 2,
+              "predicted": 1,
+              "class_hits": 0,
+              "exact_hits": 0
+            },
+            "DEC": {
+              "actual": 6,
+              "predicted": 5,
+              "class_hits": 3,
+              "exact_hits": 2
+            }
+          }
+        }
+      },
+      "double_chance_accuracy": {
+        "linear_joint": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 7,
+            "coverage_given_correct_winner": 0.8571428571428571,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 9,
+              "W": 5,
+              "L": 4,
+              "accuracy": 0.5555555555555556,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 2,
+              "W": 1,
+              "L": 1,
+              "accuracy": 0.5,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 1,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        },
+        "strike_style_joint": {
+          "overall": {
+            "fights": 12,
+            "W": 6,
+            "L": 6,
+            "accuracy": 0.5,
+            "winner_hits": 7,
+            "coverage_given_correct_winner": 0.8571428571428571,
+            "priced_fights": 0,
+            "priced_W": 0,
+            "priced_L": 0,
+            "risk_units": 0,
+            "net_units": null,
+            "roi": null
+          },
+          "by_method": {
+            "KO_OR_DEC": {
+              "fights": 9,
+              "W": 5,
+              "L": 4,
+              "accuracy": 0.5555555555555556,
+              "winner_hits": 6,
+              "coverage_given_correct_winner": 0.8333333333333334,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "KO_OR_SUB": {
+              "fights": 1,
+              "W": 0,
+              "L": 1,
+              "accuracy": 0,
+              "winner_hits": 0,
+              "coverage_given_correct_winner": null,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            },
+            "SUB_OR_DEC": {
+              "fights": 2,
+              "W": 1,
+              "L": 1,
+              "accuracy": 0.5,
+              "winner_hits": 1,
+              "coverage_given_correct_winner": 1,
+              "priced_fights": 0,
+              "priced_W": 0,
+              "priced_L": 0,
+              "risk_units": 0,
+              "net_units": null,
+              "roi": null
+            }
+          }
+        }
+      }
+    },
+    "timing": {
+      "linear_joint": {
+        "n": 12,
+        "joint_logloss": 2.01200829589095,
+        "joint_hit": 0.25,
+        "round_logloss": 1.1580486206987046,
+        "round_hit": 0.6666666666666666
+      },
+      "strike_style_joint": {
+        "n": 12,
+        "joint_logloss": 1.9988532796397374,
+        "joint_hit": 0.16666666666666666,
+        "round_logloss": 1.1403059571921816,
+        "round_hit": 0.6666666666666666
+      }
+    },
+    "raw_edge": {
+      "schema": "WSHLX_UFC335_FROZEN_POSITIVE_EDGE_DIAGNOSTIC_V1",
+      "official_approved_wagers": 0,
+      "official_units": 0,
+      "positive_raw": {
+        "n": 97,
+        "w": 24,
+        "l": 65,
+        "unresolved": 8,
+        "units": -27.275659214512437,
+        "roi": -0.3064680810619375
+      },
+      "by_family": {
+        "double_chance": {
+          "n": 26,
+          "w": 7,
+          "l": 17,
+          "unresolved": 2,
+          "units": -3.0304347826086953,
+          "roi": -0.12626811594202897
+        },
+        "method": {
+          "n": 31,
+          "w": 3,
+          "l": 27,
+          "unresolved": 1,
+          "units": -17.3,
+          "roi": -0.5766666666666667
+        },
+        "moneyline": {
+          "n": 11,
+          "w": 5,
+          "l": 5,
+          "unresolved": 1,
+          "units": 1.4844444444444445,
+          "roi": 0.14844444444444443
+        },
+        "timing": {
+          "n": 29,
+          "w": 9,
+          "l": 16,
+          "unresolved": 4,
+          "units": -8.429668876348194,
+          "roi": -0.33718675505392776
+        }
+      },
+      "limits": "Correlated research quotes; no official wagers. NC unresolved. No betting authorization."
+    }
+  },
+  "coherence_mixed_version_family_diagnostic": {
+    "reference": {
+      "raw": {
+        "n": 37,
+        "winner_hits": 23,
+        "exact_hits": 7,
+        "logloss": 1.6204446798069363,
+        "brier": 0.7879414389755439
+      },
+      "winner_aligned": {
+        "n": 37,
+        "winner_hits": 23,
+        "exact_hits": 7,
+        "logloss": 1.6204446798069363,
+        "brier": 0.7879414389755439
+      },
+      "winner_and_timing_aligned": {
+        "n": 37,
+        "winner_hits": 23,
+        "exact_hits": 12,
+        "logloss": 1.5133054291070986,
+        "brier": 0.7412742558422362
+      }
+    },
+    "historical": {
+      "raw": {
+        "n": 37,
+        "winner_hits": 29,
+        "exact_hits": 13,
+        "logloss": 1.5293241896854577,
+        "brier": 0.7481702210215847
+      },
+      "winner_aligned": {
+        "n": 37,
+        "winner_hits": 29,
+        "exact_hits": 13,
+        "logloss": 1.5079359840746498,
+        "brier": 0.7398413927858697
+      },
+      "winner_and_timing_aligned": {
+        "n": 37,
+        "winner_hits": 29,
+        "exact_hits": 15,
+        "logloss": 1.4938351327157902,
+        "brier": 0.7230975624181631
+      }
+    },
+    "unified": {
+      "raw": {
+        "n": 37,
+        "winner_hits": 30,
+        "exact_hits": 13,
+        "logloss": 1.5297771566307794,
+        "brier": 0.7473020196368458
+      },
+      "winner_aligned": {
+        "n": 37,
+        "winner_hits": 30,
+        "exact_hits": 13,
+        "logloss": 1.5110824956101707,
+        "brier": 0.7403084697741674
+      },
+      "winner_and_timing_aligned": {
+        "n": 37,
+        "winner_hits": 30,
+        "exact_hits": 19,
+        "logloss": 1.447002674207478,
+        "brier": 0.7112925506386569
+      }
+    }
+  },
+  "official_units_this_event": 0,
+  "limitations": [
+    "Append-only overlay supersedes pending UFC335 event marker, not prior data. Do not sum baseline and overlay. Matched operational DC totals for UFC335 not extended from research sidecars: different probabilities. Mixed family coherence counts are descriptive, not fixed-version validation; scorer definitions and versions may differ. No canonical statistics approval. Research exact units use 1u risk at screenshot prices, not verified actual bets. No model promotion."
+  ]
+}

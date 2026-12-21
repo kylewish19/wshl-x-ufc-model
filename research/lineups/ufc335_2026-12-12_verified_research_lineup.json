@@ -1,0 +1,222 @@
+{
+  "schema": "WSHLX_VERIFIED_REFRESHED_LINEUP_V1",
+  "event": "UFC 335: Oliveira vs Lopes",
+  "event_date": "2026-12-12",
+  "first_fight_utc": "2026-12-12T22:00:00Z",
+  "lineup_source_url": "https://www.ufc.com/event/ufc-335",
+  "lineup_verified_by_caller": true,
+  "identity_verification_complete": true,
+  "verified_at_utc": "2026-12-10T00:30:16Z",
+  "UFC_history_current_through_last_completed_event_verified": true,
+  "last_completed_event_date": "2026-12-05",
+  "fights": [
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Flyweight Bout",
+      "a": {
+        "name": "Roque Conceição",
+        "regional_id": 129770,
+        "ufcstats_profile_id": "b4ebc1539a08054b",
+        "identity_source_url": "https://ufcstats.com/fighter-details/b4ebc1539a08054b"
+      },
+      "b": {
+        "name": "Nilson Rojas",
+        "regional_id": 121949,
+        "ufcstats_profile_id": "bf60dd3256801649",
+        "identity_source_url": "https://ufcstats.com/fighter-details/bf60dd3256801649"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Women's Strawweight Bout",
+      "a": {
+        "name": "Angela Hill",
+        "regional_id": 84191,
+        "ufcstats_profile_id": "f0feeb2192937424",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f0feeb2192937424"
+      },
+      "b": {
+        "name": "Shanelle Dyer",
+        "regional_id": 155932,
+        "ufcstats_profile_id": "cfbb3edab781dfd2",
+        "identity_source_url": "https://ufcstats.com/fighter-details/cfbb3edab781dfd2"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Featherweight Bout",
+      "a": {
+        "name": "Malcolm Wellmaker",
+        "regional_id": 150363,
+        "ufcstats_profile_id": "2e45d08b3f2f02c8",
+        "identity_source_url": "https://ufcstats.com/fighter-details/2e45d08b3f2f02c8"
+      },
+      "b": {
+        "name": "John Yannis",
+        "regional_id": 139971,
+        "ufcstats_profile_id": "450bcab0968562c4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/450bcab0968562c4"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Women's Bantamweight Bout",
+      "a": {
+        "name": "Jacqueline Cavalcanti",
+        "regional_id": 121207,
+        "ufcstats_profile_id": "e3964ece586e0635",
+        "identity_source_url": "https://ufcstats.com/fighter-details/e3964ece586e0635"
+      },
+      "b": {
+        "name": "Michelle Montague",
+        "regional_id": 147971,
+        "ufcstats_profile_id": "ca80d72da81d7224",
+        "identity_source_url": "https://ufcstats.com/fighter-details/ca80d72da81d7224"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Bantamweight Bout",
+      "a": {
+        "name": "Chris Gutierrez",
+        "regional_id": 76224,
+        "ufcstats_profile_id": "45f0cc9d18f35137",
+        "identity_source_url": "https://ufcstats.com/fighter-details/45f0cc9d18f35137"
+      },
+      "b": {
+        "name": "Cody Haddon",
+        "regional_id": 138292,
+        "ufcstats_profile_id": "8e6654e9f0461b8f",
+        "identity_source_url": "https://ufcstats.com/fighter-details/8e6654e9f0461b8f"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Lightweight Bout",
+      "a": {
+        "name": "Chase Hooper",
+        "regional_id": 115405,
+        "ufcstats_profile_id": "971246648e162f0d",
+        "identity_source_url": "https://ufcstats.com/fighter-details/971246648e162f0d"
+      },
+      "b": {
+        "name": "Chris Padilla",
+        "regional_id": 83238,
+        "ufcstats_profile_id": "06626b6287e1ae1e",
+        "identity_source_url": "https://ufcstats.com/fighter-details/06626b6287e1ae1e"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Bantamweight Bout",
+      "a": {
+        "name": "Kyler Phillips",
+        "regional_id": 100686,
+        "ufcstats_profile_id": "60425d07ef4b91a7",
+        "identity_source_url": "https://ufcstats.com/fighter-details/60425d07ef4b91a7"
+      },
+      "b": {
+        "name": "Ethyn Ewing",
+        "regional_id": 138627,
+        "ufcstats_profile_id": "d776b5814f2400b4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/d776b5814f2400b4"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Light Heavyweight Bout",
+      "a": {
+        "name": "Quentin Pasley",
+        "regional_id": 160966,
+        "ufcstats_profile_id": "15b1f83a90302adf",
+        "identity_source_url": "https://ufcstats.com/fighter-details/15b1f83a90302adf"
+      },
+      "b": {
+        "name": "Junior Tafa",
+        "regional_id": 150838,
+        "ufcstats_profile_id": "c15fa95b9a12fde4",
+        "identity_source_url": "https://ufcstats.com/fighter-details/c15fa95b9a12fde4"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Light Heavyweight Bout",
+      "a": {
+        "name": "Damian Pinas",
+        "regional_id": 151428,
+        "ufcstats_profile_id": "fdd22e895a70e4a8",
+        "identity_source_url": "https://ufcstats.com/fighter-details/fdd22e895a70e4a8"
+      },
+      "b": {
+        "name": "Chris Ewert",
+        "regional_id": 154635,
+        "ufcstats_profile_id": "54c2576b7f2f1f57",
+        "identity_source_url": "https://ufcstats.com/fighter-details/54c2576b7f2f1f57"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Catchweight Bout",
+      "a": {
+        "name": "King Green",
+        "regional_id": 33952,
+        "ufcstats_profile_id": "887961364be5ceb3",
+        "identity_source_url": "https://ufcstats.com/fighter-details/887961364be5ceb3"
+      },
+      "b": {
+        "name": "Jared Gordon",
+        "regional_id": 55075,
+        "ufcstats_profile_id": "7026eca45f65377b",
+        "identity_source_url": "https://ufcstats.com/fighter-details/7026eca45f65377b"
+      }
+    },
+    {
+      "scheduled_rounds": 3,
+      "weight_class": "Flyweight Bout",
+      "a": {
+        "name": "Brandon Moreno",
+        "regional_id": 56931,
+        "ufcstats_profile_id": "792be9a24df82ed6",
+        "identity_source_url": "https://ufcstats.com/fighter-details/792be9a24df82ed6"
+      },
+      "b": {
+        "name": "Charles Johnson",
+        "regional_id": 103174,
+        "ufcstats_profile_id": "814e5233e2acf2ee",
+        "identity_source_url": "https://ufcstats.com/fighter-details/814e5233e2acf2ee"
+      }
+    },
+    {
+      "scheduled_rounds": 5,
+      "weight_class": "Heavyweight Bout",
+      "a": {
+        "name": "Alex Pereira",
+        "regional_id": 97511,
+        "ufcstats_profile_id": "e5549c82bfb5582d",
+        "identity_source_url": "https://www.sherdog.com/fighter/Alex-Pereira-224511"
+      },
+      "b": {
+        "name": "Sergei Pavlovich",
+        "regional_id": 90303,
+        "ufcstats_profile_id": "f14cf73e51b29254",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f14cf73e51b29254"
+      }
+    },
+    {
+      "scheduled_rounds": 5,
+      "weight_class": "Lightweight Bout",
+      "a": {
+        "name": "Charles Oliveira",
+        "regional_id": 34805,
+        "ufcstats_profile_id": "07225ba28ae309b6",
+        "identity_source_url": "https://www.sherdog.com/fighter/Charles-Oliveira-30300"
+      },
+      "b": {
+        "name": "Diego Lopes",
+        "regional_id": 68463,
+        "ufcstats_profile_id": "f166e93d04a8c274",
+        "identity_source_url": "https://ufcstats.com/fighter-details/f166e93d04a8c274"
+      }
+    }
+  ]
+}

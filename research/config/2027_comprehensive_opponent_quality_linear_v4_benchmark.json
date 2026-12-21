@@ -1,0 +1,20 @@
+{
+  "schema": "WSHLX_COMPREHENSIVE_OPPONENT_QUALITY_LINEAR_V4_BENCHMARK",
+  "registered_date": "2026-12-15",
+  "source_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_OPPONENT_QUALITY_MATRIX_V4_VERIFIED.json",
+  "v1_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_LINEAR_V1_VERIFIED_DECISION.json",
+  "v3_receipt": "reports/model_health/2026-12-15_COMPREHENSIVE_STRIKING_LINEAR_V3_VERIFIED_DECISION.json",
+  "primary": "v4_quality vs frozen V1 combined_both. Test opponent strength as additional inputs in combined model, not standalone Elo picks.",
+  "arms": {
+    "v1": "Frozen 158-input comprehensive V1",
+    "v3_all": "Frozen 426-input V3 all-feature comparator",
+    "v4_quality": "V1 + 45 opponent quality features = 203",
+    "v4_striking_quality": "V1 + 136 striking inputs + 45 quality inputs = 339",
+    "v4_all": "All 471 nonduplicated library inputs"
+  },
+  "evaluation": "Same 2570 matched fights, annual rolling origin 2022–2026; fit before each evaluation year. Fixed logistic C=.2, train-only median imputation/scaling and missing indicators, symmetric winner probability, conditional method fit to training winners, six coherent direct probabilities. No simulation or test tuning. Four previously identified redundant exposure fields excluded; all feature library columns preserved.",
+  "criteria": "Eight registered screening checks for primary arm vs V1; report all arms including paired full V4 vs full V3, event-cluster confidence intervals, method recall, proper scores, year and schedule strata, top 2/3/5. No production promotion.",
+  "limitations": "Historical cohort previously examined. UFC-only Elo is not complete regional ability; 1500 initial rating, K=24 and strong-opposition threshold fixed by research design, not optimized. No claim of native-model superiority or independent future performance.",
+  "production_changes": false,
+  "prospective_credit": 0
+}

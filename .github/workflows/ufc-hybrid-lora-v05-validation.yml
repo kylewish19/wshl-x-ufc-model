@@ -1,0 +1,158 @@
+name: UFC hybrid LoRA v0.5 held-out screen
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-hybrid-lora-v05-validation.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ufc-hybrid-lora-v05-validation
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 22a952587b8de6185fb5d23678f3fcae3fab00c1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_hybrid_ai_v01.py tests/test_hybrid_shard_recovery.py tests/test_hybrid_ai_v02.py tests/test_hybrid_ai_v02_benchmark.py tests/test_hybrid_ai_v03.py tests/test_hybrid_ai_v03_benchmark.py tests/test_hybrid_ai_lora_v04_validation.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-supervised-method-validation
+          run-id: '47490800998'
+          github-token: ${{ github.token }}
+          path: /tmp/validation-corpus
+      - run: python tools/validate_hybrid_ai_lora_v05.py prepare --inputs /tmp/validation-corpus --output /tmp/lora-screen
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lora-v05-screen-inputs
+          path: |
+            /tmp/lora-screen/inputs.json
+            /tmp/lora-screen/manifest.json
+          if-no-files-found: error
+          overwrite: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lora-v05-screen-labels
+          path: /tmp/lora-screen/labels.json
+          if-no-files-found: error
+          overwrite: false
+  infer:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      HF_HUB_DISABLE_TELEMETRY: '1'
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 22a952587b8de6185fb5d23678f3fcae3fab00c1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: lora-v05-screen-inputs
+          path: /tmp/lora-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-lora-v04-trained
+          run-id: '47519974174'
+          github-token: ${{ github.token }}
+          path: /tmp/v04
+      - uses: actions/download-artifact@v4
+        with:
+          name: hybrid-ai-lora-v05-trained
+          run-id: '47527750683'
+          github-token: ${{ github.token }}
+          path: /tmp/v05
+      - run: |
+          test ! -e /tmp/lora-inputs/labels.json
+          pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers==4.53.3 accelerate==1.8.1 peft==0.15.2
+          python tools/validate_hybrid_ai_lora_v05.py infer --index "$SHARD" --inputs /tmp/lora-inputs --v04 /tmp/v04 --v05 /tmp/v05 --output "/tmp/shard/shard-$SHARD.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lora-v05-screen-shard-${{ matrix.shard }}
+          path: /tmp/shard/shard-${{ matrix.shard }}.json
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+  merge:
+    needs: infer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 22a952587b8de6185fb5d23678f3fcae3fab00c1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: lora-v05-screen-inputs
+          path: /tmp/lora-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: lora-v05-screen-shard-*
+          merge-multiple: true
+          path: /tmp/shards
+      - run: python tools/validate_hybrid_ai_lora_v05.py merge --inputs /tmp/lora-inputs --shards /tmp/shards --output /tmp/lora-predictions/predictions.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lora-v05-screen-predictions
+          path: /tmp/lora-predictions/predictions.json
+          if-no-files-found: error
+          overwrite: false
+  grade:
+    needs: merge
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 22a952587b8de6185fb5d23678f3fcae3fab00c1
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - uses: actions/download-artifact@v4
+        with:
+          name: lora-v05-screen-inputs
+          path: /tmp/lora-inputs
+      - uses: actions/download-artifact@v4
+        with:
+          name: lora-v05-screen-labels
+          path: /tmp/lora-labels
+      - uses: actions/download-artifact@v4
+        with:
+          name: lora-v05-screen-predictions
+          path: /tmp/lora-predictions
+      - run: python tools/validate_hybrid_ai_lora_v05.py grade --inputs /tmp/lora-inputs --predictions /tmp/lora-predictions/predictions.json --labels /tmp/lora-labels/labels.json --output /tmp/lora-grade/report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lora-v05-screen-grade
+          path: /tmp/lora-grade/report.json
+          if-no-files-found: error
+          overwrite: false

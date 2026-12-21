@@ -1,0 +1,300 @@
+{
+  "schema": "WSHLX_UFC335_OPERATIONAL_DC_VERIFIED_APPEND_V1",
+  "date": "2026-12-15",
+  "run_id": 49653065876,
+  "job_id": 152930857099,
+  "artifact": {
+    "id": 16934160209,
+    "digest": "sha256:78eeab6cf69f4d08363d066bd9b56c4aea7a11c225fcaeeef55297e1f3fb0b6d"
+  },
+  "source": "Original frozen Stage A, exact screenshot prices, same November 30 selector; no official wagers.",
+  "event": {
+    "reference": {
+      "overall": {
+        "fights": 12,
+        "W": 5,
+        "L": 7,
+        "accuracy": 0.4166666666666667,
+        "winner_hits": 7,
+        "coverage_given_correct_winner": 0.7142857142857143,
+        "priced_fights": 12,
+        "priced_W": 5,
+        "priced_L": 7,
+        "risk_units": 12,
+        "net_units": -2.6347231715652772,
+        "roi": -0.21956026429710643
+      },
+      "by_method": {
+        "KO_OR_DEC": {
+          "fights": 9,
+          "W": 4,
+          "L": 5,
+          "accuracy": 0.4444444444444444,
+          "winner_hits": 5,
+          "coverage_given_correct_winner": 0.8,
+          "priced_fights": 9,
+          "priced_W": 4,
+          "priced_L": 5,
+          "risk_units": 9,
+          "net_units": -0.8165413533834589,
+          "roi": -0.09072681704260654
+        },
+        "KO_OR_SUB": {
+          "fights": 3,
+          "W": 1,
+          "L": 2,
+          "accuracy": 0.3333333333333333,
+          "winner_hits": 2,
+          "coverage_given_correct_winner": 0.5,
+          "priced_fights": 3,
+          "priced_W": 1,
+          "priced_L": 2,
+          "risk_units": 3,
+          "net_units": -1.8181818181818181,
+          "roi": -0.6060606060606061
+        },
+        "SUB_OR_DEC": {
+          "fights": 0,
+          "W": 0,
+          "L": 0,
+          "accuracy": null,
+          "winner_hits": 0,
+          "coverage_given_correct_winner": null,
+          "priced_fights": 0,
+          "priced_W": 0,
+          "priced_L": 0,
+          "risk_units": 0,
+          "net_units": null,
+          "roi": null
+        }
+      }
+    },
+    "historical": {
+      "overall": {
+        "fights": 12,
+        "W": 7,
+        "L": 5,
+        "accuracy": 0.5833333333333334,
+        "winner_hits": 8,
+        "coverage_given_correct_winner": 0.875,
+        "priced_fights": 12,
+        "priced_W": 7,
+        "priced_L": 5,
+        "risk_units": 12,
+        "net_units": 3.3056808688387633,
+        "roi": 0.2754734057365636
+      },
+      "by_method": {
+        "KO_OR_DEC": {
+          "fights": 10,
+          "W": 6,
+          "L": 4,
+          "accuracy": 0.6,
+          "winner_hits": 7,
+          "coverage_given_correct_winner": 0.8571428571428571,
+          "priced_fights": 10,
+          "priced_W": 6,
+          "priced_L": 4,
+          "risk_units": 10,
+          "net_units": 3.2056808688387632,
+          "roi": 0.32056808688387634
+        },
+        "KO_OR_SUB": {
+          "fights": 1,
+          "W": 0,
+          "L": 1,
+          "accuracy": 0,
+          "winner_hits": 0,
+          "coverage_given_correct_winner": null,
+          "priced_fights": 1,
+          "priced_W": 0,
+          "priced_L": 1,
+          "risk_units": 1,
+          "net_units": -1,
+          "roi": -1
+        },
+        "SUB_OR_DEC": {
+          "fights": 1,
+          "W": 1,
+          "L": 0,
+          "accuracy": 1,
+          "winner_hits": 1,
+          "coverage_given_correct_winner": 1,
+          "priced_fights": 1,
+          "priced_W": 1,
+          "priced_L": 0,
+          "risk_units": 1,
+          "net_units": 1.1,
+          "roi": 1.1
+        }
+      }
+    },
+    "unified": {
+      "overall": {
+        "fights": 12,
+        "W": 5,
+        "L": 7,
+        "accuracy": 0.4166666666666667,
+        "winner_hits": 7,
+        "coverage_given_correct_winner": 0.7142857142857143,
+        "priced_fights": 12,
+        "priced_W": 5,
+        "priced_L": 7,
+        "risk_units": 12,
+        "net_units": -2.5943191311612366,
+        "roi": -0.21619326093010305
+      },
+      "by_method": {
+        "KO_OR_DEC": {
+          "fights": 10,
+          "W": 5,
+          "L": 5,
+          "accuracy": 0.5,
+          "winner_hits": 6,
+          "coverage_given_correct_winner": 0.8333333333333334,
+          "priced_fights": 10,
+          "priced_W": 5,
+          "priced_L": 5,
+          "risk_units": 10,
+          "net_units": -0.5943191311612366,
+          "roi": -0.059431913116123655
+        },
+        "KO_OR_SUB": {
+          "fights": 2,
+          "W": 0,
+          "L": 2,
+          "accuracy": 0,
+          "winner_hits": 1,
+          "coverage_given_correct_winner": 0,
+          "priced_fights": 2,
+          "priced_W": 0,
+          "priced_L": 2,
+          "risk_units": 2,
+          "net_units": -2,
+          "roi": -1
+        },
+        "SUB_OR_DEC": {
+          "fights": 0,
+          "W": 0,
+          "L": 0,
+          "accuracy": null,
+          "winner_hits": 0,
+          "coverage_given_correct_winner": null,
+          "priced_fights": 0,
+          "priced_W": 0,
+          "priced_L": 0,
+          "risk_units": 0,
+          "net_units": null,
+          "roi": null
+        }
+      }
+    }
+  },
+  "matched_operational_five_events": {
+    "reference": {
+      "n": 64,
+      "w": 38,
+      "l": 26,
+      "priced": 37,
+      "priced_w": 21,
+      "units": 3.81743243163397,
+      "priced_l": 16,
+      "roi": 0.10317384950362081
+    },
+    "historical": {
+      "n": 64,
+      "w": 42,
+      "l": 22,
+      "priced": 37,
+      "priced_w": 22,
+      "units": 10.08984839164726,
+      "priced_l": 15,
+      "roi": 0.27269860517965566
+    },
+    "unified": {
+      "n": 64,
+      "w": 40,
+      "l": 24,
+      "priced": 37,
+      "priced_w": 21,
+      "units": 3.820723967684127,
+      "priced_l": 16,
+      "roi": 0.10326280993740884
+    }
+  },
+  "riyadh_original_separate": {
+    "Reference": {
+      "n": 13,
+      "winner": 9,
+      "exact": 4,
+      "method_only": 4,
+      "double_chance": 9,
+      "ml_units": 4.687118550004107,
+      "method_units": 5.6,
+      "dc_units": 6.869230769230771
+    },
+    "Historical": {
+      "n": 13,
+      "winner": 12,
+      "exact": 3,
+      "method_only": 3,
+      "double_chance": 11,
+      "ml_units": 9.889220047880254,
+      "method_units": 1.6999999999999997,
+      "dc_units": 11.717184265010353
+    },
+    "Unified": {
+      "n": 13,
+      "winner": 11,
+      "exact": 5,
+      "method_only": 5,
+      "double_chance": 11,
+      "ml_units": 8.095569254229458,
+      "method_units": 11.2,
+      "dc_units": 12.08385093167702
+    },
+    "Refreshed Reference": {
+      "n": 13,
+      "winner": 6,
+      "exact": 1,
+      "method_only": 3
+    },
+    "Refreshed Historical": {
+      "n": 13,
+      "winner": 11,
+      "exact": 4,
+      "method_only": 4
+    },
+    "Refreshed Unified": {
+      "n": 13,
+      "winner": 11,
+      "exact": 6,
+      "method_only": 6
+    },
+    "Legacy": {
+      "n": 13,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 4
+    },
+    "Strict": {
+      "n": 13,
+      "winner": 10,
+      "exact": 3,
+      "method_only": 4
+    },
+    "Round86": {
+      "n": 13,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    },
+    "Regional V5": {
+      "n": 13,
+      "winner": 10,
+      "exact": 5,
+      "method_only": 6
+    }
+  },
+  "limits": "Only archived priced subset; no price imputation, screenshot capture timestamps unverified. Append overlay, do not double-count. No model changes."
+}

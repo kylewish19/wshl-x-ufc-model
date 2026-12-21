@@ -1,0 +1,79 @@
+{
+  "schema": "WSHLX_OPPONENT_CONTEXT_RECHECK_V1",
+  "event_date": "2026-12-05",
+  "observed_date": "2026-11-30",
+  "research_only": true,
+  "odds_used": false,
+  "actual_forecasts": 0,
+  "visual_tape_reviewed": false,
+  "training_changed": false,
+  "observations": [
+    {
+      "fighter": "Yaroslav Amosov",
+      "opponent": "Neil Magny",
+      "date": "2025-12-13",
+      "result": "SUB",
+      "round": 1,
+      "td_landed": 1,
+      "td_attempted": 2,
+      "control_seconds": 116,
+      "opponent_td_attempted": 0,
+      "source": "https://fightingdata.com/fighters/yaroslav-amosov/",
+      "source_type": "UFCStats-derived secondary",
+      "note": "No observed defensive wrestling attempts; do not interpret zero attempts as perfect defense."
+    },
+    {
+      "fighter": "Yaroslav Amosov",
+      "opponent": "Joel Alvarez",
+      "date": "2026-05-09",
+      "result": "SUB",
+      "round": 2,
+      "td_landed": 6,
+      "td_attempted": 11,
+      "control_seconds": 232,
+      "opponent_td_attempted": 0,
+      "source": "https://fightingdata.com/fighters/yaroslav-amosov/",
+      "source_type": "UFCStats-derived secondary"
+    },
+    {
+      "fighter": "Ian Machado Garry",
+      "opponent": "Islam Makhachev",
+      "date": "2026-08-15",
+      "result": "L_DEC",
+      "scheduled_rounds": 5,
+      "own_sig_landed": 29,
+      "opponent_sig_landed": 22,
+      "own_control_seconds": 34,
+      "opponent_control_seconds": 750,
+      "opponent_td_landed": 7,
+      "opponent_td_attempted": 15,
+      "source": "https://fightingdata.com/events/ufc-330-makhachev-vs-machado-garry/",
+      "conflicting_source": {
+        "url": "https://www.sofascore.com/news/ufc-330-islam-makhachev-defeats-ian-machado-garry",
+        "opponent_td_landed": 6,
+        "opponent_td_attempted": 14
+      },
+      "status": "NUMERICAL_CONFLICT_RECONCILE_PINNED_ARCHIVE_BEFORE_MODEL_USE"
+    },
+    {
+      "fighter": "Jafel Filho",
+      "opponent": "Cody Durden",
+      "date": "2026-04-25",
+      "result": "L_DEC",
+      "own_td_landed": 2,
+      "own_td_attempted": 3,
+      "opponent_td_landed": 5,
+      "opponent_td_attempted": 5,
+      "own_sig_landed": 23,
+      "opponent_sig_landed": 34,
+      "opponent_control_seconds": 314,
+      "sources": [
+        "https://themmapredictor.com/fights/cody-durden-vs-jafel-filho-ufc-fight-night-sterling-vs-zalal",
+        "https://cagenightly.com/fights/jafel-filho-vs-cody-durden-ufc-2026-04-25"
+      ],
+      "source_type": "UFCStats-derived secondary",
+      "note": "Both fighters landed takedowns; do not equate takedown success with winning the fight or submission conversion."
+    }
+  ],
+  "interpretation": "Historical opponent-specific context, not new inputs or model overrides. Distinguish takedown access, control and submission conversion. No independently observed escapes or visual tape. Reconcile against frozen archive before quantitative use."
+}

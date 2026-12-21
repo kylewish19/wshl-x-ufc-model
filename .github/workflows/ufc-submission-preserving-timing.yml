@@ -1,0 +1,27 @@
+name: UFC submission-preserving timing ablation
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-submission-preserving-timing.yml"]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: b928cfd0ebf04373fa27c066547cf75c76e5bcf3
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: python tools/benchmark_submission_preserving_timing.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: submission-preserving-timing-ablation
+          path: submission_preserving_timing_ablation.json
+          if-no-files-found: error
+          overwrite: false

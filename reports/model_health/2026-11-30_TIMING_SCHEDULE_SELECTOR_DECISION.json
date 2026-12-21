@@ -1,0 +1,135 @@
+{
+  "schema": "WSHLX_TIMING_SCHEDULE_SELECTOR_DECISION_V1",
+  "date": "2026-11-30",
+  "code_commit": "f3c5529081c3c9ab68864682333b68031ca202d7",
+  "source_run": 46537849749,
+  "source_artifact": 15435695678,
+  "source_zip_sha256": "8e6b45ec8b72b03c52eb63d7c626a8bf214c232ecaf6f877fcdf200ec30a5688",
+  "source_zip_verified": true,
+  "execution": "Local Python evaluation on downloaded and verified archive; repository code mirrors executed local algorithm, no new CI claim.",
+  "test_fights": 952,
+  "test_markets": 4938,
+  "selection_policy": {
+    "min_prior_schedule_bouts": 30,
+    "shrinkage_pseudo_bouts": 50,
+    "loss": "mean market log loss per fight",
+    "ties": "unified first",
+    "prior_years_only": true
+  },
+  "selected": [
+    {
+      "year": 2025,
+      "prior_3R": 449,
+      "prior_5R": 55,
+      "global": "unified",
+      "three": "unified",
+      "five": "round_pace140"
+    },
+    {
+      "year": 2026,
+      "prior_3R": 909,
+      "prior_5R": 104,
+      "global": "unified",
+      "three": "unified",
+      "five": "round_pace140"
+    }
+  ],
+  "aggregate": {
+    "unified": {
+      "hits": 3084,
+      "n": 4938,
+      "ll": 0.66315
+    },
+    "current_style": {
+      "hits": 3069,
+      "n": 4938,
+      "ll": 0.65876
+    },
+    "historical": {
+      "hits": 3095,
+      "n": 4938,
+      "ll": 0.71057
+    },
+    "baseline76": {
+      "hits": 3071,
+      "n": 4938,
+      "ll": 0.64611
+    },
+    "round_pace140": {
+      "hits": 3074,
+      "n": 4938,
+      "ll": 0.64829
+    },
+    "round_finish190": {
+      "hits": 3107,
+      "n": 4938,
+      "ll": 0.64311
+    },
+    "schedule_selector": {
+      "hits": 3096,
+      "n": 4938,
+      "ll": 0.66031
+    }
+  },
+  "yearly": {
+    "2025": {
+      "n": 2643,
+      "unified": 1737,
+      "schedule": 1744
+    },
+    "2026": {
+      "n": 2295,
+      "unified": 1347,
+      "schedule": 1352
+    }
+  },
+  "five_round": {
+    "unique_fights": 89,
+    "n": 623,
+    "unified": 421,
+    "pace140": 433,
+    "finish190": 428,
+    "historical": 425,
+    "baseline76": 421,
+    "current_style": 418
+  },
+  "bootstrap": {
+    "reps": 10000,
+    "seed": 113026,
+    "unit": "date,event",
+    "all": {
+      "events": 78,
+      "accuracy_delta": 0.002430133657351154,
+      "ci95": [
+        -0.0033105902713546353,
+        0.0081140639738255
+      ],
+      "logloss_delta": -0.002839308257572712,
+      "ll_ci95": [
+        -0.007443760164409579,
+        0.0018602999783512424
+      ]
+    },
+    "five_round": {
+      "events": 76,
+      "accuracy_delta": 0.019261637239165328,
+      "ci95": [
+        -0.025514503554230676,
+        0.06403940886699508
+      ],
+      "logloss_delta": -0.022504822112189488,
+      "ll_ci95": [
+        -0.05865990752961239,
+        0.015152432362138923
+      ]
+    }
+  },
+  "decision": "NO_PROMOTION_RETAIN_TIMING140_FIVE_ROUND_RESEARCH_HYPOTHESIS",
+  "limitations": [
+    "Reused retrospective data and schedule hypothesis selected after previous exploratory results.",
+    "Only 89 five-round evaluation fights; both accuracy and log-loss intervals include zero.",
+    "No independently published new timing forecasts, no betting authorization or prospective count.",
+    "No further schedule selector hyperparameter tuning on same cohort."
+  ],
+  "next": "Prepare an independently versioned timing challenger prospective runner, evaluate exact finish-round categorical accuracy and coherent round probabilities before registration; preserve existing Stage A and December 5 research registration."
+}

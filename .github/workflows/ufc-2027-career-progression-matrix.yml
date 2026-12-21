@@ -1,0 +1,46 @@
+name: UFC 2027 comprehensive career progression matrix
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-career-progression-matrix.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fd46473d93bd8820a5f2263c989a8f92f41e1f63
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable dataset and V4 matrix
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          get matrix 16947946528 312db1a31df90ec652a6f52641eb7f65091eae356e43776ba1606385c8b37a3e
+      - run: python tools/extend_offseason_career_progression_matrix.py --dataset /tmp/dataset --matrix /tmp/matrix --output /tmp/career-matrix
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-career-progression-matrix
+          path: /tmp/career-matrix/
+          if-no-files-found: error
+          retention-days: 90

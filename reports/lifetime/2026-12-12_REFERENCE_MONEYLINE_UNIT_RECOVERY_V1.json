@@ -1,0 +1,1020 @@
+{
+  "schema": "WSHLX_LIFETIME_REFERENCE_MONEYLINE_RECOVERY_V1",
+  "source_commit": "61e77317cdc4e6df998e22ea09621db85335f9f3",
+  "target": {
+    "n": 190,
+    "w": 120,
+    "l": 70
+  },
+  "policy": "Flat hypothetical 1u risk, match original coded winner not alternate side; exact archived prices only, no imputation. Unspecified sportsbook separate; Riyadh retrospective diagnostic separately identified.",
+  "fanduel": {
+    "n": 62,
+    "w": 41,
+    "l": 21,
+    "units": 4.283721010481297
+  },
+  "fanduel_excluding_riyadh": {
+    "n": 49,
+    "w": 32,
+    "l": 17,
+    "units": -0.4033975395228103
+  },
+  "unspecified_book": {
+    "n": 21,
+    "w": 16,
+    "l": 5,
+    "units": 12.11960758162085
+  },
+  "all_recovered_diagnostic": {
+    "n": 83,
+    "w": 57,
+    "l": 26,
+    "units": 16.40332859210215
+  },
+  "by_event": {
+    "2026-09-19": {
+      "n": 7,
+      "w": 4,
+      "l": 3,
+      "units": 0.1770117601696546
+    },
+    "2026-09-26": {
+      "n": 9,
+      "w": 9,
+      "l": 0,
+      "units": 8.463365052220425
+    },
+    "2026-10-03": {
+      "n": 13,
+      "w": 12,
+      "l": 1,
+      "units": 3.681636407470003
+    },
+    "2026-10-10": {
+      "n": 5,
+      "w": 3,
+      "l": 2,
+      "units": 3.479230769230769
+    },
+    "2026-10-17": {
+      "n": 10,
+      "w": 3,
+      "l": 7,
+      "units": -4.2634727143869595
+    },
+    "2026-11-07": {
+      "n": 14,
+      "w": 9,
+      "l": 5,
+      "units": -0.09043465562907249
+    },
+    "2026-11-14": {
+      "n": 12,
+      "w": 8,
+      "l": 4,
+      "units": 0.26887342302321837
+    },
+    "2026-12-05": {
+      "n": 13,
+      "w": 9,
+      "l": 4,
+      "units": 4.687118550004107
+    }
+  },
+  "missing_fanduel": {
+    "n": 128,
+    "w": 79,
+    "l": 49
+  },
+  "limitations": [
+    "Partial recovery only. Prices from archived prose and structured quotes, no independent timestamp verification. Sept19, Sept26, Oct10 archive sportsbook unspecified, excluded from FanDuel subtotal. Riyadh original diagnostic not prospectively verified. No actual bets claimed."
+  ],
+  "rows": [
+    {
+      "date": "2026-10-03",
+      "fight": "Court McGee vs Eric Nolan",
+      "pick": "Eric Nolan",
+      "winner": "Eric Nolan",
+      "hit": true,
+      "odds": -240,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.4166666666666667
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Marvin Vettori vs Ismail Naurdiev",
+      "pick": "Ismail Naurdiev",
+      "winner": "Ismail Naurdiev",
+      "hit": true,
+      "odds": -134,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.746268656716418
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Rafael dos Anjos vs Alexander Hernandez",
+      "pick": "Alexander Hernandez",
+      "winner": "Alexander Hernandez",
+      "hit": true,
+      "odds": -260,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.38461538461538464
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Jacobe Smith vs Bruce Whitehead",
+      "pick": "Jacobe Smith",
+      "winner": "Jacobe Smith",
+      "hit": true,
+      "odds": -950,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.10526315789473684
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Johnny Walker vs Mick Parkin",
+      "pick": "Johnny Walker",
+      "winner": "Johnny Walker",
+      "hit": true,
+      "odds": -118,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.847457627118644
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Anthony Wint vs Lucas Armand",
+      "pick": "Anthony Wint",
+      "winner": "Anthony Wint",
+      "hit": true,
+      "odds": -550,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.18181818181818182
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Marcus McGhee vs Anthony Romero",
+      "pick": "Marcus McGhee",
+      "winner": "Marcus McGhee",
+      "hit": true,
+      "odds": -560,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.17857142857142858
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Damian Pinas vs Andrey Pulyaev",
+      "pick": "Damian Pinas",
+      "winner": "Damian Pinas",
+      "hit": true,
+      "odds": -590,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.1694915254237288
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Imanol Rodriguez vs Alden Coria",
+      "pick": "Imanol Rodriguez",
+      "winner": "Imanol Rodriguez",
+      "hit": true,
+      "odds": -148,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.6756756756756757
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Ateba Gautier vs Roman Kopylov",
+      "pick": "Ateba Gautier",
+      "winner": "Roman Kopylov",
+      "hit": false,
+      "odds": -245,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Roberto Soldic vs Khaos Williams",
+      "pick": "Roberto Soldic",
+      "winner": "Roberto Soldic",
+      "hit": true,
+      "odds": -265,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.37735849056603776
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Natalia Silva vs Wang Cong",
+      "pick": "Natalia Silva",
+      "winner": "Natalia Silva",
+      "hit": true,
+      "odds": -215,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.46511627906976744
+    },
+    {
+      "date": "2026-10-03",
+      "fight": "Deiveson Figueiredo vs Payton Talbott",
+      "pick": "Payton Talbott",
+      "winner": "Payton Talbott",
+      "hit": true,
+      "odds": -750,
+      "source": "data/locks/ufc332_2026-10-03/stage_b_value_card.json",
+      "book": "FanDuel",
+      "units": 0.13333333333333333
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Cody Chovancek vs SuYoung You",
+      "pick": "Cody Chovancek",
+      "winner": "SuYoung You",
+      "hit": false,
+      "odds": -134,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Chad Anheliger vs Steven Koslow",
+      "pick": "Steven Koslow",
+      "winner": "Steven Koslow",
+      "hit": true,
+      "odds": -166,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": 0.6024096385542169
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Javad Mahjoub vs Joel Faglier",
+      "pick": "Javad Mahjoub",
+      "winner": "Joel Faglier",
+      "hit": false,
+      "odds": 112,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Julien Leblanc vs Nick Galanti",
+      "pick": "Julien Leblanc",
+      "winner": "Nick Galanti",
+      "hit": false,
+      "odds": 480,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Tanner Boser vs Jhonata Diniz",
+      "pick": "Tanner Boser",
+      "winner": "Tanner Boser",
+      "hit": true,
+      "odds": 184,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": 1.84
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Mandel Nallo vs Nate Landwehr",
+      "pick": "Nate Landwehr",
+      "winner": "Mandel Nallo",
+      "hit": false,
+      "odds": 235,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Louis Jourdain vs Timmy Cuamba",
+      "pick": "Louis Jourdain",
+      "winner": "Timmy Cuamba",
+      "hit": false,
+      "odds": -166,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Marc-Andre Barriault vs Kyle Daukaus",
+      "pick": "Kyle Daukaus",
+      "winner": "Marc-Andre Barriault",
+      "hit": false,
+      "odds": -200,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Kyle Nelson vs Cristian Perez",
+      "pick": "Cristian Perez",
+      "winner": "Cristian Perez",
+      "hit": true,
+      "odds": -340,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": 0.29411764705882354
+    },
+    {
+      "date": "2026-10-17",
+      "fight": "Erin Blanchfield vs Jasmine Jasudavicius",
+      "pick": "Erin Blanchfield",
+      "winner": "Jasmine Jasudavicius",
+      "hit": false,
+      "odds": -330,
+      "source": "data/locks/ufcedmonton_2026-10-17/stage_b_official_card.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Joshua Van vs Alexandre Pantoja",
+      "pick": "Joshua Van",
+      "winner": "Joshua Van",
+      "hit": true,
+      "odds": -140,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.7142857142857143
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Edmen Shahbazyan vs Brunno Ferreira",
+      "pick": "Edmen Shahbazyan",
+      "winner": "Edmen Shahbazyan",
+      "hit": true,
+      "odds": -190,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.5263157894736842
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Michael Aswell Jr. vs JooSang Yoo",
+      "pick": "Michael Aswell Jr.",
+      "winner": "Michael Aswell Jr.",
+      "hit": true,
+      "odds": 168,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 1.68
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Alonzo Menifield vs Iwo Baraniewski",
+      "pick": "Iwo Baraniewski",
+      "winner": "Alonzo Menifield",
+      "hit": false,
+      "odds": -225,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": -1
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Marlon Vera vs Charles Jourdain",
+      "pick": "Charles Jourdain",
+      "winner": "Marlon Vera",
+      "hit": false,
+      "odds": -210,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": -1
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Patricio Pitbull vs Dooho Choi",
+      "pick": "Dooho Choi",
+      "winner": "Patricio Pitbull",
+      "hit": false,
+      "odds": -290,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": -1
+    },
+    {
+      "date": "2026-09-19",
+      "fight": "Giga Chikadze vs Joanderson Brito",
+      "pick": "Joanderson Brito",
+      "winner": "Joanderson Brito",
+      "hit": true,
+      "odds": -390,
+      "source": "data/locks/ufc331_2026-09-19/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.2564102564102564
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Raul Rosas Jr. vs Raoni Barcelos",
+      "pick": "Raul Rosas Jr.",
+      "winner": "Raul Rosas Jr.",
+      "hit": true,
+      "odds": -156,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.6410256410256411
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Rodolfo Vieira vs Robert Bryczek",
+      "pick": "Rodolfo Vieira",
+      "winner": "Rodolfo Vieira",
+      "hit": true,
+      "odds": -158,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.6329113924050633
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Elves Brener vs Josiah Harrell",
+      "pick": "Elves Brener",
+      "winner": "Elves Brener",
+      "hit": true,
+      "odds": 106,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 1.06
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Brady Hiestand vs Rinya Nakamura",
+      "pick": "Brady Hiestand",
+      "winner": "Brady Hiestand",
+      "hit": true,
+      "odds": 300,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 3
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Vanessa Demopoulos vs Yazmin Jauregui",
+      "pick": "Yazmin Jauregui",
+      "winner": "Yazmin Jauregui",
+      "hit": true,
+      "odds": -1000,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.1
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Montel Jackson vs Ricky Simon",
+      "pick": "Montel Jackson",
+      "winner": "Montel Jackson",
+      "hit": true,
+      "odds": -220,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.45454545454545453
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Rodolfo Bellato vs Christian Edwards",
+      "pick": "Christian Edwards",
+      "winner": "Christian Edwards",
+      "hit": true,
+      "odds": 150,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 1.5
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Luis Hernandez vs Sedriques Dumas",
+      "pick": "Luis Hernandez",
+      "winner": "Luis Hernandez",
+      "hit": true,
+      "odds": -235,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.425531914893617
+    },
+    {
+      "date": "2026-09-26",
+      "fight": "Norma Dumont vs Ailin Perez",
+      "pick": "Ailin Perez",
+      "winner": "Ailin Perez",
+      "hit": true,
+      "odds": -154,
+      "source": "data/locks/ufcvegas121_2026-09-26/stage_b_value_card.json",
+      "book": "unspecified",
+      "units": 0.6493506493506493
+    },
+    {
+      "date": "2026-10-10",
+      "fight": "Alice Pereira vs Daria Zhelezniakova",
+      "pick": "Alice Pereira",
+      "winner": "Alice Pereira",
+      "hit": true,
+      "odds": -130,
+      "source": "reports/ufcvegas122_2026-10-10/post_event_grade.json",
+      "book": "unspecified",
+      "units": 0.7692307692307693
+    },
+    {
+      "date": "2026-10-10",
+      "fight": "Matheus Camilo vs Jai Herbert",
+      "pick": "Matheus Camilo",
+      "winner": "Jai Herbert",
+      "hit": false,
+      "odds": -190,
+      "source": "reports/ufcvegas122_2026-10-10/post_event_grade.json",
+      "book": "unspecified",
+      "units": -1
+    },
+    {
+      "date": "2026-10-10",
+      "fight": "Andre Fili vs Kai Kamaka III",
+      "pick": "Kai Kamaka III",
+      "winner": "Andre Fili",
+      "hit": false,
+      "odds": 128,
+      "source": "reports/ufcvegas122_2026-10-10/post_event_grade.json",
+      "book": "unspecified",
+      "units": -1
+    },
+    {
+      "date": "2026-10-10",
+      "fight": "Allen Frye Jr. vs RJ Harris",
+      "pick": "Allen Frye Jr.",
+      "winner": "Allen Frye Jr.",
+      "hit": true,
+      "odds": 295,
+      "source": "reports/ufcvegas122_2026-10-10/post_event_full_stat_audit.md",
+      "book": "unspecified",
+      "units": 2.95
+    },
+    {
+      "date": "2026-10-10",
+      "fight": "Malcolm Wellmaker vs Otari Tanzilovi",
+      "pick": "Otari Tanzilovi",
+      "winner": "Otari Tanzilovi",
+      "hit": true,
+      "odds": 176,
+      "source": "reports/ufcvegas122_2026-10-10/post_event_full_stat_audit.md",
+      "book": "unspecified",
+      "units": 1.76
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Jonny Parsons vs Jose Souza",
+      "pick": "Jonny Parsons",
+      "winner": "Jose Souza",
+      "hit": false,
+      "odds": 188,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Seokhyeon Ko vs Wellington Turman",
+      "pick": "Seokhyeon Ko",
+      "winner": "Seokhyeon Ko",
+      "hit": true,
+      "odds": -720,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.1388888888888889
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Mantas Kondratavicius vs Andre Petroski",
+      "pick": "Mantas Kondratavicius",
+      "winner": "Andre Petroski",
+      "hit": false,
+      "odds": -295,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Austin Bashi vs Carlos Calderon",
+      "pick": "Austin Bashi",
+      "winner": "Austin Bashi",
+      "hit": true,
+      "odds": -590,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.1694915254237288
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Jose Delano vs Murtazali Magomedov",
+      "pick": "Murtazali Magomedov",
+      "winner": "Murtazali Magomedov",
+      "hit": true,
+      "odds": 100,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 1
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Karine Silva vs Gabriella Fernandes",
+      "pick": "Karine Silva",
+      "winner": "Karine Silva",
+      "hit": true,
+      "odds": -220,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.45454545454545453
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Gabriel Lorenco vs Thomas Petersen",
+      "pick": "Gabriel Lorenco",
+      "winner": "Thomas Petersen",
+      "hit": false,
+      "odds": 138,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Keiichiro Nakamura vs Ollie Schmid",
+      "pick": "Keiichiro Nakamura",
+      "winner": "Ollie Schmid",
+      "hit": false,
+      "odds": -360,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Mitch Raposo vs Marcos Degli",
+      "pick": "Mitch Raposo",
+      "winner": "Mitch Raposo",
+      "hit": true,
+      "odds": 188,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 1.88
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Priscila Cachoeira vs Nina Milosevic",
+      "pick": "Nina Milosevic",
+      "winner": "Nina Milosevic",
+      "hit": true,
+      "odds": -590,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.1694915254237288
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Billy Elekana vs Lucas Fernando",
+      "pick": "Lucas Fernando",
+      "winner": "Lucas Fernando",
+      "hit": true,
+      "odds": -340,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.29411764705882354
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Davey Grant vs Elijah Smith",
+      "pick": "Elijah Smith",
+      "winner": "Elijah Smith",
+      "hit": true,
+      "odds": -330,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.30303030303030304
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Tatiana Suarez vs Virna Jandiroba",
+      "pick": "Tatiana Suarez",
+      "winner": "Tatiana Suarez",
+      "hit": true,
+      "odds": -200,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.5
+    },
+    {
+      "date": "2026-11-07",
+      "fight": "Waldo Cortes Acosta vs Johnny Walker",
+      "pick": "Waldo Cortes Acosta",
+      "winner": "Johnny Walker",
+      "hit": false,
+      "odds": -230,
+      "source": "data/quotes/ufcvegas124_2026-11-07_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Evan Elder vs Samuel Sanches",
+      "pick": "Evan Elder",
+      "winner": "Evan Elder",
+      "hit": true,
+      "odds": 102,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 1.02
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Alatengheili vs Juan Diaz",
+      "pick": "Juan Diaz",
+      "winner": "Juan Diaz",
+      "hit": true,
+      "odds": -370,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.2702702702702703
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Macy Chiasson vs Bia Mesquita",
+      "pick": "Macy Chiasson",
+      "winner": "Bia Mesquita",
+      "hit": false,
+      "odds": 220,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Jared Gordon vs Melquizael Costa",
+      "pick": "Melquizael Costa",
+      "winner": "Melquizael Costa",
+      "hit": true,
+      "odds": -400,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.25
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Donte Johnson vs Cesar Almeida",
+      "pick": "Donte Johnson",
+      "winner": "Cesar Almeida",
+      "hit": false,
+      "odds": -174,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Jim Miller vs Terrance McKinney",
+      "pick": "Terrance McKinney",
+      "winner": "Terrance McKinney",
+      "hit": true,
+      "odds": -205,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.4878048780487805
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Drew Dober vs Chris Duncan",
+      "pick": "Chris Duncan",
+      "winner": "Chris Duncan",
+      "hit": true,
+      "odds": -172,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.5813953488372093
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Stephen Thompson vs Charles Radtke",
+      "pick": "Charles Radtke",
+      "winner": "Stephen Thompson",
+      "hit": false,
+      "odds": 126,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Bilal Hasan vs Luis Gurule",
+      "pick": "Bilal Hasan",
+      "winner": "Luis Gurule",
+      "hit": false,
+      "odds": -1200,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": -1
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Caio Borralho vs Yousri Belgaroui",
+      "pick": "Caio Borralho",
+      "winner": "Caio Borralho",
+      "hit": true,
+      "odds": -162,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.6172839506172839
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Kayla Harrison vs Amanda Nunes",
+      "pick": "Kayla Harrison",
+      "winner": "Kayla Harrison",
+      "hit": true,
+      "odds": -196,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.5102040816326531
+    },
+    {
+      "date": "2026-11-14",
+      "fight": "Ciryl Gane vs Josh Hokit",
+      "pick": "Ciryl Gane",
+      "winner": "Ciryl Gane",
+      "hit": true,
+      "odds": -188,
+      "source": "data/quotes/ufc334_2026-11-14_fanduel_user_screenshots.json",
+      "book": "FanDuel",
+      "units": 0.5319148936170213
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 1,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": -275,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 0.36363636363636365
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 2,
+      "pick_side": "A",
+      "actual_side": "B",
+      "hit": false,
+      "odds": -190,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": -1
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 3,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": -134,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 0.746268656716418
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 4,
+      "pick_side": "A",
+      "actual_side": "B",
+      "hit": false,
+      "odds": 120,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": -1
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 5,
+      "pick_side": "A",
+      "actual_side": "B",
+      "hit": false,
+      "odds": 108,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": -1
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 6,
+      "pick_side": "B",
+      "actual_side": "B",
+      "hit": true,
+      "odds": 122,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 1.22
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 7,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": -196,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 0.5102040816326531
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 8,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": -152,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 0.6578947368421053
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 9,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": -194,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 0.5154639175257731
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 10,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": 250,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 2.5
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 11,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": 138,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 1.38
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 12,
+      "pick_side": "A",
+      "actual_side": "A",
+      "hit": true,
+      "odds": -126,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": 0.7936507936507936
+    },
+    {
+      "date": "2026-12-05",
+      "fight_no": 13,
+      "pick_side": "B",
+      "actual_side": "A",
+      "hit": false,
+      "odds": 120,
+      "source": "reports/model_health/2026-12-07_RIYADH_POST_EVENT_DIAGNOSTIC_GRADE.json",
+      "book": "FanDuel",
+      "provenance": "retrospective original diagnostic",
+      "units": -1
+    }
+  ]
+}

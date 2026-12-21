@@ -1,0 +1,142 @@
+name: UFC 335 registered prospective research publication
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-registered-research-publication.yml"]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ufc335-registered-research-first-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 6427f8655c3583d25297a8a5c1225e97c8f7ee0e
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "scikit-learn==1.9.1"
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-recovered-stats-history
+          run-id: '48404297325'
+          github-token: ${{ github.token }}
+          path: /tmp/history
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-reference-research-heads
+          run-id: '47937027112'
+          github-token: ${{ github.token }}
+          path: /tmp/reference
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-historical-research-heads
+          run-id: '47937027112'
+          github-token: ${{ github.token }}
+          path: /tmp/historical
+      - uses: actions/download-artifact@v4
+        with:
+          name: dec05-reference-method-offsets
+          run-id: '47937781527'
+          github-token: ${{ github.token }}
+          path: /tmp/offsets
+      - uses: actions/download-artifact@v4
+        with:
+          name: strike-style-dec05-research-heads
+          run-id: '48423462703'
+          github-token: ${{ github.token }}
+          path: /tmp/heads
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-core
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/oldcore
+      - uses: actions/download-artifact@v4
+        with:
+          name: ufc335-preliminary-style
+          run-id: '48437789607'
+          github-token: ${{ github.token }}
+          path: /tmp/oldstyle
+      - run: |
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 -o /tmp/canon.db https://github.com/Jadevit/fight-canon-db/releases/download/db-2026-12-06-1926/canon.db
+          echo '3346430cbc45a553f391d7fce9028a29f975da419bf3ffb2b467ab34d22435ff  /tmp/canon.db' | sha256sum -c -
+      - name: Execute fixed registered research runners
+        run: |
+          set -euo pipefail
+          mkdir /tmp/publish
+          L=research/lineups/ufc335_2026-12-12_verified_research_lineup.json
+          cp "$L" /tmp/publish/lineup.json
+          python tools/run_recovered_core_research.py --dataset /tmp/history --reference /tmp/reference --historical /tmp/historical --offsets /tmp/offsets --db /tmp/canon.db --lineup "$L" --output /tmp/publish/recovered-core.json
+          python tools/run_strike_style_research.py --dataset /tmp/history --heads /tmp/heads --db /tmp/canon.db --lineup "$L" --output /tmp/publish/strike-style.json
+      - name: Verify unchanged forecasts, registered model hashes and pre-event timestamp
+        run: |
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          from datetime import datetime,timezone
+          root=Path('/tmp/publish')
+          def load(p):return json.loads(Path(p).read_bytes())
+          def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          c=load(root/'recovered-core.json');s=load(root/'strike-style.json')
+          r=load('research/config/strike_style_dec05_prospective_registration.json')
+          assert s['registration_sha256']==r['source_registration_sha256']
+          assert s['model_hashes']==r['heads']['files'] and s['dataset_hashes']==r['dataset_hashes']
+          assert c['lineup_sha256']==s['lineup_sha256']==sha(root/'lineup.json')
+          assert c['event_date']==s['event_date']=='2026-12-12'
+          first=datetime.fromisoformat(c['first_fight_utc'])
+          assert datetime.now(timezone.utc)<first
+          import math
+          deviations=[]
+          def compare(a,b,path):
+              if isinstance(a,dict) and isinstance(b,dict):
+                  assert a.keys()==b.keys(), (path,'keys')
+                  for k in a:compare(a[k],b[k],path+'/'+k)
+              elif isinstance(a,list) and isinstance(b,list):
+                  assert len(a)==len(b),(path,'length')
+                  for i,(x,y) in enumerate(zip(a,b,strict=True)):compare(x,y,path+'/'+str(i))
+              elif type(a) is float and type(b) is float:
+                  assert math.isfinite(a) and math.isfinite(b),(path,'nonfinite')
+                  if a!=b:deviations.append((abs(a-b),path,a,b))
+              else:
+                  assert type(a)==type(b) and a==b,(path,a,b)
+          for p,new,digest in [('/tmp/oldcore/report.json',c,'b69febb8f9be2fcfb1931af3750e86748c23fadbffc7fa40ddc56dc9eaafc8d0'),('/tmp/oldstyle/report.json',s,'0d02cb0fde457327a742260d72335c44fe8911dab7b0c88fb95581345f15d026')]:
+              assert sha(p)==digest
+              old=load(p)
+              assert new['run_kind']=='PROSPECTIVE_RESEARCH' and not new['odds_used'] and not new['bet_authorized']
+              assert len(old['fights'])==len(new['fights'])==13
+              for a,b in zip(old['fights'],new['fights'],strict=True):
+                  assert a['identities']==b['identities'] and a['scheduled_rounds']==b['scheduled_rounds']
+                  compare(a['models'],b['models'],p+'/'+str(a['fight_no']))
+          print('NUMERIC_REPRODUCTION',json.dumps(dict(differences=len(deviations),largest=sorted(deviations,reverse=True)[:10])))
+          assert all(x[0]<=1e-12 for x in deviations),'Material forecast drift'
+          proof=dict(schema='WSHLX_UFC335_RESEARCH_PUBLICATION_CANDIDATE_V1',file_sha256={p.name:sha(p) for p in root.iterdir()},first_fight_utc=first.isoformat(),registered_style_config_sha256=sha('research/config/strike_style_dec05_prospective_registration.json'),matches_preliminary_within_absolute_1e_12=True,numeric_differences=len(deviations),max_absolute_difference=max((x[0] for x in deviations),default=0),official_stage_a_frozen=False,external_publication_verified=False,bet_authorized=False)
+          (root/'receipt-candidate.json').write_text(json.dumps(proof,indent=2)+'\n')
+          print('UFC335_RESEARCH_PUBLICATION',json.dumps(proof))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-registered-research-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/publish/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90
+      - name: Post-upload deadline check
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          d=json.load(open('/tmp/publish/receipt-candidate.json'))
+          assert datetime.now(timezone.utc)<datetime.fromisoformat(d['first_fight_utc'])
+          PY

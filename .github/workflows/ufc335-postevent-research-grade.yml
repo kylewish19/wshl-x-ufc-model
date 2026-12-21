@@ -1,0 +1,109 @@
+name: UFC 335 frozen research post-event grading
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc335-postevent-research-grade.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 08ed7609264b5e6482d0c2b9eb7db484e517cdb5
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - name: Retrieve original immutable forecasts and price audit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/evidence /tmp/grade
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          for pair in "research 48441062163 16351711680" "stageb 48892785623 16578001807"; do
+            read -r label run artifact <<< "$pair"
+            curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$base/runs/$run" -o "/tmp/evidence/$label-run.json"
+            curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$base/artifacts/$artifact" -o "/tmp/evidence/$label-artifact.json"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$artifact/zip" -o "/tmp/evidence/$label.zip"
+          done
+      - run: python tools/verify_ufc335_research_publication.py --run /tmp/evidence/research-run.json --artifact /tmp/evidence/research-artifact.json --archive /tmp/evidence/research.zip --output /tmp/grade/receipt.json
+      - name: Grade registered frozen research models using official result labels
+        run: |
+          python - <<'PY'
+          import json,zipfile,hashlib
+          from pathlib import Path
+          from datetime import datetime,timezone
+          from wshlx_ufc.recovered_core_grade import grade as core_grade
+          from wshlx_ufc.strike_style_grade import grade as style_grade
+          root=Path('/tmp/grade')
+          def read(p):return json.loads(Path(p).read_bytes())
+          def write(p,d):Path(p).write_text(json.dumps(d,indent=2,allow_nan=False)+'\n')
+          receipt=read(root/'receipt.json')
+          checkpoint=read('reports/model_health/2026-12-14_UFC335_POSTEVENT_SECONDARY_CHECKPOINT.json')
+          with zipfile.ZipFile('/tmp/evidence/research.zip') as z:
+              lineup=json.loads(z.read('lineup.json'))
+              assert len(lineup['fights'])==len(checkpoint['fights'])==13
+              actual=dict(event=lineup['event'],event_date=lineup['event_date'],verified_at_utc=datetime.now(timezone.utc).isoformat(),results_verified_by_caller=True,source_results=checkpoint['source_results'],fights=[])
+              for i,(l,f) in enumerate(zip(lineup['fights'],checkpoint['fights'],strict=True),1):
+                  assert i==f['n'] and [l[s]['name'] for s in 'ab']==[f[s] for s in 'ab']
+                  ids=[l[s]['regional_id'] for s in 'ab']
+                  decisive=f['winner_side'] is not None
+                  method={'KO':'KO_TKO','DEC':'DEC','SUB':'SUB','NC':'NC'}[f['method']]
+                  actual['fights'].append(dict(fight_no=i,regional_ids=ids,status='DECISIVE' if decisive else 'NC',winner_id=l[f['winner_side']]['regional_id'] if decisive else None,method=method,timing_eligible=decisive,went_distance=method=='DEC',elapsed_seconds=f['elapsed_seconds']))
+              write(root/'actual.json',actual)
+              for name,fn in [('recovered-core.json',core_grade),('strike-style.json',style_grade)]:
+                  out=fn(z.read(name),actual,receipt['receipts'][name])
+                  assert out['unique_decisive_bouts']==12
+                  write(root/('grade-'+name),out)
+                  print('UFC335_RESEARCH_GRADE',name,json.dumps({k:out[k] for k in ('models','double_chance_accuracy')},allow_nan=False))
+                  if 'timing' in out:print('UFC335_STYLE_TIMING',json.dumps(out['timing']))
+          PY
+      - name: Reconcile all frozen positive raw edge rows against quote outcomes
+        run: |
+          python - <<'PY'
+          import json,zipfile,hashlib
+          from pathlib import Path
+          def read(p):return json.loads(Path(p).read_bytes())
+          root=Path('/tmp/grade')
+          art=read('/tmp/evidence/stageb-artifact.json')
+          run=read('/tmp/evidence/stageb-run.json')
+          archived=read('reports/model_health/2026-12-11_UFC335_STAGE_B_VERIFIED_DECISION.json')
+          blob=Path('/tmp/evidence/stageb.zip').read_bytes()
+          assert run['id']==48892785623 and run['conclusion']=='success' and run['head_sha']==archived['workflow_commit']
+          assert art['id']==16578001807 and art['workflow_run']['id']==run['id'] and art['digest']==archived['artifact']['digest']=='sha256:'+hashlib.sha256(blob).hexdigest()
+          with zipfile.ZipFile('/tmp/evidence/stageb.zip') as z:
+              assert z.namelist()==['report.json']
+              b=json.loads(z.read('report.json'))
+          assert b['stage_sha256']==archived['report']['stage_sha256'] and b['quote_sha256']==archived['report']['quote_sha256']
+          outcomes=read('reports/model_health/2026-12-14_UFC335_QUOTE_OUTCOME_RESEARCH_V1.json')
+          lookup={(x['n'],x['market']):x for x in outcomes['rows']}
+          rows=[]
+          for x in b['rows']:
+              if 'spec' not in x:continue
+              y=lookup[(x['n'],x['market'])]
+              assert x['price']==y['price'] and not x['approved']
+              rows.append(dict(x,result=y['result']))
+          assert len(rows)==len(lookup)==331
+          def stats(rs):
+              w=sum(x['result']=='W' for x in rs);l=sum(x['result']=='L' for x in rs)
+              u=sum((x['price']/100 if x['price']>0 else 100/abs(x['price'])) if x['result']=='W' else -1 if x['result']=='L' else 0 for x in rs)
+              return dict(n=len(rs),w=w,l=l,unresolved=len(rs)-w-l,units=u,roi=u/(w+l) if w+l else None)
+          pos=[x for x in rows if x['raw_min_ev']>0]
+          assert len(pos)==97
+          out=dict(schema='WSHLX_UFC335_FROZEN_POSITIVE_EDGE_DIAGNOSTIC_V1',official_approved_wagers=0,official_units=0,positive_raw=stats(pos),by_family={k:stats([x for x in pos if x['family']==k]) for k in sorted({x['family'] for x in pos})},rows=rows,limits='Correlated research quotes; no official wagers. NC unresolved. No betting authorization.')
+          (root/'stageb-positive-edge-grade.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
+          print('UFC335_RAW_EDGE_GRADE',json.dumps({k:v for k,v in out.items() if k!='rows'}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ufc335-postevent-research-grade
+          path: /tmp/grade/
+          if-no-files-found: error
+          overwrite: false
+          retention-days: 90

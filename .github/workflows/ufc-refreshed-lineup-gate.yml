@@ -1,0 +1,19 @@
+name: UFC refreshed lineup gate regression
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: ["tools/run_refreshed_three_view_card.py", "tests/test_refreshed_lineup_gate.py", ".github/workflows/ufc-refreshed-lineup-gate.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e ".[dev]"
+      - run: pytest -q tests/test_refreshed_lineup_gate.py

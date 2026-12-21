@@ -1,0 +1,46 @@
+name: UFC 2027 comprehensive opponent quality matrix V4
+on:
+  push:
+    branches: ["feature/historical-conditional-rates"]
+    paths: [".github/workflows/ufc-2027-opponent-quality-matrix-v4.yml"]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 95d5c8fce46d7b20ef00d4807c787c4abafc3a03
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.18'
+      - run: pip install -e ".[dev]" "numpy==2.4.6" "pandas==3.1.2" "scikit-learn==1.9.1" "scipy==1.17.1" "threadpoolctl==3.8.0"
+      - name: Verify immutable dataset and V3 feature matrix
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          base=https://api.github.com/repos/kylewish19/wshl-x-ufc-model/actions
+          get() {
+            mkdir -p "/tmp/$1"
+            curl --fail --silent --show-error --location -H "Authorization: Bearer $GH_TOKEN" "$base/artifacts/$2/zip" -o "/tmp/$1.zip"
+            echo "$3  /tmp/$1.zip" | sha256sum -c -
+            unzip -q "/tmp/$1.zip" -d "/tmp/$1"
+          }
+          get dataset 16932507896 b535da15704d79dbd6ff35ef75912283dcbfaeb0bb97db90f8afaac801cf0aa0
+          get matrix 16944780853 c23c07674cbb383a5c3405a0ab11f5bd8b922b6047d7a8231fc04f74d6f09b33
+      - run: python tools/extend_offseason_opponent_quality_matrix_v4.py --dataset /tmp/dataset --matrix /tmp/matrix --output /tmp/matrix-v4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offseason-comprehensive-matrix-v4-opponent-quality
+          path: /tmp/matrix-v4/
+          if-no-files-found: error
+          retention-days: 90

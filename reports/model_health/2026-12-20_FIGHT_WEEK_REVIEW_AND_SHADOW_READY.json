@@ -1,0 +1,77 @@
+{
+ "schema": "WSHLX_FIGHT_WEEK_SHADOW_READY_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "authorization": "User chose 'both' on 2026-12-20: fight-week facts in every 2027 Stage A review, and the fight-week winner model as a separate shadow column.",
+ "part_1_stage_a_review": {
+  "module": "src/wshlx_ufc/fight_week.py",
+  "module_sha256": "f5261b53014da410c80d1c261f704dee4bef05ec3637046db352e7373b7811f7",
+  "build_sha256": "40cc9fa6316f222b39a3b83c4d00b926723573dcb2729af5fe8bb12df56d06a2",
+  "tests": "tests/test_fight_week.py (6): strict validation, no weigh-in result before weigh-ins, notes, attach leaves the frozen row unchanged, old review shape still valid.",
+  "rehearsal": "Synthetic 13-fight card built twice (without/with fight_week): raw model output byte-identical; every frozen row identical except the added fight_week notes; normalized picks identical."
+ },
+ "part_2_shadow": {
+  "config": "research/config/2027_fight_week_winner_shadow_v1.json",
+  "config_sha256": "8a840159d592d3ce55491854e1d4430981eb25c5a98b3ce8fe7d9b74fe5b941e",
+  "tool_sha256": "5319e2baaa4820560603febbcc3cb0d375c821d4ecefefca286f3fea540740d6",
+  "artifact": {
+   "schema": "WSHLX_FIGHT_WEEK_SHADOW_ARTIFACT_V1",
+   "name": "fight_week_winner_shadow_v1",
+   "config_sha256": "8a840159d592d3ce55491854e1d4430981eb25c5a98b3ce8fe7d9b74fe5b941e",
+   "model_sha256": "e2e247d0cb2247d22d8de738a1bb1d05e049c7a9662cea4d49eba7f2c1290700",
+   "training_fights": 8598,
+   "training_rows": 17196,
+   "training_from": "2001-02-23",
+   "training_through": "2026-12-12",
+   "joined_sha256": "2420cabc5e54a6bac373c81b7263c541e83f5a4e54fcb6c76d08ba9c4357f15c",
+   "features_sha256": "4a95260040fda74e1793c4e0ae171fa5d63a270f0069eda42540166740f4079d",
+   "v1_columns": 158,
+   "block": [
+    "fw_replacement_in",
+    "fw_short_notice_14",
+    "fw_short_notice_28",
+    "fw_missed_weight",
+    "fw_lbs_over",
+    "fw_catchweight",
+    "fw_class_change_lbs",
+    "fw_altitude",
+    "opp_fw_replacement_in",
+    "opp_fw_short_notice_14",
+    "opp_fw_short_notice_28",
+    "opp_fw_missed_weight",
+    "opp_fw_lbs_over",
+    "opp_fw_catchweight"
+   ],
+   "method_classes": [
+    "DEC",
+    "KO_TKO",
+    "SUB"
+   ],
+   "production_changes": false,
+   "prospective_credit": 0
+  },
+  "refit_byte_identical": true,
+  "smoke": {
+   "card": "hypothetical, 3 fights, 2027-01-01, Dec 12 history",
+   "first_fighter_win_probability": {
+    "no_facts": 0.7139,
+    "quiet_week": 0.7139,
+    "short_notice_6_days": 0.5884,
+    "missed_weight_4lb": 0.594,
+    "before_weigh_ins": 0.7139
+   },
+   "repeat_identical": true,
+   "orientation_invariant": true
+  }
+ },
+ "tests": {
+  "passed": 588,
+  "skipped": 1,
+  "failed": 0
+ },
+ "status": "Fight-week review fields ready for the first 2027 card. Shadow column ready on hypothetical cards; live use follows the comprehensive shadow's live-input certification.",
+ "live_certified": false,
+ "real_card_predictions": 0,
+ "production_changes": false,
+ "prospective_credit": 0
+}
