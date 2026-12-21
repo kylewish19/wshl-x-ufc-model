@@ -1,0 +1,43 @@
+{
+ "schema": "WSHLX_2027_HISTORY_UPDATER_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "tools": {
+  "tools/update_2027_history.py": "15df71947043b59f77cdae065d9f78981ebba43682246770fef96f32c4f3b3ed",
+  "tools/fetch_wikipedia_ufc_events.py": "637449b264846141e0aa47ff234d1928a289e47ccf1f44e8e07f003a7d355751",
+  "tests/test_update_2027_history.py": "d8c0f300c5d15efabf93d5da2242e0bd456681587c7f21396af14b8c4187a2f6"
+ },
+ "status_today": {
+  "latest_ufc_event": "UFC 335: Oliveira vs. Lopes, 2026-12-12",
+  "source_check": "Greco1899/scrape_ufc_stats commit 32a944381ee622963a979cc40fa6a9c12d401f4e and Wikipedia 'List of UFC events' (downloaded 2026-12-20) both end at 2026-12-12",
+  "update_through_2026_12_19": {
+   "appended_events": [],
+   "files_identical_to_dec12_snapshot": true
+  },
+  "next_card": "UFC Fight Night: Rodriguez vs. Garcia, 2027-01-16, Dallas (Wikipedia scheduled list; confirm before use)"
+ },
+ "backtest_ufc335": {
+  "method": "Dec 12 snapshot with UFC 335 rows removed (base through Dec 5), then rebuilt by the updater from the scrape and the Wikipedia UFC 335 page.",
+  "appended_rows": {
+   "events": 1,
+   "results": 12,
+   "stats": 54,
+   "fighters": 0
+  },
+  "quarantined": [
+   {
+    "event": "UFC 335: Oliveira vs. Lopes",
+    "bout": "Chase Hooper vs. Chris Padilla",
+    "outcome": "NC/NC",
+    "method": "Could Not Continue"
+   }
+  ],
+  "wikipedia_cross_check": "13/13 bouts agree",
+  "comparison_to_hand_verified_rows": "results 0 differing cells, round stats 0 differing cells (after count-format normalization); event row gains the source date text, URL and location the hand-made row lacked; REFEREE/DETAILS filled from source",
+  "pipeline_check": "prepare_2027_sources.verified_tables passed; a tampered old result was rejected"
+ },
+ "tests": "tests/test_update_2027_history.py (2): verified append with no-contest quarantine and byte-for-byte prefix; refusal on source disagreement.",
+ "training_changes": false,
+ "production_changes": false,
+ "prospective_credit": 0
+}

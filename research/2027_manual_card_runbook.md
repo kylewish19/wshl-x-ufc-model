@@ -74,3 +74,16 @@ Use `result` for official fight facts and `settle` for verified exceptional pric
 - In the Stage A review, each fight may carry an optional `fight_week` block (see `src/wshlx_ufc/fight_week.py`): for each side `replacement`, `notice_days` (only for a replacement), `missed_weight` and `lbs_over`; plus `catchweight_lbs`, `altitude_1200m`, `weigh_ins_complete` and a verified `source`. Unknown is null. Weigh-in fields stay null until `weigh_ins_complete` is true; use the existing pre-start superseding freeze after weigh-ins.
 - The build attaches informational `caution_notes` to the frozen row after the pick is assembled. Notes never change a pick, probability, posture, Stage B selection or stake.
 - The separate `fight_week_winner_shadow_v1` column (`research/config/2027_fight_week_winner_shadow_v1.json`, artifact `artifacts/v2027_fight_week_shadow/`) is a user-authorized shadow. It did not meet the registered advance rule. Produce it with `tools/fight_week_shadow_2027.py` from the same card and review facts once the comprehensive shadow's live inputs are certified, keep it under its own name and version, and grade it with `forecast_accuracy`. It is never the official pick.
+
+## Weekly history update (before each card)
+
+1. Download the four UFCstats-format files from `Greco1899/scrape_ufc_stats` and record the commit (`git ls-remote https://github.com/Greco1899/scrape_ufc_stats HEAD`).
+2. Archive Wikipedia event pages: `python tools/fetch_wikipedia_ufc_events.py "$WIKI_DIR"` (fresh, empty directory).
+3. Append only verified new events, checked through the day before the card's as-of date:
+
+```bash
+python tools/update_2027_history.py --base "$LAST_SNAPSHOT" --greco "$GRECO_DIR" --greco-commit "$COMMIT" \
+  --wiki "$WIKI_DIR" --checked-through "$DAY_BEFORE" --output "$NEW_SNAPSHOT"
+```
+
+The tool refuses to run if any new bout disagrees with its Wikipedia results table (fighters, winner, method class, round, time), if an old row would change, or if a new fighter's profile is missing or ambiguous. No-contests, draws, DQs and overturned results are quarantined and listed in the manifest. Use `$NEW_SNAPSHOT/manifest.json` values for the card input's `history` block (`history_through`, `checked_through`, file hashes); the pipeline's `verified_tables` re-checks every old row. Training data and model versions never change.
