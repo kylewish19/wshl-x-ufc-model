@@ -1,0 +1,300 @@
+{
+ "schema": "WSHLX_FIGHT_WEEK_RECEIPT_V1",
+ "date": "2026-12-20",
+ "branch": "feature/historical-conditional-rates",
+ "registration": {
+  "config": "research/config/2027_fight_week_v1.json",
+  "protocol_commit": "37b1b85 (before any fit)",
+  "follow_up": "winner-only arm registered after seeing the primary result, before running it (disclosed)"
+ },
+ "executor": "Claude, local pinned environment, Python 3.11.18, single thread. Not a GitHub Actions run.",
+ "tools": {
+  "extract_2027_fight_week.py": "0843d9c3d0df32819600b2c5999df26d93b3131e744f3f02210d87b1312bfa02",
+  "join_2027_fight_week.py": "530dc7cbc06a638ca56452bf201bf98912a78b2c10be68dd117e494cce18bc6b",
+  "benchmark_2027_fight_week.py": "8efd57e547f8b00922b330b098293eac1a86853bf056bae6f3dfcf1730a241bb"
+ },
+ "data": {
+  "pages.jsonl": "4ba4f4b1632bdee957e938ca6eaef9b07f9075391c024dbd3831369f6a748c3d",
+  "fight_week_extracted.csv": "0967445d433699b88962756fbdadf0b9ae4fbe7f683b709c768f23cd0d8c36e7",
+  "fight_week_joined.csv": "2420cabc5e54a6bac373c81b7263c541e83f5a4e54fcb6c76d08ba9c4357f15c"
+ },
+ "output_manifest_sha256": "4ca5c4b8b1b30a3b9f71714a868871206ce6e715c76ff53bfafdd72f1d734b02",
+ "repeat_run_identical": true,
+ "process_notes": [
+  "Extractor fixed before registration after hand checks (results-template column shift, one-line templates, referee and other-event sentences, multi-fighter weigh-in sentences, explicit 'N days notice').",
+  "Study first launch stopped on a duplicate-index bug in the class-change step before any fit; fixed, no metric change."
+ ],
+ "coverage": {
+  "known_rows": 14518,
+  "rows": 17196,
+  "block": [
+   "fw_replacement_in",
+   "fw_short_notice_14",
+   "fw_short_notice_28",
+   "fw_missed_weight",
+   "fw_lbs_over",
+   "fw_catchweight",
+   "fw_class_change_lbs",
+   "fw_altitude",
+   "opp_fw_replacement_in",
+   "opp_fw_short_notice_14",
+   "opp_fw_short_notice_28",
+   "opp_fw_missed_weight",
+   "opp_fw_lbs_over",
+   "opp_fw_catchweight"
+  ],
+  "nonmissing": {
+   "fw_replacement_in": 14518,
+   "fw_short_notice_14": 14518,
+   "fw_short_notice_28": 14518,
+   "fw_missed_weight": 14518,
+   "fw_lbs_over": 14452,
+   "fw_catchweight": 14518,
+   "fw_class_change_lbs": 14410,
+   "fw_altitude": 17196,
+   "opp_fw_replacement_in": 14518,
+   "opp_fw_short_notice_14": 14518,
+   "opp_fw_short_notice_28": 14518,
+   "opp_fw_missed_weight": 14518,
+   "opp_fw_lbs_over": 14452,
+   "opp_fw_catchweight": 14518
+  }
+ },
+ "descriptive": {
+  "win_rates_2010_2026": {
+   "replacement_all": {
+    "n": 1055,
+    "win_rate": 0.4057
+   },
+   "replacement_notice_le_14d": {
+    "n": 418,
+    "win_rate": 0.3421
+   },
+   "replacement_notice_15_28d": {
+    "n": 264,
+    "win_rate": 0.4129
+   },
+   "replacement_notice_gt_28d_or_unknown": {
+    "n": 373,
+    "win_rate": 0.4718
+   },
+   "missed_weight": {
+    "n": 310,
+    "win_rate": 0.4226
+   },
+   "opponent_missed_weight": {
+    "n": 310,
+    "win_rate": 0.5774
+   },
+   "missed_by_3lbs_plus": {
+    "n": 92,
+    "win_rate": 0.3804
+   },
+   "moved_up": {
+    "n": 469,
+    "win_rate": 0.5224
+   },
+   "moved_down": {
+    "n": 667,
+    "win_rate": 0.4873
+   }
+  },
+  "learned_separate_2024_26_priced_vs_actual": {
+   "fw_replacement_in": {
+    "n": 215,
+    "model_mean_p": 0.447,
+    "actual": 0.3953
+   },
+   "fw_short_notice_14": {
+    "n": 90,
+    "model_mean_p": 0.4235,
+    "actual": 0.3444
+   },
+   "fw_missed_weight": {
+    "n": 86,
+    "model_mean_p": 0.5213,
+    "actual": 0.4535
+   },
+   "opp_fw_missed_weight": {
+    "n": 86,
+    "model_mean_p": 0.4787,
+    "actual": 0.5465
+   }
+  }
+ },
+ "primary": {
+  "v1_base": {
+   "winner": 1604,
+   "winner_logloss": 0.6544235241466722,
+   "exact": 861,
+   "dc": 1343,
+   "joint_logloss": 1.6374105502793843,
+   "brier": 0.7763521033621138,
+   "sub": 38,
+   "subgroups": {
+    "any_repl": {
+     "n": 349,
+     "winner_hits": 216,
+     "exact_hits": 121,
+     "winner_logloss": 0.6353619220140488
+    },
+    "any_miss": {
+     "n": 147,
+     "winner_hits": 84,
+     "exact_hits": 44,
+     "winner_logloss": 0.666546851347183
+    },
+    "cw": {
+     "n": 177,
+     "winner_hits": 98,
+     "exact_hits": 49,
+     "winner_logloss": 0.6771227945212125
+    }
+   }
+  },
+  "v1_plus_fight_week": {
+   "winner": 1608,
+   "winner_logloss": 0.6509965989931541,
+   "exact": 849,
+   "dc": 1342,
+   "joint_logloss": 1.63579254087946,
+   "brier": 0.7757700431266245,
+   "sub": 37,
+   "subgroups": {
+    "any_repl": {
+     "n": 349,
+     "winner_hits": 231,
+     "exact_hits": 119,
+     "winner_logloss": 0.6175918170270108
+    },
+    "any_miss": {
+     "n": 147,
+     "winner_hits": 90,
+     "exact_hits": 46,
+     "winner_logloss": 0.6425474262949715
+    },
+    "cw": {
+     "n": 177,
+     "winner_hits": 103,
+     "exact_hits": 47,
+     "winner_logloss": 0.6607048652817387
+    }
+   }
+  },
+  "exact_ci": [
+   -0.013133501211949523,
+   0.0031586473786915223
+  ],
+  "winner_logloss_delta_ci": [
+   -0.006268350082896046,
+   -0.0005733648040899332
+  ],
+  "winner_hit_delta_ci": [
+   -0.006577233320598862,
+   0.00932111451923404
+  ],
+  "checks": {
+   "exact_gain": false,
+   "paired_lower": false,
+   "logloss": true,
+   "brier": true,
+   "winner": true,
+   "winner_logloss": true,
+   "sub_recall": true,
+   "dc": true
+  },
+  "advance": false
+ },
+ "follow_up_winner_only": {
+  "v1_base": {
+   "winner": 1604,
+   "winner_logloss": 0.6544235241466722,
+   "exact": 861,
+   "dc": 1343,
+   "joint_logloss": 1.6374105502793843,
+   "brier": 0.7763521033621138,
+   "sub": 38,
+   "subgroups": {
+    "any_repl": {
+     "n": 349,
+     "winner_hits": 216,
+     "exact_hits": 121,
+     "winner_logloss": 0.6353619220140488
+    },
+    "any_miss": {
+     "n": 147,
+     "winner_hits": 84,
+     "exact_hits": 44,
+     "winner_logloss": 0.666546851347183
+    },
+    "cw": {
+     "n": 177,
+     "winner_hits": 98,
+     "exact_hits": 49,
+     "winner_logloss": 0.6771227945212125
+    }
+   }
+  },
+  "v1_plus_fight_week": {
+   "winner": 1608,
+   "winner_logloss": 0.6509965989931541,
+   "exact": 856,
+   "dc": 1343,
+   "joint_logloss": 1.6339836251258664,
+   "brier": 0.775204113076495,
+   "sub": 38,
+   "subgroups": {
+    "any_repl": {
+     "n": 349,
+     "winner_hits": 231,
+     "exact_hits": 126,
+     "winner_logloss": 0.6175918170270108
+    },
+    "any_miss": {
+     "n": 147,
+     "winner_hits": 90,
+     "exact_hits": 48,
+     "winner_logloss": 0.6425474262949715
+    },
+    "cw": {
+     "n": 177,
+     "winner_hits": 103,
+     "exact_hits": 52,
+     "winner_logloss": 0.6607048652817387
+    }
+   }
+  },
+  "exact_ci": [
+   -0.00864796884046138,
+   0.004649360712901976
+  ],
+  "winner_logloss_delta_ci": [
+   -0.006268350082896046,
+   -0.0005733648040899332
+  ],
+  "winner_hit_delta_ci": [
+   -0.006577233320598862,
+   0.00932111451923404
+  ],
+  "checks": {
+   "exact_gain": false,
+   "paired_lower": false,
+   "logloss": true,
+   "brier": true,
+   "winner": true,
+   "winner_logloss": true,
+   "sub_recall": true,
+   "dc": true
+  },
+  "advance": false
+ },
+ "decision": "NOT ADVANCED under the registered rule in either arm, because exact winner+method hits fell (849 primary, 856 winner-only, vs 861). The winner signal is real: winner log loss improved in both arms with the paired interval entirely below zero (0.6544 to 0.6510; -0.0063 to -0.0006), winner hits 1604 to 1608, joint log loss and Brier improved, and fights involving a replacement went 216 to 231 correct winners. Operational models unchanged.",
+ "key_findings": [
+  "2010-2026: replacements win 40.6% (1,055); with 14 days notice or less 34.2% (418); 15-28 days 41.3%; over 28 days or unknown 47.2%. Fighters who missed weight win 42.3% (310), 38.0% when 3+ lbs over; their opponents win 57.7%.",
+  "Our leading archived 2024-26 forecasts do not price these: replacements given 44.7% won 39.5% (215); 14-day short notice given 42.4% won 34.4% (90); missed weight given 52.1% won 45.4% (86); opponents of a weight miss given 47.9% won 54.7%."
+ ],
+ "recommendation": "Record fight-week facts in every 2027 Stage A input. Show them as caution notes next to affected picks without changing the frozen pick. Whether to track the winner-only fight-week variant as a 2027 shadow column is the user's decision (it did not meet the registered rule).",
+ "limits": "Recall of the rule-based extractor not fully measured; coverage below 42% before 2010; weigh-in misses are only known about a day before the fight; travel/time zones not available.",
+ "production_changes": false,
+ "prospective_credit": 0
+}
