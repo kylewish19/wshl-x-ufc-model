@@ -18,6 +18,7 @@ from refit_ufc335_research_heads import load as training_snapshot
 from run_refreshed_three_view_card import batch_historical
 from season_2027 import load
 from wshlx_ufc.season_board import check_evidence
+from wshlx_ufc import fight_week
 from smoke_legacy_stage_a_refreshed_history import ARTIFACTS, infer_row, models
 from wshlx_ufc.nonperformance import activity_dates_from_raw
 from wshlx_ufc.season_inputs import lineup, provenance, normalize_panel
@@ -39,9 +40,9 @@ def review_for(matches, inputs, review):
           and review["event_id"] == inputs["event_id"]
           and review["input_manifest_sha256"] == digest(inputs), "review does not match lineup")
     provenance(review["weigh_in_source"], inputs["as_of_utc"])
+    base = {"profile_ids", "rounds", "weight_class", "research_reason", "downgrade_reason", "source", "confirmed"}
     for item, (x,y,n,wc) in zip(review["fights"], matches, strict=True):
-        check(set(item) == {"profile_ids", "rounds", "weight_class", "research_reason",
-                            "downgrade_reason", "source", "confirmed"}
+        check(set(item) in (base, base | {"fight_week"})
               and item["confirmed"] is True and item["profile_ids"] == [x,y]
               and type(item["rounds"]) is int and (item["rounds"],item["weight_class"]) == (n,wc),
               "unconfirmed bout, weigh-in change or stale review")
@@ -49,6 +50,8 @@ def review_for(matches, inputs, review):
         if item["downgrade_reason"] is not None:
             text(item["downgrade_reason"])
         provenance(item["source"], inputs["as_of_utc"])
+        if "fight_week" in item:
+            fight_week.validate(item["fight_week"], provenance, inputs["as_of_utc"])
 
 
 def build(dataset, current, inputs, review, *, rehearsal_time=None):
@@ -111,6 +114,9 @@ def build(dataset, current, inputs, review, *, rehearsal_time=None):
                          manual_downgrade_reason=r["downgrade_reason"])
         z["identities"] = f["identities"]
         z["research_source"] = r["source"]
+        if "fight_week" in r:
+            # Informational only: attached after the frozen pick is assembled.
+            z = fight_week.attach(z, r["fight_week"], {"a": z["a"], "b": z["b"]})
         final.append(z)
     common = dict(scope=inputs["scope"], event=inputs["event"], event_date=inputs["event_date"],
                   first_fight_utc=inputs["first_fight_utc"], history_through=history["history_through"],
