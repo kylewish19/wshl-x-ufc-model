@@ -30,5 +30,11 @@
   },
   "descriptive": "Win rates 2010-2026 for replacements by notice band, fighters who missed weight and their opponents, and the archived learned_separate 2024-26 forecast probability versus actual win rate in those groups (does the current model already price them).",
   "production_changes": false,
-  "prospective_credit": 0
+  "prospective_credit": 0,
+  "follow_up_winner_only": {
+    "registered": "2026-12-20, AFTER seeing the primary result (disclosed); before running it",
+    "motivation": "Primary arm improved winner log loss (interval below zero) but exact winner+method fell 861 to 849; fight-week facts plausibly change who wins, not how.",
+    "arm": "v1_fw_winner_only: winner model 158 + 14 fight-week inputs; method heads unchanged 158 V1. Same folds, fit helper, cohort and metrics.",
+    "rule": "Same advance rule as primary. Because it was chosen after seeing results on the same 2022-26 years, a pass can at most earn prospective shadow tracking in 2027, never promotion on this evidence."
+  }
 }
