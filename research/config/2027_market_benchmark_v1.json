@@ -7,7 +7,10 @@
   "forecasts": {
     "archive_id": 17181833688,
     "forecasts_sha256": "d39f9ff31e8bc778032b13dfb888ff19d5def1a986c1d899cc288a7b6256b65e",
-    "arms": ["learned_separate", "v1"],
+    "arms": [
+      "learned_separate",
+      "v1"
+    ],
     "cohort": "1,562 rolling out-of-fold fights 2024-2026 (each year trained on earlier years only)."
   },
   "market": {
@@ -26,5 +29,12 @@
   },
   "decision_use": "Informs where to look for model weaknesses and which 2027 Stage B pick categories deserve caution. It cannot change Stage A, the official gate or any model.",
   "production_changes": false,
-  "prospective_credit": 0
+  "prospective_credit": 0,
+  "data_quality_amendment": {
+    "date": "2026-12-20",
+    "why": "Disclosed amendment AFTER the first run: winner+method units of +42% ROI on every pick were impossible. Inspection found broken source prices (e.g. a -405 moneyline favorite listed at +2500 to win by KO). Rules below use only internal price consistency, never outcomes or our forecasts.",
+    "moneyline": "Keep a fight only if the two-way moneyline overround (sum of implied probabilities) is between 1.00 and 1.12.",
+    "winner_method": "For each fighter, sum of the three method implied probabilities divided by that fighter's moneyline implied probability must be between 0.8 and 1.6, and the six-way overround between 1.05 and 1.40. Source years where more than 5% of all fights with full prices fail this check are excluded entirely (2025: 30%, 2026: 45%; 2012-2024: 0.9-11.6%, all cohort-relevant years 2024 0.9%).",
+    "consequence": "Winner+method results are reported for 2024 only; 2025-26 method prices are unusable from this source. Moneyline results reported for 2024-26 after the overround rule. First-run outputs are retained in the receipt as invalid."
+  }
 }
