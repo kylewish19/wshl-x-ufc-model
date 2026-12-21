@@ -1,0 +1,34 @@
+{
+  "schema": "WSHLX_FIGHT_WEEK_PROTOCOL_V1",
+  "registered_date": "2026-12-20",
+  "status": "retrospective screen only, registered and pushed before any fit",
+  "user_request": "Cover fight-week information (short notice, missed weight, opponent changes and any other fight-week factors we can source).",
+  "source": {
+    "wikipedia": "Raw wikitext of 788 past events on 'List of UFC events' (716 unique pages), downloaded 2026-12-20 through the MediaWiki API; page titles, revision ids and SHA-256 in data/fight_week/pages.jsonl. Text CC BY-SA 4.0, Wikipedia contributors.",
+    "extractor": "tools/extract_2027_fight_week.py (rule-based, Background section and results template only; referee and other-event sentences excluded).",
+    "join": "tools/join_2027_fight_week.py: tier 1 exact names same date, tier 2 +-1 day, tier 3 one exact name plus similar opponent. Unmatched = unknown.",
+    "validation_before_registration": "Hand-checked random samples after fixes: replacement attribution 15/15 and weight 15/15 correct; 20/20 fuzzy joins correct. Recall not fully measured (some sentences name no card fighter). Coverage of our fights 99%+ 2020-26, 95%+ 2017-19, about 80% 2010-16, under 42% before 2010.",
+    "location": "UFCstats event LOCATION from the registered Dec 12 dataset (manifest 06ad7697...)."
+  },
+  "features": {
+    "fw_replacement_in, fw_opp_replacement_in": "Fighter (opponent) came in as a replacement.",
+    "fw_short_notice_14, fw_short_notice_28 (+ opp)": "Replacement with notice of at most 14 / 28 days (explicit 'N days notice' wording preferred, else earliest citation date on the sentence).",
+    "fw_missed_weight (+ opp)": "Fighter (opponent) missed weight.",
+    "fw_lbs_over (+ opp)": "Pounds over; 0 if no miss; missing if a miss without a stated amount.",
+    "fw_catchweight": "Bout contested at catchweight.",
+    "fw_class_change_lbs": "Division limit of this bout minus the fighter's previous UFC bout's division limit (strict prior, from UFCstats weight class); missing on debut, catchweight or unknown class.",
+    "fw_altitude": "Event city at or above 1,200 m: Mexico City, Salt Lake City, Denver/Broomfield, Albuquerque, Bogota.",
+    "count": 14,
+    "missing": "Rows without a Wikipedia match get missing values (median imputation + missing indicators inside the existing fit helper), never zeros.",
+    "not_available": "Travel and time zones need a verified home base for every fighter; no such source in the registered data. Not built."
+  },
+  "pre_fight_timing": "Replacements and catchweight changes are known before the Stage A freeze in most cases. Weigh-in misses are known about 24-30 hours before the event. They can only be used live if Stage A is revised after weigh-ins through the existing explicit pre-start superseding freeze.",
+  "primary_screen": {
+    "design": "Same as 2027_submission_technique_history_v1 primary screen: fights 2001+, outer years 2022-2026, train strictly before 1 January of the outer year, fit helper C 0.2, no tuning. Arms: v1_base (158 V1 inputs) vs v1_plus_fight_week (158 + 14) for BOTH the winner model and the method heads.",
+    "metrics": "Registered 8 checks; winner accuracy and winner log loss with paired event bootstrap (2000, seed 20271215); exact winner+method; KO/SUB/DEC exact hits; results inside the subgroups replacement_in either side, missed_weight either side, catchweight.",
+    "advance_rule": "Advance to a full-library comparison only if winner log loss improves with the paired 95% interval entirely below zero AND joint log loss and Brier are nonworse AND exact winner+method hits do not fall. Advancement is not promotion."
+  },
+  "descriptive": "Win rates 2010-2026 for replacements by notice band, fighters who missed weight and their opponents, and the archived learned_separate 2024-26 forecast probability versus actual win rate in those groups (does the current model already price them).",
+  "production_changes": false,
+  "prospective_credit": 0
+}
